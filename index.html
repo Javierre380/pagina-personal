@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Página personal con diario de noticias, exámenes y entregas.">
+  <title>Mi página personal</title>
+
+  <link rel="stylesheet" href="css/estilos.css">
+  <script src="js/main.js" defer></script>
+  <script src="js/calendario.js" defer></script>
+</head>
+<body>
+  <a class="enlace-saltar" href="#contenido">Saltar al contenido</a>
+
+  <header class="cabecera">
+    <h1>Mi página personal</h1>
+    <p class="subtitulo">Noticias, exámenes y entregas en un solo sitio.</p>
+  </header>
+
+  <main id="contenido" class="contenedor">
+
+    <section id="noticias" class="panel" aria-labelledby="titulo-noticias">
+      <h2 id="titulo-noticias">Diario de noticias</h2>
+      <p id="estado-noticias" class="estado" role="status">Cargando noticias…</p>
+      <div id="lista-noticias" class="rejilla-noticias"></div>
+    </section>
+
+    <section id="calendario" class="panel" aria-labelledby="titulo-calendario">
+      <h2 id="titulo-calendario">Exámenes y entregas</h2>
+
+      <form id="form-evento" class="formulario">
+        <div class="campo">
+          <label for="asignatura">Asignatura</label>
+          <input type="text" id="asignatura" name="asignatura" required maxlength="80">
+        </div>
+
+        <div class="campo">
+          <label for="tipo">Tipo</label>
+          <select id="tipo" name="tipo" required>
+            <option value="examen">Examen</option>
+            <option value="entrega">Entrega</option>
+          </select>
+        </div>
+
+        <div class="campo">
+          <label for="fecha">Fecha</label>
+          <input type="date" id="fecha" name="fecha" required>
+        </div>
+
+        <div class="campo">
+          <label for="nota">Notas (opcional)</label>
+          <input type="text" id="nota" name="nota" maxlength="200">
+        </div>
+
+        <div class="acciones">
+          <button type="submit" id="btn-guardar" class="boton boton-principal">Añadir</button>
+          <button type="button" id="btn-cancelar" class="boton" hidden>Cancelar edición</button>
+        </div>
+      </form>
+
+      <p id="estado-calendario" class="estado" role="status"></p>
+      <ul id="lista-eventos" class="lista-eventos"></ul>
+      <p id="sin-eventos" class="estado" hidden>No tienes exámenes ni entregas guardados.</p>
+
+      <div class="acciones">
+        <button type="button" id="btn-exportar" class="boton">Exportar copia</button>
+        <button type="button" id="btn-importar" class="boton">Importar copia</button>
+        <input type="file" id="input-importar" accept="application/json" hidden>
+      </div>
+    </section>
+
+    <section id="extra" class="panel" aria-labelledby="titulo-extra">
+      <h2 id="titulo-extra">Extra</h2>
+      <p>Espacio para lo que quieras añadir.</p>
+    </section>
+
+  </main>
+
+  <footer class="pie">
+    <p>Última actualización de noticias: <time id="fecha-actualizacion" datetime="">—</time></p>
+  </footer>
+
+  <!-- Plantillas: JavaScript las clona para pintar cada noticia y cada evento -->
+  <template id="plantilla-noticia">
+    <article class="tarjeta-noticia">
+      <h3 class="noticia-titulo">
+        <a class="noticia-enlace" target="_blank" rel="noopener noreferrer"></a>
+      </h3>
+      <p class="noticia-meta">
+        <span class="noticia-fuente"></span> · <time class="noticia-fecha"></time>
+      </p>
+      <p class="noticia-resumen"></p>
+    </article>
+  </template>
+
+  <template id="plantilla-evento">
+    <li class="evento">
+      <div class="evento-info">
+        <strong class="evento-asignatura"></strong>
+        <span class="evento-tipo"></span>
+        <time class="evento-fecha"></time>
+        <p class="evento-nota"></p>
+      </div>
+      <div class="evento-acciones">
+        <button type="button" class="boton boton-pequeno boton-editar">Editar</button>
+        <button type="button" class="boton boton-pequeno boton-borrar">Borrar</button>
+      </div>
+    </li>
+  </template>
+</body>
+</html>
