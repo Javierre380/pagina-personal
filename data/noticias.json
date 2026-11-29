@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-11-29T06:05:29Z",
+  "actualizado": "2026-11-29T06:32:32Z",
   "noticias": [
     {
       "titulo": "Las visiones políticas contrapuestas que reflejan la España dividida que acude a las urnas este domingo",
@@ -30,11 +30,18 @@
       "resumen": "El gobierno de Javier Milei ha calificado el proyecto como un \"peligro claro y urgente\" que permitiría afianzar la \"ocupación\" de las islas."
     },
     {
-      "titulo": "En el supermercado chino de los drones de guerra para las trincheras de Ucrania",
-      "enlace": "https://www.elmundo.es/internacional/2026/11/29/6b040a56e85ece27238b4573.html",
+      "titulo": "El magnicidio de Carrero Blanco: un atentado que sacudió los cimientos del franquismo",
+      "enlace": "https://www.elmundo.es/madrid/2026/11/28/6b09b4b1e9cf4add388b45af.html",
       "fuente": "El Mundo",
-      "fecha": "2026-11-29T00:26:29Z",
-      "resumen": "En el mayor bazar tecnológico de China, drones, cámaras térmicas, motores y sensores se venden para usos civiles, pero sus componentes también alimentan los arsenales de rusos y ucranianos Leer"
+      "fecha": "2026-11-29T01:12:04Z",
+      "resumen": "El 20 de diciembre de 1973, ETA asesinó en Madrid a Luis Carrero Blanco, presidente del Gobierno. Una carga explosiva colocada bajo la calle Claudio Coello le hizo volar por los aires, consumando un asesinato que conmocionó a la sociedad española Leer"
+    },
+    {
+      "titulo": "Del \"infalible\" sistema eléctrico español a una red al límite y un 'milagro' renovable que no llega al recibo",
+      "enlace": "https://www.elmundo.es/economia/empresas/2026/11/28/6b087459e9cf4a3f3c8b457b.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-11-29T01:10:42Z",
+      "resumen": "La apuesta 'verde' de la Administración Sánchez ha disparado el atractivo inversor de España, pero su efecto en la factura de los consumidores ha sido limitado. Abaratarla, desbloquear la red y elevar la demanda son los retos del futuro Gobierno Leer"
     },
     {
       "titulo": "Ucrania - Rusia, última hora de la guerra | Zelenski anuncia nuevas sanciones contra Putin y sus principales aliados en el Kremlin",
@@ -65,18 +72,11 @@
       "resumen": "El Banco Central Europeo adapta su política monetaria por el incremento de la inflación y la guerra en Ucrania Rebaja sus previsiones de crecimiento del PIB de la eurozona al 2,8 % para este año Leer la noticia completa"
     },
     {
-      "titulo": "Del \"infalible\" sistema eléctrico español a una red al límite y un 'milagro' renovable que no llega al recibo",
-      "enlace": "https://www.elmundo.es/economia/empresas/2026/11/28/6b087459e9cf4a3f3c8b457b.html",
+      "titulo": "En el supermercado chino de los drones de guerra para las trincheras de Ucrania",
+      "enlace": "https://www.elmundo.es/internacional/2026/11/29/6b040a56e85ece27238b4573.html",
       "fuente": "El Mundo",
-      "fecha": "2026-11-28T21:44:12Z",
-      "resumen": "La apuesta 'verde' de la Administración Sánchez ha disparado el atractivo inversor de España, pero su efecto en la factura de los consumidores ha sido limitado. Abaratarla, desbloquear la red y elevar la demanda son los retos del futuro Gobierno Leer"
-    },
-    {
-      "titulo": "El magnicidio de Carrero Blanco: un atentado que sacudió los cimientos del franquismo",
-      "enlace": "https://www.elmundo.es/madrid/2026/11/28/6b09b4b1e9cf4add388b45af.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-11-28T21:43:37Z",
-      "resumen": "El 20 de diciembre de 1973, ETA asesinó en Madrid a Luis Carrero Blanco, presidente del Gobierno. Una carga explosiva colocada bajo la calle Claudio Coello le hizo volar por los aires, consumando un asesinato que conmocionó a la sociedad española Leer"
+      "fecha": "2026-11-29T00:26:29Z",
+      "resumen": "En el mayor bazar tecnológico de China, drones, cámaras térmicas, motores y sensores se venden para usos civiles, pero sus componentes también alimentan los arsenales de rusos y ucranianos Leer"
     },
     {
       "titulo": "La España de los (casi) 50 millones: cómo la inmigración ha transformado el país en la última década y se ha convertido en tema clave de las elecciones",
