@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-11-29T18:04:46Z",
+  "actualizado": "2026-11-29T19:21:31Z",
   "noticias": [
     {
       "titulo": "Una España dividida acude a las urnas este domingo en unas elecciones en las que Pedro Sánchez busca una vez más ser el gran sobreviviente",
@@ -16,10 +16,24 @@
       "resumen": "Analizamos, de cara a las elecciones generales del 29 de noviembre, por qué el crecimiento del PIB y el récord de empleo en España conviven con salarios que han perdido poder adquisitivo y una de las tasas de pobreza infantil más altas de Europa."
     },
     {
-      "titulo": "Las incidencias de las elecciones: denuncia del PP por una supuesta orden policial para retirar votos, un fallecido en un colegio y sustitución de urnas llenas por otras vacías",
+      "titulo": "El PP gana las elecciones y sumaría una mayoría absoluta de hasta 184 diputados con Vox según el sondeo de Sigma Dos",
+      "enlace": "https://www.elmundo.es/elecciones/elecciones-generales/2026/11/29/6b0c5f68fdddffc14c8b457d.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-11-29T19:01:17Z",
+      "resumen": "En la horquilla baja Feijóo y Abascal sumaría 173 escaños y Sánchez necesitaría a todos sus socios de 2023, incluido Junts Leer"
+    },
+    {
+      "titulo": "EN VIVO: sigue con BBC Mundo el análisis de los resultados de las elecciones en España",
+      "enlace": "https://www.bbc.com/mundo/watch/c60rkpwjxqxqo?at_medium=RSS&at_campaign=rss",
+      "fuente": "BBC Mundo",
+      "fecha": "2026-11-29T18:52:17Z",
+      "resumen": "Especial en vivo de BBC Mundo dedicado a las elecciones generales en España, que definirán quién gobernará el país durante la siguiente legislatura."
+    },
+    {
+      "titulo": "Las incidencias de las elecciones: denuncia del PP por una supuesta orden policial para retirar votos, un fallecido en un colegio y sustitución de urnas llenas",
       "enlace": "https://www.elmundo.es/elecciones/elecciones-generales/2026/11/29/6b0c1e1de85ecef10a8b4578.html",
       "fuente": "El Mundo",
-      "fecha": "2026-11-29T17:54:11Z",
+      "fecha": "2026-11-29T18:06:14Z",
       "resumen": "La demora en recibir los dispositivos para la identificación con el DNI digital ha provocado retrasos en algunas mesas Leer"
     },
     {
@@ -65,25 +79,11 @@
       "resumen": "El Banco Central Europeo adapta su política monetaria por el incremento de la inflación y la guerra en Ucrania Rebaja sus previsiones de crecimiento del PIB de la eurozona al 2,8 % para este año Leer la noticia completa"
     },
     {
-      "titulo": "El experimento con el que se intentó crear un superperro (y por qué fracasó)",
-      "enlace": "https://www.bbc.com/mundo/articles/ckq6n2yrvvd0o?at_medium=RSS&at_campaign=rss",
-      "fuente": "BBC Mundo",
-      "fecha": "2026-11-29T09:59:50Z",
-      "resumen": "Al terminar la Segunda Guerra Mundial, un grupo de científicos se embarcó en un proyecto inimaginable para la ciencia actual."
-    },
-    {
       "titulo": "El magnicidio de Carrero Blanco: un atentado que sacudió los cimientos del franquismo",
       "enlace": "https://www.elmundo.es/madrid/2026/11/28/6b09b4b1e9cf4add388b45af.html",
       "fuente": "El Mundo",
       "fecha": "2026-11-29T01:12:04Z",
       "resumen": "El 20 de diciembre de 1973, ETA asesinó en Madrid a Luis Carrero Blanco, presidente del Gobierno. Una carga explosiva colocada bajo la calle Claudio Coello le hizo volar por los aires, consumando un asesinato que conmocionó a la sociedad española Leer"
-    },
-    {
-      "titulo": "Los suizos avalan en referéndum flexibilizar las exportaciones de armas",
-      "enlace": "https://www.elmundo.es/internacional/2026/11/29/6b0c6492fc6c83286c8b4576.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-11-29T17:59:40Z",
-      "resumen": "El país alpino ahora podrá exportar material militar a 36 países socios designados, incluso durante un conflicto internacional, siempre que esas exportaciones no otorguen una ventaja militar Leer"
     }
   ]
 }
