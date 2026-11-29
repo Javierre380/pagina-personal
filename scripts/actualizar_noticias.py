@@ -1,6 +1,6 @@
 """
 actualizar_noticias.py
-Lee varios feeds RSS o Atom, une las noticias y escribe data/noticias.json.
+Lee varios feeds RSS o Atom, puntúa las noticias por importancia y escribe data/noticias.json.
 Usa solo la biblioteca estándar de Python, así que no hace falta instalar nada.
 """
 
@@ -19,12 +19,21 @@ from pathlib import Path
 RAIZ = Path(__file__).resolve().parent.parent
 SALIDA = RAIZ / "data" / "noticias.json"
 
-# Añade o quita feeds aquí. Comprueba que la URL devuelve XML válido en el navegador.
+# Fuentes. Comprueba cada URL en el navegador: debe mostrar XML.
 FEEDS = [
     {"fuente": "BBC Mundo", "url": "https://feeds.bbci.co.uk/mundo/rss.xml"},
+    {"fuente": "RTVE", "url": "https://www.rtve.es/rss/temas_noticias.xml"},
+    {"fuente": "El Mundo", "url": "https://e00-elmundo.uecdn.es/elmundo/rss/portada.xml"},
 ]
 
-MAX_NOTICIAS = 30
+# Palabras que suben la importancia de una noticia. Puedes añadir o quitar las que quieras.
+PALABRAS_CLAVE = [
+    "última hora", "urgente", "gobierno", "elecciones", "economía", "inflación",
+    "guerra", "terremoto", "huelga", "tormenta", "alerta", "emergencia",
+]
+
+MAX_NOTICIAS = 12
+MAX_POR_FUENTE = 4
 MAX_RESUMEN = 300
 TIMEOUT = 15
 USER_AGENT = "pagina-personal-noticias/1.0"
@@ -51,15 +60,15 @@ def limpiar_texto(texto):
 
 
 def normalizar_fecha(texto):
-    """Devuelve la fecha en UTC, o None si no se puede interpretar."""
+    """Devuelve un datetime en UTC, o None si no se puede interpretar."""
     if not texto:
         return None
     texto = texto.strip()
     try:
-        fecha = parsedate_to_datetime(texto)  # Formato RSS: "Sun, 29 Nov 2026 10:00:00 GMT"
+        fecha = parsedate_to_datetime(texto)  # RSS: "Sun, 29 Nov 2026 10:00:00 GMT"
     except (TypeError, ValueError):
         try:
-            fecha = datetime.fromisoformat(texto.replace("Z", "+00:00"))  # Formato Atom
+            fecha = datetime.fromisoformat(texto.replace("Z", "+00:00"))  # Atom
         except ValueError:
             return None
     if fecha.tzinfo is None:
@@ -117,7 +126,7 @@ def construir_noticia(datos, fuente):
 
 
 def recoger_feed(feed):
-    """Descarga un feed. Si falla, avisa y devuelve lista vacía sin detener el resto."""
+    """Descarga un feed. Si falla, avisa y sigue con el resto."""
     try:
         raiz = ET.fromstring(descargar(feed["url"]))
         brutas = [extraer_rss(item) for item in raiz.iter("item")]
@@ -128,6 +137,35 @@ def recoger_feed(feed):
     except (urllib.error.URLError, OSError, ET.ParseError, ValueError) as error:
         print(f"AVISO {feed['fuente']}: {error}", file=sys.stderr)
         return []
+
+
+def puntuar(noticia, ahora):
+    """Suma 3 puntos por cada palabra clave y hasta 4 por ser reciente (últimas 24 h)."""
+    texto = (noticia["titulo"] + " " + noticia["resumen"]).lower()
+    puntos = sum(3 for palabra in PALABRAS_CLAVE if palabra in texto)
+
+    fecha = normalizar_fecha(noticia["fecha"])
+    horas = (ahora - fecha).total_seconds() / 3600
+    puntos += max(0.0, 24 - horas) / 6
+    return puntos
+
+
+def seleccionar(noticias):
+    """Elige las más importantes respetando el máximo por fuente."""
+    ahora = datetime.now(timezone.utc)
+    ordenadas = sorted(noticias, key=lambda n: puntuar(n, ahora), reverse=True)
+
+    por_fuente = {}
+    elegidas = []
+    for noticia in ordenadas:
+        fuente = noticia["fuente"]
+        if por_fuente.get(fuente, 0) >= MAX_POR_FUENTE:
+            continue
+        por_fuente[fuente] = por_fuente.get(fuente, 0) + 1
+        elegidas.append(noticia)
+        if len(elegidas) == MAX_NOTICIAS:
+            break
+    return elegidas
 
 
 def cargar_actual():
@@ -158,22 +196,22 @@ def main():
         print("No se obtuvo ninguna noticia. No se modifica el archivo.", file=sys.stderr)
         return 1
 
-    # Quita duplicados por enlace, ordena de más nueva a más antigua y recorta
+    # Quita duplicados por enlace
     vistos = set()
     unicas = []
-    for noticia in sorted(todas, key=lambda n: n["fecha"], reverse=True):
+    for noticia in todas:
         if noticia["enlace"] not in vistos:
             vistos.add(noticia["enlace"])
             unicas.append(noticia)
-    unicas = unicas[:MAX_NOTICIAS]
 
-    # Si no hay cambios en las noticias, no reescribimos el archivo
-    if unicas == cargar_actual():
+    elegidas = seleccionar(unicas)
+
+    if elegidas == cargar_actual():
         print("Sin cambios en las noticias.")
         return 0
 
-    guardar(unicas)
-    print(f"Guardadas {len(unicas)} noticias en {SALIDA.relative_to(RAIZ)}")
+    guardar(elegidas)
+    print(f"Guardadas {len(elegidas)} noticias en {SALIDA.relative_to(RAIZ)}")
     return 0
 
 

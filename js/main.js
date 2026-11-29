@@ -1,7 +1,7 @@
 /**
  * main.js
  * Carga data/noticias.json y pinta las noticias en el diario.
- * Las noticias las genera el script de Python, así que aquí solo se leen.
+ * Las noticias ya llegan ordenadas por importancia desde el script de Python.
  */
 
 const RUTA_NOTICIAS = "data/noticias.json";
@@ -88,7 +88,6 @@ async function cargarNoticias() {
     const datos = await respuesta.json();
     const noticias = (Array.isArray(datos.noticias) ? datos.noticias : [])
       .filter(esNoticiaValida)
-      .sort((a, b) => Date.parse(b.fecha) - Date.parse(a.fecha))
       .slice(0, MAX_NOTICIAS);
 
     el.lista.replaceChildren(...noticias.map(crearTarjeta));
