@@ -1,0 +1,497 @@
+/* =========================================================
+   1. VARIABLES: cambia aquí los colores, la tipografía y las medidas
+   ========================================================= */
+:root {
+  --color-fondo: #f4f6fb;
+  --color-superficie: #ffffff;
+  --color-superficie-2: #eef1f8;
+  --color-texto: #1d2433;
+  --color-texto-suave: #5b6478;
+  --color-primario: #5b5bd6;
+  --color-primario-hover: #4747c2;
+  --color-acento: #f59e0b;
+  --color-peligro: #e11d48;
+  --color-exito: #10b981;
+  --color-borde: #dfe4ef;
+  --sombra: 0 1px 2px rgba(16, 24, 40, 0.06), 0 8px 24px rgba(16, 24, 40, 0.06);
+  --radio: 14px;
+  --radio-pequeno: 8px;
+  --fuente: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --transicion: 0.2s ease;
+
+  color-scheme: light;
+}
+
+/* Modo oscuro automático según el sistema operativo */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --color-fondo: #0f1220;
+    --color-superficie: #171b2e;
+    --color-superficie-2: #1f2540;
+    --color-texto: #e7eaf5;
+    --color-texto-suave: #9aa3bd;
+    --color-primario: #8b8bff;
+    --color-primario-hover: #a3a3ff;
+    --color-borde: #2a3150;
+    --sombra: 0 1px 2px rgba(0, 0, 0, 0.3), 0 8px 24px rgba(0, 0, 0, 0.25);
+    color-scheme: dark;
+  }
+}
+
+/* =========================================================
+   2. BASE
+   ========================================================= */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+/* Necesario: sin esto, algunos estilos pueden mostrar elementos con el atributo hidden */
+[hidden] {
+  display: none !important;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: var(--fuente);
+  font-size: 1rem;
+  line-height: 1.6;
+  color: var(--color-texto);
+  background: var(--color-fondo);
+  background-image:
+    radial-gradient(circle at 10% 0%, rgba(91, 91, 214, 0.12), transparent 40%),
+    radial-gradient(circle at 90% 10%, rgba(245, 158, 11, 0.08), transparent 35%);
+  background-attachment: fixed;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+h1, h2, h3 {
+  line-height: 1.25;
+  margin: 0 0 0.5rem;
+}
+
+p {
+  margin: 0 0 0.75rem;
+}
+
+a {
+  color: var(--color-primario);
+  text-decoration: none;
+  transition: color var(--transicion);
+}
+
+a:hover {
+  color: var(--color-primario-hover);
+  text-decoration: underline;
+}
+
+:focus-visible {
+  outline: 3px solid var(--color-primario);
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
+/* Enlace de accesibilidad: solo se ve al usar el teclado */
+.enlace-saltar {
+  position: absolute;
+  left: -9999px;
+  top: 0;
+  background: var(--color-primario);
+  color: #fff;
+  padding: 0.5rem 1rem;
+  border-radius: var(--radio-pequeno);
+  z-index: 100;
+}
+
+.enlace-saltar:focus {
+  left: 1rem;
+  top: 1rem;
+}
+
+/* =========================================================
+   3. CABECERA Y CONTENEDOR
+   ========================================================= */
+.cabecera {
+  padding: 3.5rem 1.5rem 2.5rem;
+  text-align: center;
+  background: linear-gradient(135deg, var(--color-primario), #9b59f6 60%, var(--color-acento));
+  color: #fff;
+  border-radius: 0 0 28px 28px;
+  box-shadow: var(--sombra);
+}
+
+.cabecera h1 {
+  font-size: clamp(2rem, 4vw + 1rem, 3rem);
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  color: #fff;
+}
+
+.subtitulo {
+  font-size: 1.1rem;
+  opacity: 0.9;
+  margin: 0;
+}
+
+.contenedor {
+  width: min(1100px, 100% - 2rem);
+  margin: -1.5rem auto 0;
+  display: grid;
+  gap: 1.5rem;
+  padding-bottom: 2rem;
+  flex: 1;
+}
+
+/* =========================================================
+   4. PANELES
+   ========================================================= */
+.panel {
+  background: var(--color-superficie);
+  border: 1px solid var(--color-borde);
+  border-radius: var(--radio);
+  padding: 1.5rem;
+  box-shadow: var(--sombra);
+}
+
+.panel > h2 {
+  font-size: 1.35rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 2px solid var(--color-superficie-2);
+}
+
+.estado {
+  color: var(--color-texto-suave);
+  font-size: 0.95rem;
+  min-height: 1.2em;
+}
+
+/* =========================================================
+   5. NOTICIAS
+   ========================================================= */
+.rejilla-noticias {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 1rem;
+}
+
+.tarjeta-noticia {
+  display: flex;
+  flex-direction: column;
+  background: var(--color-superficie-2);
+  border: 1px solid var(--color-borde);
+  border-radius: var(--radio-pequeno);
+  padding: 1.1rem;
+  transition: transform var(--transicion), box-shadow var(--transicion);
+}
+
+.tarjeta-noticia:hover {
+  transform: translateY(-3px);
+  box-shadow: var(--sombra);
+}
+
+.noticia-titulo {
+  font-size: 1.05rem;
+  font-weight: 700;
+}
+
+.noticia-enlace {
+  color: var(--color-texto);
+}
+
+.noticia-enlace:hover {
+  color: var(--color-primario);
+}
+
+.noticia-meta {
+  font-size: 0.85rem;
+  color: var(--color-texto-suave);
+  margin-bottom: 0.5rem;
+}
+
+.noticia-resumen {
+  font-size: 0.95rem;
+  color: var(--color-texto-suave);
+  margin: 0;
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+/* =========================================================
+   6. FORMULARIO
+   ========================================================= */
+.formulario {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+  padding: 1.25rem;
+  background: var(--color-superficie-2);
+  border-radius: var(--radio-pequeno);
+}
+
+.campo {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.campo label {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--color-texto-suave);
+}
+
+.campo input,
+.campo select {
+  font: inherit;
+  padding: 0.65rem 0.8rem;
+  border: 1px solid var(--color-borde);
+  border-radius: var(--radio-pequeno);
+  background: var(--color-superficie);
+  color: var(--color-texto);
+  transition: border-color var(--transicion), box-shadow var(--transicion);
+}
+
+.campo input:focus,
+.campo select:focus {
+  outline: none;
+  border-color: var(--color-primario);
+  box-shadow: 0 0 0 3px rgba(91, 91, 214, 0.2);
+}
+
+.campo input:invalid:not(:placeholder-shown) {
+  border-color: var(--color-peligro);
+}
+
+/* El formulario ocupa toda la fila en la parte de acciones */
+.formulario .acciones {
+  grid-column: 1 / -1;
+}
+
+/* =========================================================
+   7. BOTONES
+   ========================================================= */
+.acciones {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+}
+
+.boton {
+  font: inherit;
+  font-weight: 600;
+  padding: 0.6rem 1.1rem;
+  border: 1px solid var(--color-borde);
+  border-radius: var(--radio-pequeno);
+  background: var(--color-superficie);
+  color: var(--color-texto);
+  cursor: pointer;
+  transition: transform var(--transicion), background var(--transicion), box-shadow var(--transicion);
+}
+
+.boton:hover {
+  background: var(--color-superficie-2);
+  transform: translateY(-1px);
+  box-shadow: var(--sombra);
+}
+
+.boton:active {
+  transform: translateY(0);
+}
+
+.boton-principal {
+  background: var(--color-primario);
+  border-color: var(--color-primario);
+  color: #fff;
+}
+
+.boton-principal:hover {
+  background: var(--color-primario-hover);
+  border-color: var(--color-primario-hover);
+  color: #fff;
+}
+
+.boton-pequeno {
+  font-size: 0.85rem;
+  padding: 0.35rem 0.75rem;
+}
+
+.boton-borrar:hover {
+  color: var(--color-peligro);
+  border-color: var(--color-peligro);
+}
+
+.boton-editar:hover {
+  color: var(--color-primario);
+  border-color: var(--color-primario);
+}
+
+/* =========================================================
+   8. LISTA DE EXÁMENES Y ENTREGAS
+   Las clases de estado (urgente, proximo, pasado) las añadirá calendario.js
+   ========================================================= */
+.lista-eventos {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 0.75rem;
+}
+
+.evento {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  padding: 1rem 1.1rem;
+  background: var(--color-superficie-2);
+  border: 1px solid var(--color-borde);
+  border-left: 5px solid var(--color-primario);
+  border-radius: var(--radio-pequeno);
+  transition: transform var(--transicion);
+}
+
+.evento:hover {
+  transform: translateX(3px);
+}
+
+/* Estados según la fecha */
+.evento.proximo {
+  border-left-color: var(--color-acento);
+}
+
+.evento.urgente {
+  border-left-color: var(--color-peligro);
+}
+
+.evento.pasado {
+  opacity: 0.55;
+  border-left-color: var(--color-borde);
+}
+
+.evento-info {
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+  min-width: 0;
+}
+
+.evento-asignatura {
+  font-size: 1.05rem;
+}
+
+.evento-tipo {
+  display: inline-block;
+  align-self: flex-start;
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  padding: 0.15rem 0.6rem;
+  border-radius: 999px;
+  background: rgba(91, 91, 214, 0.15);
+  color: var(--color-primario);
+}
+
+.evento-tipo.entrega {
+  background: rgba(16, 185, 129, 0.15);
+  color: var(--color-exito);
+}
+
+.evento-fecha {
+  font-size: 0.9rem;
+  color: var(--color-texto-suave);
+}
+
+.evento-nota {
+  font-size: 0.9rem;
+  color: var(--color-texto-suave);
+  margin: 0;
+}
+
+.evento-acciones {
+  display: flex;
+  gap: 0.4rem;
+}
+
+/* =========================================================
+   9. PIE
+   ========================================================= */
+.pie {
+  text-align: center;
+  padding: 1.5rem 1rem;
+  font-size: 0.9rem;
+  color: var(--color-texto-suave);
+  border-top: 1px solid var(--color-borde);
+}
+
+/* =========================================================
+   10. ANIMACIÓN DE ENTRADA
+   ========================================================= */
+.panel {
+  animation: aparecer 0.5s ease both;
+}
+
+.panel:nth-of-type(2) {
+  animation-delay: 0.1s;
+}
+
+.panel:nth-of-type(3) {
+  animation-delay: 0.2s;
+}
+
+@keyframes aparecer {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Respeta a quien tiene desactivadas las animaciones en el sistema */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* =========================================================
+   11. RESPONSIVE
+   ========================================================= */
+@media (max-width: 640px) {
+  .cabecera {
+    padding: 2.5rem 1rem 2rem;
+  }
+
+  .panel {
+    padding: 1.1rem;
+  }
+
+  .evento {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .evento-acciones {
+    justify-content: flex-end;
+  }
+}
