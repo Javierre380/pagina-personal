@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-11-29T15:05:55Z",
+  "actualizado": "2026-11-29T16:08:23Z",
   "noticias": [
     {
       "titulo": "Una España dividida acude a las urnas este domingo en unas elecciones en las que Pedro Sánchez busca una vez más ser el gran sobreviviente",
@@ -28,13 +28,6 @@
       "fuente": "El Mundo",
       "fecha": "2026-11-29T13:22:13Z",
       "resumen": "Ante la posible formación del Ejecutivo por parte de su rival, el líder del Likud le ofrece ser primer ministro en los dos primeros años en un acuerdo de rotación Leer"
-    },
-    {
-      "titulo": "El experimento con el que se intentó crear un superperro (y por qué fracasó)",
-      "enlace": "https://www.bbc.com/mundo/articles/ckq6n2yrvvd0o?at_medium=RSS&at_campaign=rss",
-      "fuente": "BBC Mundo",
-      "fecha": "2026-11-29T09:59:50Z",
-      "resumen": "Al terminar la Segunda Guerra Mundial, un grupo de científicos se embarcó en un proyecto inimaginable para la ciencia actual."
     },
     {
       "titulo": "El Tribunal del Mar rechaza el reclamo de Argentina para frenar Sea Lion, el proyecto petrolero británico en las islas Malvinas/Falklands",
@@ -70,6 +63,13 @@
       "fuente": "RTVE",
       "fecha": "2022-06-09T12:55:00Z",
       "resumen": "El Banco Central Europeo adapta su política monetaria por el incremento de la inflación y la guerra en Ucrania Rebaja sus previsiones de crecimiento del PIB de la eurozona al 2,8 % para este año Leer la noticia completa"
+    },
+    {
+      "titulo": "El experimento con el que se intentó crear un superperro (y por qué fracasó)",
+      "enlace": "https://www.bbc.com/mundo/articles/ckq6n2yrvvd0o?at_medium=RSS&at_campaign=rss",
+      "fuente": "BBC Mundo",
+      "fecha": "2026-11-29T09:59:50Z",
+      "resumen": "Al terminar la Segunda Guerra Mundial, un grupo de científicos se embarcó en un proyecto inimaginable para la ciencia actual."
     },
     {
       "titulo": "El partido que desafía a China gana terreno en Taiwán mientras Pekín redobla sus advertencias contra el separatismo",
