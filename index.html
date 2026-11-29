@@ -7,13 +7,15 @@
   <title>Mi página personal</title>
 
   <link rel="stylesheet" href="css/estilos.css">
-  <script src="js/main.js" defer></script>
-  <script src="js/calendario.js" defer></script>
+  <script type="module" src="js/main.js"></script>
+  <script type="module" src="js/calendario.js"></script>
+  <script type="module" src="js/extra.js"></script>
 </head>
 <body>
   <a class="enlace-saltar" href="#contenido">Saltar al contenido</a>
 
   <header class="cabecera">
+    <p class="etiqueta">Cuaderno personal</p>
     <h1>Mi página personal</h1>
     <p class="subtitulo">Noticias, exámenes y entregas en un solo sitio.</p>
   </header>
@@ -71,8 +73,10 @@
     </section>
 
     <section id="extra" class="panel" aria-labelledby="titulo-extra">
-      <h2 id="titulo-extra">Extra</h2>
-      <p>Espacio para lo que quieras añadir.</p>
+      <h2 id="titulo-extra">Notas rápidas</h2>
+      <label for="notas" class="etiqueta-campo">Apuntes, enlaces o recordatorios</label>
+      <textarea id="notas" rows="8" placeholder="Escribe aquí lo que quieras…"></textarea>
+      <p id="estado-notas" class="estado" role="status"></p>
     </section>
 
   </main>
@@ -81,7 +85,6 @@
     <p>Última actualización de noticias: <time id="fecha-actualizacion" datetime="">—</time></p>
   </footer>
 
-  <!-- Plantillas: JavaScript las clona para pintar cada noticia y cada evento -->
   <template id="plantilla-noticia">
     <article class="tarjeta-noticia">
       <h3 class="noticia-titulo">

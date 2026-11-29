@@ -1,39 +1,33 @@
 /* =========================================================
-   1. VARIABLES: cambia aquí los colores, la tipografía y las medidas
+   1. VARIABLES
    ========================================================= */
 :root {
-  --color-fondo: #f4f6fb;
-  --color-superficie: #ffffff;
-  --color-superficie-2: #eef1f8;
-  --color-texto: #1d2433;
-  --color-texto-suave: #5b6478;
-  --color-primario: #5b5bd6;
-  --color-primario-hover: #4747c2;
-  --color-acento: #f59e0b;
-  --color-peligro: #e11d48;
-  --color-exito: #10b981;
-  --color-borde: #dfe4ef;
-  --sombra: 0 1px 2px rgba(16, 24, 40, 0.06), 0 8px 24px rgba(16, 24, 40, 0.06);
-  --radio: 14px;
-  --radio-pequeno: 8px;
-  --fuente: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
-  --transicion: 0.2s ease;
+  --papel: #f6f3ec;
+  --tinta: #1c1b19;
+  --tinta-suave: #6b6558;
+  --linea: #d9d2c3;
+  --acento: #b4442a;
+  --acento-suave: #f3e0d8;
+  --verde: #3d6b4f;
+  --ambar: #b7871a;
+
+  --serif: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+  --sans: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+  --mono: ui-monospace, "Cascadia Code", Consolas, "Courier New", monospace;
 
   color-scheme: light;
 }
 
-/* Modo oscuro automático según el sistema operativo */
 @media (prefers-color-scheme: dark) {
   :root {
-    --color-fondo: #0f1220;
-    --color-superficie: #171b2e;
-    --color-superficie-2: #1f2540;
-    --color-texto: #e7eaf5;
-    --color-texto-suave: #9aa3bd;
-    --color-primario: #8b8bff;
-    --color-primario-hover: #a3a3ff;
-    --color-borde: #2a3150;
-    --sombra: 0 1px 2px rgba(0, 0, 0, 0.3), 0 8px 24px rgba(0, 0, 0, 0.25);
+    --papel: #151412;
+    --tinta: #ece8df;
+    --tinta-suave: #9b9485;
+    --linea: #332f28;
+    --acento: #e0836a;
+    --acento-suave: #2e1f1a;
+    --verde: #7fbf96;
+    --ambar: #e0b04a;
     color-scheme: dark;
   }
 }
@@ -47,33 +41,29 @@
   box-sizing: border-box;
 }
 
-/* Necesario: sin esto, algunos estilos pueden mostrar elementos con el atributo hidden */
 [hidden] {
   display: none !important;
 }
 
-html {
-  scroll-behavior: smooth;
-}
-
 body {
   margin: 0;
-  font-family: var(--fuente);
+  font-family: var(--sans);
   font-size: 1rem;
   line-height: 1.6;
-  color: var(--color-texto);
-  background: var(--color-fondo);
-  background-image:
-    radial-gradient(circle at 10% 0%, rgba(91, 91, 214, 0.12), transparent 40%),
-    radial-gradient(circle at 90% 10%, rgba(245, 158, 11, 0.08), transparent 35%);
-  background-attachment: fixed;
+  color: var(--tinta);
+  background: var(--papel);
   min-height: 100vh;
   display: flex;
   flex-direction: column;
+  animation: entrada 0.4s ease both;
 }
 
-h1, h2, h3 {
-  line-height: 1.25;
+h1,
+h2,
+h3 {
+  font-family: var(--serif);
+  font-weight: 700;
+  line-height: 1.2;
   margin: 0 0 0.5rem;
 }
 
@@ -82,31 +72,28 @@ p {
 }
 
 a {
-  color: var(--color-primario);
-  text-decoration: none;
-  transition: color var(--transicion);
+  color: inherit;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
 }
 
 a:hover {
-  color: var(--color-primario-hover);
-  text-decoration: underline;
+  color: var(--acento);
 }
 
 :focus-visible {
-  outline: 3px solid var(--color-primario);
-  outline-offset: 2px;
-  border-radius: 4px;
+  outline: 2px solid var(--acento);
+  outline-offset: 3px;
 }
 
-/* Enlace de accesibilidad: solo se ve al usar el teclado */
 .enlace-saltar {
   position: absolute;
   left: -9999px;
   top: 0;
-  background: var(--color-primario);
-  color: #fff;
+  background: var(--tinta);
+  color: var(--papel);
   padding: 0.5rem 1rem;
-  border-radius: var(--radio-pequeno);
   z-index: 100;
 }
 
@@ -116,308 +103,315 @@ a:hover {
 }
 
 /* =========================================================
-   3. CABECERA Y CONTENEDOR
+   3. CABECERA
    ========================================================= */
 .cabecera {
-  padding: 3.5rem 1.5rem 2.5rem;
-  text-align: center;
-  background: linear-gradient(135deg, var(--color-primario), #9b59f6 60%, var(--color-acento));
-  color: #fff;
-  border-radius: 0 0 28px 28px;
-  box-shadow: var(--sombra);
+  max-width: 980px;
+  width: calc(100% - 3rem);
+  margin: 0 auto;
+  padding: 3rem 0 2rem;
+  border-top: 6px solid var(--tinta);
+  border-bottom: 1px solid var(--tinta);
+}
+
+.etiqueta {
+  font-family: var(--mono);
+  font-size: 0.75rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--acento);
+  margin-bottom: 0.75rem;
 }
 
 .cabecera h1 {
-  font-size: clamp(2rem, 4vw + 1rem, 3rem);
-  font-weight: 800;
+  font-size: clamp(2.4rem, 5vw + 1rem, 4.2rem);
   letter-spacing: -0.02em;
-  color: #fff;
-}
-
-.subtitulo {
-  font-size: 1.1rem;
-  opacity: 0.9;
-  margin: 0;
-}
-
-.contenedor {
-  width: min(1100px, 100% - 2rem);
-  margin: -1.5rem auto 0;
-  display: grid;
-  gap: 1.5rem;
-  padding-bottom: 2rem;
-  flex: 1;
-}
-
-/* =========================================================
-   4. PANELES
-   ========================================================= */
-.panel {
-  background: var(--color-superficie);
-  border: 1px solid var(--color-borde);
-  border-radius: var(--radio);
-  padding: 1.5rem;
-  box-shadow: var(--sombra);
-}
-
-.panel > h2 {
-  font-size: 1.35rem;
-  font-weight: 700;
-  margin-bottom: 1rem;
-  padding-bottom: 0.5rem;
-  border-bottom: 2px solid var(--color-superficie-2);
-}
-
-.estado {
-  color: var(--color-texto-suave);
-  font-size: 0.95rem;
-  min-height: 1.2em;
-}
-
-/* =========================================================
-   5. NOTICIAS
-   ========================================================= */
-.rejilla-noticias {
-  display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
-  gap: 1rem;
-}
-
-.tarjeta-noticia {
-  display: flex;
-  flex-direction: column;
-  background: var(--color-superficie-2);
-  border: 1px solid var(--color-borde);
-  border-radius: var(--radio-pequeno);
-  padding: 1.1rem;
-  transition: transform var(--transicion), box-shadow var(--transicion);
-}
-
-.tarjeta-noticia:hover {
-  transform: translateY(-3px);
-  box-shadow: var(--sombra);
-}
-
-.noticia-titulo {
-  font-size: 1.05rem;
-  font-weight: 700;
-}
-
-.noticia-enlace {
-  color: var(--color-texto);
-}
-
-.noticia-enlace:hover {
-  color: var(--color-primario);
-}
-
-.noticia-meta {
-  font-size: 0.85rem;
-  color: var(--color-texto-suave);
   margin-bottom: 0.5rem;
 }
 
-.noticia-resumen {
-  font-size: 0.95rem;
-  color: var(--color-texto-suave);
+.subtitulo {
+  font-family: var(--serif);
+  font-style: italic;
+  font-size: 1.15rem;
+  color: var(--tinta-suave);
   margin: 0;
-  display: -webkit-box;
-  -webkit-line-clamp: 3;
-  -webkit-box-orient: vertical;
-  overflow: hidden;
 }
 
 /* =========================================================
-   6. FORMULARIO
+   4. CONTENEDOR Y PANELES
+   ========================================================= */
+.contenedor {
+  width: calc(100% - 3rem);
+  max-width: 980px;
+  margin: 0 auto;
+  flex: 1;
+  padding: 2rem 0 3rem;
+  display: grid;
+  gap: 3rem;
+}
+
+.panel {
+  border-top: 1px solid var(--linea);
+  padding-top: 1.25rem;
+}
+
+.panel > h2 {
+  font-size: 1.6rem;
+  margin-bottom: 1.25rem;
+}
+
+.estado {
+  font-family: var(--mono);
+  font-size: 0.8rem;
+  color: var(--tinta-suave);
+  min-height: 1.4em;
+}
+
+/* =========================================================
+   5. NOTICIAS (lista editorial, sin tarjetas)
+   ========================================================= */
+.rejilla-noticias {
+  display: grid;
+  gap: 0;
+}
+
+.tarjeta-noticia {
+  padding: 1rem 0;
+  border-bottom: 1px solid var(--linea);
+}
+
+.tarjeta-noticia:first-child {
+  padding-top: 0;
+}
+
+.noticia-titulo {
+  font-size: 1.3rem;
+  line-height: 1.3;
+  margin-bottom: 0.35rem;
+}
+
+.noticia-enlace {
+  text-decoration: none;
+  color: var(--tinta);
+  background-image: linear-gradient(var(--acento), var(--acento));
+  background-size: 0 1px;
+  background-position: 0 100%;
+  background-repeat: no-repeat;
+  transition: background-size 0.25s ease, color 0.2s ease;
+}
+
+.noticia-enlace:hover {
+  color: var(--acento);
+  background-size: 100% 1px;
+}
+
+.noticia-meta {
+  font-family: var(--mono);
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--tinta-suave);
+  margin-bottom: 0.4rem;
+}
+
+.noticia-resumen {
+  color: var(--tinta-suave);
+  margin: 0;
+  max-width: 68ch;
+}
+
+/* =========================================================
+   6. FORMULARIO (campos con línea inferior)
    ========================================================= */
 .formulario {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
-  gap: 1rem;
-  margin-bottom: 1.5rem;
-  padding: 1.25rem;
-  background: var(--color-superficie-2);
-  border-radius: var(--radio-pequeno);
+  grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+  gap: 1.5rem 1.25rem;
+  margin-bottom: 2rem;
 }
 
 .campo {
   display: flex;
   flex-direction: column;
-  gap: 0.35rem;
+  gap: 0.3rem;
 }
 
-.campo label {
-  font-size: 0.85rem;
-  font-weight: 600;
-  color: var(--color-texto-suave);
+.campo label,
+.etiqueta-campo {
+  font-family: var(--mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--tinta-suave);
 }
 
 .campo input,
-.campo select {
+.campo select,
+#notas {
   font: inherit;
-  padding: 0.65rem 0.8rem;
-  border: 1px solid var(--color-borde);
-  border-radius: var(--radio-pequeno);
-  background: var(--color-superficie);
-  color: var(--color-texto);
-  transition: border-color var(--transicion), box-shadow var(--transicion);
+  color: var(--tinta);
+  background: transparent;
+  border: 0;
+  border-bottom: 1px solid var(--tinta);
+  border-radius: 0;
+  padding: 0.5rem 0;
+  transition: border-color 0.2s ease;
+}
+
+#notas {
+  width: 100%;
+  border: 1px solid var(--linea);
+  padding: 0.9rem;
+  resize: vertical;
+  min-height: 10rem;
+  margin-top: 0.4rem;
 }
 
 .campo input:focus,
-.campo select:focus {
+.campo select:focus,
+#notas:focus {
   outline: none;
-  border-color: var(--color-primario);
-  box-shadow: 0 0 0 3px rgba(91, 91, 214, 0.2);
+  border-bottom-color: var(--acento);
+  border-color: var(--acento);
+}
+
+#notas:focus {
+  border-bottom-width: 1px;
 }
 
 .campo input:invalid:not(:placeholder-shown) {
-  border-color: var(--color-peligro);
+  border-bottom-color: var(--acento);
 }
 
-/* El formulario ocupa toda la fila en la parte de acciones */
 .formulario .acciones {
   grid-column: 1 / -1;
 }
 
 /* =========================================================
-   7. BOTONES
+   7. BOTONES (cuadrados, mayúsculas y bordes finos)
    ========================================================= */
 .acciones {
   display: flex;
   flex-wrap: wrap;
-  gap: 0.6rem;
+  gap: 0.5rem;
+  align-items: center;
 }
 
 .boton {
-  font: inherit;
-  font-weight: 600;
-  padding: 0.6rem 1.1rem;
-  border: 1px solid var(--color-borde);
-  border-radius: var(--radio-pequeno);
-  background: var(--color-superficie);
-  color: var(--color-texto);
+  font-family: var(--mono);
+  font-size: 0.78rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  padding: 0.6rem 1rem;
+  border: 1px solid var(--tinta);
+  border-radius: 0;
+  background: transparent;
+  color: var(--tinta);
   cursor: pointer;
-  transition: transform var(--transicion), background var(--transicion), box-shadow var(--transicion);
+  transition: background 0.15s ease, color 0.15s ease;
 }
 
 .boton:hover {
-  background: var(--color-superficie-2);
-  transform: translateY(-1px);
-  box-shadow: var(--sombra);
-}
-
-.boton:active {
-  transform: translateY(0);
+  background: var(--tinta);
+  color: var(--papel);
 }
 
 .boton-principal {
-  background: var(--color-primario);
-  border-color: var(--color-primario);
-  color: #fff;
+  background: var(--tinta);
+  color: var(--papel);
 }
 
 .boton-principal:hover {
-  background: var(--color-primario-hover);
-  border-color: var(--color-primario-hover);
+  background: var(--acento);
+  border-color: var(--acento);
   color: #fff;
 }
 
 .boton-pequeno {
-  font-size: 0.85rem;
-  padding: 0.35rem 0.75rem;
+  font-size: 0.7rem;
+  padding: 0.35rem 0.6rem;
 }
 
 .boton-borrar:hover {
-  color: var(--color-peligro);
-  border-color: var(--color-peligro);
-}
-
-.boton-editar:hover {
-  color: var(--color-primario);
-  border-color: var(--color-primario);
+  background: var(--acento);
+  border-color: var(--acento);
+  color: #fff;
 }
 
 /* =========================================================
-   8. LISTA DE EXÁMENES Y ENTREGAS
-   Las clases de estado (urgente, proximo, pasado) las añadirá calendario.js
+   8. EXÁMENES Y ENTREGAS (lista con filas)
    ========================================================= */
 .lista-eventos {
   list-style: none;
   margin: 0;
   padding: 0;
-  display: grid;
-  gap: 0.75rem;
 }
 
 .evento {
   display: flex;
   justify-content: space-between;
-  align-items: center;
+  align-items: flex-start;
   flex-wrap: wrap;
-  gap: 0.75rem;
-  padding: 1rem 1.1rem;
-  background: var(--color-superficie-2);
-  border: 1px solid var(--color-borde);
-  border-left: 5px solid var(--color-primario);
-  border-radius: var(--radio-pequeno);
-  transition: transform var(--transicion);
+  gap: 0.75rem 1.5rem;
+  padding: 1rem 0 1rem 1rem;
+  border-top: 1px solid var(--linea);
+  border-left: 3px solid transparent;
 }
 
-.evento:hover {
-  transform: translateX(3px);
-}
-
-/* Estados según la fecha */
-.evento.proximo {
-  border-left-color: var(--color-acento);
+.evento:last-child {
+  border-bottom: 1px solid var(--linea);
 }
 
 .evento.urgente {
-  border-left-color: var(--color-peligro);
+  border-left-color: var(--acento);
+}
+
+.evento.proximo {
+  border-left-color: var(--ambar);
 }
 
 .evento.pasado {
-  opacity: 0.55;
-  border-left-color: var(--color-borde);
+  opacity: 0.45;
 }
 
 .evento-info {
   display: flex;
   flex-direction: column;
-  gap: 0.15rem;
+  gap: 0.2rem;
   min-width: 0;
 }
 
 .evento-asignatura {
-  font-size: 1.05rem;
+  font-family: var(--serif);
+  font-size: 1.2rem;
+  font-weight: 700;
 }
 
 .evento-tipo {
-  display: inline-block;
   align-self: flex-start;
-  font-size: 0.75rem;
-  font-weight: 700;
+  font-family: var(--mono);
+  font-size: 0.68rem;
+  letter-spacing: 0.1em;
   text-transform: uppercase;
-  letter-spacing: 0.05em;
-  padding: 0.15rem 0.6rem;
-  border-radius: 999px;
-  background: rgba(91, 91, 214, 0.15);
-  color: var(--color-primario);
+  padding: 0.1rem 0.45rem;
+  border: 1px solid var(--acento);
+  color: var(--acento);
 }
 
 .evento-tipo.entrega {
-  background: rgba(16, 185, 129, 0.15);
-  color: var(--color-exito);
+  border-color: var(--verde);
+  color: var(--verde);
 }
 
 .evento-fecha {
-  font-size: 0.9rem;
-  color: var(--color-texto-suave);
+  font-family: var(--mono);
+  font-size: 0.8rem;
+  color: var(--tinta-suave);
 }
 
 .evento-nota {
-  font-size: 0.9rem;
-  color: var(--color-texto-suave);
+  font-size: 0.92rem;
+  color: var(--tinta-suave);
   margin: 0;
 }
 
@@ -430,40 +424,29 @@ a:hover {
    9. PIE
    ========================================================= */
 .pie {
-  text-align: center;
-  padding: 1.5rem 1rem;
-  font-size: 0.9rem;
-  color: var(--color-texto-suave);
-  border-top: 1px solid var(--color-borde);
+  max-width: 980px;
+  width: calc(100% - 3rem);
+  margin: 0 auto;
+  padding: 1.25rem 0 2rem;
+  border-top: 1px solid var(--tinta);
+  font-family: var(--mono);
+  font-size: 0.75rem;
+  letter-spacing: 0.04em;
+  color: var(--tinta-suave);
 }
 
 /* =========================================================
-   10. ANIMACIÓN DE ENTRADA
+   10. ANIMACIÓN Y MOVIMIENTO REDUCIDO
    ========================================================= */
-.panel {
-  animation: aparecer 0.5s ease both;
-}
-
-.panel:nth-of-type(2) {
-  animation-delay: 0.1s;
-}
-
-.panel:nth-of-type(3) {
-  animation-delay: 0.2s;
-}
-
-@keyframes aparecer {
+@keyframes entrada {
   from {
     opacity: 0;
-    transform: translateY(12px);
   }
   to {
     opacity: 1;
-    transform: translateY(0);
   }
 }
 
-/* Respeta a quien tiene desactivadas las animaciones en el sistema */
 @media (prefers-reduced-motion: reduce) {
   *,
   *::before,
@@ -478,20 +461,25 @@ a:hover {
    11. RESPONSIVE
    ========================================================= */
 @media (max-width: 640px) {
-  .cabecera {
-    padding: 2.5rem 1rem 2rem;
+  .cabecera,
+  .contenedor,
+  .pie {
+    width: calc(100% - 2rem);
   }
 
-  .panel {
-    padding: 1.1rem;
+  .contenedor {
+    gap: 2.25rem;
   }
 
   .evento {
     flex-direction: column;
-    align-items: stretch;
   }
 
   .evento-acciones {
-    justify-content: flex-end;
+    width: 100%;
+  }
+
+  .evento-acciones .boton {
+    flex: 1;
   }
 }
