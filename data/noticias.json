@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-11-30T15:29:51Z",
+  "actualizado": "2026-11-30T16:38:53Z",
   "noticias": [
     {
       "titulo": "Los gráficos que muestran la magnitud de la victoria de la derecha en las elecciones en España",
@@ -30,6 +30,13 @@
       "resumen": "La derrota del presidente español en las elecciones muestra los límites de su capacidad de remontada y abre un cambio de ciclo en su país."
     },
     {
+      "titulo": "El rastro de sangre y drogas entre Milán y Marbella: la historia de la capo descuartizada y las guerras entre Don Mico y Don Bobi",
+      "enlace": "https://www.elmundo.es/andalucia/2026/11/30/6b0da018e4d4d81e3f8b4576.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-11-30T16:12:12Z",
+      "resumen": "El último golpe de los Carabinieri deja 59 investigados. En el trasfondo, la desaparición en España de Naima Jilal, intermediaria y nexo entre los cárteles sudamericanos y los traficantes europeos Leer"
+    },
+    {
       "titulo": "Le Pen: \"Una ola patriótica sacude Europa\"",
       "enlace": "https://www.elmundo.es/elecciones/elecciones-generales/2026/11/30/6b0d36bee85ece6e7e8b4570.html",
       "fuente": "El Mundo",
@@ -41,14 +48,7 @@
       "enlace": "https://www.elmundo.es/murcia/2026/11/30/6b0d8d96e85ece02788b45a8.html",
       "fuente": "El Mundo",
       "fecha": "2026-11-30T15:07:47Z",
-      "resumen": "El Tribunal fundamenta su decisión en la necesidad de atender un accidente marítimo en el que el buque se encuentra con la quilla al sol Leer"
-    },
-    {
-      "titulo": "Pakistán envía tropas a Arabia Saudí mientras Riad y los hutíes cruzan propuestas de tregua",
-      "enlace": "https://www.elmundo.es/internacional/2026/11/30/6b0d738e21efa068188b456f.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-11-30T13:39:48Z",
-      "resumen": "Islamabad cumple con el pacto de defensa de La Meca en pleno recrudecimiento de la guerra de Yemen, con los rebeldes a 60 kilómetros de Adén e intentos de mediación que no dan frutos. Leer"
+      "resumen": "El Gobierno regional \"respeta\" la decisión adoptada por la Justicia pero \"no comparte\" sus consideración Leer"
     },
     {
       "titulo": "Cargos del PSOE piden ya \"autocrítica\" y \"repensar\" el partido tras perder las elecciones generales del 29-N",
