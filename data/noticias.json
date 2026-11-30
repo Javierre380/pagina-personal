@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-11-30T19:02:03Z",
+  "actualizado": "2026-11-30T20:16:08Z",
   "noticias": [
     {
       "titulo": "Quiénes son los grandes ganadores y perdedores de las elecciones en España",
@@ -9,18 +9,18 @@
       "resumen": "Alberto Núñez Feijóo es el probable próximo presidente del gobierno español después de que los votantes pusieran fin el domingo a los ocho años de mandato de Pedro Sánchez. Estas son algunas de las figuras que mejor y peor paradas quedaron tras los comicios."
     },
     {
-      "titulo": "Los gráficos que muestran la magnitud de la victoria de la derecha en las elecciones en España",
-      "enlace": "https://www.bbc.com/mundo/articles/cmvg2vje348qo?at_medium=RSS&at_campaign=rss",
-      "fuente": "BBC Mundo",
-      "fecha": "2026-11-30T13:23:41Z",
-      "resumen": "El PP resultó ganador de unas elecciones que tuvieron una participación histórica y que marcó el fin del PSOE al frente del gobierno. Te lo explicamos en cuatro gráficos."
-    },
-    {
       "titulo": "Elecciones en España: 4 datos que explican cómo está la economía del país tras 8 años de gobierno de Pedro Sánchez",
       "enlace": "https://www.bbc.com/mundo/articles/c3rrgd44kqk2o?at_medium=RSS&at_campaign=rss",
       "fuente": "BBC Mundo",
       "fecha": "2026-11-27T04:53:27Z",
       "resumen": "Analizamos, de cara a las elecciones generales del 29 de noviembre, por qué el crecimiento del PIB y el récord de empleo en España conviven con salarios que han perdido poder adquisitivo y una de las tasas de pobreza infantil más altas de Europa."
+    },
+    {
+      "titulo": "Los gráficos que muestran la magnitud de la victoria de la derecha en las elecciones en España",
+      "enlace": "https://www.bbc.com/mundo/articles/cmvg2vje348qo?at_medium=RSS&at_campaign=rss",
+      "fuente": "BBC Mundo",
+      "fecha": "2026-11-30T13:23:41Z",
+      "resumen": "El PP resultó ganador de unas elecciones que tuvieron una participación histórica y que marcó el fin del PSOE al frente del gobierno. Te lo explicamos en cuatro gráficos."
     },
     {
       "titulo": "Las claves de la victoria de la derecha en las elecciones de España (y qué puede cambiar si Vox entra en el gobierno)",
