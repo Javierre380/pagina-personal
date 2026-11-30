@@ -1,19 +1,19 @@
 {
-  "actualizado": "2026-11-30T21:11:23Z",
+  "actualizado": "2026-11-30T23:38:03Z",
   "noticias": [
+    {
+      "titulo": "Cuándo tendrá España un nuevo presidente y otras fechas clave tras las elecciones generales",
+      "enlace": "https://www.bbc.com/mundo/articles/ck8794lwld28o?at_medium=RSS&at_campaign=rss",
+      "fuente": "BBC Mundo",
+      "fecha": "2026-11-30T22:27:06Z",
+      "resumen": "La ley no establece una fecha concreta para la elección del presidente del gobierno. Sin embargo, sí fija que el nuevo Congreso debe constituirse en un plazo de 25 días tras las elecciones, dando inicio al proceso de investidura."
+    },
     {
       "titulo": "Las claves de la victoria de la derecha en España (y qué puede cambiar si Vox entra en el gobierno)",
       "enlace": "https://www.bbc.com/mundo/watch/c6y80vg1l540o?at_medium=RSS&at_campaign=rss",
       "fuente": "BBC Mundo",
       "fecha": "2026-11-30T20:28:39Z",
       "resumen": "Analizamos las elecciones y qué puede cambiar en España."
-    },
-    {
-      "titulo": "Quiénes son los grandes ganadores y perdedores de las elecciones en España",
-      "enlace": "https://www.bbc.com/mundo/articles/ckjwj99ewqvjo?at_medium=RSS&at_campaign=rss",
-      "fuente": "BBC Mundo",
-      "fecha": "2026-11-30T16:35:04Z",
-      "resumen": "Alberto Núñez Feijóo es el probable próximo presidente del gobierno español después de que los votantes pusieran fin el domingo a los ocho años de mandato de Pedro Sánchez. Estas son algunas de las figuras que mejor y peor paradas quedaron tras los comicios."
     },
     {
       "titulo": "Elecciones en España: 4 datos que explican cómo está la economía del país tras 8 años de gobierno de Pedro Sánchez",
@@ -23,18 +23,11 @@
       "resumen": "Analizamos, de cara a las elecciones generales del 29 de noviembre, por qué el crecimiento del PIB y el récord de empleo en España conviven con salarios que han perdido poder adquisitivo y una de las tasas de pobreza infantil más altas de Europa."
     },
     {
-      "titulo": "Los gráficos que muestran la magnitud de la victoria de la derecha en las elecciones en España",
-      "enlace": "https://www.bbc.com/mundo/articles/cmvg2vje348qo?at_medium=RSS&at_campaign=rss",
+      "titulo": "Quiénes son los grandes ganadores y perdedores de las elecciones en España",
+      "enlace": "https://www.bbc.com/mundo/articles/ckjwj99ewqvjo?at_medium=RSS&at_campaign=rss",
       "fuente": "BBC Mundo",
-      "fecha": "2026-11-30T13:23:41Z",
-      "resumen": "El PP resultó ganador de unas elecciones que tuvieron una participación histórica y que marcó el fin del PSOE al frente del gobierno. Te lo explicamos en cuatro gráficos."
-    },
-    {
-      "titulo": "El Gobierno salva su normativa para regular los 'vapers' y bolsas de nicotinas, que entra en vigor mañana: ¿qué normas cambia y cómo afecta a los consumidores? ¿Y a las empresas?",
-      "enlace": "https://www.elmundo.es/economia/empresas/2026/11/30/6b0dafb1fdddff596a8b45ac.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-11-30T18:32:48Z",
-      "resumen": "El BOE publica este lunes el resumen de medidas avanzadas por el Consejo de Ministros el pasado lunes Leer"
+      "fecha": "2026-11-30T16:35:04Z",
+      "resumen": "Alberto Núñez Feijóo es el probable próximo presidente del gobierno español después de que los votantes pusieran fin el domingo a los ocho años de mandato de Pedro Sánchez. Estas son algunas de las figuras que mejor y peor paradas quedaron tras los comicios."
     },
     {
       "titulo": "Ucrania - Rusia, última hora de la guerra | Zelenski anuncia nuevas sanciones contra Putin y sus principales aliados en el Kremlin",
@@ -84,6 +77,13 @@
       "fuente": "El Mundo",
       "fecha": "2026-11-30T05:57:13Z",
       "resumen": "Consulte aquí los ganadores y resultados de las elecciones generales calle a calle. Unos comicios que han registrado una participación del 79,5%, la segunda más alta de la historia, y que han cambiado el panorama político en España: el bloque de derechas suma 187 escaños, frente a una izquierda que…"
+    },
+    {
+      "titulo": "Comida de Navidad con la mesa puesta: 12 restaurantes para comer fuera de casa en Madrid",
+      "enlace": "https://www.elmundo.es/metropoli/gastronomia/2026/12/01/6b0848c7e4d4d8580a8b459e.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-11-30T23:34:53Z",
+      "resumen": "De la alta cocina a las propuestas más informales, direcciones para disfrutar del 25 de diciembre entre grandes platos, menús especiales y sobremesas sin prisas, sin cocinar ni recoger Leer"
     }
   ]
 }
