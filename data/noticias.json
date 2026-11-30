@@ -1,6 +1,13 @@
 {
-  "actualizado": "2026-11-30T12:28:32Z",
+  "actualizado": "2026-11-30T14:01:44Z",
   "noticias": [
+    {
+      "titulo": "Los gráficos que muestran la magnitud de la victoria de la derecha en las elecciones en España",
+      "enlace": "https://www.bbc.com/mundo/articles/cmvg2vje348qo?at_medium=RSS&at_campaign=rss",
+      "fuente": "BBC Mundo",
+      "fecha": "2026-11-30T13:23:41Z",
+      "resumen": "El PP resultó ganador de unas elecciones que tuvieron una participación histórica y que marcó el fin del PSOE al frente del gobierno. Te lo explicamos en cuatro gráficos."
+    },
     {
       "titulo": "Elecciones en España: 4 datos que explican cómo está la economía del país tras 8 años de gobierno de Pedro Sánchez",
       "enlace": "https://www.bbc.com/mundo/articles/c3rrgd44kqk2o?at_medium=RSS&at_campaign=rss",
@@ -23,11 +30,11 @@
       "resumen": "La derrota del presidente español en las elecciones muestra los límites de su capacidad de remontada y abre un cambio de ciclo en su país."
     },
     {
-      "titulo": "Alberto Núñez Feijóo, el político moderado que ganó las elecciones en España y necesita a la ultraderecha de Vox para ser presidente del gobierno",
-      "enlace": "https://www.bbc.com/mundo/articles/cw772z4vde0yo?at_medium=RSS&at_campaign=rss",
-      "fuente": "BBC Mundo",
-      "fecha": "2026-11-29T22:50:15Z",
-      "resumen": "Feijóo se ha presentado toda su carrera como un gestor moderado, pero para obtener los votos suficientes en el Congreso de los Diputados para ser investido presidente tendrá que pactar con la ultraderecha de Vox."
+      "titulo": "Pakistán envía tropas a Arabia Saudí mientras Riad y los hutíes cruzan propuestas de tregua",
+      "enlace": "https://www.elmundo.es/internacional/2026/11/30/6b0d738e21efa068188b456f.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-11-30T13:39:48Z",
+      "resumen": "Islamabad cumple con el pacto de defensa de La Meca en pleno recrudecimiento de la guerra de Yemen, con los rebeldes a 60 kilómetros de Adén e intentos de mediación que no dan frutos. Leer"
     },
     {
       "titulo": "Cargos del PSOE piden ya \"autocrítica\" y \"repensar\" el partido tras perder las elecciones generales del 29-N",
@@ -42,13 +49,6 @@
       "fuente": "El Mundo",
       "fecha": "2026-11-30T11:17:04Z",
       "resumen": "La primera parada en el calendario será el 4 de diciembre cuando se realice el escrutinio general de los votos en las juntas provinciales y se tenga en cuenta el voto de los residentes en el extranjero Leer"
-    },
-    {
-      "titulo": "La CEOE da la bienvenida a un Gobierno de PP y Vox para recuperar el \"prestigio\" de las instituciones y generar \"un clima de estabilidad y moderación\"",
-      "enlace": "https://www.elmundo.es/economia/2026/11/30/6b0d48fafc6c83151f8b4578.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-11-30T10:09:11Z",
-      "resumen": "Los sindicatos CCOO y UGT muestran \"preocupación\" por las políticas que pueda materializar la coalición de derechas Leer"
     },
     {
       "titulo": "Le Pen: \"Una ola patriótica sacude Europa\"",
