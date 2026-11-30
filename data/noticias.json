@@ -1,6 +1,13 @@
 {
-  "actualizado": "2026-11-30T16:38:53Z",
+  "actualizado": "2026-11-30T17:44:43Z",
   "noticias": [
+    {
+      "titulo": "Quiénes son los grandes ganadores y perdedores de las elecciones en España",
+      "enlace": "https://www.bbc.com/mundo/articles/ckjwj99ewqvjo?at_medium=RSS&at_campaign=rss",
+      "fuente": "BBC Mundo",
+      "fecha": "2026-11-30T16:35:04Z",
+      "resumen": "Alberto Núñez Feijóo es el probable próximo presidente del gobierno español después de que los votantes pusieran fin el domingo a los ocho años de mandato de Pedro Sánchez. Estas son algunas de las figuras que mejor y peor paradas quedaron tras los comicios."
+    },
     {
       "titulo": "Los gráficos que muestran la magnitud de la victoria de la derecha en las elecciones en España",
       "enlace": "https://www.bbc.com/mundo/articles/cmvg2vje348qo?at_medium=RSS&at_campaign=rss",
@@ -23,11 +30,11 @@
       "resumen": "Tras ocho años de Pedro Sánchez en el poder, el PP de Alberto Núñez Feijóo necesita el apoyo de Vox para gobernar España, y ese pacto podría marcar las políticas del nuevo ejecutivo en inmigración, vivienda e impuestos."
     },
     {
-      "titulo": "Por qué a Pedro Sánchez no le bastó con su capacidad de resistencia y qué llevó a su derrota tras 8 años de gobierno socialista en España",
-      "enlace": "https://www.bbc.com/mundo/articles/cqy7rekekpr2o?at_medium=RSS&at_campaign=rss",
-      "fuente": "BBC Mundo",
-      "fecha": "2026-11-30T00:13:52Z",
-      "resumen": "La derrota del presidente español en las elecciones muestra los límites de su capacidad de remontada y abre un cambio de ciclo en su país."
+      "titulo": "El Tribunal Superior de Justicia de Madrid deniega las medidas cautelares al Gobierno de Murcia y avala el traslado del Emre a Cartagena",
+      "enlace": "https://www.elmundo.es/murcia/2026/11/30/6b0d8d96e85ece02788b45a8.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-11-30T16:45:04Z",
+      "resumen": "El Gobierno regional \"respeta\" la decisión adoptada por la Justicia pero \"no comparte\" sus consideraciones Leer"
     },
     {
       "titulo": "El rastro de sangre y drogas entre Milán y Marbella: la historia de la capo descuartizada y las guerras entre Don Mico y Don Bobi",
@@ -35,27 +42,6 @@
       "fuente": "El Mundo",
       "fecha": "2026-11-30T16:12:12Z",
       "resumen": "El último golpe de los Carabinieri deja 59 investigados. En el trasfondo, la desaparición en España de Naima Jilal, intermediaria y nexo entre los cárteles sudamericanos y los traficantes europeos Leer"
-    },
-    {
-      "titulo": "Le Pen: \"Una ola patriótica sacude Europa\"",
-      "enlace": "https://www.elmundo.es/elecciones/elecciones-generales/2026/11/30/6b0d36bee85ece6e7e8b4570.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-11-30T15:20:46Z",
-      "resumen": "Fuerte impacto de las elecciones en España en las presidenciales francesas Leer"
-    },
-    {
-      "titulo": "El Tribunal Superior de Justicia de Madrid deniega las medidas cautelares al Gobierno de Murcia y avala el traslado del Emre a Cartagena",
-      "enlace": "https://www.elmundo.es/murcia/2026/11/30/6b0d8d96e85ece02788b45a8.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-11-30T15:07:47Z",
-      "resumen": "El Gobierno regional \"respeta\" la decisión adoptada por la Justicia pero \"no comparte\" sus consideración Leer"
-    },
-    {
-      "titulo": "Cargos del PSOE piden ya \"autocrítica\" y \"repensar\" el partido tras perder las elecciones generales del 29-N",
-      "enlace": "https://www.elmundo.es/elecciones/elecciones-generales/2026/11/30/6b0d432ce4d4d8587f8b459e.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-11-30T11:34:12Z",
-      "resumen": "Pedro Sánchez no consigue la \"remontada\" que alentó durante la campaña electoral. El PSOE pierde La Moncloa Leer"
     },
     {
       "titulo": "Ucrania - Rusia, última hora de la guerra | Zelenski anuncia nuevas sanciones contra Putin y sus principales aliados en el Kremlin",
@@ -84,6 +70,20 @@
       "fuente": "RTVE",
       "fecha": "2022-06-09T12:55:00Z",
       "resumen": "El Banco Central Europeo adapta su política monetaria por el incremento de la inflación y la guerra en Ucrania Rebaja sus previsiones de crecimiento del PIB de la eurozona al 2,8 % para este año Leer la noticia completa"
+    },
+    {
+      "titulo": "Cargos del PSOE piden ya \"autocrítica\" y \"repensar\" el partido tras perder las elecciones generales del 29-N",
+      "enlace": "https://www.elmundo.es/elecciones/elecciones-generales/2026/11/30/6b0d432ce4d4d8587f8b459e.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-11-30T11:34:12Z",
+      "resumen": "Pedro Sánchez no consigue la \"remontada\" que alentó durante la campaña electoral. El PSOE pierde La Moncloa Leer"
+    },
+    {
+      "titulo": "Hacia la formación del nuevo Gobierno: todas las fechas, todos los trámites y un presidente en funciones dimitido como líder del PSOE",
+      "enlace": "https://www.elmundo.es/elecciones/elecciones-generales/2026/11/30/6b0d4a07e9cf4ae2038b459b.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-11-30T11:17:04Z",
+      "resumen": "La primera parada en el calendario será el 4 de diciembre cuando se realice el escrutinio general de los votos en las juntas provinciales y se tenga en cuenta el voto de los residentes en el extranjero Leer"
     }
   ]
 }
