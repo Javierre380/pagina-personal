@@ -1,6 +1,13 @@
 {
-  "actualizado": "2026-11-30T04:51:01Z",
+  "actualizado": "2026-11-30T08:04:14Z",
   "noticias": [
+    {
+      "titulo": "Elecciones en España: 4 datos que explican cómo está la economía del país tras 8 años de gobierno de Pedro Sánchez",
+      "enlace": "https://www.bbc.com/mundo/articles/c3rrgd44kqk2o?at_medium=RSS&at_campaign=rss",
+      "fuente": "BBC Mundo",
+      "fecha": "2026-11-27T04:53:27Z",
+      "resumen": "Analizamos, de cara a las elecciones generales del 29 de noviembre, por qué el crecimiento del PIB y el récord de empleo en España conviven con salarios que han perdido poder adquisitivo y una de las tasas de pobreza infantil más altas de Europa."
+    },
     {
       "titulo": "3 claves de la victoria de la derecha en las elecciones en España (y qué puede cambiar si Vox entra en el gobierno)",
       "enlace": "https://www.bbc.com/mundo/articles/cx8dve3p7918o?at_medium=RSS&at_campaign=rss",
@@ -23,39 +30,11 @@
       "resumen": "La derrota del presidente español en las elecciones muestra los límites de su capacidad de remontada y abre un cambio de ciclo en su país."
     },
     {
-      "titulo": "Elecciones en España: 4 datos que explican cómo está la economía del país tras 8 años de gobierno de Pedro Sánchez",
-      "enlace": "https://www.bbc.com/mundo/articles/c3rrgd44kqk2o?at_medium=RSS&at_campaign=rss",
-      "fuente": "BBC Mundo",
-      "fecha": "2026-11-27T04:53:27Z",
-      "resumen": "Analizamos, de cara a las elecciones generales del 29 de noviembre, por qué el crecimiento del PIB y el récord de empleo en España conviven con salarios que han perdido poder adquisitivo y una de las tasas de pobreza infantil más altas de Europa."
-    },
-    {
       "titulo": "Alberto Núñez Feijóo, el político moderado que ganó las elecciones en España y necesita a la ultraderecha de Vox para ser presidente del gobierno",
       "enlace": "https://www.bbc.com/mundo/articles/cw772z4vde0yo?at_medium=RSS&at_campaign=rss",
       "fuente": "BBC Mundo",
       "fecha": "2026-11-29T22:50:15Z",
       "resumen": "Feijóo se ha presentado toda su carrera como un gestor moderado, pero para obtener los votos suficientes en el Congreso de los Diputados para ser investido presidente tendrá que pactar con la ultraderecha de Vox."
-    },
-    {
-      "titulo": "Gaza declara la alerta epidémica por un brote de meningitis que se multiplica por ocho entre los niños",
-      "enlace": "https://www.elmundo.es/internacional/2026/11/30/6b09b225e9cf4add798b4584.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-11-30T01:20:58Z",
-      "resumen": "Las autoridades sanitarias advierten de que el hacinamiento, el agua contaminada y la llegada de las lluvias amenazan a cientos de miles de personas. Leer"
-    },
-    {
-      "titulo": "De Fainé a Beatriz Corredor, los ganadores y perdedores en el Ibex tras la victoria de PP y Vox",
-      "enlace": "https://www.elmundo.es/economia/2026/11/30/6b0c9010e85eceb27d8b4593.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-11-30T01:20:57Z",
-      "resumen": "Con un futuro gobierno de Feijóo, la Caixa se quedará con más poder en CaixaBank y otras participadas ante un nuevo baile de fusiones y pierden pie los presidentes de empresas colocados por el PSOE Leer"
-    },
-    {
-      "titulo": "El centro cambia de chaqueta en Suecia y da el poder a la derecha",
-      "enlace": "https://www.elmundo.es/internacional/2026/11/30/6b0c33c421efa071478b4586.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-11-30T01:20:56Z",
-      "resumen": "El moderado Kristersson seguirá como primer ministro ante la incapacidad de la socialdemócrata Andersson para formar una coalición de Gobierno que incluya a la extrema izquierda Leer"
     },
     {
       "titulo": "Ucrania - Rusia, última hora de la guerra | Zelenski anuncia nuevas sanciones contra Putin y sus principales aliados en el Kremlin",
@@ -84,6 +63,27 @@
       "fuente": "RTVE",
       "fecha": "2022-06-09T12:55:00Z",
       "resumen": "El Banco Central Europeo adapta su política monetaria por el incremento de la inflación y la guerra en Ucrania Rebaja sus previsiones de crecimiento del PIB de la eurozona al 2,8 % para este año Leer la noticia completa"
+    },
+    {
+      "titulo": "De Fainé a Beatriz Corredor, los ganadores y perdedores en el Ibex tras la victoria de PP y Vox",
+      "enlace": "https://www.elmundo.es/economia/2026/11/30/6b0c9010e85eceb27d8b4593.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-11-30T01:20:57Z",
+      "resumen": "Con un futuro gobierno de Feijóo, la Caixa se quedará con más poder en CaixaBank y otras participadas ante un nuevo baile de fusiones y pierden pie los presidentes de empresas colocados por el PSOE Leer"
+    },
+    {
+      "titulo": "Los resultados de las elecciones del 29-N, municipio a municipio",
+      "enlace": "https://www.elmundo.es/elecciones/elecciones-generales/2026/11/29/6b09b6c3fdddff4f258b45af.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-11-29T20:11:51Z",
+      "resumen": "Las mesas electorales han cerrado con una participación histórica del 79,5%, la más alta de toda la democracia. Consulte en directo, con el escrutinio ya finalizado, qué partido ha ganado en cada municipio español en unas elecciones generales en las que el P P y Vox han logrado la mayoría absoluta,…"
+    },
+    {
+      "titulo": "Último día de Black Friday en Amazon: estas son las ofertas que deberías aprovechar antes de que acabe",
+      "enlace": "https://www.elmundo.es/ofertas-regalos/black-friday/2026/11/30/6b0c3033e85ece503e8b457f.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-11-30T07:29:00Z",
+      "resumen": "Última llamada para aprovechar el Black Friday 2026 en Amazon: sigue aquí las mejores ofertas, en directo Leer"
     }
   ]
 }
