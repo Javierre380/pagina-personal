@@ -1,6 +1,20 @@
 {
-  "actualizado": "2026-11-29T23:27:03Z",
+  "actualizado": "2026-11-30T00:28:43Z",
   "noticias": [
+    {
+      "titulo": "El fin del ilusionismo de Sánchez: el beso a Begoña vale menos que el minusvalorado Feijóo",
+      "enlace": "https://www.elmundo.es/elecciones/elecciones-generales/2026/11/30/6b0cbc21e9cf4a173e8b45a3.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-11-30T00:27:12Z",
+      "resumen": "Sánchez se comió en las urnas a sus socios de Gobierno de coalición, y aún así y todo no ha logrado ni repetir los diputados que logró en las últimas elecciones generales Leer"
+    },
+    {
+      "titulo": "Por qué a Pedro Sánchez no le bastó con su capacidad de resistencia y qué llevó a su derrota tras 8 años de gobierno socialista en España",
+      "enlace": "https://www.bbc.com/mundo/articles/cqy7rekekpr2o?at_medium=RSS&at_campaign=rss",
+      "fuente": "BBC Mundo",
+      "fecha": "2026-11-30T00:13:52Z",
+      "resumen": "La derrota del presidente español en las elecciones muestra los límites de su capacidad de remontada y abre un cambio de ciclo en su país."
+    },
     {
       "titulo": "Elecciones en España: 4 datos que explican cómo está la economía del país tras 8 años de gobierno de Pedro Sánchez",
       "enlace": "https://www.bbc.com/mundo/articles/c3rrgd44kqk2o?at_medium=RSS&at_campaign=rss",
@@ -9,17 +23,17 @@
       "resumen": "Analizamos, de cara a las elecciones generales del 29 de noviembre, por qué el crecimiento del PIB y el récord de empleo en España conviven con salarios que han perdido poder adquisitivo y una de las tasas de pobreza infantil más altas de Europa."
     },
     {
-      "titulo": "La paradoja de Alberto Núñez Feijóo, el político moderado que necesita a la ultraderecha de Vox para ser presidente del gobierno español",
-      "enlace": "https://www.bbc.com/mundo/articles/cw772z4vde0yo?at_medium=RSS&at_campaign=rss",
+      "titulo": "VIDEO: Así te contamos las elecciones en España en BBC Mundo",
+      "enlace": "https://www.bbc.com/mundo/watch/c60rkpwjxqxqo?at_medium=RSS&at_campaign=rss",
       "fuente": "BBC Mundo",
-      "fecha": "2026-11-29T22:50:15Z",
-      "resumen": "Feijóo se ha presentado toda su carrera como un gestor moderado, pero para obtener los votos suficientes en el Congreso de los Diputados para ser investido presidente tendrá que pactar con la ultraderecha de Vox."
+      "fecha": "2026-11-30T00:25:56Z",
+      "resumen": "Especial en vivo de BBC Mundo dedicado a las elecciones generales en España."
     },
     {
-      "titulo": "Elecciones en España: con más del 95% escrutado, el conservador PP y la extrema derecha de Vox superan la mayoría absoluta",
+      "titulo": "Elecciones en España: con el 100% escrutado, el conservador PP y la extrema derecha de Vox superan la mayoría absoluta",
       "enlace": "https://www.bbc.com/mundo/articles/cwgklzygd5gno?at_medium=RSS&at_campaign=rss",
       "fuente": "BBC Mundo",
-      "fecha": "2026-11-29T22:22:17Z",
+      "fecha": "2026-11-30T00:11:26Z",
       "resumen": "El rápido recuento de los votos en España muestra una clara ventaja de los partidos de derecha."
     },
     {
@@ -27,21 +41,7 @@
       "enlace": "https://www.elmundo.es/elecciones/elecciones-generales/2026/11/29/6b09b6c3fdddff4f258b45af.html",
       "fuente": "El Mundo",
       "fecha": "2026-11-29T20:11:51Z",
-      "resumen": "Las mesas electorales han cerrado con una participación histórica del 79,5%, la más alta de toda la democracia. Consulte en directo, con el escrutinio ya finalizado, qué partido ha ganado en cada municipio español en unas elecciones generales en las que el P P y Vox han logrado la mayoría absoluta,…"
-    },
-    {
-      "titulo": "Las incidencias de las elecciones: denuncia del PP por una supuesta orden policial para retirar votos, dos muertos en colegios electorales y un apoderado herido",
-      "enlace": "https://www.elmundo.es/elecciones/elecciones-generales/2026/11/29/6b0c1e1de85ecef10a8b4578.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-11-29T19:35:38Z",
-      "resumen": "La demora en recibir los dispositivos para la identificación con el DNI digital ha provocado retrasos en algunas mesas Leer"
-    },
-    {
-      "titulo": "EN VIVO: sigue con BBC Mundo el análisis de los resultados de las elecciones en España",
-      "enlace": "https://www.bbc.com/mundo/watch/c60rkpwjxqxqo?at_medium=RSS&at_campaign=rss",
-      "fuente": "BBC Mundo",
-      "fecha": "2026-11-29T18:52:17Z",
-      "resumen": "Especial en vivo de BBC Mundo dedicado a las elecciones generales en España."
+      "resumen": "Las mesas electorales han cerrado con un 79,5% de participación, la segunda más alta de la historia de la democracia después de1982. Consulte qué partido ha ganado en cada municipio español en unas elecciones generales en las que el PP y Vox han logrado la mayoría absoluta, con un total de 187…"
     },
     {
       "titulo": "Ucrania - Rusia, última hora de la guerra | Zelenski anuncia nuevas sanciones contra Putin y sus principales aliados en el Kremlin",
@@ -72,18 +72,18 @@
       "resumen": "El Banco Central Europeo adapta su política monetaria por el incremento de la inflación y la guerra en Ucrania Rebaja sus previsiones de crecimiento del PIB de la eurozona al 2,8 % para este año Leer la noticia completa"
     },
     {
-      "titulo": "Último día de Black Friday en Amazon: estas son las ofertas que deberías aprovechar antes de que acabe",
-      "enlace": "https://www.elmundo.es/ofertas-regalos/black-friday/2026/11/30/6b0c3033e85ece503e8b457f.html",
+      "titulo": "La caída del muro",
+      "enlace": "https://www.elmundo.es/elecciones/elecciones-generales/2026/11/29/6b0ca95e21efa00f758b459a.html",
       "fuente": "El Mundo",
-      "fecha": "2026-11-29T23:15:20Z",
-      "resumen": "Última llamada para aprovechar el Black Friday 2026 en Amazon: sigue aquí las mejores ofertas, en directo Leer"
+      "fecha": "2026-11-30T00:14:50Z",
+      "resumen": "Leer"
     },
     {
-      "titulo": "Un \"mal resultado sin paliativos\" golpea al PNV de Aitor Esteban que pierde dos diputados y su grupo parlamentario",
-      "enlace": "https://www.elmundo.es/elecciones/elecciones-generales/2026/11/30/6b0c6f07fc6c83e3348b458e.html",
+      "titulo": "Trump califica como \"gran noticia\" la derrota de Pedro Sánchez y Meloni felicita a sus \"amigos\"",
+      "enlace": "https://www.elmundo.es/internacional/2026/11/29/6b0c9ed2fdddff914d8b458b.html",
       "fuente": "El Mundo",
-      "fecha": "2026-11-29T23:13:11Z",
-      "resumen": "El líder nacionalista suspende en su primer examen ante las urnas. Los socialistas vascos logran 7 diputados pero es Bildu el partido más votado en Euskadi y consigue 6 escaños en el Congreso Leer"
+      "fecha": "2026-11-30T00:07:53Z",
+      "resumen": "\"¿Pedro Sánchez perdió?\", ha insistido el mandatario, que no parecía dar crédito a lo que le estaban diciendo Leer"
     }
   ]
 }
