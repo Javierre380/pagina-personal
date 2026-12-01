@@ -1,13 +1,6 @@
 {
-  "actualizado": "2026-12-01T07:51:31Z",
+  "actualizado": "2026-12-01T10:36:43Z",
   "noticias": [
-    {
-      "titulo": "Los grandes bancos de inversión respaldan la victoria del PP, pero alertan del \"riesgo\" que supone Vox para el crecimiento de la economía española",
-      "enlace": "https://www.elmundo.es/economia/dinero-inversion/2026/12/01/6b0d5c44e4d4d8b8488b4599.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-11-30T23:57:05Z",
-      "resumen": "España, aseguran, será \"el punto de luz\" entre el resto de bolsas europeas. Interpretan que sectores como el inmobiliario, la banca, energéticas y centros de datos serán los grandes beneficiados del cambio de Gobierno. Los postulados antiinmigración del partido de Abascal suponen el mayor escollo a…"
-    },
     {
       "titulo": "Cuándo tendrá España un nuevo presidente y otras fechas clave tras las elecciones generales",
       "enlace": "https://www.bbc.com/mundo/articles/ck8794lwld28o?at_medium=RSS&at_campaign=rss",
@@ -65,25 +58,32 @@
       "resumen": "El Banco Central Europeo adapta su política monetaria por el incremento de la inflación y la guerra en Ucrania Rebaja sus previsiones de crecimiento del PIB de la eurozona al 2,8 % para este año Leer la noticia completa"
     },
     {
-      "titulo": "Los planes del PP para el deporte: una nueva Ley, reformar el CSD y crear el Comité Organizador del Mundial 2030",
-      "enlace": "https://www.elmundo.es/deportes/mas-deporte/2026/11/30/6b0dc2a2fdddff5a4f8b4593.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-11-30T22:30:26Z",
-      "resumen": "Borja Sémper, número tres del partido, ha mantenido contactos con los colectivos. Vox pretende el espacio si entra en el Gobierno Leer"
-    },
-    {
-      "titulo": "¿Puede la inteligencia artificial detectar si un lunar podría ser cáncer de piel? Los dermatólogos alertan del fallo de estas 'apps'",
-      "enlace": "https://www.elmundo.es/salud/2026/11/30/6b0c58dce85ece0f428b4577.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-11-30T22:00:00Z",
-      "resumen": "Un estudio pone a prueba 10 aplicaciones móviles diseñadas para evaluar lesiones cutáneas mediante fotografías. Unas pasaron por alto todos los melanomas analizados y otras dieron falsas alarmas en casi todos los casos benignos Leer"
-    },
-    {
       "titulo": "La quiniela de candidatos para la sucesión de Sánchez: Puente, Alegría, Illa y Page son los contados referentes en un PSOE sin relevo \"consolidado\"",
       "enlace": "https://www.elmundo.es/elecciones/elecciones-generales/2026/11/30/6b0db13621efa030648b458b.html",
       "fuente": "El Mundo",
       "fecha": "2026-11-30T21:55:00Z",
       "resumen": "El hiperliderazgo del presidente del Gobierno en funciones sin apenas contrapesos internos dificulta su relevo Leer"
+    },
+    {
+      "titulo": "Feijóo lanzará tres \"baterías\" de reformas de vivienda, fiscalidad y regeneración en los primeros días de Gobierno: \"Va a comenzar a saco\"",
+      "enlace": "https://www.elmundo.es/elecciones/elecciones-generales/2026/11/30/6b0db2c9e85ece8f438b459e.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-11-30T21:54:33Z",
+      "resumen": "Génova contacta ya con Moncloa para la transición. \"Estamos listos para comenzar a cambiar España. Lo tenemos todo preparado\" Leer"
+    },
+    {
+      "titulo": "El voto mulsumán, clave en el 'sorpasso' del PSOE en Melilla mientras el PP denuncia un pucherazo: \"Entraron desde Nador con DNI español\"",
+      "enlace": "https://www.elmundo.es/espana/2026/11/30/6b0d52eafdddff77628b4584.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-11-30T21:49:59Z",
+      "resumen": "La formación socialista de Melilla gana por primera vez en 33 años en unas elecciones generales Leer"
+    },
+    {
+      "titulo": "La nueva vida de Ayuso sin Sánchez tras 2.660 días de 'guerra': un adiós sin furia, coordinación con Génova y un libro a punto de salir",
+      "enlace": "https://www.elmundo.es/madrid/2026/11/30/6b0dc47ae4d4d881518b4592.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-11-30T21:49:47Z",
+      "resumen": "La presidenta regional evita la crítica directa tras la renuncia sorpresa del líder socialista: \"Madrid florecerá\" Leer"
     }
   ]
 }
