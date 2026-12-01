@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-01T05:29:26Z",
+  "actualizado": "2026-12-01T07:51:31Z",
   "noticias": [
     {
       "titulo": "Los grandes bancos de inversión respaldan la victoria del PP, pero alertan del \"riesgo\" que supone Vox para el crecimiento de la economía española",
@@ -16,13 +16,6 @@
       "resumen": "La ley no establece una fecha concreta para la elección del presidente del gobierno. Sin embargo, sí fija que el nuevo Congreso debe constituirse en un plazo de 25 días tras las elecciones, dando inicio al proceso de investidura."
     },
     {
-      "titulo": "Las claves de la victoria de la derecha en España (y qué puede cambiar si Vox entra en el gobierno)",
-      "enlace": "https://www.bbc.com/mundo/watch/c6y80vg1l540o?at_medium=RSS&at_campaign=rss",
-      "fuente": "BBC Mundo",
-      "fecha": "2026-11-30T20:28:39Z",
-      "resumen": "Analizamos las elecciones y qué puede cambiar en España."
-    },
-    {
       "titulo": "Quiénes son los grandes ganadores y los perdedores de las elecciones en España",
       "enlace": "https://www.bbc.com/mundo/articles/ckjwj99ewqvjo?at_medium=RSS&at_campaign=rss",
       "fuente": "BBC Mundo",
@@ -35,6 +28,13 @@
       "fuente": "BBC Mundo",
       "fecha": "2026-11-30T13:23:41Z",
       "resumen": "El PP resultó ganador de unas elecciones que tuvieron una participación histórica y que marcó el fin del PSOE al frente del gobierno. Te lo explicamos en cuatro gráficos."
+    },
+    {
+      "titulo": "Alberto Núñez Feijóo, el político moderado que ganó las elecciones en España y necesita a la ultraderecha de Vox para ser presidente del gobierno",
+      "enlace": "https://www.bbc.com/mundo/articles/cw772z4vde0yo?at_medium=RSS&at_campaign=rss",
+      "fuente": "BBC Mundo",
+      "fecha": "2026-11-29T22:50:15Z",
+      "resumen": "Feijóo se ha presentado toda su carrera como un gestor moderado, pero para obtener los votos suficientes en el Congreso de los Diputados para ser investido presidente tendrá que pactar con la ultraderecha de Vox."
     },
     {
       "titulo": "Ucrania - Rusia, última hora de la guerra | Zelenski anuncia nuevas sanciones contra Putin y sus principales aliados en el Kremlin",
