@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-01T10:36:43Z",
+  "actualizado": "2026-12-01T12:54:38Z",
   "noticias": [
     {
       "titulo": "Cuándo tendrá España un nuevo presidente y otras fechas clave tras las elecciones generales",
@@ -7,6 +7,34 @@
       "fuente": "BBC Mundo",
       "fecha": "2026-11-30T22:27:06Z",
       "resumen": "La ley no establece una fecha concreta para la elección del presidente del gobierno. Sin embargo, sí fija que el nuevo Congreso debe constituirse en un plazo de 25 días tras las elecciones, dando inicio al proceso de investidura."
+    },
+    {
+      "titulo": "¿Europa gira a la derecha?: cómo el resultado de las elecciones en España podría tener un efecto en el continente",
+      "enlace": "https://www.bbc.com/mundo/articles/cm1dvz7qk7k4o?at_medium=RSS&at_campaign=rss",
+      "fuente": "BBC Mundo",
+      "fecha": "2026-12-01T12:52:35Z",
+      "resumen": "El resultado de estos comicios confirma el giro ideológico que atraviesa el Viejo Continente."
+    },
+    {
+      "titulo": "Feijóo promete un \"Gobierno estable\" que borre los \"años oscuros\" del 'sanchismo' y pide \"lealtad\" al Ejecutivo en funciones",
+      "enlace": "https://www.elmundo.es/elecciones/elecciones-generales/2026/12/01/6b0ea62bfdddff2b5b8b458f.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-01T12:47:12Z",
+      "resumen": "\"No voy a perder la memoria de lo que ha ocurrido\", asegura el candidato ganador, mientras los barones apuestan por un pacto rápido con Vox Leer"
+    },
+    {
+      "titulo": "Gadi Eisenkot y Naftali Bennett llegan a un acuerdo para intentar formar nuevo Gobierno en Israel",
+      "enlace": "https://www.elmundo.es/internacional/2026/12/01/6b0ec01afdddff16418b4597.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-01T12:45:45Z",
+      "resumen": "Leer"
+    },
+    {
+      "titulo": "Vox se emplaza a una \"reflexión interna\" para definir \"cuál es el camino\": ¿entrar al gobierno o \"acordar una gran hoja de ruta\"?",
+      "enlace": "https://www.elmundo.es/elecciones/elecciones-generales/2026/12/01/6b0ea6dbe85ece3c568b4589.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-01T11:55:22Z",
+      "resumen": "El número dos, Garriga, aboga por priorizar \"las ideas programáticas\" que Vox llevará a la mesa de negociación con el PP y después hablar \"de quién se propone que esté sentado en un lugar y en otro\" Leer"
     },
     {
       "titulo": "Quiénes son los grandes ganadores y los perdedores de las elecciones en España",
@@ -21,13 +49,6 @@
       "fuente": "BBC Mundo",
       "fecha": "2026-11-30T13:23:41Z",
       "resumen": "El PP resultó ganador de unas elecciones que tuvieron una participación histórica y que marcó el fin del PSOE al frente del gobierno. Te lo explicamos en cuatro gráficos."
-    },
-    {
-      "titulo": "Alberto Núñez Feijóo, el político moderado que ganó las elecciones en España y necesita a la ultraderecha de Vox para ser presidente del gobierno",
-      "enlace": "https://www.bbc.com/mundo/articles/cw772z4vde0yo?at_medium=RSS&at_campaign=rss",
-      "fuente": "BBC Mundo",
-      "fecha": "2026-11-29T22:50:15Z",
-      "resumen": "Feijóo se ha presentado toda su carrera como un gestor moderado, pero para obtener los votos suficientes en el Congreso de los Diputados para ser investido presidente tendrá que pactar con la ultraderecha de Vox."
     },
     {
       "titulo": "Ucrania - Rusia, última hora de la guerra | Zelenski anuncia nuevas sanciones contra Putin y sus principales aliados en el Kremlin",
@@ -58,32 +79,11 @@
       "resumen": "El Banco Central Europeo adapta su política monetaria por el incremento de la inflación y la guerra en Ucrania Rebaja sus previsiones de crecimiento del PIB de la eurozona al 2,8 % para este año Leer la noticia completa"
     },
     {
-      "titulo": "La quiniela de candidatos para la sucesión de Sánchez: Puente, Alegría, Illa y Page son los contados referentes en un PSOE sin relevo \"consolidado\"",
-      "enlace": "https://www.elmundo.es/elecciones/elecciones-generales/2026/11/30/6b0db13621efa030648b458b.html",
+      "titulo": "Pablo Sobrado, ex tuitero: \"No soy el community del PP, aunque si lo fuese no lo diría\"",
+      "enlace": "https://www.elmundo.es/papel/lideres/2026/12/01/6b0d84cae4d4d8c75e8b459c.html",
       "fuente": "El Mundo",
-      "fecha": "2026-11-30T21:55:00Z",
-      "resumen": "El hiperliderazgo del presidente del Gobierno en funciones sin apenas contrapesos internos dificulta su relevo Leer"
-    },
-    {
-      "titulo": "Feijóo lanzará tres \"baterías\" de reformas de vivienda, fiscalidad y regeneración en los primeros días de Gobierno: \"Va a comenzar a saco\"",
-      "enlace": "https://www.elmundo.es/elecciones/elecciones-generales/2026/11/30/6b0db2c9e85ece8f438b459e.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-11-30T21:54:33Z",
-      "resumen": "Génova contacta ya con Moncloa para la transición. \"Estamos listos para comenzar a cambiar España. Lo tenemos todo preparado\" Leer"
-    },
-    {
-      "titulo": "El voto mulsumán, clave en el 'sorpasso' del PSOE en Melilla mientras el PP denuncia un pucherazo: \"Entraron desde Nador con DNI español\"",
-      "enlace": "https://www.elmundo.es/espana/2026/11/30/6b0d52eafdddff77628b4584.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-11-30T21:49:59Z",
-      "resumen": "La formación socialista de Melilla gana por primera vez en 33 años en unas elecciones generales Leer"
-    },
-    {
-      "titulo": "La nueva vida de Ayuso sin Sánchez tras 2.660 días de 'guerra': un adiós sin furia, coordinación con Génova y un libro a punto de salir",
-      "enlace": "https://www.elmundo.es/madrid/2026/11/30/6b0dc47ae4d4d881518b4592.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-11-30T21:49:47Z",
-      "resumen": "La presidenta regional evita la crítica directa tras la renuncia sorpresa del líder socialista: \"Madrid florecerá\" Leer"
+      "fecha": "2026-11-30T23:03:26Z",
+      "resumen": "Fue el niño prodigio de Twitter, en primera línea de las trincheras de la guerra mourinhista contra la prensa deportiva. Alcanzó la popularidad de un triunfito. Ahora es el principal sospechoso de haber creado a Anotop at, el personaje viral de Feijóo en la campaña Leer"
     }
   ]
 }
