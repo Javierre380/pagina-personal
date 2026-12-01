@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-01T03:11:51Z",
+  "actualizado": "2026-12-01T05:29:26Z",
   "noticias": [
     {
       "titulo": "Los grandes bancos de inversión respaldan la victoria del PP, pero alertan del \"riesgo\" que supone Vox para el crecimiento de la economía española",
@@ -37,27 +37,6 @@
       "resumen": "El PP resultó ganador de unas elecciones que tuvieron una participación histórica y que marcó el fin del PSOE al frente del gobierno. Te lo explicamos en cuatro gráficos."
     },
     {
-      "titulo": "Los planes del PP para el deporte: una nueva Ley, reformar el CSD y crear el Comité Organizador del Mundial 2030",
-      "enlace": "https://www.elmundo.es/deportes/mas-deporte/2026/11/30/6b0dc2a2fdddff5a4f8b4593.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-11-30T22:30:26Z",
-      "resumen": "Borja Sémper, número tres del partido, ha mantenido contactos con los colectivos. Vox pretende el espacio si entra en el Gobierno Leer"
-    },
-    {
-      "titulo": "¿Puede la inteligencia artificial detectar si un lunar podría ser cáncer de piel? Los dermatólogos alertan del fallo de estas 'apps'",
-      "enlace": "https://www.elmundo.es/salud/2026/11/30/6b0c58dce85ece0f428b4577.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-11-30T22:00:00Z",
-      "resumen": "Un estudio pone a prueba 10 aplicaciones móviles diseñadas para evaluar lesiones cutáneas mediante fotografías. Unas pasaron por alto todos los melanomas analizados y otras dieron falsas alarmas en casi todos los casos benignos Leer"
-    },
-    {
-      "titulo": "La quiniela de candidatos para la sucesión de Sánchez: Puente, Alegría, Illa y Page son los contados referentes en un PSOE sin relevo \"consolidado\"",
-      "enlace": "https://www.elmundo.es/elecciones/elecciones-generales/2026/11/30/6b0db13621efa030648b458b.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-11-30T21:55:00Z",
-      "resumen": "El hiperliderazgo del presidente del Gobierno en funciones sin apenas contrapesos internos dificulta su relevo Leer"
-    },
-    {
       "titulo": "Ucrania - Rusia, última hora de la guerra | Zelenski anuncia nuevas sanciones contra Putin y sus principales aliados en el Kremlin",
       "enlace": "http://www.rtve.es/noticias/20220610/ucrania-rusia-ultima-hora-guerra-zelenski-anuncia-nuevas-sanciones-contra-putin-principales-aliados-kremlin/2372402.shtml",
       "fuente": "RTVE",
@@ -84,6 +63,27 @@
       "fuente": "RTVE",
       "fecha": "2022-06-09T12:55:00Z",
       "resumen": "El Banco Central Europeo adapta su política monetaria por el incremento de la inflación y la guerra en Ucrania Rebaja sus previsiones de crecimiento del PIB de la eurozona al 2,8 % para este año Leer la noticia completa"
+    },
+    {
+      "titulo": "Los planes del PP para el deporte: una nueva Ley, reformar el CSD y crear el Comité Organizador del Mundial 2030",
+      "enlace": "https://www.elmundo.es/deportes/mas-deporte/2026/11/30/6b0dc2a2fdddff5a4f8b4593.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-11-30T22:30:26Z",
+      "resumen": "Borja Sémper, número tres del partido, ha mantenido contactos con los colectivos. Vox pretende el espacio si entra en el Gobierno Leer"
+    },
+    {
+      "titulo": "¿Puede la inteligencia artificial detectar si un lunar podría ser cáncer de piel? Los dermatólogos alertan del fallo de estas 'apps'",
+      "enlace": "https://www.elmundo.es/salud/2026/11/30/6b0c58dce85ece0f428b4577.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-11-30T22:00:00Z",
+      "resumen": "Un estudio pone a prueba 10 aplicaciones móviles diseñadas para evaluar lesiones cutáneas mediante fotografías. Unas pasaron por alto todos los melanomas analizados y otras dieron falsas alarmas en casi todos los casos benignos Leer"
+    },
+    {
+      "titulo": "La quiniela de candidatos para la sucesión de Sánchez: Puente, Alegría, Illa y Page son los contados referentes en un PSOE sin relevo \"consolidado\"",
+      "enlace": "https://www.elmundo.es/elecciones/elecciones-generales/2026/11/30/6b0db13621efa030648b458b.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-11-30T21:55:00Z",
+      "resumen": "El hiperliderazgo del presidente del Gobierno en funciones sin apenas contrapesos internos dificulta su relevo Leer"
     }
   ]
 }
