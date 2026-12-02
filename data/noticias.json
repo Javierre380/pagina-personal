@@ -1,33 +1,40 @@
 {
-  "actualizado": "2026-12-02T17:52:37Z",
+  "actualizado": "2026-12-02T19:52:51Z",
   "noticias": [
-    {
-      "titulo": "El pantano de Riaño, la herida abierta en un valle \"símbolo\" del expolio de la España rural",
-      "enlace": "https://www.elmundo.es/papel/cultura/2026/12/02/6b087f2fe4d4d8481b8b456d.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-02T16:22:27Z",
-      "resumen": "El periodista y escritor Emilio Gancedo rescata en 'Riaño. El Estado contra la Montaña' (Pepitas de calabaza) el violento desalojo de este pueblo de León en 1987, ordenado por el entonces Gobierno de Felipe González, para construir uno de los pantanos más imponentes de Europa Leer"
-    },
     {
       "titulo": "Rusia lanza un dron junto al edificio de la Ópera de Kiev y provoca una matanza en la estación de autobuses de Járkiv",
       "enlace": "https://www.elmundo.es/internacional/2026/12/02/6b103e55e85eceb5278b45b3.html",
       "fuente": "El Mundo",
-      "fecha": "2026-12-02T16:16:41Z",
+      "fecha": "2026-12-02T19:10:13Z",
       "resumen": "Los bombardeos de este miércoles dejan 11 muertos en toda Ucrania, alcanzan el centro de la capital y afecta a la embajada de Alemania, mientras Rubio advierte en la OTAN del riesgo de que la guerra se extienda Leer"
     },
     {
-      "titulo": "Cartagena halla bajo sus pies un \"ejército enterrado\" por los romanos durante la Segunda Guerra Púnica",
-      "enlace": "https://www.elmundo.es/cultura/2026/12/02/6b10077fe9cf4aeb3a8b4584.html",
+      "titulo": "Sánchez niega su implicación en las cloacas del PSOE y denuncia haber sido investigado \"sin ninguna garantía ni control\" siendo presidente del Gobierno",
+      "enlace": "https://www.elmundo.es/espana/2026/12/02/6b1064cee9cf4a1b538b4597.html",
       "fuente": "El Mundo",
-      "fecha": "2026-12-02T14:51:05Z",
-      "resumen": "Este descubrimiento tan \"excepcional\" como fortuito de 390 cráneos humanos podría probar la matanza descrita por Polibio durante la conquista romana de Qart Hadasht Leer"
+      "fecha": "2026-12-02T18:38:41Z",
+      "resumen": "Pone en entredicho la investigación de la UCO y censura que se hagan \"inferencias de evidente matiz acusatorio sobre la base de hechos falsos o no contrastados\" Leer"
     },
     {
-      "titulo": "La UCO implica a Sánchez en el caso Cloacas y le atribuye \"un papel relevante y de responsabilidad en su relación directa con la organización criminal\"",
-      "enlace": "https://www.elmundo.es/espana/2026/12/02/6b10149be9cf4a87318b45a5.html",
+      "titulo": "\"No creo que podamos seguir coexistiendo con los multimillonarios\": Naomi Klein",
+      "enlace": "https://www.bbc.com/mundo/articles/cmglrg80p7rro?at_medium=RSS&at_campaign=rss",
+      "fuente": "BBC Mundo",
+      "fecha": "2026-12-02T18:24:02Z",
+      "resumen": "La escritora canadiense crítica del capitalismo cree que el mundo necesita una economía \"que vaya mucho más allá de la búsqueda de ganancias y que comience por satisfacer las necesidades más básicas de las personas\"."
+    },
+    {
+      "titulo": "Ayuso-Almeida, de \"distanciarse\" por la \"guerra\" en el PP a ser la dupla inseparable de Madrid: \"No me imagino una campaña sin él\"",
+      "enlace": "https://www.elmundo.es/madrid/2026/12/02/6b105c21fc6c83c4748b457f.html",
       "fuente": "El Mundo",
-      "fecha": "2026-12-02T14:24:38Z",
-      "resumen": "El presidente del Gobierno en funciones sigue aforado, por lo que el magistrado Santiago Pedraz debería pedir al Supremo que lo investigara. El juez ha pedido a Anticorrupción un informe al respecto Leer"
+      "fecha": "2026-12-02T18:10:30Z",
+      "resumen": "La presidenta regional admite en sus memorias las \"tensiones de partido\" en 2022 y que desde el \"entorno\" del alcalde \"atacaron\" a su familia, pero asegura que \"nunca\" han \"discutido\" y la relación \"cada día es mejor\" Leer"
+    },
+    {
+      "titulo": "El aumento global de las temperaturas supera en noviembre el \"techo\" de los dos grados",
+      "enlace": "https://www.elmundo.es/ciencia/2026/12/02/6b105e4621efa03c538b458f.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-02T18:07:08Z",
+      "resumen": "El fenómeno de calentamiento natural del Pacífico conocido como El Niño puede haber contribuido a la \"anomalía\". Los expertos alertan de que estamos ante un hecho \"excepcional y preocupante\" Leer"
     },
     {
       "titulo": "Los gráficos que muestran la magnitud de la victoria de la derecha en las elecciones en España",
@@ -77,13 +84,6 @@
       "fuente": "BBC Mundo",
       "fecha": "2026-12-02T10:45:52Z",
       "resumen": "Si bien muchos encuentran reconfortante un diagnóstico de TDAH o autismo, una clínica financiada por el gobierno en Suecia está reevaluando a aquellos que sienten que ese diagnóstico no los representa."
-    },
-    {
-      "titulo": "De enfrentarse a Trump a denunciar la situación en Gaza: el vacío que la salida de Pedro Sánchez del poder en España deja en la escena internacional",
-      "enlace": "https://www.bbc.com/mundo/articles/c3rrgk725yy8o?at_medium=RSS&at_campaign=rss",
-      "fuente": "BBC Mundo",
-      "fecha": "2026-12-02T16:34:43Z",
-      "resumen": "El mandatario español Pedro Sánchez se convirtió durante los últimos años en un referente de la política socialdemócrata y progresista en el mundo. Ante su salida del poder no parece haber un claro sucesor en la izquierda europea o global."
     }
   ]
 }
