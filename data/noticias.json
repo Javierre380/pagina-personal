@@ -1,6 +1,20 @@
 {
-  "actualizado": "2026-12-02T06:05:12Z",
+  "actualizado": "2026-12-02T08:56:14Z",
   "noticias": [
+    {
+      "titulo": "¿Quién liderará al PSOE en el Congreso? 20 vips y 86 anónimos sanchistas... en un partido sin mando",
+      "enlace": "https://www.elmundo.es/elecciones/elecciones-generales/2026/12/01/6b0f1dadfc6c834f7e8b4577.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-02T07:44:41Z",
+      "resumen": "Diez ministros, dos presidentes parlamentarios, tres delegados del Gobierno, una secretaria de Organización y dos secretarios de Estado buscan acomodo en el Grupo Leer"
+    },
+    {
+      "titulo": "Cuatro muertos y 13 heridos en el incendio de un edificio de Sant Boi (Barcelona)",
+      "enlace": "https://www.elmundo.es/cataluna/2026/12/02/6b0fb51521efa0c9318b45a4.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-02T06:05:21Z",
+      "resumen": "Debido al incendio, una persona ha sufrido heridas graves por quemaduras y ha sido traslada al Hospital Vall d'Hebron, en Barcelona, según han informado el Sistema de Emergencias Médicas (SEM) Leer"
+    },
     {
       "titulo": "Los gráficos que muestran la magnitud de la victoria de la derecha en las elecciones en España",
       "enlace": "https://www.bbc.com/mundo/articles/cmvg2vje348qo?at_medium=RSS&at_campaign=rss",
@@ -58,20 +72,6 @@
       "resumen": "El Banco Central Europeo adapta su política monetaria por el incremento de la inflación y la guerra en Ucrania Rebaja sus previsiones de crecimiento del PIB de la eurozona al 2,8 % para este año Leer la noticia completa"
     },
     {
-      "titulo": "El reto de Eisenkot si logra formar Gobierno en Israel: frenar la violencia de extremistas israelíes en Cisjordania",
-      "enlace": "https://www.elmundo.es/internacional/2026/12/02/6b0f1b8fe85ecea01a8b457b.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-01T23:50:36Z",
-      "resumen": "El líder centrista afirma que su Gobierno \"restablecerá el orden y frenará la pérdida de control\" tras condenar la quema de una iglesia cerca de Ramala Leer"
-    },
-    {
-      "titulo": "¿Quién liderará al PSOE en el Congreso? 20 vips y 86 anónimos sanchistas... en un partido sin mando",
-      "enlace": "https://www.elmundo.es/elecciones/elecciones-generales/2026/12/01/6b0f1dadfc6c834f7e8b4577.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-01T21:52:45Z",
-      "resumen": "Diez ministros, dos presidentes parlamentarios, tres delegados del Gobierno, una secretaria de Organización y dos secretarios de Estado buscan acomodo en el Grupo Leer"
-    },
-    {
       "titulo": "¿Se pueden construir 250.000 viviendas al año? El espejo de Australia en el que España puede mirarse ante su crisis de vivienda",
       "enlace": "https://www.elmundo.es/economia/vivienda/2026/12/01/6b0eb4f5e9cf4ae3388b45a4.html",
       "fuente": "El Mundo",
@@ -79,11 +79,11 @@
       "resumen": "El país atraviesa también su mayor crisis de la vivienda en décadas, con precios de compra que ya empiezan a bajar ante un alquiler que no deja de subir. Su gobierno prometió desarrollar 1,2 millones de casas en 5 años, ¿les suena? Leer"
     },
     {
-      "titulo": "Vox estrena estrategia poselectoral para negociar si entra en Moncloa: deliberación \"profunda\" tras los órdagos autonómicos",
-      "enlace": "https://www.elmundo.es/elecciones/elecciones-generales/2026/12/02/6b0f307dfc6c83261f8b457b.html",
+      "titulo": "Expertos en la lucha antiterrorista de la Guardia Civil denuncian que la Ertzaintza no les informa sobre Jardun",
+      "enlace": "https://www.elmundo.es/espana/2026/12/02/6b0f2564e9cf4adf288b45c4.html",
       "fuente": "El Mundo",
-      "fecha": "2026-12-02T00:06:12Z",
-      "resumen": "El anuncio de una \"reflexión interna\" que verbalizó ayer Garriga no se había visto en las negociaciones autonómicas que preceden a la de La Moncloa Leer"
+      "fecha": "2026-12-02T08:00:12Z",
+      "resumen": "La policía autonómica reconoce 'opacidades' y las atribuye al departamento de seguridad vasco Leer"
     }
   ]
 }
