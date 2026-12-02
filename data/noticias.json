@@ -1,6 +1,20 @@
 {
-  "actualizado": "2026-12-02T11:14:49Z",
+  "actualizado": "2026-12-02T13:25:36Z",
   "noticias": [
+    {
+      "titulo": "La UCO implica a Sánchez en el caso Cloacas y le atribuye \"un papel relevante y de responsabilidad en su relación directa con la organización criminal\"",
+      "enlace": "https://www.elmundo.es/espana/2026/12/02/6b10149be9cf4a87318b45a5.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-02T13:19:52Z",
+      "resumen": "El presidente del Gobierno en funciones sigue aforado, por lo que el magistrado Santiago Pedraz debería pedir al Supremo que lo investigara. El juez ha pedido a Anticorrupción un informe al respecto Leer"
+    },
+    {
+      "titulo": "Cartagena halla bajo sus pies un \"ejército enterrado\" por los romanos durante la Segunda Guerra Púnica",
+      "enlace": "https://www.elmundo.es/cultura/2026/12/02/6b10077fe9cf4aeb3a8b4584.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-02T12:59:59Z",
+      "resumen": "Este descubrimiento tan \"excepcional\" como fortuito de 400 cráneos humanos podría probar la matanza descrita por Polibio durante la conquista romana de Qart Hadasht Leer"
+    },
     {
       "titulo": "La controvertida clínica pública en Suecia que reevalúa diagnósticos de autismo y déficit de atención",
       "enlace": "https://www.bbc.com/mundo/articles/cqx2x7xzdeero?at_medium=RSS&at_campaign=rss",
@@ -16,13 +30,6 @@
       "resumen": "El secretario de Estado de Estados Unidos señala que es \"muy preocupante\" que \"cada vez más misiles, drones y ataques\" invadan otros territorios, \"incluidos miembros de la OTAN\" Leer"
     },
     {
-      "titulo": "China ensaya una nueva arma espacial y acelera la carrera militar (junto con EEUU y Rusia) por el control de la órbita terrestre",
-      "enlace": "https://www.elmundo.es/internacional/2026/12/02/6b0fa937e4d4d85e268b45b7.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-02T07:28:52Z",
-      "resumen": "El Pentágono asegura que Pekín ha probado un sistema armamentístico capaz de atacar otros satélites desde el espacio. Trump reconoce que también tiene armas desplegadas en órbita mientras la OTAN alerta de los planes de Rusia para lanzar un satélite nuclear Leer"
-    },
-    {
       "titulo": "Los gráficos que muestran la magnitud de la victoria de la derecha en las elecciones en España",
       "enlace": "https://www.bbc.com/mundo/articles/cmvg2vje348qo?at_medium=RSS&at_campaign=rss",
       "fuente": "BBC Mundo",
@@ -35,13 +42,6 @@
       "fuente": "BBC Mundo",
       "fecha": "2026-11-30T01:22:40Z",
       "resumen": "Tras ocho años de Pedro Sánchez en el poder, el PP de Alberto Núñez Feijóo necesita el apoyo de Vox para gobernar España, y ese pacto podría marcar las políticas del nuevo ejecutivo en inmigración, vivienda e impuestos."
-    },
-    {
-      "titulo": "Quiénes son los grandes ganadores y los perdedores de las elecciones en España",
-      "enlace": "https://www.bbc.com/mundo/articles/ckjwj99ewqvjo?at_medium=RSS&at_campaign=rss",
-      "fuente": "BBC Mundo",
-      "fecha": "2026-11-30T16:35:04Z",
-      "resumen": "Alberto Núñez Feijóo es el probable próximo presidente del gobierno español después de que los votantes pusieran fin el domingo a los ocho años de mandato de Pedro Sánchez. Estas son algunas de las figuras que mejor y peor paradas quedaron tras los comicios."
     },
     {
       "titulo": "Ucrania - Rusia, última hora de la guerra | Zelenski anuncia nuevas sanciones contra Putin y sus principales aliados en el Kremlin",
@@ -79,11 +79,11 @@
       "resumen": "El país atraviesa también su mayor crisis de la vivienda en décadas, con precios de compra que ya empiezan a bajar ante un alquiler que no deja de subir. Su gobierno prometió desarrollar 1,2 millones de casas en 5 años, ¿les suena? Leer"
     },
     {
-      "titulo": "Muere la conductora de un camión al chocar con un tren sin pasajeros en Zaragoza: el maquinista, gravemente herido",
-      "enlace": "https://www.elmundo.es/aragon/2026/12/02/6b0fe97ee85eceb5278b459e.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-02T09:53:30Z",
-      "resumen": "Según ha confirmado Adif, el siniestro no afecta a la línea de alta velocidad Leer"
+      "titulo": "De \"Digger\" a \"Supergirl\": 10 de los mayores fracasos cinematográficos de 2026",
+      "enlace": "https://www.bbc.com/mundo/articles/crx205p4ed5vo?at_medium=RSS&at_campaign=rss",
+      "fuente": "BBC Mundo",
+      "fecha": "2026-12-02T12:09:46Z",
+      "resumen": "Ni Tom Cruise, ni los superhéroes de DC, ni una nueva aventura de Star Wars lograron atraer al público que se esperaba. ¿Qué falló?"
     }
   ]
 }
