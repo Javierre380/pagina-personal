@@ -1,6 +1,13 @@
 {
-  "actualizado": "2026-12-02T21:55:51Z",
+  "actualizado": "2026-12-02T23:53:28Z",
   "noticias": [
+    {
+      "titulo": "Bennett se opone a un Gobierno en minoría de Eisenkot que dependa del partido árabe Lista Conjunta",
+      "enlace": "https://www.elmundo.es/internacional/2026/12/02/6b109031e85ecee3578b459d.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-02T22:05:55Z",
+      "resumen": "Bennett provoca malestar en el bloque del cambio contrario a Netanyahu. Uno de los principales socios de Eisenkot no veta al otro partido árabe Raam, pero condiciona la colaboración con un partido ultraortodoxo, lo que complica sus planes de formar Gobierno esta semana Leer"
+    },
     {
       "titulo": "Sánchez niega su implicación en las cloacas del PSOE y denuncia haber sido investigado \"sin ninguna garantía ni control\" siendo presidente del Gobierno",
       "enlace": "https://www.elmundo.es/espana/2026/12/02/6b1064cee9cf4a1b538b4597.html",
@@ -23,32 +30,11 @@
       "resumen": "La escritora y activista canadiense crítica del capitalismo cree que el mundo necesita una economía \"que vaya mucho más allá de la búsqueda de ganancias y que comience por satisfacer las necesidades más básicas de las personas\"."
     },
     {
-      "titulo": "Ayuso-Almeida, de \"distanciarse\" por la \"guerra\" en el PP a ser la dupla inseparable de Madrid: \"No me imagino una campaña sin él\"",
-      "enlace": "https://www.elmundo.es/madrid/2026/12/02/6b105c21fc6c83c4748b457f.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-02T18:10:30Z",
-      "resumen": "La presidenta regional admite en sus memorias las \"tensiones de partido\" en 2022 y que desde el \"entorno\" del alcalde \"atacaron\" a su familia, pero asegura que \"nunca\" han \"discutido\" y la relación \"cada día es mejor\" Leer"
-    },
-    {
-      "titulo": "El aumento global de las temperaturas supera en noviembre el \"techo\" de los dos grados",
-      "enlace": "https://www.elmundo.es/ciencia/2026/12/02/6b105e4621efa03c538b458f.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-02T18:07:08Z",
-      "resumen": "El fenómeno de calentamiento natural del Pacífico conocido como El Niño puede haber contribuido a la \"anomalía\". Los expertos alertan de que estamos ante un hecho \"excepcional y preocupante\" Leer"
-    },
-    {
       "titulo": "Los gráficos que muestran la magnitud de la victoria de la derecha en las elecciones en España",
       "enlace": "https://www.bbc.com/mundo/articles/cmvg2vje348qo?at_medium=RSS&at_campaign=rss",
       "fuente": "BBC Mundo",
       "fecha": "2026-11-30T13:23:41Z",
       "resumen": "El PP resultó ganador de unas elecciones que tuvieron una participación histórica y que marcó el fin del PSOE al frente del gobierno. Te lo explicamos en cuatro gráficos."
-    },
-    {
-      "titulo": "Las claves de la victoria de la derecha en las elecciones de España (y qué puede cambiar si Vox entra en el gobierno)",
-      "enlace": "https://www.bbc.com/mundo/articles/cx8dve3p7918o?at_medium=RSS&at_campaign=rss",
-      "fuente": "BBC Mundo",
-      "fecha": "2026-11-30T01:22:40Z",
-      "resumen": "Tras ocho años de Pedro Sánchez en el poder, el PP de Alberto Núñez Feijóo necesita el apoyo de Vox para gobernar España, y ese pacto podría marcar las políticas del nuevo ejecutivo en inmigración, vivienda e impuestos."
     },
     {
       "titulo": "Ucrania - Rusia, última hora de la guerra | Zelenski anuncia nuevas sanciones contra Putin y sus principales aliados en el Kremlin",
@@ -79,11 +65,25 @@
       "resumen": "El Banco Central Europeo adapta su política monetaria por el incremento de la inflación y la guerra en Ucrania Rebaja sus previsiones de crecimiento del PIB de la eurozona al 2,8 % para este año Leer la noticia completa"
     },
     {
+      "titulo": "El pantano de Riaño, la herida abierta en un valle \"símbolo\" del expolio de la España rural",
+      "enlace": "https://www.elmundo.es/papel/cultura/2026/12/02/6b087f2fe4d4d8481b8b456d.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-02T16:22:27Z",
+      "resumen": "El periodista y escritor Emilio Gancedo rescata en 'Riaño. El Estado contra la Montaña' (Pepitas de calabaza) el violento desalojo de este pueblo de León en 1987, ordenado por el entonces Gobierno de Felipe González, para construir uno de los pantanos más imponentes de Europa Leer"
+    },
+    {
       "titulo": "La controvertida clínica pública en Suecia que reevalúa diagnósticos de autismo y déficit de atención",
       "enlace": "https://www.bbc.com/mundo/articles/cqx2x7xzdeero?at_medium=RSS&at_campaign=rss",
       "fuente": "BBC Mundo",
       "fecha": "2026-12-02T10:45:52Z",
       "resumen": "Si bien muchos encuentran reconfortante un diagnóstico de TDAH o autismo, una clínica financiada por el gobierno en Suecia está reevaluando a aquellos que sienten que ese diagnóstico no los representa."
+    },
+    {
+      "titulo": "El dramático caso de los trillizos colombianos detenidos por ICE cuya madre murió de cáncer sin poder despedirse de ellos",
+      "enlace": "https://www.bbc.com/mundo/articles/cknv42lz73y6o?at_medium=RSS&at_campaign=rss",
+      "fuente": "BBC Mundo",
+      "fecha": "2026-12-02T23:22:49Z",
+      "resumen": "Nancy Velásquez murió en Colombia de cáncer de estómago, a miles de kilómetros del centro de detención donde permanecen sus hijos."
     }
   ]
 }
