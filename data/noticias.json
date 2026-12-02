@@ -1,6 +1,20 @@
 {
-  "actualizado": "2026-12-02T15:55:41Z",
+  "actualizado": "2026-12-02T17:52:37Z",
   "noticias": [
+    {
+      "titulo": "El pantano de Riaño, la herida abierta en un valle \"símbolo\" del expolio de la España rural",
+      "enlace": "https://www.elmundo.es/papel/cultura/2026/12/02/6b087f2fe4d4d8481b8b456d.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-02T16:22:27Z",
+      "resumen": "El periodista y escritor Emilio Gancedo rescata en 'Riaño. El Estado contra la Montaña' (Pepitas de calabaza) el violento desalojo de este pueblo de León en 1987, ordenado por el entonces Gobierno de Felipe González, para construir uno de los pantanos más imponentes de Europa Leer"
+    },
+    {
+      "titulo": "Rusia lanza un dron junto al edificio de la Ópera de Kiev y provoca una matanza en la estación de autobuses de Járkiv",
+      "enlace": "https://www.elmundo.es/internacional/2026/12/02/6b103e55e85eceb5278b45b3.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-02T16:16:41Z",
+      "resumen": "Los bombardeos de este miércoles dejan 11 muertos en toda Ucrania, alcanzan el centro de la capital y afecta a la embajada de Alemania, mientras Rubio advierte en la OTAN del riesgo de que la guerra se extienda Leer"
+    },
     {
       "titulo": "Cartagena halla bajo sus pies un \"ejército enterrado\" por los romanos durante la Segunda Guerra Púnica",
       "enlace": "https://www.elmundo.es/cultura/2026/12/02/6b10077fe9cf4aeb3a8b4584.html",
@@ -14,20 +28,6 @@
       "fuente": "El Mundo",
       "fecha": "2026-12-02T14:24:38Z",
       "resumen": "El presidente del Gobierno en funciones sigue aforado, por lo que el magistrado Santiago Pedraz debería pedir al Supremo que lo investigara. El juez ha pedido a Anticorrupción un informe al respecto Leer"
-    },
-    {
-      "titulo": "La controvertida clínica pública en Suecia que reevalúa diagnósticos de autismo y déficit de atención",
-      "enlace": "https://www.bbc.com/mundo/articles/cqx2x7xzdeero?at_medium=RSS&at_campaign=rss",
-      "fuente": "BBC Mundo",
-      "fecha": "2026-12-02T10:45:52Z",
-      "resumen": "Si bien muchos encuentran reconfortante un diagnóstico de TDAH o autismo, una clínica financiada por el gobierno en Suecia está reevaluando a aquellos que sienten que ese diagnóstico no los representa."
-    },
-    {
-      "titulo": "Marco Rubio avisa de que la guerra de Ucrania puede \"metastatizarse\" y \"empezar a afectar\" a otros países",
-      "enlace": "https://www.elmundo.es/internacional/2026/12/02/6b0fe9d4e85ece085f8b45b4.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-02T09:58:36Z",
-      "resumen": "El secretario de Estado de Estados Unidos señala que es \"muy preocupante\" que \"cada vez más misiles, drones y ataques\" invadan otros territorios, \"incluidos miembros de la OTAN\" Leer"
     },
     {
       "titulo": "Los gráficos que muestran la magnitud de la victoria de la derecha en las elecciones en España",
@@ -72,18 +72,18 @@
       "resumen": "El Banco Central Europeo adapta su política monetaria por el incremento de la inflación y la guerra en Ucrania Rebaja sus previsiones de crecimiento del PIB de la eurozona al 2,8 % para este año Leer la noticia completa"
     },
     {
-      "titulo": "Cómo el fallecido magnate Warren Buffett se convirtió en el \"inversor más exitoso del mundo\" (y por qué donó parte de su fortuna)",
-      "enlace": "https://www.bbc.com/mundo/articles/cm0rk94lpqv2o?at_medium=RSS&at_campaign=rss",
+      "titulo": "La controvertida clínica pública en Suecia que reevalúa diagnósticos de autismo y déficit de atención",
+      "enlace": "https://www.bbc.com/mundo/articles/cqx2x7xzdeero?at_medium=RSS&at_campaign=rss",
       "fuente": "BBC Mundo",
-      "fecha": "2026-12-02T14:49:39Z",
-      "resumen": "El filántropo estadounidense apodado el \"Sabio de Omaha\", por su perspicacia en las inversiones, instó a sus colegas multimillonarios a donar gran parte de su fortuna."
+      "fecha": "2026-12-02T10:45:52Z",
+      "resumen": "Si bien muchos encuentran reconfortante un diagnóstico de TDAH o autismo, una clínica financiada por el gobierno en Suecia está reevaluando a aquellos que sienten que ese diagnóstico no los representa."
     },
     {
-      "titulo": "Los 'superhabituales' que han convertido los hoteles de lujo en su segundo hogar",
-      "enlace": "https://www.elmundo.es/economia/empresas/2026/12/01/6b09cccd21efa02d428b45b6.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-02T14:35:17Z",
-      "resumen": "Cuatro viajeros que han pasado cientos de noches en hoteles y reciben un trato familiar comparten las ventajas de convertirse en el huésped más fiel de un establecimiento Leer"
+      "titulo": "De enfrentarse a Trump a denunciar la situación en Gaza: el vacío que la salida de Pedro Sánchez del poder en España deja en la escena internacional",
+      "enlace": "https://www.bbc.com/mundo/articles/c3rrgk725yy8o?at_medium=RSS&at_campaign=rss",
+      "fuente": "BBC Mundo",
+      "fecha": "2026-12-02T16:34:43Z",
+      "resumen": "El mandatario español Pedro Sánchez se convirtió durante los últimos años en un referente de la política socialdemócrata y progresista en el mundo. Ante su salida del poder no parece haber un claro sucesor en la izquierda europea o global."
     }
   ]
 }
