@@ -1,11 +1,18 @@
 {
-  "actualizado": "2026-12-03T17:41:44Z",
+  "actualizado": "2026-12-03T19:51:41Z",
   "noticias": [
+    {
+      "titulo": "Las elecciones a director de la RAE: Inés Fernández-Ordóñez, la más votada; Cebrián, a segunda ronda",
+      "enlace": "https://www.elmundo.es/cultura/literatura/2026/12/03/6b119dc4fc6c833b728b45b2.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-03T19:27:18Z",
+      "resumen": "La catedrática recibió 15 votos; el periodista, 10. El jueves que viene habrá una nueva votación. Leer"
+    },
     {
       "titulo": "El Kremlin utiliza una falsa conversación de Macron y Burnham para amenazar a Europa por Kaliningrado",
       "enlace": "https://www.elmundo.es/internacional/2026/12/03/6b1170a4e9cf4aa9388b45c1.html",
       "fuente": "El Mundo",
-      "fecha": "2026-12-03T13:59:08Z",
+      "fecha": "2026-12-03T19:24:14Z",
       "resumen": "Peskov acusa a Francia y al Reino Unido de preparar una guerra nuclear a partir de un texto anónimo difundido en Medium Leer"
     },
     {
@@ -58,32 +65,25 @@
       "resumen": "A pesar de los ataques, los mercados y restaurantes de Riad siguen concurridos, ya que los residentes afirman confiar en que el gobierno los protegerá."
     },
     {
-      "titulo": "El Tribunal de Justicia Europeo se declara incompetente y obliga a la Audiencia de Sevilla a acatar el borrado del caso ERE dictado por el TC",
-      "enlace": "https://www.elmundo.es/andalucia/2026/12/03/6b11a3dc21efa0bf2e8b4573.html",
+      "titulo": "El Sindicato de Inquilinas denuncia que unos desokupas tratan de \"amedrentar\" a tres familias de Usera para que se marcharan de pisos \"con contrato en vigor\" y \"al corriente de pago\"",
+      "enlace": "https://www.elmundo.es/madrid/2026/12/03/6b11b261fdddffa6638b4573.html",
       "fuente": "El Mundo",
-      "fecha": "2026-12-03T17:30:27Z",
-      "resumen": "El tribunal que condenó a Chaves y Griñán planteaba que el Constitucional se había extralimitado al anular parcialmente las condenas pero el TJUE concluye que no es de su competencia Leer"
+      "fecha": "2026-12-03T18:54:20Z",
+      "resumen": "La empresa Brigada Desokupa niegan las acusaciones y denuncia que sufrieron una \"encerrona\" de \"perroflautas\" en una de sus visitas al bloque de pisos: \"No soy ningún matón\" Leer"
     },
     {
-      "titulo": "El 'estafador del amor', condenado de nuevo a 5 años y 8 meses de cárcel por engañar y estafar a una mujer con discapacidad",
-      "enlace": "https://www.elmundo.es/cataluna/2026/12/03/6b119d8ae9cf4ab4278b45a1.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-03T17:24:10Z",
-      "resumen": "Conoció a la víctima en una aplicación de citas y deberá indemnizarla con más de 71.300 euros Leer"
-    },
-    {
-      "titulo": "\"Un misterio casi místico\": los significados ocultos de \"La gran ola\", la icónica obra de Hokusai",
-      "enlace": "https://www.bbc.com/mundo/articles/ck0538m1jemlo?at_medium=RSS&at_campaign=rss",
+      "titulo": "Las tecnológicas piden con urgencia que se adopte una seguridad avanzada online ante la amenaza de la computación cuántica y la IA",
+      "enlace": "https://www.bbc.com/mundo/articles/crz9dvy4kv4vo?at_medium=RSS&at_campaign=rss",
       "fuente": "BBC Mundo",
-      "fecha": "2026-12-03T16:24:18Z",
-      "resumen": "Las otras estampas que Hokusai dedicó al monte Fuji ofrecen pistas para entender el papel de la montaña y de los remeros que luchan contra el oleaje en su obra más célebre."
+      "fecha": "2026-12-03T18:44:41Z",
+      "resumen": "Los expertos explican cómo los avances en inteligencia artificial y computación cuántica podrían afectar a los sistemas de seguridad digital y qué medidas se están tomando para adaptarlos a las nuevas tecnologías."
     },
     {
-      "titulo": "Quiénes son los lefebvrianos, el grupo ultraconservador excomulgado por el Vaticano luego de desafiar al papa León XIV ordenando a 4 obispos",
-      "enlace": "https://www.bbc.com/mundo/articles/c05yv48m0dgo?at_medium=RSS&at_campaign=rss",
+      "titulo": "Qué es la \"remigración\" que propone el partido Vox en España",
+      "enlace": "https://www.bbc.com/mundo/watch/c8wy5rq1wqdpo?at_medium=RSS&at_campaign=rss",
       "fuente": "BBC Mundo",
-      "fecha": "2026-12-03T16:19:50Z",
-      "resumen": "La ordenación de cuatro nuevos obispos sin la autorización de León XIV profundiza la brecha con el Vaticano."
+      "fecha": "2026-12-03T18:13:54Z",
+      "resumen": "Te contamos en este video de dónde surge esta idea y por qué genera tanta controversia."
     }
   ]
 }
