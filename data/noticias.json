@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-03T02:10:38Z",
+  "actualizado": "2026-12-03T04:41:09Z",
   "noticias": [
     {
       "titulo": "El bum de la economía de las mascotas: \"Me llegan clientes que se gastan 700€ en una compra para un solo perro\"",
@@ -7,27 +7,6 @@
       "fuente": "El Mundo",
       "fecha": "2026-12-03T00:11:53Z",
       "resumen": "Hay quien tiene un perro. Y hay quien tiene un hijo de cuatro patas con dieta personalizada y armario de temporada. Tanto cuidado no sale gratis: detrás del amor por los animales crece una industria millonaria: \"Se ha transformado la definición cultural de familia\" Leer"
-    },
-    {
-      "titulo": "Bennett se opone a un Gobierno en minoría de Eisenkot que dependa del partido árabe Lista Conjunta",
-      "enlace": "https://www.elmundo.es/internacional/2026/12/02/6b109031e85ecee3578b459d.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-02T22:05:55Z",
-      "resumen": "Bennett provoca malestar en el bloque del cambio contrario a Netanyahu. Uno de los principales socios de Eisenkot no veta al otro partido árabe Raam, pero condiciona la colaboración con un partido ultraortodoxo, lo que complica sus planes de formar Gobierno esta semana Leer"
-    },
-    {
-      "titulo": "La UCO recopila 22 indicios contra el presidente y pide al juez que se le investigue por liderar una \"organización criminal\"",
-      "enlace": "https://www.elmundo.es/espana/2026/12/02/6b105f46e9cf4a2b6f8b45ca.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-02T21:56:49Z",
-      "resumen": "Un informe de la unidad de la Guardia Civil remitido a la Audiencia Nacional indica que el presidente del Gobierno participó en las maniobras para acabar con las investigaciones que le perjudicaban Leer"
-    },
-    {
-      "titulo": "Los barones del PSOE pactan controlar la sucesión de Sánchez para evitar una guerra interna",
-      "enlace": "https://www.elmundo.es/espana/2026/12/02/6b107483e9cf4a5e798b4575.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-02T21:56:02Z",
-      "resumen": "Miembros de todas se reunieron presencial y telemáticamente este miércoles para consensuar la composición de la Gestora Leer"
     },
     {
       "titulo": "Los gráficos que muestran la magnitud de la victoria de la derecha en las elecciones en España",
@@ -63,6 +42,27 @@
       "fuente": "RTVE",
       "fecha": "2022-06-09T12:55:00Z",
       "resumen": "El Banco Central Europeo adapta su política monetaria por el incremento de la inflación y la guerra en Ucrania Rebaja sus previsiones de crecimiento del PIB de la eurozona al 2,8 % para este año Leer la noticia completa"
+    },
+    {
+      "titulo": "Bennett se opone a un Gobierno en minoría de Eisenkot que dependa del partido árabe Lista Conjunta",
+      "enlace": "https://www.elmundo.es/internacional/2026/12/02/6b109031e85ecee3578b459d.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-02T22:05:55Z",
+      "resumen": "Bennett provoca malestar en el bloque del cambio contrario a Netanyahu. Uno de los principales socios de Eisenkot no veta al otro partido árabe Raam, pero condiciona la colaboración con un partido ultraortodoxo, lo que complica sus planes de formar Gobierno esta semana Leer"
+    },
+    {
+      "titulo": "La UCO recopila 22 indicios contra el presidente y pide al juez que se le investigue por liderar una \"organización criminal\"",
+      "enlace": "https://www.elmundo.es/espana/2026/12/02/6b105f46e9cf4a2b6f8b45ca.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-02T21:56:49Z",
+      "resumen": "Un informe de la unidad de la Guardia Civil remitido a la Audiencia Nacional indica que el presidente del Gobierno participó en las maniobras para acabar con las investigaciones que le perjudicaban Leer"
+    },
+    {
+      "titulo": "Los barones del PSOE pactan controlar la sucesión de Sánchez para evitar una guerra interna",
+      "enlace": "https://www.elmundo.es/espana/2026/12/02/6b107483e9cf4a5e798b4575.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-02T21:56:02Z",
+      "resumen": "Miembros de todas se reunieron presencial y telemáticamente este miércoles para consensuar la composición de la Gestora Leer"
     },
     {
       "titulo": "\"No creo que podamos seguir coexistiendo con los multimillonarios\": Naomi Klein",
