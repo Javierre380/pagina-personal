@@ -1,6 +1,27 @@
 {
-  "actualizado": "2026-12-03T07:23:19Z",
+  "actualizado": "2026-12-03T10:22:33Z",
   "noticias": [
+    {
+      "titulo": "Feijóo y Abascal abren la negociación \"para la formación de un nuevo gobierno estable lo más pronto posible\" y mantendrán las conversaciones en secreto hasta que se alcancen \"acuerdos\"",
+      "enlace": "https://www.elmundo.es/espana/2026/12/03/6b114028e4d4d8004f8b457b.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-03T10:19:33Z",
+      "resumen": "La reunión entre los líderes de PP y Vox se produjo el miércoles en un hotel madrileño. Supone el pistoletazo de salida oficial a las negociaciones, aunque ya antes hubo contactos informales Leer"
+    },
+    {
+      "titulo": "Garamendi se defiende del reproche de Vox sobre la inmigración laboral y pide \"dejar de ser populistas\"",
+      "enlace": "https://www.elmundo.es/economia/2026/12/03/6b113105fdddffb1778b457f.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-03T09:11:23Z",
+      "resumen": "El presidente de la CEOE permanece a la espera de la formación de Gobierno para mantener una reunión con Feijóo Leer"
+    },
+    {
+      "titulo": "Bennett es abandonado por sus diputados tras oponerse a un Gobierno en minoría de Eisenkot que dependa del partido árabe Lista Conjunta",
+      "enlace": "https://www.elmundo.es/internacional/2026/12/02/6b109031e85ecee3578b459d.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-03T08:56:25Z",
+      "resumen": "Uno de los principales aliados de Eisenkot vetó a uno de los dos partidos árabes y condicionó la colaboración con un partido ultraortodoxo. En respuesta, los seis diputados de Bennett rompen con él y anuncian que negociarán con el líder centrista Leer"
+    },
     {
       "titulo": "El gran vuelco laboral de la era Sánchez que hereda el próximo Gobierno: España tiene ya más trabajadores extranjeros que empleados públicos",
       "enlace": "https://www.elmundo.es/economia/2026/12/03/6b105270fdddff60658b457b.html",
@@ -51,27 +72,6 @@
       "resumen": "El Banco Central Europeo adapta su política monetaria por el incremento de la inflación y la guerra en Ucrania Rebaja sus previsiones de crecimiento del PIB de la eurozona al 2,8 % para este año Leer la noticia completa"
     },
     {
-      "titulo": "El bum de la economía de las mascotas: \"Me llegan clientes que se gastan 700€ en una compra para un solo perro\"",
-      "enlace": "https://www.elmundo.es/papel/2026/12/02/6b09b0e7fc6c83b9148b4583.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-03T00:11:53Z",
-      "resumen": "Hay quien tiene un perro. Y hay quien tiene un hijo de cuatro patas con dieta personalizada y armario de temporada. Tanto cuidado no sale gratis: detrás del amor por los animales crece una industria millonaria: \"Se ha transformado la definición cultural de familia\" Leer"
-    },
-    {
-      "titulo": "Bennett se opone a un Gobierno en minoría de Eisenkot que dependa del partido árabe Lista Conjunta",
-      "enlace": "https://www.elmundo.es/internacional/2026/12/02/6b109031e85ecee3578b459d.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-02T22:05:55Z",
-      "resumen": "Bennett provoca malestar en el bloque del cambio contrario a Netanyahu. Uno de los principales socios de Eisenkot no veta al otro partido árabe Raam, pero condiciona la colaboración con un partido ultraortodoxo, lo que complica sus planes de formar Gobierno esta semana Leer"
-    },
-    {
-      "titulo": "La UCO recopila 22 indicios contra el presidente y pide al juez que se le investigue por liderar una \"organización criminal\"",
-      "enlace": "https://www.elmundo.es/espana/2026/12/02/6b105f46e9cf4a2b6f8b45ca.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-02T21:56:49Z",
-      "resumen": "Un informe de la unidad de la Guardia Civil remitido a la Audiencia Nacional indica que el presidente del Gobierno participó en las maniobras para acabar con las investigaciones que le perjudicaban Leer"
-    },
-    {
       "titulo": "\"No creo que podamos seguir coexistiendo con los multimillonarios\": Naomi Klein",
       "enlace": "https://www.bbc.com/mundo/articles/cmglrg80p7rro?at_medium=RSS&at_campaign=rss",
       "fuente": "BBC Mundo",
@@ -79,11 +79,11 @@
       "resumen": "La escritora y activista canadiense crítica del capitalismo cree que el mundo necesita una economía \"que vaya mucho más allá de la búsqueda de ganancias y que comience por satisfacer las necesidades más básicas de las personas\"."
     },
     {
-      "titulo": "La controvertida clínica pública en Suecia que reevalúa diagnósticos de autismo y déficit de atención",
-      "enlace": "https://www.bbc.com/mundo/articles/cqx2x7xzdeero?at_medium=RSS&at_campaign=rss",
+      "titulo": "La sorpresiva y polémica destitución del presidente del comité noruego que otorga el premio Nobel de la Paz",
+      "enlace": "https://www.bbc.com/mundo/articles/cq074x9x357po?at_medium=RSS&at_campaign=rss",
       "fuente": "BBC Mundo",
-      "fecha": "2026-12-02T10:45:52Z",
-      "resumen": "Si bien muchos encuentran reconfortante un diagnóstico de TDAH o autismo, una clínica financiada por el gobierno en Suecia está reevaluando a aquellos que sienten que ese diagnóstico no los representa."
+      "fecha": "2026-12-03T08:28:21Z",
+      "resumen": "Los defensores del Premio Nobel de la Paz creen que la salida de Jørgen Watne Frydnes podría poner en entredicho la independencia del comité."
     }
   ]
 }
