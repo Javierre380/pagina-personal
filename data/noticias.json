@@ -1,6 +1,13 @@
 {
-  "actualizado": "2026-12-02T23:53:28Z",
+  "actualizado": "2026-12-03T02:10:38Z",
   "noticias": [
+    {
+      "titulo": "El bum de la economía de las mascotas: \"Me llegan clientes que se gastan 700€ en una compra para un solo perro\"",
+      "enlace": "https://www.elmundo.es/papel/2026/12/02/6b09b0e7fc6c83b9148b4583.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-03T00:11:53Z",
+      "resumen": "Hay quien tiene un perro. Y hay quien tiene un hijo de cuatro patas con dieta personalizada y armario de temporada. Tanto cuidado no sale gratis: detrás del amor por los animales crece una industria millonaria: \"Se ha transformado la definición cultural de familia\" Leer"
+    },
     {
       "titulo": "Bennett se opone a un Gobierno en minoría de Eisenkot que dependa del partido árabe Lista Conjunta",
       "enlace": "https://www.elmundo.es/internacional/2026/12/02/6b109031e85ecee3578b459d.html",
@@ -9,25 +16,18 @@
       "resumen": "Bennett provoca malestar en el bloque del cambio contrario a Netanyahu. Uno de los principales socios de Eisenkot no veta al otro partido árabe Raam, pero condiciona la colaboración con un partido ultraortodoxo, lo que complica sus planes de formar Gobierno esta semana Leer"
     },
     {
-      "titulo": "Sánchez niega su implicación en las cloacas del PSOE y denuncia haber sido investigado \"sin ninguna garantía ni control\" siendo presidente del Gobierno",
-      "enlace": "https://www.elmundo.es/espana/2026/12/02/6b1064cee9cf4a1b538b4597.html",
+      "titulo": "La UCO recopila 22 indicios contra el presidente y pide al juez que se le investigue por liderar una \"organización criminal\"",
+      "enlace": "https://www.elmundo.es/espana/2026/12/02/6b105f46e9cf4a2b6f8b45ca.html",
       "fuente": "El Mundo",
-      "fecha": "2026-12-02T20:38:47Z",
-      "resumen": "Pone en entredicho la investigación de la UCO y censura que se hagan \"inferencias de evidente matiz acusatorio sobre la base de hechos falsos o no contrastados\" Leer"
+      "fecha": "2026-12-02T21:56:49Z",
+      "resumen": "Un informe de la unidad de la Guardia Civil remitido a la Audiencia Nacional indica que el presidente del Gobierno participó en las maniobras para acabar con las investigaciones que le perjudicaban Leer"
     },
     {
-      "titulo": "Rusia lanza un dron junto al edificio de la Ópera de Kiev y provoca una matanza en la estación de autobuses de Járkiv",
-      "enlace": "https://www.elmundo.es/internacional/2026/12/02/6b103e55e85eceb5278b45b3.html",
+      "titulo": "Los barones del PSOE pactan controlar la sucesión de Sánchez para evitar una guerra interna",
+      "enlace": "https://www.elmundo.es/espana/2026/12/02/6b107483e9cf4a5e798b4575.html",
       "fuente": "El Mundo",
-      "fecha": "2026-12-02T19:10:13Z",
-      "resumen": "Los bombardeos de este miércoles dejan 11 muertos en toda Ucrania, alcanzan el centro de la capital y afecta a la embajada de Alemania, mientras Rubio advierte en la OTAN del riesgo de que la guerra se extienda Leer"
-    },
-    {
-      "titulo": "\"No creo que podamos seguir coexistiendo con los multimillonarios\": Naomi Klein",
-      "enlace": "https://www.bbc.com/mundo/articles/cmglrg80p7rro?at_medium=RSS&at_campaign=rss",
-      "fuente": "BBC Mundo",
-      "fecha": "2026-12-02T18:24:02Z",
-      "resumen": "La escritora y activista canadiense crítica del capitalismo cree que el mundo necesita una economía \"que vaya mucho más allá de la búsqueda de ganancias y que comience por satisfacer las necesidades más básicas de las personas\"."
+      "fecha": "2026-12-02T21:56:02Z",
+      "resumen": "Miembros de todas se reunieron presencial y telemáticamente este miércoles para consensuar la composición de la Gestora Leer"
     },
     {
       "titulo": "Los gráficos que muestran la magnitud de la victoria de la derecha en las elecciones en España",
@@ -65,11 +65,11 @@
       "resumen": "El Banco Central Europeo adapta su política monetaria por el incremento de la inflación y la guerra en Ucrania Rebaja sus previsiones de crecimiento del PIB de la eurozona al 2,8 % para este año Leer la noticia completa"
     },
     {
-      "titulo": "El pantano de Riaño, la herida abierta en un valle \"símbolo\" del expolio de la España rural",
-      "enlace": "https://www.elmundo.es/papel/cultura/2026/12/02/6b087f2fe4d4d8481b8b456d.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-02T16:22:27Z",
-      "resumen": "El periodista y escritor Emilio Gancedo rescata en 'Riaño. El Estado contra la Montaña' (Pepitas de calabaza) el violento desalojo de este pueblo de León en 1987, ordenado por el entonces Gobierno de Felipe González, para construir uno de los pantanos más imponentes de Europa Leer"
+      "titulo": "\"No creo que podamos seguir coexistiendo con los multimillonarios\": Naomi Klein",
+      "enlace": "https://www.bbc.com/mundo/articles/cmglrg80p7rro?at_medium=RSS&at_campaign=rss",
+      "fuente": "BBC Mundo",
+      "fecha": "2026-12-02T18:24:02Z",
+      "resumen": "La escritora y activista canadiense crítica del capitalismo cree que el mundo necesita una economía \"que vaya mucho más allá de la búsqueda de ganancias y que comience por satisfacer las necesidades más básicas de las personas\"."
     },
     {
       "titulo": "La controvertida clínica pública en Suecia que reevalúa diagnósticos de autismo y déficit de atención",
