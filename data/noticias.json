@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-03T15:30:56Z",
+  "actualizado": "2026-12-03T17:41:44Z",
   "noticias": [
     {
       "titulo": "El Kremlin utiliza una falsa conversación de Macron y Burnham para amenazar a Europa por Kaliningrado",
@@ -7,27 +7,6 @@
       "fuente": "El Mundo",
       "fecha": "2026-12-03T13:59:08Z",
       "resumen": "Peskov acusa a Francia y al Reino Unido de preparar una guerra nuclear a partir de un texto anónimo difundido en Medium Leer"
-    },
-    {
-      "titulo": "El monje budista que entrenó a ratas \"superestrella\" para detectar minas terrestres",
-      "enlace": "https://www.bbc.com/mundo/articles/c51k9p9yj4l3o?at_medium=RSS&at_campaign=rss",
-      "fuente": "BBC Mundo",
-      "fecha": "2026-12-03T10:42:53Z",
-      "resumen": "Su afición infantil por los roedores lo llevó a la idea de entrenar ratas para que detectaran minas terrestres ocultas que quedaban tras las guerras."
-    },
-    {
-      "titulo": "El alcalde nacionalista de San Sebastián retira a Anoeta del Mundial 2030: \"Por la fortaleza de decidir hemos dicho que no\"",
-      "enlace": "https://www.elmundo.es/pais-vasco/2026/12/03/6b1142b221efa0c2648b45b8.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-03T10:37:10Z",
-      "resumen": "Jon Insausti desvela que la ciudad tendría que desembolsar 36 millones de euros y critica la gestión del Gobierno de Sánchez. \"A mí no me importa que Bilbao acoja lo que Donostia no quiere\", responde Insausti ante la posible continuidad de San Mamés Leer"
-    },
-    {
-      "titulo": "Feijóo y Abascal abren la negociación \"para la formación de un nuevo Gobierno estable lo más pronto posible\" y mantendrán las conversaciones en secreto",
-      "enlace": "https://www.elmundo.es/espana/2026/12/03/6b114028e4d4d8004f8b457b.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-03T10:32:18Z",
-      "resumen": "La reunión entre los líderes de PP y Vox se produjo el miércoles en un hotel madrileño. Supone el pistoletazo de salida oficial a las negociaciones, aunque ya antes hubo contactos informales Leer"
     },
     {
       "titulo": "Ucrania - Rusia, última hora de la guerra | Zelenski anuncia nuevas sanciones contra Putin y sus principales aliados en el Kremlin",
@@ -58,6 +37,20 @@
       "resumen": "El Banco Central Europeo adapta su política monetaria por el incremento de la inflación y la guerra en Ucrania Rebaja sus previsiones de crecimiento del PIB de la eurozona al 2,8 % para este año Leer la noticia completa"
     },
     {
+      "titulo": "El monje budista que entrenó a ratas \"superestrella\" para detectar minas terrestres",
+      "enlace": "https://www.bbc.com/mundo/articles/c51k9p9yj4l3o?at_medium=RSS&at_campaign=rss",
+      "fuente": "BBC Mundo",
+      "fecha": "2026-12-03T10:42:53Z",
+      "resumen": "Su afición infantil por los roedores lo llevó a la idea de entrenar ratas para que detectaran minas terrestres ocultas que quedaban tras las guerras."
+    },
+    {
+      "titulo": "Feijóo y Abascal abren la negociación \"para la formación de un nuevo Gobierno estable lo más pronto posible\" y mantendrán las conversaciones en secreto",
+      "enlace": "https://www.elmundo.es/espana/2026/12/03/6b114028e4d4d8004f8b457b.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-03T10:32:18Z",
+      "resumen": "La reunión entre los líderes de PP y Vox se produjo el miércoles en un hotel madrileño. Supone el pistoletazo de salida oficial a las negociaciones, aunque ya antes hubo contactos informales Leer"
+    },
+    {
       "titulo": "\"Papá, tengo miedo\": cómo se vive en Arabia Saudita la intensificación de los ataques de los hutíes con drones y misiles",
       "enlace": "https://www.bbc.com/mundo/articles/cq1k9z1j9ryzo?at_medium=RSS&at_campaign=rss",
       "fuente": "BBC Mundo",
@@ -65,25 +58,32 @@
       "resumen": "A pesar de los ataques, los mercados y restaurantes de Riad siguen concurridos, ya que los residentes afirman confiar en que el gobierno los protegerá."
     },
     {
-      "titulo": "Por segundo año consecutivo, más venezolanos regresan a su país de los que emigran, según la OIM",
-      "enlace": "https://www.bbc.com/mundo/articles/c95y1j5jn415o?at_medium=RSS&at_campaign=rss",
-      "fuente": "BBC Mundo",
-      "fecha": "2026-12-03T15:16:24Z",
-      "resumen": "La directora general de la OIM, Amy Pope, fue recibida en Venezuela por la presidenta encargada Delcy Rodríguez y aseguró que la dinámica de la migración venezolana está cambiando."
-    },
-    {
-      "titulo": "La juez que investiga la entrada masiva en Ceuta imputa a la secretaria de Estado de Seguridad Aina Calvo y la cita a declarar el 9 de diciembre",
-      "enlace": "https://www.elmundo.es/espana/2026/12/03/6b117c05e4d4d8e46f8b45b5.html",
+      "titulo": "El Tribunal de Justicia Europeo se declara incompetente y obliga a la Audiencia de Sevilla a acatar el borrado del caso ERE dictado por el TC",
+      "enlace": "https://www.elmundo.es/andalucia/2026/12/03/6b11a3dc21efa0bf2e8b4573.html",
       "fuente": "El Mundo",
-      "fecha": "2026-12-03T15:08:58Z",
-      "resumen": "\"Las diligencias hasta ahora practicadas permiten considerar de forma indiciaria que recibió información continuada sobre el progresivo deterioro de la situación\", dice la magistrada María Tardón Leer"
+      "fecha": "2026-12-03T17:30:27Z",
+      "resumen": "El tribunal que condenó a Chaves y Griñán planteaba que el Constitucional se había extralimitado al anular parcialmente las condenas pero el TJUE concluye que no es de su competencia Leer"
     },
     {
-      "titulo": "\"No le pudimos dar un adiós\": el drama de los trillizos colombianos detenidos por ICE en EE.UU. cuya madre murió de cáncer sin poder despedirse de ellos",
-      "enlace": "https://www.bbc.com/mundo/articles/cknv42lz73y6o?at_medium=RSS&at_campaign=rss",
+      "titulo": "El 'estafador del amor', condenado de nuevo a 5 años y 8 meses de cárcel por engañar y estafar a una mujer con discapacidad",
+      "enlace": "https://www.elmundo.es/cataluna/2026/12/03/6b119d8ae9cf4ab4278b45a1.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-03T17:24:10Z",
+      "resumen": "Conoció a la víctima en una aplicación de citas y deberá indemnizarla con más de 71.300 euros Leer"
+    },
+    {
+      "titulo": "\"Un misterio casi místico\": los significados ocultos de \"La gran ola\", la icónica obra de Hokusai",
+      "enlace": "https://www.bbc.com/mundo/articles/ck0538m1jemlo?at_medium=RSS&at_campaign=rss",
       "fuente": "BBC Mundo",
-      "fecha": "2026-12-03T14:56:59Z",
-      "resumen": "Nancy Velásquez murió en Colombia de cáncer de estómago, a miles de kilómetros del centro de detención donde permanecen sus hijos."
+      "fecha": "2026-12-03T16:24:18Z",
+      "resumen": "Las otras estampas que Hokusai dedicó al monte Fuji ofrecen pistas para entender el papel de la montaña y de los remeros que luchan contra el oleaje en su obra más célebre."
+    },
+    {
+      "titulo": "Quiénes son los lefebvrianos, el grupo ultraconservador excomulgado por el Vaticano luego de desafiar al papa León XIV ordenando a 4 obispos",
+      "enlace": "https://www.bbc.com/mundo/articles/c05yv48m0dgo?at_medium=RSS&at_campaign=rss",
+      "fuente": "BBC Mundo",
+      "fecha": "2026-12-03T16:19:50Z",
+      "resumen": "La ordenación de cuatro nuevos obispos sin la autorización de León XIV profundiza la brecha con el Vaticano."
     }
   ]
 }
