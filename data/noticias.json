@@ -1,6 +1,13 @@
 {
-  "actualizado": "2026-12-03T12:59:33Z",
+  "actualizado": "2026-12-03T15:30:56Z",
   "noticias": [
+    {
+      "titulo": "El Kremlin utiliza una falsa conversación de Macron y Burnham para amenazar a Europa por Kaliningrado",
+      "enlace": "https://www.elmundo.es/internacional/2026/12/03/6b1170a4e9cf4aa9388b45c1.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-03T13:59:08Z",
+      "resumen": "Peskov acusa a Francia y al Reino Unido de preparar una guerra nuclear a partir de un texto anónimo difundido en Medium Leer"
+    },
     {
       "titulo": "El monje budista que entrenó a ratas \"superestrella\" para detectar minas terrestres",
       "enlace": "https://www.bbc.com/mundo/articles/c51k9p9yj4l3o?at_medium=RSS&at_campaign=rss",
@@ -21,20 +28,6 @@
       "fuente": "El Mundo",
       "fecha": "2026-12-03T10:32:18Z",
       "resumen": "La reunión entre los líderes de PP y Vox se produjo el miércoles en un hotel madrileño. Supone el pistoletazo de salida oficial a las negociaciones, aunque ya antes hubo contactos informales Leer"
-    },
-    {
-      "titulo": "Garamendi se defiende del reproche de Vox sobre la inmigración laboral y pide \"dejar de ser populistas\"",
-      "enlace": "https://www.elmundo.es/economia/2026/12/03/6b113105fdddffb1778b457f.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-03T09:11:23Z",
-      "resumen": "El presidente de la CEOE permanece a la espera de la formación de Gobierno para mantener una reunión con Feijóo Leer"
-    },
-    {
-      "titulo": "Bennett es abandonado por sus diputados tras oponerse a un Gobierno en minoría de Eisenkot que dependa del partido árabe Lista Conjunta",
-      "enlace": "https://www.elmundo.es/internacional/2026/12/02/6b109031e85ecee3578b459d.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-03T08:56:25Z",
-      "resumen": "Uno de los principales aliados de Eisenkot vetó a uno de los dos partidos árabes y condicionó la colaboración con un partido ultraortodoxo. En respuesta, los seis diputados de Bennett rompen con él y anuncian que negociarán con el líder centrista Leer"
     },
     {
       "titulo": "Ucrania - Rusia, última hora de la guerra | Zelenski anuncia nuevas sanciones contra Putin y sus principales aliados en el Kremlin",
@@ -72,18 +65,25 @@
       "resumen": "A pesar de los ataques, los mercados y restaurantes de Riad siguen concurridos, ya que los residentes afirman confiar en que el gobierno los protegerá."
     },
     {
-      "titulo": "\"No voy a regresar a Europa, casi muero en el camino\": cómo es el peligroso viaje de miles de migrantes africanos que intentan llegar por mar a las islas Canarias",
-      "enlace": "https://www.bbc.com/mundo/articles/cwg7lve109ego?at_medium=RSS&at_campaign=rss",
+      "titulo": "Por segundo año consecutivo, más venezolanos regresan a su país de los que emigran, según la OIM",
+      "enlace": "https://www.bbc.com/mundo/articles/c95y1j5jn415o?at_medium=RSS&at_campaign=rss",
       "fuente": "BBC Mundo",
-      "fecha": "2026-12-03T12:43:36Z",
-      "resumen": "¿Por qué jóvenes migrantes de África occidental se embarcan en una travesía potencialmente mortal por el Atlántico que puede durar hasta dos semanas? Compartimos contigo sus testimonios."
+      "fecha": "2026-12-03T15:16:24Z",
+      "resumen": "La directora general de la OIM, Amy Pope, fue recibida en Venezuela por la presidenta encargada Delcy Rodríguez y aseguró que la dinámica de la migración venezolana está cambiando."
     },
     {
-      "titulo": "\"No creo que podamos seguir coexistiendo con los multimillonarios\": Naomi Klein",
-      "enlace": "https://www.bbc.com/mundo/articles/cmglrg80p7rro?at_medium=RSS&at_campaign=rss",
+      "titulo": "La juez que investiga la entrada masiva en Ceuta imputa a la secretaria de Estado de Seguridad Aina Calvo y la cita a declarar el 9 de diciembre",
+      "enlace": "https://www.elmundo.es/espana/2026/12/03/6b117c05e4d4d8e46f8b45b5.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-03T15:08:58Z",
+      "resumen": "\"Las diligencias hasta ahora practicadas permiten considerar de forma indiciaria que recibió información continuada sobre el progresivo deterioro de la situación\", dice la magistrada María Tardón Leer"
+    },
+    {
+      "titulo": "\"No le pudimos dar un adiós\": el drama de los trillizos colombianos detenidos por ICE en EE.UU. cuya madre murió de cáncer sin poder despedirse de ellos",
+      "enlace": "https://www.bbc.com/mundo/articles/cknv42lz73y6o?at_medium=RSS&at_campaign=rss",
       "fuente": "BBC Mundo",
-      "fecha": "2026-12-02T18:24:02Z",
-      "resumen": "La escritora y activista canadiense crítica del capitalismo cree que el mundo necesita una economía \"que vaya mucho más allá de la búsqueda de ganancias y que comience por satisfacer las necesidades más básicas de las personas\"."
+      "fecha": "2026-12-03T14:56:59Z",
+      "resumen": "Nancy Velásquez murió en Colombia de cáncer de estómago, a miles de kilómetros del centro de detención donde permanecen sus hijos."
     }
   ]
 }
