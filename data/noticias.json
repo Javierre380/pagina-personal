@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-03T19:51:41Z",
+  "actualizado": "2026-12-03T21:52:08Z",
   "noticias": [
     {
       "titulo": "Las elecciones a director de la RAE: Inés Fernández-Ordóñez, la más votada; Cebrián, a segunda ronda",
@@ -65,11 +65,18 @@
       "resumen": "A pesar de los ataques, los mercados y restaurantes de Riad siguen concurridos, ya que los residentes afirman confiar en que el gobierno los protegerá."
     },
     {
-      "titulo": "El Sindicato de Inquilinas denuncia que unos desokupas tratan de \"amedrentar\" a tres familias de Usera para que se marcharan de pisos \"con contrato en vigor\" y \"al corriente de pago\"",
-      "enlace": "https://www.elmundo.es/madrid/2026/12/03/6b11b261fdddffa6638b4573.html",
+      "titulo": "La sorpresiva y polémica destitución del presidente del comité noruego que otorga el premio Nobel de la Paz",
+      "enlace": "https://www.bbc.com/mundo/articles/cq074x9x357po?at_medium=RSS&at_campaign=rss",
+      "fuente": "BBC Mundo",
+      "fecha": "2026-12-03T20:35:32Z",
+      "resumen": "Los defensores del Premio Nobel de la Paz creen que la salida de Jørgen Watne Frydnes podría poner en entredicho la independencia del comité."
+    },
+    {
+      "titulo": "El TJUE abre la puerta a la amnistía de Jové y Salvadó (ERC), los 'cerebros del procés'",
+      "enlace": "https://www.elmundo.es/cataluna/2026/12/03/6b11c7c6e4d4d8e9258b459e.html",
       "fuente": "El Mundo",
-      "fecha": "2026-12-03T18:54:20Z",
-      "resumen": "La empresa Brigada Desokupa niegan las acusaciones y denuncia que sufrieron una \"encerrona\" de \"perroflautas\" en una de sus visitas al bloque de pisos: \"No soy ningún matón\" Leer"
+      "fecha": "2026-12-03T20:25:35Z",
+      "resumen": "El tribunal europeo rechaza las cuestiones prejudiciales presentadas por el TSJ catalán y abre la puerta a aplicar el olvido penal a los dos cargos de Esquerra acusados de malversación Leer"
     },
     {
       "titulo": "Las tecnológicas piden con urgencia que se adopte una seguridad avanzada online ante la amenaza de la computación cuántica y la IA",
@@ -77,13 +84,6 @@
       "fuente": "BBC Mundo",
       "fecha": "2026-12-03T18:44:41Z",
       "resumen": "Los expertos explican cómo los avances en inteligencia artificial y computación cuántica podrían afectar a los sistemas de seguridad digital y qué medidas se están tomando para adaptarlos a las nuevas tecnologías."
-    },
-    {
-      "titulo": "Qué es la \"remigración\" que propone el partido Vox en España",
-      "enlace": "https://www.bbc.com/mundo/watch/c8wy5rq1wqdpo?at_medium=RSS&at_campaign=rss",
-      "fuente": "BBC Mundo",
-      "fecha": "2026-12-03T18:13:54Z",
-      "resumen": "Te contamos en este video de dónde surge esta idea y por qué genera tanta controversia."
     }
   ]
 }
