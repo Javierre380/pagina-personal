@@ -1,11 +1,25 @@
 {
-  "actualizado": "2026-12-03T10:22:33Z",
+  "actualizado": "2026-12-03T12:59:33Z",
   "noticias": [
     {
-      "titulo": "Feijóo y Abascal abren la negociación \"para la formación de un nuevo gobierno estable lo más pronto posible\" y mantendrán las conversaciones en secreto hasta que se alcancen \"acuerdos\"",
+      "titulo": "El monje budista que entrenó a ratas \"superestrella\" para detectar minas terrestres",
+      "enlace": "https://www.bbc.com/mundo/articles/c51k9p9yj4l3o?at_medium=RSS&at_campaign=rss",
+      "fuente": "BBC Mundo",
+      "fecha": "2026-12-03T10:42:53Z",
+      "resumen": "Su afición infantil por los roedores lo llevó a la idea de entrenar ratas para que detectaran minas terrestres ocultas que quedaban tras las guerras."
+    },
+    {
+      "titulo": "El alcalde nacionalista de San Sebastián retira a Anoeta del Mundial 2030: \"Por la fortaleza de decidir hemos dicho que no\"",
+      "enlace": "https://www.elmundo.es/pais-vasco/2026/12/03/6b1142b221efa0c2648b45b8.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-03T10:37:10Z",
+      "resumen": "Jon Insausti desvela que la ciudad tendría que desembolsar 36 millones de euros y critica la gestión del Gobierno de Sánchez. \"A mí no me importa que Bilbao acoja lo que Donostia no quiere\", responde Insausti ante la posible continuidad de San Mamés Leer"
+    },
+    {
+      "titulo": "Feijóo y Abascal abren la negociación \"para la formación de un nuevo Gobierno estable lo más pronto posible\" y mantendrán las conversaciones en secreto",
       "enlace": "https://www.elmundo.es/espana/2026/12/03/6b114028e4d4d8004f8b457b.html",
       "fuente": "El Mundo",
-      "fecha": "2026-12-03T10:19:33Z",
+      "fecha": "2026-12-03T10:32:18Z",
       "resumen": "La reunión entre los líderes de PP y Vox se produjo el miércoles en un hotel madrileño. Supone el pistoletazo de salida oficial a las negociaciones, aunque ya antes hubo contactos informales Leer"
     },
     {
@@ -21,27 +35,6 @@
       "fuente": "El Mundo",
       "fecha": "2026-12-03T08:56:25Z",
       "resumen": "Uno de los principales aliados de Eisenkot vetó a uno de los dos partidos árabes y condicionó la colaboración con un partido ultraortodoxo. En respuesta, los seis diputados de Bennett rompen con él y anuncian que negociarán con el líder centrista Leer"
-    },
-    {
-      "titulo": "El gran vuelco laboral de la era Sánchez que hereda el próximo Gobierno: España tiene ya más trabajadores extranjeros que empleados públicos",
-      "enlace": "https://www.elmundo.es/economia/2026/12/03/6b105270fdddff60658b457b.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-03T06:13:37Z",
-      "resumen": "El sorpaso estadístico de la mano de obra inmigrante a los funcionarios se produjo en el segundo trimestre por la regularización Leer"
-    },
-    {
-      "titulo": "\"Papá, tengo miedo\": cómo se vive en Arabia Saudita la intensificación de los ataques de los hutíes con drones y misiles",
-      "enlace": "https://www.bbc.com/mundo/articles/cq1k9z1j9ryzo?at_medium=RSS&at_campaign=rss",
-      "fuente": "BBC Mundo",
-      "fecha": "2026-12-03T04:53:38Z",
-      "resumen": "A pesar de los ataques, los mercados y restaurantes de Riad siguen concurridos, ya que los residentes afirman confiar en que el gobierno los protegerá."
-    },
-    {
-      "titulo": "Los gráficos que muestran la magnitud de la victoria de la derecha en las elecciones en España",
-      "enlace": "https://www.bbc.com/mundo/articles/cmvg2vje348qo?at_medium=RSS&at_campaign=rss",
-      "fuente": "BBC Mundo",
-      "fecha": "2026-11-30T13:23:41Z",
-      "resumen": "El PP resultó ganador de unas elecciones que tuvieron una participación histórica y que marcó el fin del PSOE al frente del gobierno. Te lo explicamos en cuatro gráficos."
     },
     {
       "titulo": "Ucrania - Rusia, última hora de la guerra | Zelenski anuncia nuevas sanciones contra Putin y sus principales aliados en el Kremlin",
@@ -72,18 +65,25 @@
       "resumen": "El Banco Central Europeo adapta su política monetaria por el incremento de la inflación y la guerra en Ucrania Rebaja sus previsiones de crecimiento del PIB de la eurozona al 2,8 % para este año Leer la noticia completa"
     },
     {
+      "titulo": "\"Papá, tengo miedo\": cómo se vive en Arabia Saudita la intensificación de los ataques de los hutíes con drones y misiles",
+      "enlace": "https://www.bbc.com/mundo/articles/cq1k9z1j9ryzo?at_medium=RSS&at_campaign=rss",
+      "fuente": "BBC Mundo",
+      "fecha": "2026-12-03T04:53:38Z",
+      "resumen": "A pesar de los ataques, los mercados y restaurantes de Riad siguen concurridos, ya que los residentes afirman confiar en que el gobierno los protegerá."
+    },
+    {
+      "titulo": "\"No voy a regresar a Europa, casi muero en el camino\": cómo es el peligroso viaje de miles de migrantes africanos que intentan llegar por mar a las islas Canarias",
+      "enlace": "https://www.bbc.com/mundo/articles/cwg7lve109ego?at_medium=RSS&at_campaign=rss",
+      "fuente": "BBC Mundo",
+      "fecha": "2026-12-03T12:43:36Z",
+      "resumen": "¿Por qué jóvenes migrantes de África occidental se embarcan en una travesía potencialmente mortal por el Atlántico que puede durar hasta dos semanas? Compartimos contigo sus testimonios."
+    },
+    {
       "titulo": "\"No creo que podamos seguir coexistiendo con los multimillonarios\": Naomi Klein",
       "enlace": "https://www.bbc.com/mundo/articles/cmglrg80p7rro?at_medium=RSS&at_campaign=rss",
       "fuente": "BBC Mundo",
       "fecha": "2026-12-02T18:24:02Z",
       "resumen": "La escritora y activista canadiense crítica del capitalismo cree que el mundo necesita una economía \"que vaya mucho más allá de la búsqueda de ganancias y que comience por satisfacer las necesidades más básicas de las personas\"."
-    },
-    {
-      "titulo": "La sorpresiva y polémica destitución del presidente del comité noruego que otorga el premio Nobel de la Paz",
-      "enlace": "https://www.bbc.com/mundo/articles/cq074x9x357po?at_medium=RSS&at_campaign=rss",
-      "fuente": "BBC Mundo",
-      "fecha": "2026-12-03T08:28:21Z",
-      "resumen": "Los defensores del Premio Nobel de la Paz creen que la salida de Jørgen Watne Frydnes podría poner en entredicho la independencia del comité."
     }
   ]
 }
