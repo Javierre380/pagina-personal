@@ -1,12 +1,19 @@
 {
-  "actualizado": "2026-12-03T04:41:09Z",
+  "actualizado": "2026-12-03T07:23:19Z",
   "noticias": [
     {
-      "titulo": "El bum de la economía de las mascotas: \"Me llegan clientes que se gastan 700€ en una compra para un solo perro\"",
-      "enlace": "https://www.elmundo.es/papel/2026/12/02/6b09b0e7fc6c83b9148b4583.html",
+      "titulo": "El gran vuelco laboral de la era Sánchez que hereda el próximo Gobierno: España tiene ya más trabajadores extranjeros que empleados públicos",
+      "enlace": "https://www.elmundo.es/economia/2026/12/03/6b105270fdddff60658b457b.html",
       "fuente": "El Mundo",
-      "fecha": "2026-12-03T00:11:53Z",
-      "resumen": "Hay quien tiene un perro. Y hay quien tiene un hijo de cuatro patas con dieta personalizada y armario de temporada. Tanto cuidado no sale gratis: detrás del amor por los animales crece una industria millonaria: \"Se ha transformado la definición cultural de familia\" Leer"
+      "fecha": "2026-12-03T06:13:37Z",
+      "resumen": "El sorpaso estadístico de la mano de obra inmigrante a los funcionarios se produjo en el segundo trimestre por la regularización Leer"
+    },
+    {
+      "titulo": "\"Papá, tengo miedo\": cómo se vive en Arabia Saudita la intensificación de los ataques de los hutíes con drones y misiles",
+      "enlace": "https://www.bbc.com/mundo/articles/cq1k9z1j9ryzo?at_medium=RSS&at_campaign=rss",
+      "fuente": "BBC Mundo",
+      "fecha": "2026-12-03T04:53:38Z",
+      "resumen": "A pesar de los ataques, los mercados y restaurantes de Riad siguen concurridos, ya que los residentes afirman confiar en que el gobierno los protegerá."
     },
     {
       "titulo": "Los gráficos que muestran la magnitud de la victoria de la derecha en las elecciones en España",
@@ -44,6 +51,13 @@
       "resumen": "El Banco Central Europeo adapta su política monetaria por el incremento de la inflación y la guerra en Ucrania Rebaja sus previsiones de crecimiento del PIB de la eurozona al 2,8 % para este año Leer la noticia completa"
     },
     {
+      "titulo": "El bum de la economía de las mascotas: \"Me llegan clientes que se gastan 700€ en una compra para un solo perro\"",
+      "enlace": "https://www.elmundo.es/papel/2026/12/02/6b09b0e7fc6c83b9148b4583.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-03T00:11:53Z",
+      "resumen": "Hay quien tiene un perro. Y hay quien tiene un hijo de cuatro patas con dieta personalizada y armario de temporada. Tanto cuidado no sale gratis: detrás del amor por los animales crece una industria millonaria: \"Se ha transformado la definición cultural de familia\" Leer"
+    },
+    {
       "titulo": "Bennett se opone a un Gobierno en minoría de Eisenkot que dependa del partido árabe Lista Conjunta",
       "enlace": "https://www.elmundo.es/internacional/2026/12/02/6b109031e85ecee3578b459d.html",
       "fuente": "El Mundo",
@@ -58,13 +72,6 @@
       "resumen": "Un informe de la unidad de la Guardia Civil remitido a la Audiencia Nacional indica que el presidente del Gobierno participó en las maniobras para acabar con las investigaciones que le perjudicaban Leer"
     },
     {
-      "titulo": "Los barones del PSOE pactan controlar la sucesión de Sánchez para evitar una guerra interna",
-      "enlace": "https://www.elmundo.es/espana/2026/12/02/6b107483e9cf4a5e798b4575.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-02T21:56:02Z",
-      "resumen": "Miembros de todas se reunieron presencial y telemáticamente este miércoles para consensuar la composición de la Gestora Leer"
-    },
-    {
       "titulo": "\"No creo que podamos seguir coexistiendo con los multimillonarios\": Naomi Klein",
       "enlace": "https://www.bbc.com/mundo/articles/cmglrg80p7rro?at_medium=RSS&at_campaign=rss",
       "fuente": "BBC Mundo",
@@ -77,13 +84,6 @@
       "fuente": "BBC Mundo",
       "fecha": "2026-12-02T10:45:52Z",
       "resumen": "Si bien muchos encuentran reconfortante un diagnóstico de TDAH o autismo, una clínica financiada por el gobierno en Suecia está reevaluando a aquellos que sienten que ese diagnóstico no los representa."
-    },
-    {
-      "titulo": "El dramático caso de los trillizos colombianos detenidos por ICE cuya madre murió de cáncer sin poder despedirse de ellos",
-      "enlace": "https://www.bbc.com/mundo/articles/cknv42lz73y6o?at_medium=RSS&at_campaign=rss",
-      "fuente": "BBC Mundo",
-      "fecha": "2026-12-02T23:22:49Z",
-      "resumen": "Nancy Velásquez murió en Colombia de cáncer de estómago, a miles de kilómetros del centro de detención donde permanecen sus hijos."
     }
   ]
 }
