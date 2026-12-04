@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-04T19:09:02Z",
+  "actualizado": "2026-12-04T20:20:25Z",
   "noticias": [
     {
       "titulo": "Una avioneta sobrevuela La Habana y lanza panfletos contra el gobierno cubano, que lo califica como \"una clara provocación contrarrevolucionaria\"",
@@ -7,13 +7,6 @@
       "fuente": "BBC Mundo",
       "fecha": "2026-12-04T18:49:08Z",
       "resumen": "Los panfletos pedían elecciones libres y libertad de expresión en el país. De momento se desconoce quién organizó el vuelo."
-    },
-    {
-      "titulo": "El Gobierno vasco acelera tras el 29N las semilibertades a etarras con los ex jefes de la banda Ainhoa Mujika y 'Endika' Gárate",
-      "enlace": "https://www.elmundo.es/pais-vasco/2026/12/04/6b12df18e4d4d8446d8b4590.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-04T16:07:02Z",
-      "resumen": "La consejera de Justicia otorga el tercer grado a Mujika que relevó a 'Txapote' en el control de los comandos en el año 2000. Gárate, que obtiene el 100.2, fue vinculado con cinco atentados y se benefició del descuento de penas en Francia Leer"
     },
     {
       "titulo": "Ucrania - Rusia, última hora de la guerra | Zelenski anuncia nuevas sanciones contra Putin y sus principales aliados en el Kremlin",
@@ -65,18 +58,25 @@
       "resumen": "Edmundo González reconoció los cambios registrados en Venezuela tras la captura de Nicolás Maduro y Cilia Flores el pasado 3 de enero en un ataque militar de Estados Unidos."
     },
     {
+      "titulo": "El Supremo de Estados Unidos autoriza el fusilamiento de Nidal Hasan, autor de la matanza de Fort Hood en 2009",
+      "enlace": "https://www.elmundo.es/internacional/2026/12/04/6b1319bbe4d4d8d56d8b4577.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-04T20:00:36Z",
+      "resumen": "Está previsto que la ejecución se realice este sábado Leer"
+    },
+    {
       "titulo": "El escaño que se disputan Frente Amplio y PSOE en Asturias por 122 votos, pendiente del recuento de más de 15.000 papeletas de votantes en el extranjero",
       "enlace": "https://www.elmundo.es/espana/2026/12/04/6b12ed8321efa0683c8b45a5.html",
       "fuente": "El Mundo",
-      "fecha": "2026-12-04T18:55:22Z",
+      "fecha": "2026-12-04T19:58:48Z",
       "resumen": "Los socialistas lograron su tercera diputada por sólo 122 votos. En Almería, Cuenca y Burgos el margen para la reasignación es de menos de mil papeletas Leer"
     },
     {
-      "titulo": "John Bolton, ex asesor de Seguridad Nacional de Trump, condenado a seis meses de cárcel por conservar información clasificada",
-      "enlace": "https://www.elmundo.es/internacional/2026/12/04/6b130b3efc6c83927d8b458d.html",
+      "titulo": "Belarra convoca para marzo un congreso de Podemos: dejará el liderazgo y no será candidata a la Comunidad de Madrid",
+      "enlace": "https://www.elmundo.es/espana/2026/12/04/6b12b1abe4d4d8b53f8b45bf.html",
       "fuente": "El Mundo",
-      "fecha": "2026-12-04T18:55:09Z",
-      "resumen": "Convertido después en uno de sus críticos más persistentes, Boltón usó las notas para escribir sus memorias. La fiscalía pedía cinco años Leer"
+      "fecha": "2026-12-04T19:43:37Z",
+      "resumen": "El nuevo liderazgo y la renovada dirección nacional tendrán que decidir cómo enfoca el partido su futuro Leer"
     },
     {
       "titulo": "4 grandes revelaciones que realizó el Jensen Huang durante sus comparecencias ante el Congreso de EE.UU.",
