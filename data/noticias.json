@@ -1,19 +1,33 @@
 {
-  "actualizado": "2026-12-03T23:42:14Z",
+  "actualizado": "2026-12-04T02:09:07Z",
   "noticias": [
     {
-      "titulo": "Las elecciones a director de la RAE: Inés Fernández-Ordóñez, la más votada; Cebrián, a segunda ronda",
-      "enlace": "https://www.elmundo.es/cultura/literatura/2026/12/03/6b119dc4fc6c833b728b45b2.html",
+      "titulo": "Beatriz Corredor saldrá de Redeia tras ganar 3,75 millones desde 2020 en uno de los 'dedazos' de Sánchez mejor pagados",
+      "enlace": "https://www.elmundo.es/economia/2026/12/04/6b11aba1e85ecee47f8b45ae.html",
       "fuente": "El Mundo",
-      "fecha": "2026-12-03T19:27:18Z",
-      "resumen": "La catedrática recibió 15 votos; el periodista, 10. El jueves que viene habrá una nueva votación. Leer"
+      "fecha": "2026-12-04T00:11:00Z",
+      "resumen": "La presidenta de Red Eléctrica pidió volver a ser registradora 48 horas después de las elecciones generales Leer"
     },
     {
-      "titulo": "El Kremlin utiliza una falsa conversación de Macron y Burnham para amenazar a Europa por Kaliningrado",
-      "enlace": "https://www.elmundo.es/internacional/2026/12/03/6b1170a4e9cf4aa9388b45c1.html",
+      "titulo": "De refugio a nuevos mercados calientes de la vivienda: la crisis de precios se expande a ciudades pequeñas y medianas",
+      "enlace": "https://www.elmundo.es/economia/vivienda/2026/12/04/6b116bf821efa0d66a8b458f.html",
       "fuente": "El Mundo",
-      "fecha": "2026-12-03T19:24:14Z",
-      "resumen": "Peskov acusa a Francia y al Reino Unido de preparar una guerra nuclear a partir de un texto anónimo difundido en Medium Leer"
+      "fecha": "2026-12-04T00:10:42Z",
+      "resumen": "El Banco de España alerta del aumento de las valoraciones en lugares que hasta ahora acogían a inquilinos y compradores huidos de las ciudades con mayor tensión en el mercado Leer"
+    },
+    {
+      "titulo": "Las claves de la negociación (no) secreta de PP y Vox: los fijos de Feijóo y Abascal en los \"equipos sin foco\"",
+      "enlace": "https://www.elmundo.es/espana/2026/12/03/6b11c108fdddff7b158b4586.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-03T21:42:28Z",
+      "resumen": "Las bases selladas por los dos líderes y los precedentes de los pactos autonómicos permiten entrever el rumbo que tomarán las conversaciones para el nuevo gobierno Leer"
+    },
+    {
+      "titulo": "La patronal rebaja el choque con Vox por la inmigración y espera aplacar la tensión cuando se forme el futuro Gobierno: \"Están haciendo su papel\"",
+      "enlace": "https://www.elmundo.es/economia/2026/12/03/6b11722a21efa0d4138b45c0.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-03T21:42:15Z",
+      "resumen": "La principal discrepancia está en la figura del arraigo, que los de Abascal quieren suprimir y que aporta más de 346.000 cotizantes a la Seguridad Social Leer"
     },
     {
       "titulo": "Ucrania - Rusia, última hora de la guerra | Zelenski anuncia nuevas sanciones contra Putin y sus principales aliados en el Kremlin",
@@ -51,11 +65,11 @@
       "resumen": "Su afición infantil por los roedores lo llevó a la idea de entrenar ratas para que detectaran minas terrestres ocultas que quedaban tras las guerras."
     },
     {
-      "titulo": "Feijóo y Abascal abren la negociación \"para la formación de un nuevo Gobierno estable lo más pronto posible\" y mantendrán las conversaciones en secreto",
-      "enlace": "https://www.elmundo.es/espana/2026/12/03/6b114028e4d4d8004f8b457b.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-03T10:32:18Z",
-      "resumen": "La reunión entre los líderes de PP y Vox se produjo el miércoles en un hotel madrileño. Supone el pistoletazo de salida oficial a las negociaciones, aunque ya antes hubo contactos informales Leer"
+      "titulo": "Jensen Huang reconoce ante el Senado de EE.UU. que chips de IA de Nvidia podrían haber entrado de contrabando en China",
+      "enlace": "https://www.bbc.com/mundo/articles/cmn4k27e0322o?at_medium=RSS&at_campaign=rss",
+      "fuente": "BBC Mundo",
+      "fecha": "2026-12-04T00:31:36Z",
+      "resumen": "El director de Nvidia se enfrentó a un intenso interrogatorio por parte de los legisladores estadounidenses sobre el contrabando de chips de IA, su relación extramatrimonial con una supuesta espía china y las preocupaciones en materia de seguridad nacional."
     },
     {
       "titulo": "\"Papá, tengo miedo\": cómo se vive en Arabia Saudita la intensificación de los ataques de los hutíes con drones y misiles",
@@ -65,25 +79,11 @@
       "resumen": "A pesar de los ataques, los mercados y restaurantes de Riad siguen concurridos, ya que los residentes afirman confiar en que el gobierno los protegerá."
     },
     {
-      "titulo": "El Real Madrid pasa por encima de un Barça inapetente",
-      "enlace": "https://www.elmundo.es/deportes/baloncesto/euroliga/2026/12/03/6b11bdacfdddffd34e8b45d0.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-03T22:05:46Z",
-      "resumen": "Los blancos dominan de principio a fin un clásico descafeinado y marcado por las bajas. Pradilla, Luwawu, Procida y Feliz marcaron el ritmo Leer"
-    },
-    {
       "titulo": "La sorpresiva y polémica destitución del presidente del comité noruego que otorga el premio Nobel de la Paz",
       "enlace": "https://www.bbc.com/mundo/articles/cq074x9x357po?at_medium=RSS&at_campaign=rss",
       "fuente": "BBC Mundo",
       "fecha": "2026-12-03T20:35:32Z",
       "resumen": "Los defensores del Premio Nobel de la Paz creen que la salida de Jørgen Watne Frydnes podría poner en entredicho la independencia del comité."
-    },
-    {
-      "titulo": "Las tecnológicas piden con urgencia que se adopte una seguridad avanzada online ante la amenaza de la computación cuántica y la IA",
-      "enlace": "https://www.bbc.com/mundo/articles/crz9dvy4kv4vo?at_medium=RSS&at_campaign=rss",
-      "fuente": "BBC Mundo",
-      "fecha": "2026-12-03T18:44:41Z",
-      "resumen": "Los expertos explican cómo los avances en inteligencia artificial y computación cuántica podrían afectar a los sistemas de seguridad digital y qué medidas se están tomando para adaptarlos a las nuevas tecnologías."
     }
   ]
 }
