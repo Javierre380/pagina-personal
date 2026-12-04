@@ -1,6 +1,13 @@
 {
-  "actualizado": "2026-12-04T11:43:39Z",
+  "actualizado": "2026-12-04T13:16:00Z",
   "noticias": [
+    {
+      "titulo": "Feijóo reúne a la cúpula de Génova en una cena para celebrar el 29-N y \"conjurarse\" de cara a la formación de Gobierno",
+      "enlace": "https://www.elmundo.es/espana/2026/12/04/6b12ad48e4d4d84e468b45d7.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-04T12:26:52Z",
+      "resumen": "El presidente del PP invitó a los dirigentes 'populares' y al \"clan gallego\" al Club Financiero Génova, antes de encerrarse a negociar en secreto con Vox Leer"
+    },
     {
       "titulo": "Ayuso y la nueva delegada del Gobierno se reconcilian para honrar la Constitución: \"Los españoles han pedido que nos demos una oportunidad, que volvamos a entendernos\"",
       "enlace": "https://www.elmundo.es/madrid/2026/12/04/6b12973be85ece91508b45bd.html",
@@ -65,11 +72,11 @@
       "resumen": "Edmundo González reconoció los cambios registrados en Venezuela tras la captura de Nicolás Maduro y Cilia Flores el pasado 3 de enero en un ataque militar de Estados Unidos."
     },
     {
-      "titulo": "Beatriz Corredor saldrá de Redeia tras ganar 3,75 millones desde 2020 en uno de los 'dedazos' de Sánchez mejor pagados",
-      "enlace": "https://www.elmundo.es/economia/2026/12/04/6b11aba1e85ecee47f8b45ae.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-04T00:11:00Z",
-      "resumen": "La presidenta de Red Eléctrica pidió volver a ser registradora 48 horas después de las elecciones generales Leer"
+      "titulo": "Inés Santos, la mujer que convirtió su casa en un refugio contra la violencia en una de las zonas más peligrosas de Ecuador",
+      "enlace": "https://www.bbc.com/mundo/articles/cq33gpld6lgno?at_medium=RSS&at_campaign=rss",
+      "fuente": "BBC Mundo",
+      "fecha": "2026-12-04T12:21:10Z",
+      "resumen": "\"No podemos dejar que el miedo nos limite\", dice la líder comunitaria premiada por ACNUR en una entrevista con BBC Mundo. Santos recibe en su casa a niños y adolescentes que están expuestos a un ambiente de violencia."
     },
     {
       "titulo": "\"¿Podemos estar de acuerdo en que no se debe masacrar a niños?\": Francesca Albanese, relatora de la ONU para los territorios palestinos ocupados en entrevista con BBC Mundo",
@@ -77,13 +84,6 @@
       "fuente": "BBC Mundo",
       "fecha": "2026-12-04T11:28:33Z",
       "resumen": "Francesca Albanese, relatora especial de la ONU para los territorios palestinos ocupados, llegó a México esta semana después de que Costa Rica no le permitiera la entrada por “motivos de seguridad”. BBC Mundo habló con ella."
-    },
-    {
-      "titulo": "Operar con el paciente despierto: la revolucionaria técnica quirúrgica que protege las áreas del cerebro responsables del lenguaje",
-      "enlace": "https://www.bbc.com/mundo/articles/crz9d4qnned4o?at_medium=RSS&at_campaign=rss",
-      "fuente": "BBC Mundo",
-      "fecha": "2026-12-04T10:55:32Z",
-      "resumen": "La cirugía cerebral en pacientes multilingües mientras están despiertos está transformando nuestra comprensión de cómo se codifica el lenguaje en el cerebro."
     }
   ]
 }
