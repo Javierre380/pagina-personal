@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-04T05:08:06Z",
+  "actualizado": "2026-12-04T06:23:54Z",
   "noticias": [
     {
       "titulo": "Qué puede cambiar para los inmigrantes en España tras la victoria de PP y Vox en las elecciones",
@@ -14,20 +14,6 @@
       "fuente": "BBC Mundo",
       "fecha": "2026-12-04T02:41:27Z",
       "resumen": "Edmundo González reconoció los cambios registrados en Venezuela tras la captura de Nicolás Maduro y Cilia Flores el pasado 3 de enero en un ataque militar de Estados Unidos."
-    },
-    {
-      "titulo": "Beatriz Corredor saldrá de Redeia tras ganar 3,75 millones desde 2020 en uno de los 'dedazos' de Sánchez mejor pagados",
-      "enlace": "https://www.elmundo.es/economia/2026/12/04/6b11aba1e85ecee47f8b45ae.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-04T00:11:00Z",
-      "resumen": "La presidenta de Red Eléctrica pidió volver a ser registradora 48 horas después de las elecciones generales Leer"
-    },
-    {
-      "titulo": "De refugio a nuevos mercados calientes de la vivienda: la crisis de precios se expande a ciudades pequeñas y medianas",
-      "enlace": "https://www.elmundo.es/economia/vivienda/2026/12/04/6b116bf821efa0d66a8b458f.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-04T00:10:42Z",
-      "resumen": "El Banco de España alerta del aumento de las valoraciones en lugares que hasta ahora acogían a inquilinos y compradores huidos de las ciudades con mayor tensión en el mercado Leer"
     },
     {
       "titulo": "Ucrania - Rusia, última hora de la guerra | Zelenski anuncia nuevas sanciones contra Putin y sus principales aliados en el Kremlin",
@@ -56,6 +42,20 @@
       "fuente": "RTVE",
       "fecha": "2022-06-09T12:55:00Z",
       "resumen": "El Banco Central Europeo adapta su política monetaria por el incremento de la inflación y la guerra en Ucrania Rebaja sus previsiones de crecimiento del PIB de la eurozona al 2,8 % para este año Leer la noticia completa"
+    },
+    {
+      "titulo": "Beatriz Corredor saldrá de Redeia tras ganar 3,75 millones desde 2020 en uno de los 'dedazos' de Sánchez mejor pagados",
+      "enlace": "https://www.elmundo.es/economia/2026/12/04/6b11aba1e85ecee47f8b45ae.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-04T00:11:00Z",
+      "resumen": "La presidenta de Red Eléctrica pidió volver a ser registradora 48 horas después de las elecciones generales Leer"
+    },
+    {
+      "titulo": "De refugio a nuevos mercados calientes de la vivienda: la crisis de precios se expande a ciudades pequeñas y medianas",
+      "enlace": "https://www.elmundo.es/economia/vivienda/2026/12/04/6b116bf821efa0d66a8b458f.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-04T00:10:42Z",
+      "resumen": "El Banco de España alerta del aumento de las valoraciones en lugares que hasta ahora acogían a inquilinos y compradores huidos de las ciudades con mayor tensión en el mercado Leer"
     },
     {
       "titulo": "Las claves de la negociación (no) secreta de PP y Vox: los fijos de Feijóo y Abascal en los \"equipos sin foco\"",
