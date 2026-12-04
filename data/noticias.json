@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-04T13:16:00Z",
+  "actualizado": "2026-12-04T14:39:51Z",
   "noticias": [
     {
       "titulo": "Feijóo reúne a la cúpula de Génova en una cena para celebrar el 29-N y \"conjurarse\" de cara a la formación de Gobierno",
@@ -9,18 +9,11 @@
       "resumen": "El presidente del PP invitó a los dirigentes 'populares' y al \"clan gallego\" al Club Financiero Génova, antes de encerrarse a negociar en secreto con Vox Leer"
     },
     {
-      "titulo": "Ayuso y la nueva delegada del Gobierno se reconcilian para honrar la Constitución: \"Los españoles han pedido que nos demos una oportunidad, que volvamos a entendernos\"",
+      "titulo": "Ayuso y la nueva delegada del Gobierno se reconcilian para honrar la Constitución: \"Los españoles han pedido que volvamos a entendernos\"",
       "enlace": "https://www.elmundo.es/madrid/2026/12/04/6b12973be85ece91508b45bd.html",
       "fuente": "El Mundo",
       "fecha": "2026-12-04T11:13:52Z",
       "resumen": "Pilar Trinidad recuerda la \"cooperación institucional\" durante los incendios y la presidenta madrileña habla de \"nueva etapa\" en las relaciones institucionales Leer"
-    },
-    {
-      "titulo": "Francia tacha de \"burda falsificación\" la transcripción difundida en Rusia de la charla entre Macron-Burnham sobre la guerra en Ucrania",
-      "enlace": "https://www.elmundo.es/internacional/2026/12/04/6b12886ffc6c83b0028b457e.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-04T10:03:23Z",
-      "resumen": "Rusia convoca a los embajadores francés y británico en Moscú y París llama al encargado de negocios ruso en Francia Leer"
     },
     {
       "titulo": "El partido de Ada Colau acudirá a la cumbre de Otegi para crear un bloque de las izquierdas contra el futuro Gobierno de PP y Vox",
@@ -72,18 +65,25 @@
       "resumen": "Edmundo González reconoció los cambios registrados en Venezuela tras la captura de Nicolás Maduro y Cilia Flores el pasado 3 de enero en un ataque militar de Estados Unidos."
     },
     {
+      "titulo": "Francesca Bria, la arquitecta de la soberanía digital europea: \"Podemos tener IA sin oligarcas\"",
+      "enlace": "https://www.elmundo.es/papel/el-mundo-que-viene/2026/12/04/6b09b6cb21efa090018b45be.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-03T23:06:01Z",
+      "resumen": "Esta economía defiende construir una infraestructura crítica europea, desde chips hasta IA, controlada democráticamente y orientada al bien común Leer"
+    },
+    {
+      "titulo": "Por qué la cifra de multimillonarios alcanzó un récord en 2026, mientras aumenta la pobreza global",
+      "enlace": "https://www.bbc.com/mundo/articles/c862pr1y5143o?at_medium=RSS&at_campaign=rss",
+      "fuente": "BBC Mundo",
+      "fecha": "2026-12-04T14:00:22Z",
+      "resumen": "Según el banco suizo UBS, la riqueza combinada de los multimillonarios del mundo asciende actualmente a casi 20 billones de dólares. Al tiempo, la cifra de \"pobreza multidimensional\" alcanza ahora los 1.200 millones de personas."
+    },
+    {
       "titulo": "Inés Santos, la mujer que convirtió su casa en un refugio contra la violencia en una de las zonas más peligrosas de Ecuador",
       "enlace": "https://www.bbc.com/mundo/articles/cq33gpld6lgno?at_medium=RSS&at_campaign=rss",
       "fuente": "BBC Mundo",
       "fecha": "2026-12-04T12:21:10Z",
       "resumen": "\"No podemos dejar que el miedo nos limite\", dice la líder comunitaria premiada por ACNUR en una entrevista con BBC Mundo. Santos recibe en su casa a niños y adolescentes que están expuestos a un ambiente de violencia."
-    },
-    {
-      "titulo": "\"¿Podemos estar de acuerdo en que no se debe masacrar a niños?\": Francesca Albanese, relatora de la ONU para los territorios palestinos ocupados en entrevista con BBC Mundo",
-      "enlace": "https://www.bbc.com/mundo/articles/cm4gn4pqxx45o?at_medium=RSS&at_campaign=rss",
-      "fuente": "BBC Mundo",
-      "fecha": "2026-12-04T11:28:33Z",
-      "resumen": "Francesca Albanese, relatora especial de la ONU para los territorios palestinos ocupados, llegó a México esta semana después de que Costa Rica no le permitiera la entrada por “motivos de seguridad”. BBC Mundo habló con ella."
     }
   ]
 }
