@@ -1,6 +1,13 @@
 {
-  "actualizado": "2026-12-04T02:09:07Z",
+  "actualizado": "2026-12-04T03:51:41Z",
   "noticias": [
+    {
+      "titulo": "\"Finalmente vuelvo a casa\": el excandidato opositor Edmundo González regresa a Venezuela tras exiliarse en España luego de las elecciones presidenciales de 2024",
+      "enlace": "https://www.bbc.com/mundo/articles/cmlyd9nyw34xo?at_medium=RSS&at_campaign=rss",
+      "fuente": "BBC Mundo",
+      "fecha": "2026-12-04T02:41:27Z",
+      "resumen": "Edmundo González reconoció los cambios registrados en Venezuela tras la captura de Nicolás Maduro y Cilia Flores el pasado 3 de enero en un ataque militar de Estados Unidos."
+    },
     {
       "titulo": "Beatriz Corredor saldrá de Redeia tras ganar 3,75 millones desde 2020 en uno de los 'dedazos' de Sánchez mejor pagados",
       "enlace": "https://www.elmundo.es/economia/2026/12/04/6b11aba1e85ecee47f8b45ae.html",
@@ -14,20 +21,6 @@
       "fuente": "El Mundo",
       "fecha": "2026-12-04T00:10:42Z",
       "resumen": "El Banco de España alerta del aumento de las valoraciones en lugares que hasta ahora acogían a inquilinos y compradores huidos de las ciudades con mayor tensión en el mercado Leer"
-    },
-    {
-      "titulo": "Las claves de la negociación (no) secreta de PP y Vox: los fijos de Feijóo y Abascal en los \"equipos sin foco\"",
-      "enlace": "https://www.elmundo.es/espana/2026/12/03/6b11c108fdddff7b158b4586.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-03T21:42:28Z",
-      "resumen": "Las bases selladas por los dos líderes y los precedentes de los pactos autonómicos permiten entrever el rumbo que tomarán las conversaciones para el nuevo gobierno Leer"
-    },
-    {
-      "titulo": "La patronal rebaja el choque con Vox por la inmigración y espera aplacar la tensión cuando se forme el futuro Gobierno: \"Están haciendo su papel\"",
-      "enlace": "https://www.elmundo.es/economia/2026/12/03/6b11722a21efa0d4138b45c0.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-03T21:42:15Z",
-      "resumen": "La principal discrepancia está en la figura del arraigo, que los de Abascal quieren suprimir y que aporta más de 346.000 cotizantes a la Seguridad Social Leer"
     },
     {
       "titulo": "Ucrania - Rusia, última hora de la guerra | Zelenski anuncia nuevas sanciones contra Putin y sus principales aliados en el Kremlin",
@@ -58,6 +51,20 @@
       "resumen": "El Banco Central Europeo adapta su política monetaria por el incremento de la inflación y la guerra en Ucrania Rebaja sus previsiones de crecimiento del PIB de la eurozona al 2,8 % para este año Leer la noticia completa"
     },
     {
+      "titulo": "Las claves de la negociación (no) secreta de PP y Vox: los fijos de Feijóo y Abascal en los \"equipos sin foco\"",
+      "enlace": "https://www.elmundo.es/espana/2026/12/03/6b11c108fdddff7b158b4586.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-03T21:42:28Z",
+      "resumen": "Las bases selladas por los dos líderes y los precedentes de los pactos autonómicos permiten entrever el rumbo que tomarán las conversaciones para el nuevo gobierno Leer"
+    },
+    {
+      "titulo": "La patronal rebaja el choque con Vox por la inmigración y espera aplacar la tensión cuando se forme el futuro Gobierno: \"Están haciendo su papel\"",
+      "enlace": "https://www.elmundo.es/economia/2026/12/03/6b11722a21efa0d4138b45c0.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-03T21:42:15Z",
+      "resumen": "La principal discrepancia está en la figura del arraigo, que los de Abascal quieren suprimir y que aporta más de 346.000 cotizantes a la Seguridad Social Leer"
+    },
+    {
       "titulo": "El monje budista que entrenó a ratas \"superestrella\" para detectar minas terrestres",
       "enlace": "https://www.bbc.com/mundo/articles/c51k9p9yj4l3o?at_medium=RSS&at_campaign=rss",
       "fuente": "BBC Mundo",
@@ -77,13 +84,6 @@
       "fuente": "BBC Mundo",
       "fecha": "2026-12-03T04:53:38Z",
       "resumen": "A pesar de los ataques, los mercados y restaurantes de Riad siguen concurridos, ya que los residentes afirman confiar en que el gobierno los protegerá."
-    },
-    {
-      "titulo": "La sorpresiva y polémica destitución del presidente del comité noruego que otorga el premio Nobel de la Paz",
-      "enlace": "https://www.bbc.com/mundo/articles/cq074x9x357po?at_medium=RSS&at_campaign=rss",
-      "fuente": "BBC Mundo",
-      "fecha": "2026-12-03T20:35:32Z",
-      "resumen": "Los defensores del Premio Nobel de la Paz creen que la salida de Jørgen Watne Frydnes podría poner en entredicho la independencia del comité."
     }
   ]
 }
