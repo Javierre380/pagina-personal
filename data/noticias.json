@@ -1,12 +1,12 @@
 {
-  "actualizado": "2026-12-04T17:59:53Z",
+  "actualizado": "2026-12-04T19:09:02Z",
   "noticias": [
     {
-      "titulo": "El puente de diciembre arranca con nieblas matinales y una dana se acerca a la costa mediterránea",
-      "enlace": "https://www.elmundo.es/espana/2026/12/04/6b12dfcce4d4d8466c8b45c1.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-04T16:16:03Z",
-      "resumen": "Bajarán las temperaturas en gran parte de España, a pesar del anticiclón de los próximos días. Aemet activa la alerta amarilla por lluvias en la Comunidad Valenciana y Baleares de cara al domingo Leer"
+      "titulo": "Una avioneta sobrevuela La Habana y lanza panfletos contra el gobierno cubano, que lo califica como \"una clara provocación contrarrevolucionaria\"",
+      "enlace": "https://www.bbc.com/mundo/articles/cq143r36l35eo?at_medium=RSS&at_campaign=rss",
+      "fuente": "BBC Mundo",
+      "fecha": "2026-12-04T18:49:08Z",
+      "resumen": "Los panfletos pedían elecciones libres y libertad de expresión en el país. De momento se desconoce quién organizó el vuelo."
     },
     {
       "titulo": "El Gobierno vasco acelera tras el 29N las semilibertades a etarras con los ex jefes de la banda Ainhoa Mujika y 'Endika' Gárate",
@@ -14,13 +14,6 @@
       "fuente": "El Mundo",
       "fecha": "2026-12-04T16:07:02Z",
       "resumen": "La consejera de Justicia otorga el tercer grado a Mujika que relevó a 'Txapote' en el control de los comandos en el año 2000. Gárate, que obtiene el 100.2, fue vinculado con cinco atentados y se benefició del descuento de penas en Francia Leer"
-    },
-    {
-      "titulo": "Feijóo reúne a la cúpula de Génova en una cena para celebrar el 29-N y \"conjurarse\" de cara a la formación de Gobierno",
-      "enlace": "https://www.elmundo.es/espana/2026/12/04/6b12ad48e4d4d84e468b45d7.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-04T12:26:52Z",
-      "resumen": "El presidente del PP invitó a los dirigentes 'populares' y al \"clan gallego\" al Club Financiero Génova, antes de encerrarse a negociar en secreto con Vox Leer"
     },
     {
       "titulo": "Ucrania - Rusia, última hora de la guerra | Zelenski anuncia nuevas sanciones contra Putin y sus principales aliados en el Kremlin",
@@ -51,6 +44,13 @@
       "resumen": "El Banco Central Europeo adapta su política monetaria por el incremento de la inflación y la guerra en Ucrania Rebaja sus previsiones de crecimiento del PIB de la eurozona al 2,8 % para este año Leer la noticia completa"
     },
     {
+      "titulo": "Feijóo reúne a la cúpula de Génova en una cena para celebrar el 29-N y \"conjurarse\" de cara a la formación de Gobierno",
+      "enlace": "https://www.elmundo.es/espana/2026/12/04/6b12ad48e4d4d84e468b45d7.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-04T12:26:52Z",
+      "resumen": "El presidente del PP invitó a los dirigentes 'populares' y al \"clan gallego\" al Club Financiero Génova, antes de encerrarse a negociar en secreto con Vox Leer"
+    },
+    {
       "titulo": "Qué puede cambiar para los inmigrantes en España tras la victoria de PP y Vox en las elecciones",
       "enlace": "https://www.bbc.com/mundo/articles/ck24e6dmjdglo?at_medium=RSS&at_campaign=rss",
       "fuente": "BBC Mundo",
@@ -65,25 +65,25 @@
       "resumen": "Edmundo González reconoció los cambios registrados en Venezuela tras la captura de Nicolás Maduro y Cilia Flores el pasado 3 de enero en un ataque militar de Estados Unidos."
     },
     {
-      "titulo": "Una arqueóloga griega dice haber hallado en Alejandría (Egipto) la tumba de Alejandro Magno",
-      "enlace": "https://www.elmundo.es/ciencia/2026/12/04/6b12f801fc6c83d3618b45a4.html",
+      "titulo": "El escaño que se disputan Frente Amplio y PSOE en Asturias por 122 votos, pendiente del recuento de más de 15.000 papeletas de votantes en el extranjero",
+      "enlace": "https://www.elmundo.es/espana/2026/12/04/6b12ed8321efa0683c8b45a5.html",
       "fuente": "El Mundo",
-      "fecha": "2026-12-04T17:40:09Z",
-      "resumen": "No se sabe, sin embargo, si los restos del mortales del poderoso rey macedonia siguen allí o fueron trasladados siglos después del entierro Leer"
+      "fecha": "2026-12-04T18:55:22Z",
+      "resumen": "Los socialistas lograron su tercera diputada por sólo 122 votos. En Almería, Cuenca y Burgos el margen para la reasignación es de menos de mil papeletas Leer"
     },
     {
-      "titulo": "Al menos 5 personas mueren en una explosión en el principal centro nuclear de Rusia, según las autoridades",
-      "enlace": "https://www.bbc.com/mundo/articles/c6lym134g48ro?at_medium=RSS&at_campaign=rss",
-      "fuente": "BBC Mundo",
-      "fecha": "2026-12-04T16:56:14Z",
-      "resumen": "El incidente ocurrió en la ciudad de la Sarov. Representantes del centro señalaron que se tomaron todas las medidas de seguridad para evitar riesgos de radiación."
+      "titulo": "John Bolton, ex asesor de Seguridad Nacional de Trump, condenado a seis meses de cárcel por conservar información clasificada",
+      "enlace": "https://www.elmundo.es/internacional/2026/12/04/6b130b3efc6c83927d8b458d.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-04T18:55:09Z",
+      "resumen": "Convertido después en uno de sus críticos más persistentes, Boltón usó las notas para escribir sus memorias. La fiscalía pedía cinco años Leer"
     },
     {
-      "titulo": "Las increíbles imágenes de los océanos de Cristina Mittermeier, la fotógrafa mexicana ganadora del premio Campeones de la Tierra de la ONU",
-      "enlace": "https://www.bbc.com/mundo/articles/c9m2j4g453rzo?at_medium=RSS&at_campaign=rss",
+      "titulo": "4 grandes revelaciones que realizó el Jensen Huang durante sus comparecencias ante el Congreso de EE.UU.",
+      "enlace": "https://www.bbc.com/mundo/articles/cv5y14j12rlpo?at_medium=RSS&at_campaign=rss",
       "fuente": "BBC Mundo",
-      "fecha": "2026-12-04T16:06:53Z",
-      "resumen": "La fotógrafa mexicana fue reconocida con uno de los galardones ambientales más importante de la ONU."
+      "fecha": "2026-12-04T18:09:42Z",
+      "resumen": "El director de Nvidia fue interrogado durante horas por los legisladores en audiencias públicas y privadas."
     }
   ]
 }
