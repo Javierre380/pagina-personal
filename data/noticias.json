@@ -1,19 +1,26 @@
 {
-  "actualizado": "2026-12-04T16:57:52Z",
+  "actualizado": "2026-12-04T17:59:53Z",
   "noticias": [
+    {
+      "titulo": "El puente de diciembre arranca con nieblas matinales y una dana se acerca a la costa mediterránea",
+      "enlace": "https://www.elmundo.es/espana/2026/12/04/6b12dfcce4d4d8466c8b45c1.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-04T16:16:03Z",
+      "resumen": "Bajarán las temperaturas en gran parte de España, a pesar del anticiclón de los próximos días. Aemet activa la alerta amarilla por lluvias en la Comunidad Valenciana y Baleares de cara al domingo Leer"
+    },
+    {
+      "titulo": "El Gobierno vasco acelera tras el 29N las semilibertades a etarras con los ex jefes de la banda Ainhoa Mujika y 'Endika' Gárate",
+      "enlace": "https://www.elmundo.es/pais-vasco/2026/12/04/6b12df18e4d4d8446d8b4590.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-04T16:07:02Z",
+      "resumen": "La consejera de Justicia otorga el tercer grado a Mujika que relevó a 'Txapote' en el control de los comandos en el año 2000. Gárate, que obtiene el 100.2, fue vinculado con cinco atentados y se benefició del descuento de penas en Francia Leer"
+    },
     {
       "titulo": "Feijóo reúne a la cúpula de Génova en una cena para celebrar el 29-N y \"conjurarse\" de cara a la formación de Gobierno",
       "enlace": "https://www.elmundo.es/espana/2026/12/04/6b12ad48e4d4d84e468b45d7.html",
       "fuente": "El Mundo",
       "fecha": "2026-12-04T12:26:52Z",
       "resumen": "El presidente del PP invitó a los dirigentes 'populares' y al \"clan gallego\" al Club Financiero Génova, antes de encerrarse a negociar en secreto con Vox Leer"
-    },
-    {
-      "titulo": "Ayuso y la nueva delegada del Gobierno se reconcilian para honrar la Constitución: \"Los españoles han pedido que volvamos a entendernos\"",
-      "enlace": "https://www.elmundo.es/madrid/2026/12/04/6b12973be85ece91508b45bd.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-04T11:13:52Z",
-      "resumen": "Pilar Trinidad recuerda la \"cooperación institucional\" durante los incendios y la presidenta madrileña habla de \"nueva etapa\" en las relaciones institucionales Leer"
     },
     {
       "titulo": "Ucrania - Rusia, última hora de la guerra | Zelenski anuncia nuevas sanciones contra Putin y sus principales aliados en el Kremlin",
@@ -58,18 +65,18 @@
       "resumen": "Edmundo González reconoció los cambios registrados en Venezuela tras la captura de Nicolás Maduro y Cilia Flores el pasado 3 de enero en un ataque militar de Estados Unidos."
     },
     {
-      "titulo": "Francesca Bria, la arquitecta de la soberanía digital europea: \"Podemos tener IA sin oligarcas\"",
-      "enlace": "https://www.elmundo.es/papel/el-mundo-que-viene/2026/12/04/6b09b6cb21efa090018b45be.html",
+      "titulo": "Una arqueóloga griega dice haber hallado en Alejandría (Egipto) la tumba de Alejandro Magno",
+      "enlace": "https://www.elmundo.es/ciencia/2026/12/04/6b12f801fc6c83d3618b45a4.html",
       "fuente": "El Mundo",
-      "fecha": "2026-12-03T23:06:01Z",
-      "resumen": "Esta economía defiende construir una infraestructura crítica europea, desde chips hasta IA, controlada democráticamente y orientada al bien común Leer"
+      "fecha": "2026-12-04T17:40:09Z",
+      "resumen": "No se sabe, sin embargo, si los restos del mortales del poderoso rey macedonia siguen allí o fueron trasladados siglos después del entierro Leer"
     },
     {
-      "titulo": "Alcasec y el colaborador de 'El Hormiguero' Anas Andaloussi introducían droga en la cárcel de Estremera falsificando permisos 'vis a vis'",
-      "enlace": "https://www.elmundo.es/espana/2026/12/04/6b12ab0efdddffc3248b457c.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-04T16:45:23Z",
-      "resumen": "El joven empresario, de 21 años y amigo del hacker Alcasec, ha quedado en libertad tras ser detenido por un presunto delito de falsedad documental. Los investigadores disponen de escuchas en las que, según fuentes de la investigación, han identificado al colaborador del programa de Pablo Motos Leer"
+      "titulo": "Al menos 5 personas mueren en una explosión en el principal centro nuclear de Rusia, según las autoridades",
+      "enlace": "https://www.bbc.com/mundo/articles/c6lym134g48ro?at_medium=RSS&at_campaign=rss",
+      "fuente": "BBC Mundo",
+      "fecha": "2026-12-04T16:56:14Z",
+      "resumen": "El incidente ocurrió en la ciudad de la Sarov. Representantes del centro señalaron que se tomaron todas las medidas de seguridad para evitar riesgos de radiación."
     },
     {
       "titulo": "Las increíbles imágenes de los océanos de Cristina Mittermeier, la fotógrafa mexicana ganadora del premio Campeones de la Tierra de la ONU",
@@ -77,13 +84,6 @@
       "fuente": "BBC Mundo",
       "fecha": "2026-12-04T16:06:53Z",
       "resumen": "La fotógrafa mexicana fue reconocida con uno de los galardones ambientales más importante de la ONU."
-    },
-    {
-      "titulo": "Por qué la cifra de multimillonarios alcanzó un récord en 2026, mientras aumenta la pobreza global",
-      "enlace": "https://www.bbc.com/mundo/articles/c862pr1y5143o?at_medium=RSS&at_campaign=rss",
-      "fuente": "BBC Mundo",
-      "fecha": "2026-12-04T14:00:22Z",
-      "resumen": "Según el banco suizo UBS, la riqueza combinada de los multimillonarios del mundo asciende actualmente a casi 20 billones de dólares. Al tiempo, la cifra de \"pobreza multidimensional\" alcanza ahora los 1.200 millones de personas."
     }
   ]
 }
