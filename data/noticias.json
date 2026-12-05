@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-05T11:49:52Z",
+  "actualizado": "2026-12-05T12:56:45Z",
   "noticias": [
     {
       "titulo": "Una avioneta sobrevuela La Habana y lanza panfletos contra el gobierno cubano, que lo califica como \"una clara provocación contrarrevolucionaria\"",
@@ -12,8 +12,15 @@
       "titulo": "Armengol asume el liderazgo del PSOE y pide hacer oposición \"defendiendo el legado\" del Gobierno de Sánchez \"sin dudas, sin miedo, con orgullo y con fuerza\"",
       "enlace": "https://www.elmundo.es/espana/2026/12/05/6b13e94ee9cf4a05768b45a4.html",
       "fuente": "El Mundo",
-      "fecha": "2026-12-05T11:28:05Z",
+      "fecha": "2026-12-05T12:37:58Z",
       "resumen": "Aprobada por unanimidad la composición de la gestora que pilotará el relevo del ex secretario general Leer"
+    },
+    {
+      "titulo": "La alerta cuántica golpea a las criptomonedas y hunde el valor del bitcoin al mínimo de dos años",
+      "enlace": "https://www.elmundo.es/economia/2026/12/05/6b13e6c0e85ecebe058b458b.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-05T11:04:15Z",
+      "resumen": "Los inversores temen que los avances de la IA y la computación cuántica desborden los encriptados que protegen bitcoin o ethereum sin tiempo para migrar a sistemas más seguros. Leer"
     },
     {
       "titulo": "Ucrania - Rusia, última hora de la guerra | Zelenski anuncia nuevas sanciones contra Putin y sus principales aliados en el Kremlin",
@@ -44,6 +51,13 @@
       "resumen": "El Banco Central Europeo adapta su política monetaria por el incremento de la inflación y la guerra en Ucrania Rebaja sus previsiones de crecimiento del PIB de la eurozona al 2,8 % para este año Leer la noticia completa"
     },
     {
+      "titulo": "El Manchester United, un transatlántico a la deriva: \"La situación es 10 veces peor que la que nos llevó al descenso en 1974\"",
+      "enlace": "https://www.elmundo.es/deportes/futbol/premier-league/2026/12/04/6b11d8f4fc6c83a9418b45b3.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-05T00:41:45Z",
+      "resumen": "El equipo de Pochettino, penúltimo, encadena 11 jornadas sin ganar en la Premier. Dos expertos en el club de Old Trafford analizan esta terrible crisis, que agudiza la guerra entre los propietarios y la afición. Leer"
+    },
+    {
       "titulo": "La crisis de Eliance deja inoperativos los helicópteros sanitarios del Summa 112 en Madrid: la Comunidad busca con urgencia aeronaves para cubrir el servicio",
       "enlace": "https://www.elmundo.es/madrid/2026/12/05/6b12b65e21efa09d278b457d.html",
       "fuente": "El Mundo",
@@ -51,39 +65,25 @@
       "resumen": "Los helicópteros que trasladan de forma urgente a pacientes graves no funcionan en la región madrileña desde el pasado miércoles Leer"
     },
     {
-      "titulo": "Pagos, fondos, pérdida de confianza o liquidez: ¿por qué la transición a la criptografía postcuántica es un riesgo para la banca?",
-      "enlace": "https://www.elmundo.es/economia/empresas/2026/12/04/6b12b0d4fdddff9c178b4570.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-04T21:44:42Z",
-      "resumen": "El mensaje de alerta de las grandes tecnológicas sobre la amenaza de la IA en la transición coincide con el aviso del Banco de España de que puede suponer un riesgo sistémico en el sector Leer"
-    },
-    {
-      "titulo": "Armengol, nueva referencia del PSOE: gestora de derrotas, experta en pactos y sin relevo en su feudo de Baleares",
-      "enlace": "https://www.elmundo.es/baleares/2026/12/05/6b131814e4d4d8446d8b459b.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-05T11:34:25Z",
-      "resumen": "La política se pone al frente de la transición del PSOE. La expresidenta del Congreso ha acumulado cargos a pesar de encadenar derrotas en las urnas desde 2019 en Baleares. Afín a Sánchez, le apoyó hasta el último mitin, donde dijo de él: \"Es la persona con más ética y rigor que he conocido\" Leer"
-    },
-    {
-      "titulo": "Qué es \"el niño que se ahoga\", uno de los experimentos mentales más influyentes de la filosofía contemporánea",
-      "enlace": "https://www.bbc.com/mundo/articles/crkvxdz5z3vo?at_medium=RSS&at_campaign=rss",
+      "titulo": "Qué debes comer si tomaste alcohol de más y quieres minimizar los síntomas de la resaca",
+      "enlace": "https://www.bbc.com/mundo/articles/cm20qdev2xqyo?at_medium=RSS&at_campaign=rss",
       "fuente": "BBC Mundo",
-      "fecha": "2026-12-05T11:30:32Z",
-      "resumen": "Con lo que parece un dilema con una decisión obvia, el filósofo Peter Singer cambió la forma en que millones de personas piensan sobre ayudar a los demás."
+      "fecha": "2026-12-05T12:35:55Z",
+      "resumen": "El principal consejo es beber menos alcohol si no quieres resaca. Pero en caso que eso sea inevitable, una buena alimentación puede reducir los efectos al día siguiente."
     },
     {
-      "titulo": "Qué puede cambiar para los inmigrantes en España tras la victoria de PP y Vox en las elecciones",
-      "enlace": "https://www.bbc.com/mundo/articles/ck24e6dmjdglo?at_medium=RSS&at_campaign=rss",
+      "titulo": "Por qué Trump otorgó un indulto póstumo a la estrella del jazz Billie Holiday",
+      "enlace": "https://www.bbc.com/mundo/articles/c83vg7de6r49o?at_medium=RSS&at_campaign=rss",
       "fuente": "BBC Mundo",
-      "fecha": "2026-12-04T05:01:09Z",
-      "resumen": "El tema migratorio fue clave durante la campaña electoral en España y Vox ya adelantó que sus líneas clave serán la \"prioridad nacional\" y la \"remigración\"."
+      "fecha": "2026-12-05T12:13:19Z",
+      "resumen": "El indulto de Trump a Billie Holiday llega casi 80 años después de que la cantante de jazz fuera condenada por posesión de narcóticos."
     },
     {
-      "titulo": "\"Finalmente vuelvo a casa\": el excandidato opositor Edmundo González regresa a Venezuela tras exiliarse en España luego de las elecciones presidenciales de 2024",
-      "enlace": "https://www.bbc.com/mundo/articles/cmlyd9nyw34xo?at_medium=RSS&at_campaign=rss",
+      "titulo": "\"Dicen que soy la Alexander von Humboldt brasileña\": la científica que descubrió 6 especies de tamanduá, un oso hormiguero de América del Sur",
+      "enlace": "https://www.bbc.com/mundo/articles/c6kgr3jrkvy2o?at_medium=RSS&at_campaign=rss",
       "fuente": "BBC Mundo",
-      "fecha": "2026-12-04T02:41:27Z",
-      "resumen": "Edmundo González reconoció los cambios registrados en Venezuela tras la captura de Nicolás Maduro y Cilia Flores el pasado 3 de enero en un ataque militar de Estados Unidos."
+      "fecha": "2026-12-05T11:54:13Z",
+      "resumen": "Bióloga e médica veterinária Flávia Miranda é uma das referências internacionais em estudos com xenartros (tamanduás, preguiças e tatus) e acaba de ganhar um prêmio no Reino Unido. Em entrevista à BBC News Brasil, ela destaca as principais ameaças a esses animais."
     }
   ]
 }
