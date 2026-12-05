@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-04T23:37:41Z",
+  "actualizado": "2026-12-05T00:42:18Z",
   "noticias": [
     {
       "titulo": "Una avioneta sobrevuela La Habana y lanza panfletos contra el gobierno cubano, que lo califica como \"una clara provocación contrarrevolucionaria\"",
@@ -7,6 +7,27 @@
       "fuente": "BBC Mundo",
       "fecha": "2026-12-04T22:40:11Z",
       "resumen": "Los panfletos pedían elecciones libres y libertad de expresión en el país. De momento se desconoce quién organizó el vuelo."
+    },
+    {
+      "titulo": "La crisis de Eliance deja inoperativos los helicópteros sanitarios del Summa 112 en Madrid: la Comunidad busca con urgencia aeronaves para cubrir el servicio",
+      "enlace": "https://www.elmundo.es/madrid/2026/12/05/6b12b65e21efa09d278b457d.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-04T23:04:10Z",
+      "resumen": "Los helicópteros que trasladan de forma urgente a pacientes graves no funcionan en la región madrileña desde el pasado miércoles Leer"
+    },
+    {
+      "titulo": "Entra al Gobierno un partido nacionalista",
+      "enlace": "https://www.elmundo.es/podcasts/yira-yira/2026/12/04/6b12c607e9cf4af6688b4573.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-04T22:05:27Z",
+      "resumen": "Leer"
+    },
+    {
+      "titulo": "Pagos, fondos, pérdida de confianza o liquidez: ¿por qué la transición a la criptografía postcuántica es un riesgo para la banca?",
+      "enlace": "https://www.elmundo.es/economia/empresas/2026/12/04/6b12b0d4fdddff9c178b4570.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-04T21:44:42Z",
+      "resumen": "El mensaje de alerta de las grandes tecnológicas sobre la amenaza de la IA en la transición coincide con el aviso del Banco de España de que puede suponer un riesgo sistémico en el sector Leer"
     },
     {
       "titulo": "Ucrania - Rusia, última hora de la guerra | Zelenski anuncia nuevas sanciones contra Putin y sus principales aliados en el Kremlin",
@@ -37,11 +58,18 @@
       "resumen": "El Banco Central Europeo adapta su política monetaria por el incremento de la inflación y la guerra en Ucrania Rebaja sus previsiones de crecimiento del PIB de la eurozona al 2,8 % para este año Leer la noticia completa"
     },
     {
-      "titulo": "Feijóo reúne a la cúpula de Génova en una cena para celebrar el 29-N y \"conjurarse\" de cara a la formación de Gobierno",
-      "enlace": "https://www.elmundo.es/espana/2026/12/04/6b12ad48e4d4d84e468b45d7.html",
+      "titulo": "Armengol, nueva referencia del PSOE: gestora de derrotas, experta en pactos y sin relevo en su feudo de Baleares",
+      "enlace": "https://www.elmundo.es/baleares/2026/12/05/6b131814e4d4d8446d8b459b.html",
       "fuente": "El Mundo",
-      "fecha": "2026-12-04T12:26:52Z",
-      "resumen": "El presidente del PP invitó a los dirigentes 'populares' y al \"clan gallego\" al Club Financiero Génova, antes de encerrarse a negociar en secreto con Vox Leer"
+      "fecha": "2026-12-05T00:25:41Z",
+      "resumen": "La política se pone al frente de la transición del PSOE. La expresidenta del Congreso ha acumulado cargos a pesar de encadenar derrotas en las urnas desde 2019 en Baleares. Afín a Sánchez, le apoyó hasta el último mitin, donde dijo de él: \"Es la persona con más ética y rigor que he conocido\" Leer"
+    },
+    {
+      "titulo": "Abby Choi, la joven millonaria asesinada por la familia de su exmarido en un caso que conmociona a Hong Kong",
+      "enlace": "https://www.bbc.com/mundo/articles/c862pd331w6qo?at_medium=RSS&at_campaign=rss",
+      "fuente": "BBC Mundo",
+      "fecha": "2026-12-05T00:17:02Z",
+      "resumen": "Tras el divorcio, Choi siguió manteniendo a la familia de su exmarido, pero la relación se deterioró cuando quiso vender el apartamento de lujo donde vivían sus exsuegros."
     },
     {
       "titulo": "Qué puede cambiar para los inmigrantes en España tras la victoria de PP y Vox en las elecciones",
@@ -51,39 +79,11 @@
       "resumen": "El tema migratorio fue clave durante la campaña electoral en España y Vox ya adelantó que sus líneas clave serán la \"prioridad nacional\" y la \"remigración\"."
     },
     {
-      "titulo": "El PSOE logra otro escaño tras arrasar en el voto exterior",
-      "enlace": "https://www.elmundo.es/galicia/2026/12/04/6b1332e4e85eced9458b458c.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-04T22:10:40Z",
-      "resumen": "Los socialistas arrebatan al BNG su tercer diputado y elevan a ocho su representación en Galicia, uno más que en la anterior legislatura Leer"
-    },
-    {
-      "titulo": "El escaño que se disputan Frente Amplio y PSOE en Asturias por 122 votos, pendiente del recuento de más de 15.000 papeletas de votantes en el extranjero",
-      "enlace": "https://www.elmundo.es/espana/2026/12/04/6b12ed8321efa0683c8b45a5.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-04T21:58:56Z",
-      "resumen": "El PSOE ha confirmado su victoria en Melilla. Vox dice tener asegurados los diputados por Teruel, Cuenca y Almería Leer"
-    },
-    {
       "titulo": "\"Finalmente vuelvo a casa\": el excandidato opositor Edmundo González regresa a Venezuela tras exiliarse en España luego de las elecciones presidenciales de 2024",
       "enlace": "https://www.bbc.com/mundo/articles/cmlyd9nyw34xo?at_medium=RSS&at_campaign=rss",
       "fuente": "BBC Mundo",
       "fecha": "2026-12-04T02:41:27Z",
       "resumen": "Edmundo González reconoció los cambios registrados en Venezuela tras la captura de Nicolás Maduro y Cilia Flores el pasado 3 de enero en un ataque militar de Estados Unidos."
-    },
-    {
-      "titulo": "Operación Palito de Carne: una avioneta se burla de la defensa antiaérea cubana y lanza octavillas sobre La Habana",
-      "enlace": "https://www.elmundo.es/internacional/2026/12/04/6b12e9bce4d4d863268b4570.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-04T20:36:50Z",
-      "resumen": "El activista 'Sexi Kurt Rivers' partió desde los Cayos de Florida para ridiculizar las defensas antiaéreas del ejército castrista Leer"
-    },
-    {
-      "titulo": "4 grandes revelaciones que realizó el Jensen Huang durante sus comparecencias ante el Congreso de EE.UU.",
-      "enlace": "https://www.bbc.com/mundo/articles/cv5y14j12rlpo?at_medium=RSS&at_campaign=rss",
-      "fuente": "BBC Mundo",
-      "fecha": "2026-12-04T18:09:42Z",
-      "resumen": "El director de Nvidia fue interrogado durante horas por los legisladores en audiencias públicas y privadas."
     }
   ]
 }
