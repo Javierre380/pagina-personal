@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-05T15:04:01Z",
+  "actualizado": "2026-12-05T17:12:48Z",
   "noticias": [
     {
       "titulo": "Una avioneta sobrevuela La Habana y lanza panfletos contra el gobierno cubano, que lo califica como \"una clara provocación contrarrevolucionaria\"",
@@ -21,13 +21,6 @@
       "fuente": "El Mundo",
       "fecha": "2026-12-05T12:37:58Z",
       "resumen": "Aprobada por unanimidad la composición de la gestora que pilotará el relevo del ex secretario general Leer"
-    },
-    {
-      "titulo": "La alerta cuántica golpea a las criptomonedas y hunde el valor del bitcoin al mínimo de dos años",
-      "enlace": "https://www.elmundo.es/economia/2026/12/05/6b13e6c0e85ecebe058b458b.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-05T11:04:15Z",
-      "resumen": "Los inversores temen que los avances de la IA y la computación cuántica desborden los encriptados que protegen bitcoin o ethereum sin tiempo para migrar a sistemas más seguros. Leer"
     },
     {
       "titulo": "Ucrania - Rusia, última hora de la guerra | Zelenski anuncia nuevas sanciones contra Putin y sus principales aliados en el Kremlin",
@@ -58,6 +51,13 @@
       "resumen": "El Banco Central Europeo adapta su política monetaria por el incremento de la inflación y la guerra en Ucrania Rebaja sus previsiones de crecimiento del PIB de la eurozona al 2,8 % para este año Leer la noticia completa"
     },
     {
+      "titulo": "La alerta cuántica golpea a las criptomonedas y hunde el valor del bitcoin al mínimo de dos años",
+      "enlace": "https://www.elmundo.es/economia/2026/12/05/6b13e6c0e85ecebe058b458b.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-05T11:04:15Z",
+      "resumen": "Los inversores temen que los avances de la IA y la computación cuántica desborden los encriptados que protegen bitcoin o ethereum sin tiempo para migrar a sistemas más seguros. Leer"
+    },
+    {
       "titulo": "El Manchester United, un transatlántico a la deriva: \"La situación es 10 veces peor que la que nos llevó al descenso en 1974\"",
       "enlace": "https://www.elmundo.es/deportes/futbol/premier-league/2026/12/04/6b11d8f4fc6c83a9418b45b3.html",
       "fuente": "El Mundo",
@@ -65,25 +65,25 @@
       "resumen": "El equipo de Pochettino, penúltimo, encadena 11 jornadas sin ganar en la Premier. Dos expertos en el club de Old Trafford analizan esta terrible crisis, que agudiza la guerra entre los propietarios y la afición. Leer"
     },
     {
+      "titulo": "El respaldo total de Trump al jefe de Nvidia conlleva un riesgo político considerable",
+      "enlace": "https://www.bbc.com/mundo/articles/cw24edzp975ro?at_medium=RSS&at_campaign=rss",
+      "fuente": "BBC Mundo",
+      "fecha": "2026-12-05T16:18:06Z",
+      "resumen": "El apoyo del presidente a Jensen Huang está en desacuerdo con muchos miembros de su partido, e incluso podría marcar su legado."
+    },
+    {
+      "titulo": "Cómo \"2+2=5\" se convirtió en un símbolo de libertad y poder",
+      "enlace": "https://www.bbc.com/mundo/watch/cm62pdnrvdvno?at_medium=RSS&at_campaign=rss",
+      "fuente": "BBC Mundo",
+      "fecha": "2026-12-05T16:11:22Z",
+      "resumen": "En este video recorremos el sorprendente viaje de una suma imposible que pasó de la filosofía a la literatura."
+    },
+    {
       "titulo": "Qué debes comer si tomaste alcohol de más y quieres minimizar los síntomas de la resaca",
       "enlace": "https://www.bbc.com/mundo/articles/cm20qdev2xqyo?at_medium=RSS&at_campaign=rss",
       "fuente": "BBC Mundo",
       "fecha": "2026-12-05T12:35:55Z",
       "resumen": "El principal consejo es beber menos alcohol si no quieres resaca. Pero en caso que eso sea inevitable, una buena alimentación puede reducir los efectos al día siguiente."
-    },
-    {
-      "titulo": "Por qué Trump otorgó un indulto póstumo a la estrella del jazz Billie Holiday",
-      "enlace": "https://www.bbc.com/mundo/articles/c83vg7de6r49o?at_medium=RSS&at_campaign=rss",
-      "fuente": "BBC Mundo",
-      "fecha": "2026-12-05T12:13:19Z",
-      "resumen": "El indulto de Trump a Billie Holiday llega casi 80 años después de que la cantante de jazz fuera condenada por posesión de narcóticos."
-    },
-    {
-      "titulo": "\"Dicen que soy la Alexander von Humboldt brasileña\": la científica que descubrió 6 especies de tamanduá, un oso hormiguero de América del Sur",
-      "enlace": "https://www.bbc.com/mundo/articles/c6kgr3jrkvy2o?at_medium=RSS&at_campaign=rss",
-      "fuente": "BBC Mundo",
-      "fecha": "2026-12-05T11:54:13Z",
-      "resumen": "Bióloga e médica veterinária Flávia Miranda é uma das referências internacionais em estudos com xenartros (tamanduás, preguiças e tatus) e acaba de ganhar um prêmio no Reino Unido. Em entrevista à BBC News Brasil, ela destaca as principais ameaças a esses animais."
     }
   ]
 }
