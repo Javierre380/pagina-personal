@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-05T18:04:14Z",
+  "actualizado": "2026-12-05T19:21:00Z",
   "noticias": [
     {
       "titulo": "Vox pide a la Junta Electoral anular las elecciones generales del 29-N en Melilla en mesas de barrios musulmanes",
@@ -14,20 +14,6 @@
       "fuente": "BBC Mundo",
       "fecha": "2026-12-04T22:40:11Z",
       "resumen": "Los panfletos pedían elecciones libres y libertad de expresión en el país. De momento se desconoce quién organizó el vuelo."
-    },
-    {
-      "titulo": "Marcha en Katmandú en apoyo del último rey y para exigir la vuelta de la Monarquía hindú a Nepal",
-      "enlace": "https://www.elmundo.es/internacional/2026/12/05/6b14069f21efa0846b8b458e.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-05T13:01:02Z",
-      "resumen": "Organizaciones en defensa de la restauración del Trono impulsan su campaña tras el batacazo sufrido en las elecciones de marzo Leer"
-    },
-    {
-      "titulo": "Armengol asume el liderazgo del PSOE y pide hacer oposición \"defendiendo el legado\" del Gobierno de Sánchez \"sin dudas, sin miedo, con orgullo y con fuerza\"",
-      "enlace": "https://www.elmundo.es/espana/2026/12/05/6b13e94ee9cf4a05768b45a4.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-05T12:37:58Z",
-      "resumen": "Aprobada por unanimidad la composición de la gestora que pilotará el relevo del ex secretario general Leer"
     },
     {
       "titulo": "Ucrania - Rusia, última hora de la guerra | Zelenski anuncia nuevas sanciones contra Putin y sus principales aliados en el Kremlin",
@@ -58,11 +44,25 @@
       "resumen": "El Banco Central Europeo adapta su política monetaria por el incremento de la inflación y la guerra en Ucrania Rebaja sus previsiones de crecimiento del PIB de la eurozona al 2,8 % para este año Leer la noticia completa"
     },
     {
+      "titulo": "Marcha en Katmandú en apoyo del último rey y para exigir la vuelta de la Monarquía hindú a Nepal",
+      "enlace": "https://www.elmundo.es/internacional/2026/12/05/6b14069f21efa0846b8b458e.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-05T13:01:02Z",
+      "resumen": "Organizaciones en defensa de la restauración del Trono impulsan su campaña tras el batacazo sufrido en las elecciones de marzo Leer"
+    },
+    {
       "titulo": "La alerta cuántica golpea a las criptomonedas y hunde el valor del bitcoin al mínimo de dos años",
       "enlace": "https://www.elmundo.es/economia/2026/12/05/6b13e6c0e85ecebe058b458b.html",
       "fuente": "El Mundo",
       "fecha": "2026-12-05T11:04:15Z",
       "resumen": "Los inversores temen que los avances de la IA y la computación cuántica desborden los encriptados que protegen bitcoin o ethereum sin tiempo para migrar a sistemas más seguros. Leer"
+    },
+    {
+      "titulo": "Los barones quieren más peso en el nuevo PSOE post Sánchez tras sus años de concentración de poder",
+      "enlace": "https://www.elmundo.es/espana/2026/12/05/6b13d6b1fc6c83ce628b4596.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-05T18:56:54Z",
+      "resumen": "Las federaciones socialistas abren una etapa de consenso bajo la dirección provisional de Armengol y exigen reactivar el debate interno más allá de Ferraz para recuperar músculo municipal y autonómico Leer"
     },
     {
       "titulo": "El respaldo total de Trump al jefe de Nvidia conlleva un riesgo político considerable",
@@ -79,11 +79,11 @@
       "resumen": "En este video recorremos el sorprendente viaje de una suma imposible que pasó de la filosofía a la literatura."
     },
     {
-      "titulo": "Qué debes comer si tomaste alcohol de más y quieres minimizar los síntomas de la resaca",
-      "enlace": "https://www.bbc.com/mundo/articles/cm20qdev2xqyo?at_medium=RSS&at_campaign=rss",
+      "titulo": "Qué puede cambiar para los inmigrantes en España tras la victoria de PP y Vox en las elecciones",
+      "enlace": "https://www.bbc.com/mundo/articles/ck24e6dmjdglo?at_medium=RSS&at_campaign=rss",
       "fuente": "BBC Mundo",
-      "fecha": "2026-12-05T12:35:55Z",
-      "resumen": "El principal consejo es beber menos alcohol si no quieres resaca. Pero en caso que eso sea inevitable, una buena alimentación puede reducir los efectos al día siguiente."
+      "fecha": "2026-12-04T05:01:09Z",
+      "resumen": "El tema migratorio fue clave durante la campaña electoral en España y Vox ya adelantó que sus líneas clave serán la \"prioridad nacional\" y la \"remigración\"."
     }
   ]
 }
