@@ -1,6 +1,20 @@
 {
-  "actualizado": "2026-12-05T19:21:00Z",
+  "actualizado": "2026-12-05T20:28:17Z",
   "noticias": [
+    {
+      "titulo": "Ejecutan a Nidal Hasan, el primer militar ajusticiado en EE.UU. con pelotón de fusilamiento desde la II Guerra Mundial",
+      "enlace": "https://www.bbc.com/mundo/articles/cmgrez1dkq4po?at_medium=RSS&at_campaign=rss",
+      "fuente": "BBC Mundo",
+      "fecha": "2026-12-05T19:29:08Z",
+      "resumen": "El excomandante del Ejército de EE.UU y autor del ataque en Fort Hood, fue ejecutado este sábado a las 19:00 GMT, en la misma base militar de Texas donde, en 2009, mató a 13 soldados desarmados e hirió a decenas más."
+    },
+    {
+      "titulo": "Meloni reúne a Le Pen y Abascal para exportar su modelo político al resto de Europa",
+      "enlace": "https://www.elmundo.es/internacional/2026/12/05/6b145e1bfc6c839f1e8b45bd.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-05T19:22:32Z",
+      "resumen": "La primera ministra italiana inaugura el congreso anual de su partido con la vista puesta en las elecciones de 2027 arremetiendo contra la política migratoria de Sánchez Leer"
+    },
     {
       "titulo": "Vox pide a la Junta Electoral anular las elecciones generales del 29-N en Melilla en mesas de barrios musulmanes",
       "enlace": "https://www.elmundo.es/espana/2026/12/05/6b144b72e4d4d85b168b4585.html",
@@ -44,13 +58,6 @@
       "resumen": "El Banco Central Europeo adapta su política monetaria por el incremento de la inflación y la guerra en Ucrania Rebaja sus previsiones de crecimiento del PIB de la eurozona al 2,8 % para este año Leer la noticia completa"
     },
     {
-      "titulo": "Marcha en Katmandú en apoyo del último rey y para exigir la vuelta de la Monarquía hindú a Nepal",
-      "enlace": "https://www.elmundo.es/internacional/2026/12/05/6b14069f21efa0846b8b458e.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-05T13:01:02Z",
-      "resumen": "Organizaciones en defensa de la restauración del Trono impulsan su campaña tras el batacazo sufrido en las elecciones de marzo Leer"
-    },
-    {
       "titulo": "La alerta cuántica golpea a las criptomonedas y hunde el valor del bitcoin al mínimo de dos años",
       "enlace": "https://www.elmundo.es/economia/2026/12/05/6b13e6c0e85ecebe058b458b.html",
       "fuente": "El Mundo",
@@ -58,11 +65,11 @@
       "resumen": "Los inversores temen que los avances de la IA y la computación cuántica desborden los encriptados que protegen bitcoin o ethereum sin tiempo para migrar a sistemas más seguros. Leer"
     },
     {
-      "titulo": "Los barones quieren más peso en el nuevo PSOE post Sánchez tras sus años de concentración de poder",
-      "enlace": "https://www.elmundo.es/espana/2026/12/05/6b13d6b1fc6c83ce628b4596.html",
+      "titulo": "EEUU fusila a Nidal Hasan, el responsable de la matanza de Fort Hood",
+      "enlace": "https://www.elmundo.es/internacional/2026/12/05/6b1468adfdddffc3248b459b.html",
       "fuente": "El Mundo",
-      "fecha": "2026-12-05T18:56:54Z",
-      "resumen": "Las federaciones socialistas abren una etapa de consenso bajo la dirección provisional de Armengol y exigen reactivar el debate interno más allá de Ferraz para recuperar músculo municipal y autonómico Leer"
+      "fecha": "2026-12-05T19:48:11Z",
+      "resumen": "Es la primera ejecución militar desde 1961 y el Hasan es el primer militar ejecutado por un pelotón de fusilamiento desde 1945, tras matar a 13 compañeros y herir a otras 31 personas en 2009 Leer"
     },
     {
       "titulo": "El respaldo total de Trump al jefe de Nvidia conlleva un riesgo político considerable",
@@ -77,13 +84,6 @@
       "fuente": "BBC Mundo",
       "fecha": "2026-12-05T16:11:22Z",
       "resumen": "En este video recorremos el sorprendente viaje de una suma imposible que pasó de la filosofía a la literatura."
-    },
-    {
-      "titulo": "Qué puede cambiar para los inmigrantes en España tras la victoria de PP y Vox en las elecciones",
-      "enlace": "https://www.bbc.com/mundo/articles/ck24e6dmjdglo?at_medium=RSS&at_campaign=rss",
-      "fuente": "BBC Mundo",
-      "fecha": "2026-12-04T05:01:09Z",
-      "resumen": "El tema migratorio fue clave durante la campaña electoral en España y Vox ya adelantó que sus líneas clave serán la \"prioridad nacional\" y la \"remigración\"."
     }
   ]
 }
