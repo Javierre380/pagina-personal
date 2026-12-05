@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-05T06:00:15Z",
+  "actualizado": "2026-12-05T07:40:31Z",
   "noticias": [
     {
       "titulo": "Una avioneta sobrevuela La Habana y lanza panfletos contra el gobierno cubano, que lo califica como \"una clara provocación contrarrevolucionaria\"",
@@ -58,6 +58,13 @@
       "resumen": "El mensaje de alerta de las grandes tecnológicas sobre la amenaza de la IA en la transición coincide con el aviso del Banco de España de que puede suponer un riesgo sistémico en el sector Leer"
     },
     {
+      "titulo": "Trump nombra a su embajador ante la ONU, Mike Waltz, como nuevo portavoz de la Casa Blanca a partir de enero",
+      "enlace": "https://www.elmundo.es/internacional/2026/12/05/6b13b8c2fdddffe05e8b457a.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-05T07:21:39Z",
+      "resumen": "Ocupará el puesto que dejó libre en octubre Katie Zacharia, quien apenas duró cuatro días como secretaria de Prensa Leer"
+    },
+    {
       "titulo": "Qué hay detrás del auge de los restaurantes de carnes a la parrilla en Corea del Norte de los que se regodea el hermético régimen",
       "enlace": "https://www.bbc.com/mundo/articles/c3pw4v8ql1eko?at_medium=RSS&at_campaign=rss",
       "fuente": "BBC Mundo",
@@ -65,25 +72,18 @@
       "resumen": "La proliferación de nuevos restaurantes de parrillada evidencia el auge de la clase consumidora en Corea del Norte. Pero, ¿de dónde viene esa prosperidad?"
     },
     {
-      "titulo": "Armengol, nueva referencia del PSOE: gestora de derrotas, experta en pactos y sin relevo en su feudo de Baleares",
-      "enlace": "https://www.elmundo.es/baleares/2026/12/05/6b131814e4d4d8446d8b459b.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-05T00:25:41Z",
-      "resumen": "La política se pone al frente de la transición del PSOE. La expresidenta del Congreso ha acumulado cargos a pesar de encadenar derrotas en las urnas desde 2019 en Baleares. Afín a Sánchez, le apoyó hasta el último mitin, donde dijo de él: \"Es la persona con más ética y rigor que he conocido\" Leer"
-    },
-    {
-      "titulo": "Abby Choi, la joven millonaria asesinada por la familia de su exmarido en un caso que conmociona a Hong Kong",
-      "enlace": "https://www.bbc.com/mundo/articles/c862pd331w6qo?at_medium=RSS&at_campaign=rss",
-      "fuente": "BBC Mundo",
-      "fecha": "2026-12-05T00:17:02Z",
-      "resumen": "Tras el divorcio, Choi siguió manteniendo a la familia de su exmarido, pero la relación se deterioró cuando quiso vender el apartamento de lujo donde vivían sus exsuegros."
-    },
-    {
       "titulo": "Qué puede cambiar para los inmigrantes en España tras la victoria de PP y Vox en las elecciones",
       "enlace": "https://www.bbc.com/mundo/articles/ck24e6dmjdglo?at_medium=RSS&at_campaign=rss",
       "fuente": "BBC Mundo",
       "fecha": "2026-12-04T05:01:09Z",
       "resumen": "El tema migratorio fue clave durante la campaña electoral en España y Vox ya adelantó que sus líneas clave serán la \"prioridad nacional\" y la \"remigración\"."
+    },
+    {
+      "titulo": "\"Finalmente vuelvo a casa\": el excandidato opositor Edmundo González regresa a Venezuela tras exiliarse en España luego de las elecciones presidenciales de 2024",
+      "enlace": "https://www.bbc.com/mundo/articles/cmlyd9nyw34xo?at_medium=RSS&at_campaign=rss",
+      "fuente": "BBC Mundo",
+      "fecha": "2026-12-04T02:41:27Z",
+      "resumen": "Edmundo González reconoció los cambios registrados en Venezuela tras la captura de Nicolás Maduro y Cilia Flores el pasado 3 de enero en un ataque militar de Estados Unidos."
     }
   ]
 }
