@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-05T10:52:36Z",
+  "actualizado": "2026-12-05T11:49:52Z",
   "noticias": [
     {
       "titulo": "Una avioneta sobrevuela La Habana y lanza panfletos contra el gobierno cubano, que lo califica como \"una clara provocación contrarrevolucionaria\"",
@@ -7,6 +7,13 @@
       "fuente": "BBC Mundo",
       "fecha": "2026-12-04T22:40:11Z",
       "resumen": "Los panfletos pedían elecciones libres y libertad de expresión en el país. De momento se desconoce quién organizó el vuelo."
+    },
+    {
+      "titulo": "Armengol asume el liderazgo del PSOE y pide hacer oposición \"defendiendo el legado\" del Gobierno de Sánchez \"sin dudas, sin miedo, con orgullo y con fuerza\"",
+      "enlace": "https://www.elmundo.es/espana/2026/12/05/6b13e94ee9cf4a05768b45a4.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-05T11:28:05Z",
+      "resumen": "Aprobada por unanimidad la composición de la gestora que pilotará el relevo del ex secretario general Leer"
     },
     {
       "titulo": "Ucrania - Rusia, última hora de la guerra | Zelenski anuncia nuevas sanciones contra Putin y sus principales aliados en el Kremlin",
@@ -51,25 +58,18 @@
       "resumen": "El mensaje de alerta de las grandes tecnológicas sobre la amenaza de la IA en la transición coincide con el aviso del Banco de España de que puede suponer un riesgo sistémico en el sector Leer"
     },
     {
-      "titulo": "Detenido en Madrid por \"extremismo violento nihilista\" el integrante de una escisión de la organización The Com",
-      "enlace": "https://www.elmundo.es/madrid/2026/12/05/6b13dfa8e85ececa498b459e.html",
+      "titulo": "Armengol, nueva referencia del PSOE: gestora de derrotas, experta en pactos y sin relevo en su feudo de Baleares",
+      "enlace": "https://www.elmundo.es/baleares/2026/12/05/6b131814e4d4d8446d8b459b.html",
       "fuente": "El Mundo",
-      "fecha": "2026-12-05T09:55:56Z",
-      "resumen": "Al detenido se le acusa de participación en delitos de pertenencia a organización criminal, daños informáticos, agresión sexual a menor, incitación a la autolesión y suicidio y corrupción de menores Leer"
+      "fecha": "2026-12-05T11:34:25Z",
+      "resumen": "La política se pone al frente de la transición del PSOE. La expresidenta del Congreso ha acumulado cargos a pesar de encadenar derrotas en las urnas desde 2019 en Baleares. Afín a Sánchez, le apoyó hasta el último mitin, donde dijo de él: \"Es la persona con más ética y rigor que he conocido\" Leer"
     },
     {
-      "titulo": "El misterio del F-16 de EEUU caído en Ormuz: ¿derribo, accidente, o 'fuego amigo'?",
-      "enlace": "https://www.elmundo.es/internacional/2026/12/05/6b13dac1e9cf4a91088b458b.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-05T09:35:04Z",
-      "resumen": "El único tripulante del avión del avión logró escapar con vida de la nave y cayó en el mar, donde fue recogido por un barco autónomo - es decir, que no necesita tripulación - estadounidense Leer"
-    },
-    {
-      "titulo": "Qué hay detrás del auge de los restaurantes de carnes a la parrilla en Corea del Norte de los que se regodea el hermético régimen",
-      "enlace": "https://www.bbc.com/mundo/articles/c3pw4v8ql1eko?at_medium=RSS&at_campaign=rss",
+      "titulo": "Qué es \"el niño que se ahoga\", uno de los experimentos mentales más influyentes de la filosofía contemporánea",
+      "enlace": "https://www.bbc.com/mundo/articles/crkvxdz5z3vo?at_medium=RSS&at_campaign=rss",
       "fuente": "BBC Mundo",
-      "fecha": "2026-12-05T05:01:20Z",
-      "resumen": "La proliferación de nuevos restaurantes de parrillada evidencia el auge de la clase consumidora en Corea del Norte. Pero, ¿de dónde viene esa prosperidad?"
+      "fecha": "2026-12-05T11:30:32Z",
+      "resumen": "Con lo que parece un dilema con una decisión obvia, el filósofo Peter Singer cambió la forma en que millones de personas piensan sobre ayudar a los demás."
     },
     {
       "titulo": "Qué puede cambiar para los inmigrantes en España tras la victoria de PP y Vox en las elecciones",
