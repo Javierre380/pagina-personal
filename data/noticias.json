@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-05T04:58:18Z",
+  "actualizado": "2026-12-05T06:00:15Z",
   "noticias": [
     {
       "titulo": "Una avioneta sobrevuela La Habana y lanza panfletos contra el gobierno cubano, que lo califica como \"una clara provocación contrarrevolucionaria\"",
@@ -7,13 +7,6 @@
       "fuente": "BBC Mundo",
       "fecha": "2026-12-04T22:40:11Z",
       "resumen": "Los panfletos pedían elecciones libres y libertad de expresión en el país. De momento se desconoce quién organizó el vuelo."
-    },
-    {
-      "titulo": "La crisis de Eliance deja inoperativos los helicópteros sanitarios del Summa 112 en Madrid: la Comunidad busca con urgencia aeronaves para cubrir el servicio",
-      "enlace": "https://www.elmundo.es/madrid/2026/12/05/6b12b65e21efa09d278b457d.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-04T23:04:10Z",
-      "resumen": "Los helicópteros que trasladan de forma urgente a pacientes graves no funcionan en la región madrileña desde el pasado miércoles Leer"
     },
     {
       "titulo": "Ucrania - Rusia, última hora de la guerra | Zelenski anuncia nuevas sanciones contra Putin y sus principales aliados en el Kremlin",
@@ -44,6 +37,13 @@
       "resumen": "El Banco Central Europeo adapta su política monetaria por el incremento de la inflación y la guerra en Ucrania Rebaja sus previsiones de crecimiento del PIB de la eurozona al 2,8 % para este año Leer la noticia completa"
     },
     {
+      "titulo": "La crisis de Eliance deja inoperativos los helicópteros sanitarios del Summa 112 en Madrid: la Comunidad busca con urgencia aeronaves para cubrir el servicio",
+      "enlace": "https://www.elmundo.es/madrid/2026/12/05/6b12b65e21efa09d278b457d.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-04T23:04:10Z",
+      "resumen": "Los helicópteros que trasladan de forma urgente a pacientes graves no funcionan en la región madrileña desde el pasado miércoles Leer"
+    },
+    {
       "titulo": "Entra al Gobierno un partido nacionalista",
       "enlace": "https://www.elmundo.es/podcasts/yira-yira/2026/12/04/6b12c607e9cf4af6688b4573.html",
       "fuente": "El Mundo",
@@ -56,6 +56,13 @@
       "fuente": "El Mundo",
       "fecha": "2026-12-04T21:44:42Z",
       "resumen": "El mensaje de alerta de las grandes tecnológicas sobre la amenaza de la IA en la transición coincide con el aviso del Banco de España de que puede suponer un riesgo sistémico en el sector Leer"
+    },
+    {
+      "titulo": "Qué hay detrás del auge de los restaurantes de carnes a la parrilla en Corea del Norte de los que se regodea el hermético régimen",
+      "enlace": "https://www.bbc.com/mundo/articles/c3pw4v8ql1eko?at_medium=RSS&at_campaign=rss",
+      "fuente": "BBC Mundo",
+      "fecha": "2026-12-05T05:01:20Z",
+      "resumen": "La proliferación de nuevos restaurantes de parrillada evidencia el auge de la clase consumidora en Corea del Norte. Pero, ¿de dónde viene esa prosperidad?"
     },
     {
       "titulo": "Armengol, nueva referencia del PSOE: gestora de derrotas, experta en pactos y sin relevo en su feudo de Baleares",
@@ -77,13 +84,6 @@
       "fuente": "BBC Mundo",
       "fecha": "2026-12-04T05:01:09Z",
       "resumen": "El tema migratorio fue clave durante la campaña electoral en España y Vox ya adelantó que sus líneas clave serán la \"prioridad nacional\" y la \"remigración\"."
-    },
-    {
-      "titulo": "\"Finalmente vuelvo a casa\": el excandidato opositor Edmundo González regresa a Venezuela tras exiliarse en España luego de las elecciones presidenciales de 2024",
-      "enlace": "https://www.bbc.com/mundo/articles/cmlyd9nyw34xo?at_medium=RSS&at_campaign=rss",
-      "fuente": "BBC Mundo",
-      "fecha": "2026-12-04T02:41:27Z",
-      "resumen": "Edmundo González reconoció los cambios registrados en Venezuela tras la captura de Nicolás Maduro y Cilia Flores el pasado 3 de enero en un ataque militar de Estados Unidos."
     }
   ]
 }
