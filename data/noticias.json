@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-05T00:42:18Z",
+  "actualizado": "2026-12-05T04:58:18Z",
   "noticias": [
     {
       "titulo": "Una avioneta sobrevuela La Habana y lanza panfletos contra el gobierno cubano, que lo califica como \"una clara provocación contrarrevolucionaria\"",
@@ -14,20 +14,6 @@
       "fuente": "El Mundo",
       "fecha": "2026-12-04T23:04:10Z",
       "resumen": "Los helicópteros que trasladan de forma urgente a pacientes graves no funcionan en la región madrileña desde el pasado miércoles Leer"
-    },
-    {
-      "titulo": "Entra al Gobierno un partido nacionalista",
-      "enlace": "https://www.elmundo.es/podcasts/yira-yira/2026/12/04/6b12c607e9cf4af6688b4573.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-04T22:05:27Z",
-      "resumen": "Leer"
-    },
-    {
-      "titulo": "Pagos, fondos, pérdida de confianza o liquidez: ¿por qué la transición a la criptografía postcuántica es un riesgo para la banca?",
-      "enlace": "https://www.elmundo.es/economia/empresas/2026/12/04/6b12b0d4fdddff9c178b4570.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-04T21:44:42Z",
-      "resumen": "El mensaje de alerta de las grandes tecnológicas sobre la amenaza de la IA en la transición coincide con el aviso del Banco de España de que puede suponer un riesgo sistémico en el sector Leer"
     },
     {
       "titulo": "Ucrania - Rusia, última hora de la guerra | Zelenski anuncia nuevas sanciones contra Putin y sus principales aliados en el Kremlin",
@@ -56,6 +42,20 @@
       "fuente": "RTVE",
       "fecha": "2022-06-09T12:55:00Z",
       "resumen": "El Banco Central Europeo adapta su política monetaria por el incremento de la inflación y la guerra en Ucrania Rebaja sus previsiones de crecimiento del PIB de la eurozona al 2,8 % para este año Leer la noticia completa"
+    },
+    {
+      "titulo": "Entra al Gobierno un partido nacionalista",
+      "enlace": "https://www.elmundo.es/podcasts/yira-yira/2026/12/04/6b12c607e9cf4af6688b4573.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-04T22:05:27Z",
+      "resumen": "Leer"
+    },
+    {
+      "titulo": "Pagos, fondos, pérdida de confianza o liquidez: ¿por qué la transición a la criptografía postcuántica es un riesgo para la banca?",
+      "enlace": "https://www.elmundo.es/economia/empresas/2026/12/04/6b12b0d4fdddff9c178b4570.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-04T21:44:42Z",
+      "resumen": "El mensaje de alerta de las grandes tecnológicas sobre la amenaza de la IA en la transición coincide con el aviso del Banco de España de que puede suponer un riesgo sistémico en el sector Leer"
     },
     {
       "titulo": "Armengol, nueva referencia del PSOE: gestora de derrotas, experta en pactos y sin relevo en su feudo de Baleares",
