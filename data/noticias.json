@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-05T22:26:18Z",
+  "actualizado": "2026-12-05T23:24:27Z",
   "noticias": [
     {
       "titulo": "Ejecutan a Nidal Hasan, el primer militar ajusticiado en EE.UU. con pelotón de fusilamiento desde la II Guerra Mundial",
@@ -65,6 +65,13 @@
       "resumen": "Los inversores temen que los avances de la IA y la computación cuántica desborden los encriptados que protegen bitcoin o ethereum sin tiempo para migrar a sistemas más seguros. Leer"
     },
     {
+      "titulo": "Los gráficos que muestran cómo Nvidia se convirtió en una máquina de hacer dinero valorada en billones de dólares",
+      "enlace": "https://www.bbc.com/mundo/articles/ckwy9w7z3yrqo?at_medium=RSS&at_campaign=rss",
+      "fuente": "BBC Mundo",
+      "fecha": "2026-12-05T23:06:24Z",
+      "resumen": "En tan solo unos años, el fabricante de chips se convirtió en una de las empresas tecnológicas más importantes del mundo. La BBC analiza su espectacular ascenso."
+    },
+    {
       "titulo": "El Barça golea sin piedad al Celta con la rabia de Gavi y otro doblete de Raphinha",
       "enlace": "https://www.elmundo.es/deportes/futbol/primera-division/2026/12/05/6b14848dfdddff0e6e8b4570.html",
       "fuente": "El Mundo",
@@ -77,13 +84,6 @@
       "fuente": "BBC Mundo",
       "fecha": "2026-12-04T05:01:09Z",
       "resumen": "El tema migratorio fue clave durante la campaña electoral en España y Vox ya adelantó que sus líneas clave serán la \"prioridad nacional\" y la \"remigración\"."
-    },
-    {
-      "titulo": "\"No creo que podamos seguir coexistiendo con los multimillonarios\": Naomi Klein",
-      "enlace": "https://www.bbc.com/mundo/articles/cmglrg80p7rro?at_medium=RSS&at_campaign=rss",
-      "fuente": "BBC Mundo",
-      "fecha": "2026-12-02T18:24:02Z",
-      "resumen": "La escritora y activista canadiense crítica del capitalismo cree que el mundo necesita una economía \"que vaya mucho más allá de la búsqueda de ganancias y que comience por satisfacer las necesidades más básicas de las personas\"."
     }
   ]
 }
