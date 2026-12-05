@@ -1,6 +1,13 @@
 {
-  "actualizado": "2026-12-05T17:12:48Z",
+  "actualizado": "2026-12-05T18:04:14Z",
   "noticias": [
+    {
+      "titulo": "Vox pide a la Junta Electoral anular las elecciones generales del 29-N en Melilla en mesas de barrios musulmanes",
+      "enlace": "https://www.elmundo.es/espana/2026/12/05/6b144b72e4d4d85b168b4585.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-05T17:39:00Z",
+      "resumen": "La formación solicita repetir la votación en un plazo de tres meses en al menos cinco mesas de los colegios León Solá y Juan Caro tras denunciar \"un vicio general\" Leer"
+    },
     {
       "titulo": "Una avioneta sobrevuela La Habana y lanza panfletos contra el gobierno cubano, que lo califica como \"una clara provocación contrarrevolucionaria\"",
       "enlace": "https://www.bbc.com/mundo/articles/cq143r36l35eo?at_medium=RSS&at_campaign=rss",
@@ -56,13 +63,6 @@
       "fuente": "El Mundo",
       "fecha": "2026-12-05T11:04:15Z",
       "resumen": "Los inversores temen que los avances de la IA y la computación cuántica desborden los encriptados que protegen bitcoin o ethereum sin tiempo para migrar a sistemas más seguros. Leer"
-    },
-    {
-      "titulo": "El Manchester United, un transatlántico a la deriva: \"La situación es 10 veces peor que la que nos llevó al descenso en 1974\"",
-      "enlace": "https://www.elmundo.es/deportes/futbol/premier-league/2026/12/04/6b11d8f4fc6c83a9418b45b3.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-05T00:41:45Z",
-      "resumen": "El equipo de Pochettino, penúltimo, encadena 11 jornadas sin ganar en la Premier. Dos expertos en el club de Old Trafford analizan esta terrible crisis, que agudiza la guerra entre los propietarios y la afición. Leer"
     },
     {
       "titulo": "El respaldo total de Trump al jefe de Nvidia conlleva un riesgo político considerable",
