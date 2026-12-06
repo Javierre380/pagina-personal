@@ -1,13 +1,6 @@
 {
-  "actualizado": "2026-12-06T04:59:46Z",
+  "actualizado": "2026-12-06T05:59:47Z",
   "noticias": [
-    {
-      "titulo": "Juan Carlos I, sin intención de vivir en España con el nuevo Gobierno",
-      "enlace": "https://www.elmundo.es/espana/2026/12/06/6b14297ffdddff9c178b45a5.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-05T23:00:04Z",
-      "resumen": "Aunque Feijóo se mostró abierto a su vuelta, de momento no está en sus planes Leer"
-    },
     {
       "titulo": "Una avioneta sobrevuela La Habana y lanza panfletos contra el gobierno cubano, que lo califica como \"una clara provocación contrarrevolucionaria\"",
       "enlace": "https://www.bbc.com/mundo/articles/cq143r36l35eo?at_medium=RSS&at_campaign=rss",
@@ -42,6 +35,13 @@
       "fuente": "RTVE",
       "fecha": "2022-06-09T12:55:00Z",
       "resumen": "El Banco Central Europeo adapta su política monetaria por el incremento de la inflación y la guerra en Ucrania Rebaja sus previsiones de crecimiento del PIB de la eurozona al 2,8 % para este año Leer la noticia completa"
+    },
+    {
+      "titulo": "Juan Carlos I, sin intención de vivir en España con el nuevo Gobierno",
+      "enlace": "https://www.elmundo.es/espana/2026/12/06/6b14297ffdddff9c178b45a5.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-05T23:00:04Z",
+      "resumen": "Aunque Feijóo se mostró abierto a su vuelta, de momento no está en sus planes Leer"
     },
     {
       "titulo": "Abascal decide investir a Feijóo haya o no un acuerdo con el PP",
@@ -79,11 +79,11 @@
       "resumen": "El fundador y CEO de la tecnológica Appian, que cotiza en el Nasdaq, desafía la euforia de Silicon Valley y reivindica el control humano sobre las máquinas Leer"
     },
     {
-      "titulo": "Los gráficos que muestran cómo Nvidia se convirtió en una máquina de hacer dinero valorada en billones de dólares",
-      "enlace": "https://www.bbc.com/mundo/articles/ckwy9w7z3yrqo?at_medium=RSS&at_campaign=rss",
+      "titulo": "Qué puede cambiar para los inmigrantes en España tras la victoria de PP y Vox en las elecciones",
+      "enlace": "https://www.bbc.com/mundo/articles/ck24e6dmjdglo?at_medium=RSS&at_campaign=rss",
       "fuente": "BBC Mundo",
-      "fecha": "2026-12-05T23:06:24Z",
-      "resumen": "En tan solo unos años, el fabricante de chips se convirtió en una de las empresas tecnológicas más importantes del mundo. La BBC analiza su espectacular ascenso."
+      "fecha": "2026-12-04T05:01:09Z",
+      "resumen": "El tema migratorio fue clave durante la campaña electoral en España y Vox ya adelantó que sus líneas clave serán la \"prioridad nacional\" y la \"remigración\"."
     }
   ]
 }
