@@ -1,6 +1,13 @@
 {
-  "actualizado": "2026-12-06T19:51:52Z",
+  "actualizado": "2026-12-06T20:46:41Z",
   "noticias": [
+    {
+      "titulo": "Eisenkot anuncia que está preparado para formar gobierno en Israel y reemplazar a Netanyahu",
+      "enlace": "https://www.bbc.com/mundo/articles/c6n90qg8yj2qo?at_medium=RSS&at_campaign=rss",
+      "fuente": "BBC Mundo",
+      "fecha": "2026-12-06T20:15:44Z",
+      "resumen": "Gadi Eisenkot afirma contar con el respaldo para formar un nuevo gobierno israelí, que deberá ser sometido a votación en la Knéset antes de ser confirmado."
+    },
     {
       "titulo": "Eisenkot anuncia que ha formado Gobierno y abre la vía a una investidura sin Netanyahu",
       "enlace": "https://www.elmundo.es/internacional/2026/12/06/6b15af0ce9cf4adc4d8b4572.html",
@@ -77,13 +84,6 @@
       "fuente": "BBC Mundo",
       "fecha": "2026-12-06T16:04:06Z",
       "resumen": "El famoso destino turístico en el Caribe mexicano sufrió una fuerte crisis que tiene múltiples causas. Los tulumnenses se preguntan qué falló y qué deben corregir. Estuvimos allá."
-    },
-    {
-      "titulo": "Ejecutan a Nidal Hasan, el primer militar ajusticiado en EE.UU. con pelotón de fusilamiento desde la II Guerra Mundial",
-      "enlace": "https://www.bbc.com/mundo/articles/cmgrez1dkq4po?at_medium=RSS&at_campaign=rss",
-      "fuente": "BBC Mundo",
-      "fecha": "2026-12-05T20:44:07Z",
-      "resumen": "El excomandante del Ejército de EE.UU y autor del ataque en Fort Hood, fue ejecutado este sábado a las 19:00 GMT, en la misma base militar de Texas donde, en 2009, mató a 13 soldados desarmados e hirió a decenas más."
     }
   ]
 }
