@@ -1,13 +1,6 @@
 {
-  "actualizado": "2026-12-06T11:31:26Z",
+  "actualizado": "2026-12-06T12:32:35Z",
   "noticias": [
-    {
-      "titulo": "Sánchez celebra la Constitución exhibiendo el país que deja a su sucesor y los líderes del PP se congratulan del \"fin del muro\"",
-      "enlace": "https://www.elmundo.es/espana/2026/12/06/6b152839e4d4d80f3d8b45a3.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-06T11:16:08Z",
-      "resumen": "Alberto Núñez Feijóo, futuro jefe de Gobierno, no ha estado presente en el acto institucional por la cancelación de su vuelo desde A Coruña Leer"
-    },
     {
       "titulo": "Los diputados de Bennett se suman al partido de Eisenkot a la espera de la formación de su Gobierno",
       "enlace": "https://www.elmundo.es/internacional/2026/12/06/6b152cece9cf4a2d7a8b4573.html",
@@ -72,18 +65,25 @@
       "resumen": "El excomandante del Ejército de EE.UU y autor del ataque en Fort Hood, fue ejecutado este sábado a las 19:00 GMT, en la misma base militar de Texas donde, en 2009, mató a 13 soldados desarmados e hirió a decenas más."
     },
     {
+      "titulo": "El líder de Revuelta, Pablo Gónzalez Gasca, asegura desconocer el motivo de su detención: \"Me han citado a declarar este miércoles en Burgos\"",
+      "enlace": "https://www.elmundo.es/espana/2026/12/06/6b153559fdddff247c8b458d.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-06T12:21:49Z",
+      "resumen": "\"Me comunican que tengo una orden de búsqueda y captura, pero no saben decirme la motivación\", explica a el mundo.es ya en libertad tras su detención el viernes en Barajas Leer"
+    },
+    {
+      "titulo": "\"Una tremenda decisión\": la conmovedora historia de cómo el actor Ian Charleson interpretó a Hamlet mientras moría de sida",
+      "enlace": "https://www.bbc.com/mundo/articles/cm62pwe23pe6o?at_medium=RSS&at_campaign=rss",
+      "fuente": "BBC Mundo",
+      "fecha": "2026-12-06T11:57:05Z",
+      "resumen": "La película \"Elsinore\" revive la última actuación del actor escocés, quien pasó a la historia por su papel en \"Carros de Fuego\"."
+    },
+    {
       "titulo": "7 lecciones de Warren Buffett, el magnate que comenzó a invertir a los 11 años y se retiró con una fortuna de más de US$150 mil millones",
       "enlace": "https://www.bbc.com/mundo/articles/ck879lwv4g08o?at_medium=RSS&at_campaign=rss",
       "fuente": "BBC Mundo",
       "fecha": "2026-12-06T10:55:27Z",
       "resumen": "Buffett desarrolló su propia forma de gestionar negocios, centrándose en inversiones a largo plazo y evitando la compra y venta rápida de acciones."
-    },
-    {
-      "titulo": "Multitudes se congregan en Bondi Beach, Australia, para conmemorar el primer aniversario de un tiroteo masivo durante una celebración de Hanukkah",
-      "enlace": "https://www.bbc.com/mundo/articles/cm93rwrgn2eno?at_medium=RSS&at_campaign=rss",
-      "fuente": "BBC Mundo",
-      "fecha": "2026-12-06T10:31:34Z",
-      "resumen": "La congregación conmemora el ataque del 14 de diciembre de 2025, el peor tiroteo masivo en Australia en casi tres décadas, que dejó 15 muertos, entre ellos una niña de 10 años."
     }
   ]
 }
