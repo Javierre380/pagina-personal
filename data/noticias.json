@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-06T05:59:47Z",
+  "actualizado": "2026-12-06T07:13:36Z",
   "noticias": [
     {
       "titulo": "Una avioneta sobrevuela La Habana y lanza panfletos contra el gobierno cubano, que lo califica como \"una clara provocación contrarrevolucionaria\"",
@@ -40,8 +40,15 @@
       "titulo": "Juan Carlos I, sin intención de vivir en España con el nuevo Gobierno",
       "enlace": "https://www.elmundo.es/espana/2026/12/06/6b14297ffdddff9c178b45a5.html",
       "fuente": "El Mundo",
-      "fecha": "2026-12-05T23:00:04Z",
+      "fecha": "2026-12-06T00:05:02Z",
       "resumen": "Aunque Feijóo se mostró abierto a su vuelta, de momento no está en sus planes Leer"
+    },
+    {
+      "titulo": "Feijóo alerta a la cúpula del PP sobre la herencia económica que se va a encontrar: \"No sabemos lo que hay\"",
+      "enlace": "https://www.elmundo.es/espana/2026/12/06/6b143ea6e4d4d8fc4b8b4588.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-06T00:02:57Z",
+      "resumen": "Transmite que no se \"fía\" del gasto que va a recibir, pero ordena trabajo y no quejas Leer"
     },
     {
       "titulo": "Abascal decide investir a Feijóo haya o no un acuerdo con el PP",
@@ -58,25 +65,18 @@
       "resumen": "El excomandante del Ejército de EE.UU y autor del ataque en Fort Hood, fue ejecutado este sábado a las 19:00 GMT, en la misma base militar de Texas donde, en 2009, mató a 13 soldados desarmados e hirió a decenas más."
     },
     {
+      "titulo": "Lula, operado de un cáncer de piel a un mes de asumir su cuarta presidencia",
+      "enlace": "https://www.elmundo.es/internacional/2026/12/06/6b15066efc6c83692e8b4578.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-06T07:01:10Z",
+      "resumen": "El presidente de Brasil, de 81 años, ha sido intervenido de un cáncer de piel y de los párpados de ambos ojos Leer"
+    },
+    {
       "titulo": "Los datos satelitales que muestran la rapidez con la que se están hundiendo algunas ciudades de África",
       "enlace": "https://www.bbc.com/mundo/articles/cwp9d84x93v0o?at_medium=RSS&at_campaign=rss",
       "fuente": "BBC Mundo",
       "fecha": "2026-12-06T04:17:25Z",
       "resumen": "Un estudio revela que la subsidencia en ciudades como Lagos y Alejandría avanza más rápido de lo que se pensaba."
-    },
-    {
-      "titulo": "El PSOE aceptará la fecha para la sucesión de Sánchez que decida la Gestora: \"No puede haber un cierre en falso\"",
-      "enlace": "https://www.elmundo.es/espana/2026/12/06/6b14432ffdddff247c8b457d.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-06T00:02:58Z",
-      "resumen": "El órgano de transición empezará a \"armar la oposición\" nombrando a los portavoces en las Cortes en una reunión convocada el próximo miércoles Leer"
-    },
-    {
-      "titulo": "Matt Calkins (Appian): \"La revolución de la IA aún no ha comenzado; le falta llegar a los trabajos más valiosos del mundo\"",
-      "enlace": "https://www.elmundo.es/economia/empresas/2026/12/06/6b12e5ddfdddff61768b4578.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-06T00:02:57Z",
-      "resumen": "El fundador y CEO de la tecnológica Appian, que cotiza en el Nasdaq, desafía la euforia de Silicon Valley y reivindica el control humano sobre las máquinas Leer"
     },
     {
       "titulo": "Qué puede cambiar para los inmigrantes en España tras la victoria de PP y Vox en las elecciones",
