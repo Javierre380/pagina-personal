@@ -1,26 +1,26 @@
 {
-  "actualizado": "2026-12-05T23:24:27Z",
+  "actualizado": "2026-12-06T00:24:49Z",
   "noticias": [
+    {
+      "titulo": "Juan Carlos I, sin intención de vivir en España con el nuevo Gobierno",
+      "enlace": "https://www.elmundo.es/espana/2026/12/06/6b14297ffdddff9c178b45a5.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-05T23:00:04Z",
+      "resumen": "Aunque Feijóo se mostró abierto a su vuelta, de momento no está en sus planes Leer"
+    },
+    {
+      "titulo": "Abascal decide investir a Feijóo haya o no un acuerdo con el PP",
+      "enlace": "https://www.elmundo.es/espana/2026/12/05/6b142982fdddff1b3a8b4584.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-05T21:50:59Z",
+      "resumen": "Los líderes del PP y Vox han designado a sus equipos negociadores para pactar un programa de Gobierno. En el partido de Feijóo hay optimismo sobre un Gobierno de coalición, pero los de Abascal son más cautos. Leer"
+    },
     {
       "titulo": "Ejecutan a Nidal Hasan, el primer militar ajusticiado en EE.UU. con pelotón de fusilamiento desde la II Guerra Mundial",
       "enlace": "https://www.bbc.com/mundo/articles/cmgrez1dkq4po?at_medium=RSS&at_campaign=rss",
       "fuente": "BBC Mundo",
       "fecha": "2026-12-05T20:44:07Z",
       "resumen": "El excomandante del Ejército de EE.UU y autor del ataque en Fort Hood, fue ejecutado este sábado a las 19:00 GMT, en la misma base militar de Texas donde, en 2009, mató a 13 soldados desarmados e hirió a decenas más."
-    },
-    {
-      "titulo": "Meloni reúne a Le Pen y Abascal para exportar su modelo político al resto de Europa",
-      "enlace": "https://www.elmundo.es/internacional/2026/12/05/6b145e1bfc6c839f1e8b45bd.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-05T19:22:32Z",
-      "resumen": "La primera ministra italiana inaugura el congreso anual de su partido con la vista puesta en las elecciones de 2027 arremetiendo contra la política migratoria de Sánchez Leer"
-    },
-    {
-      "titulo": "Vox pide a la Junta Electoral anular las elecciones generales del 29-N en Melilla en mesas de barrios musulmanes",
-      "enlace": "https://www.elmundo.es/espana/2026/12/05/6b144b72e4d4d85b168b4585.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-05T17:39:00Z",
-      "resumen": "La formación solicita repetir la votación en un plazo de tres meses en al menos cinco mesas de los colegios León Solá y Juan Caro tras denunciar \"un vicio general\" Leer"
     },
     {
       "titulo": "Una avioneta sobrevuela La Habana y lanza panfletos contra el gobierno cubano, que lo califica como \"una clara provocación contrarrevolucionaria\"",
@@ -58,11 +58,18 @@
       "resumen": "El Banco Central Europeo adapta su política monetaria por el incremento de la inflación y la guerra en Ucrania Rebaja sus previsiones de crecimiento del PIB de la eurozona al 2,8 % para este año Leer la noticia completa"
     },
     {
-      "titulo": "La alerta cuántica golpea a las criptomonedas y hunde el valor del bitcoin al mínimo de dos años",
-      "enlace": "https://www.elmundo.es/economia/2026/12/05/6b13e6c0e85ecebe058b458b.html",
+      "titulo": "El PSOE aceptará la fecha para la sucesión de Sánchez que decida la Gestora: \"No puede haber un cierre en falso\"",
+      "enlace": "https://www.elmundo.es/espana/2026/12/06/6b14432ffdddff247c8b457d.html",
       "fuente": "El Mundo",
-      "fecha": "2026-12-05T11:04:15Z",
-      "resumen": "Los inversores temen que los avances de la IA y la computación cuántica desborden los encriptados que protegen bitcoin o ethereum sin tiempo para migrar a sistemas más seguros. Leer"
+      "fecha": "2026-12-06T00:02:58Z",
+      "resumen": "El órgano de transición empezará a \"armar la oposición\" nombrando a los portavoces en las Cortes en una reunión convocada el próximo miércoles Leer"
+    },
+    {
+      "titulo": "Matt Calkins (Appian): \"La revolución de la IA aún no ha comenzado; le falta llegar a los trabajos más valiosos del mundo\"",
+      "enlace": "https://www.elmundo.es/economia/empresas/2026/12/06/6b12e5ddfdddff61768b4578.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-06T00:02:57Z",
+      "resumen": "El fundador y CEO de la tecnológica Appian, que cotiza en el Nasdaq, desafía la euforia de Silicon Valley y reivindica el control humano sobre las máquinas Leer"
     },
     {
       "titulo": "Los gráficos que muestran cómo Nvidia se convirtió en una máquina de hacer dinero valorada en billones de dólares",
@@ -70,13 +77,6 @@
       "fuente": "BBC Mundo",
       "fecha": "2026-12-05T23:06:24Z",
       "resumen": "En tan solo unos años, el fabricante de chips se convirtió en una de las empresas tecnológicas más importantes del mundo. La BBC analiza su espectacular ascenso."
-    },
-    {
-      "titulo": "El Barça golea sin piedad al Celta con la rabia de Gavi y otro doblete de Raphinha",
-      "enlace": "https://www.elmundo.es/deportes/futbol/primera-division/2026/12/05/6b14848dfdddff0e6e8b4570.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-05T22:10:45Z",
-      "resumen": "El sevillano abre el marcador al filo del descanso y el brasileño sentencia el triunfo tras entrar en el minuto 56 en el puesto de Gabriel Jesus. Leer"
     },
     {
       "titulo": "Qué puede cambiar para los inmigrantes en España tras la victoria de PP y Vox en las elecciones",
