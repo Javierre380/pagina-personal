@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-06T02:52:31Z",
+  "actualizado": "2026-12-06T03:55:02Z",
   "noticias": [
     {
       "titulo": "Juan Carlos I, sin intención de vivir en España con el nuevo Gobierno",
@@ -7,13 +7,6 @@
       "fuente": "El Mundo",
       "fecha": "2026-12-05T23:00:04Z",
       "resumen": "Aunque Feijóo se mostró abierto a su vuelta, de momento no está en sus planes Leer"
-    },
-    {
-      "titulo": "Abascal decide investir a Feijóo haya o no un acuerdo con el PP",
-      "enlace": "https://www.elmundo.es/espana/2026/12/05/6b142982fdddff1b3a8b4584.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-05T21:50:59Z",
-      "resumen": "Los líderes del PP y Vox han designado a sus equipos negociadores para pactar un programa de Gobierno. En el partido de Feijóo hay optimismo sobre un Gobierno de coalición, pero los de Abascal son más cautos. Leer"
     },
     {
       "titulo": "Una avioneta sobrevuela La Habana y lanza panfletos contra el gobierno cubano, que lo califica como \"una clara provocación contrarrevolucionaria\"",
@@ -49,6 +42,13 @@
       "fuente": "RTVE",
       "fecha": "2022-06-09T12:55:00Z",
       "resumen": "El Banco Central Europeo adapta su política monetaria por el incremento de la inflación y la guerra en Ucrania Rebaja sus previsiones de crecimiento del PIB de la eurozona al 2,8 % para este año Leer la noticia completa"
+    },
+    {
+      "titulo": "Abascal decide investir a Feijóo haya o no un acuerdo con el PP",
+      "enlace": "https://www.elmundo.es/espana/2026/12/05/6b142982fdddff1b3a8b4584.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-05T21:50:59Z",
+      "resumen": "Los líderes del PP y Vox han designado a sus equipos negociadores para pactar un programa de Gobierno. En el partido de Feijóo hay optimismo sobre un Gobierno de coalición, pero los de Abascal son más cautos. Leer"
     },
     {
       "titulo": "Ejecutan a Nidal Hasan, el primer militar ajusticiado en EE.UU. con pelotón de fusilamiento desde la II Guerra Mundial",
