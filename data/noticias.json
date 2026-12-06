@@ -1,13 +1,6 @@
 {
-  "actualizado": "2026-12-06T14:46:36Z",
+  "actualizado": "2026-12-06T16:44:43Z",
   "noticias": [
-    {
-      "titulo": "Feijóo pide que se investiguen las elecciones en Melilla: \"No es un resultado normal ni hubo participación normal\"",
-      "enlace": "https://www.elmundo.es/espana/2026/12/06/6b156dedfc6c83cc0c8b4581.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-06T14:35:48Z",
-      "resumen": "El sábado Vox solicitó a la Junta Electoral que anulara los resultados en mesas de barrios musulmanes de la ciudad autónoma Leer"
-    },
     {
       "titulo": "Feijóo aboga por un \"Gobierno de coalición consolidado\" que dé \"estabilidad\" a la nación y Sánchez se despide reivindicando el país que deja a su sucesor",
       "enlace": "https://www.elmundo.es/espana/2026/12/06/6b152839e4d4d80f3d8b45a3.html",
@@ -65,6 +58,20 @@
       "resumen": "El Banco Central Europeo adapta su política monetaria por el incremento de la inflación y la guerra en Ucrania Rebaja sus previsiones de crecimiento del PIB de la eurozona al 2,8 % para este año Leer la noticia completa"
     },
     {
+      "titulo": "Los diputados de Bennett se suman al partido de Eisenkot a la espera de la formación de su Gobierno",
+      "enlace": "https://www.elmundo.es/internacional/2026/12/06/6b152cece9cf4a2d7a8b4573.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-06T09:39:54Z",
+      "resumen": "El líder centrista podría anunciar este domingo que ha logrado formar Ejecutivo antes del vencimiento del mandato esta medianoche Leer"
+    },
+    {
+      "titulo": "\"Del eco-turismo al ego-turismo\": el desplome de visitantes en Tulum y cómo este paraíso mexicano busca renovarse en plena crisis",
+      "enlace": "https://www.bbc.com/mundo/articles/cj5y1xkyny3vo?at_medium=RSS&at_campaign=rss",
+      "fuente": "BBC Mundo",
+      "fecha": "2026-12-06T16:04:06Z",
+      "resumen": "El famoso destino turístico en el Caribe mexicano sufrió una fuerte crisis que tiene múltiples causas. Los tulumnenses se preguntan qué falló y qué deben corregir. Estuvimos allá."
+    },
+    {
       "titulo": "Ejecutan a Nidal Hasan, el primer militar ajusticiado en EE.UU. con pelotón de fusilamiento desde la II Guerra Mundial",
       "enlace": "https://www.bbc.com/mundo/articles/cmgrez1dkq4po?at_medium=RSS&at_campaign=rss",
       "fuente": "BBC Mundo",
@@ -77,13 +84,6 @@
       "fuente": "BBC Mundo",
       "fecha": "2026-12-06T11:57:05Z",
       "resumen": "La película \"Elsinore\" revive la última actuación del actor escocés, quien pasó a la historia por su papel en \"Carros de Fuego\"."
-    },
-    {
-      "titulo": "7 lecciones de Warren Buffett, el magnate que comenzó a invertir a los 11 años y se retiró con una fortuna de más de US$150 mil millones",
-      "enlace": "https://www.bbc.com/mundo/articles/ck879lwv4g08o?at_medium=RSS&at_campaign=rss",
-      "fuente": "BBC Mundo",
-      "fecha": "2026-12-06T10:55:27Z",
-      "resumen": "Buffett desarrolló su propia forma de gestionar negocios, centrándose en inversiones a largo plazo y evitando la compra y venta rápida de acciones."
     }
   ]
 }
