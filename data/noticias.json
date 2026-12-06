@@ -1,6 +1,13 @@
 {
-  "actualizado": "2026-12-06T08:25:24Z",
+  "actualizado": "2026-12-06T10:35:30Z",
   "noticias": [
+    {
+      "titulo": "Los diputados de Bennett se suman al partido de Eisenkot a la espera de la formación de su Gobierno",
+      "enlace": "https://www.elmundo.es/internacional/2026/12/06/6b152cece9cf4a2d7a8b4573.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-06T09:39:54Z",
+      "resumen": "El líder centrista podría anunciar este domingo que ha logrado formar Ejecutivo antes del vencimiento del mandato esta medianoche Leer"
+    },
     {
       "titulo": "Una avioneta sobrevuela La Habana y lanza panfletos contra el gobierno cubano, que lo califica como \"una clara provocación contrarrevolucionaria\"",
       "enlace": "https://www.bbc.com/mundo/articles/cq143r36l35eo?at_medium=RSS&at_campaign=rss",
@@ -44,13 +51,6 @@
       "resumen": "Aunque Feijóo se mostró abierto a su vuelta, de momento no está en sus planes Leer"
     },
     {
-      "titulo": "Feijóo alerta a la cúpula del PP sobre la herencia económica que se va a encontrar: \"No sabemos lo que hay\"",
-      "enlace": "https://www.elmundo.es/espana/2026/12/06/6b143ea6e4d4d8fc4b8b4588.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-06T00:02:57Z",
-      "resumen": "Transmite que no se \"fía\" del gasto que va a recibir, pero ordena trabajo y no quejas Leer"
-    },
-    {
       "titulo": "Abascal decide investir a Feijóo haya o no un acuerdo con el PP",
       "enlace": "https://www.elmundo.es/espana/2026/12/05/6b142982fdddff1b3a8b4584.html",
       "fuente": "El Mundo",
@@ -65,25 +65,25 @@
       "resumen": "El excomandante del Ejército de EE.UU y autor del ataque en Fort Hood, fue ejecutado este sábado a las 19:00 GMT, en la misma base militar de Texas donde, en 2009, mató a 13 soldados desarmados e hirió a decenas más."
     },
     {
+      "titulo": "Multitudes se congregan en Bondi Beach, Australia, para conmemorar el primer aniversario de un tiroteo masivo durante una celebración de Hanukkah",
+      "enlace": "https://www.bbc.com/mundo/articles/cm93rwrgn2eno?at_medium=RSS&at_campaign=rss",
+      "fuente": "BBC Mundo",
+      "fecha": "2026-12-06T10:31:34Z",
+      "resumen": "La congregación conmemora el ataque del 14 de diciembre de 2025, el peor tiroteo masivo en Australia en casi tres décadas, que dejó 15 muertos, entre ellos una niña de 10 años."
+    },
+    {
+      "titulo": "Por qué no hay una palabra que signifique \"por favor\" en los idiomas nórdicos",
+      "enlace": "https://www.bbc.com/mundo/articles/ck9qzxyp5x2xo?at_medium=RSS&at_campaign=rss",
+      "fuente": "BBC Mundo",
+      "fecha": "2026-12-06T10:00:06Z",
+      "resumen": "Que no tengan una palabra específica no significa que la corrección y los buenos modales no sean apreciados en Suecia, Finlandia, Noruega y Dinamarca."
+    },
+    {
       "titulo": "EEUU fusila a Nidal Hasan, el responsable de la matanza de Fort Hood",
       "enlace": "https://www.elmundo.es/internacional/2026/12/05/6b1468adfdddffc3248b459b.html",
       "fuente": "El Mundo",
       "fecha": "2026-12-06T07:45:12Z",
       "resumen": "Es la primera ejecución militar desde 1961 y el Hasan es el primer militar ejecutado por un pelotón de fusilamiento desde 1945, tras matar a 13 compañeros y herir a otras 31 personas en 2009 Leer"
-    },
-    {
-      "titulo": "Los datos satelitales que muestran la rapidez con la que se están hundiendo algunas ciudades de África",
-      "enlace": "https://www.bbc.com/mundo/articles/cwp9d84x93v0o?at_medium=RSS&at_campaign=rss",
-      "fuente": "BBC Mundo",
-      "fecha": "2026-12-06T04:17:25Z",
-      "resumen": "Un estudio revela que la subsidencia en ciudades como Lagos y Alejandría avanza más rápido de lo que se pensaba."
-    },
-    {
-      "titulo": "Qué puede cambiar para los inmigrantes en España tras la victoria de PP y Vox en las elecciones",
-      "enlace": "https://www.bbc.com/mundo/articles/ck24e6dmjdglo?at_medium=RSS&at_campaign=rss",
-      "fuente": "BBC Mundo",
-      "fecha": "2026-12-04T05:01:09Z",
-      "resumen": "El tema migratorio fue clave durante la campaña electoral en España y Vox ya adelantó que sus líneas clave serán la \"prioridad nacional\" y la \"remigración\"."
     }
   ]
 }
