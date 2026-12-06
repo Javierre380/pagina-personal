@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-06T03:55:02Z",
+  "actualizado": "2026-12-06T04:59:46Z",
   "noticias": [
     {
       "titulo": "Juan Carlos I, sin intención de vivir en España con el nuevo Gobierno",
@@ -58,6 +58,13 @@
       "resumen": "El excomandante del Ejército de EE.UU y autor del ataque en Fort Hood, fue ejecutado este sábado a las 19:00 GMT, en la misma base militar de Texas donde, en 2009, mató a 13 soldados desarmados e hirió a decenas más."
     },
     {
+      "titulo": "Los datos satelitales que muestran la rapidez con la que se están hundiendo algunas ciudades de África",
+      "enlace": "https://www.bbc.com/mundo/articles/cwp9d84x93v0o?at_medium=RSS&at_campaign=rss",
+      "fuente": "BBC Mundo",
+      "fecha": "2026-12-06T04:17:25Z",
+      "resumen": "Un estudio revela que la subsidencia en ciudades como Lagos y Alejandría avanza más rápido de lo que se pensaba."
+    },
+    {
       "titulo": "El PSOE aceptará la fecha para la sucesión de Sánchez que decida la Gestora: \"No puede haber un cierre en falso\"",
       "enlace": "https://www.elmundo.es/espana/2026/12/06/6b14432ffdddff247c8b457d.html",
       "fuente": "El Mundo",
@@ -77,13 +84,6 @@
       "fuente": "BBC Mundo",
       "fecha": "2026-12-05T23:06:24Z",
       "resumen": "En tan solo unos años, el fabricante de chips se convirtió en una de las empresas tecnológicas más importantes del mundo. La BBC analiza su espectacular ascenso."
-    },
-    {
-      "titulo": "Qué puede cambiar para los inmigrantes en España tras la victoria de PP y Vox en las elecciones",
-      "enlace": "https://www.bbc.com/mundo/articles/ck24e6dmjdglo?at_medium=RSS&at_campaign=rss",
-      "fuente": "BBC Mundo",
-      "fecha": "2026-12-04T05:01:09Z",
-      "resumen": "El tema migratorio fue clave durante la campaña electoral en España y Vox ya adelantó que sus líneas clave serán la \"prioridad nacional\" y la \"remigración\"."
     }
   ]
 }
