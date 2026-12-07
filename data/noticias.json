@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-07T21:55:41Z",
+  "actualizado": "2026-12-07T22:59:35Z",
   "noticias": [
     {
       "titulo": "Trump chantajea a los Demócratas en la negociación presupuestaria: \"Si fuerzan un cierre del Gobierno, nos veremos obligados a retirar nuestras tropas, incluidas Ucrania y la OTAN\"",
@@ -7,13 +7,6 @@
       "fuente": "El Mundo",
       "fecha": "2026-12-07T20:30:48Z",
       "resumen": "Si se produjera, sería el cuarto desde que Trump regresara a la Casa Blanca en enero de 2025 Leer"
-    },
-    {
-      "titulo": "El ministro de Defensa israelí acusa a Eisenkot de \"apresurarse\" a la investidura de Gobierno para evitar un posible ataque en Irán",
-      "enlace": "https://www.elmundo.es/internacional/2026/12/07/6b16e02ee4d4d86e7f8b456d.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-07T16:51:34Z",
-      "resumen": "El líder centrista replica que Katz miente y dice que él nunca permitirá que \"las consideraciones políticas influyan en las decisiones sobre la seguridad de Israel\" Leer"
     },
     {
       "titulo": "Ucrania - Rusia, última hora de la guerra | Zelenski anuncia nuevas sanciones contra Putin y sus principales aliados en el Kremlin",
@@ -44,6 +37,13 @@
       "resumen": "El Banco Central Europeo adapta su política monetaria por el incremento de la inflación y la guerra en Ucrania Rebaja sus previsiones de crecimiento del PIB de la eurozona al 2,8 % para este año Leer la noticia completa"
     },
     {
+      "titulo": "El ministro de Defensa israelí acusa a Eisenkot de \"apresurarse\" a la investidura de Gobierno para evitar un posible ataque en Irán",
+      "enlace": "https://www.elmundo.es/internacional/2026/12/07/6b16e02ee4d4d86e7f8b456d.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-07T16:51:34Z",
+      "resumen": "El líder centrista replica que Katz miente y dice que él nunca permitirá que \"las consideraciones políticas influyan en las decisiones sobre la seguridad de Israel\" Leer"
+    },
+    {
       "titulo": "Así será la gestión de Hernández de Cos al frente del BCE: actuará \"con contundencia\" ante la inflación y ve \"crítico\" que los países rebajen su deuda pública",
       "enlace": "https://www.elmundo.es/economia/2026/12/07/6b16c4a221efa01c1d8b4590.html",
       "fuente": "El Mundo",
@@ -65,25 +65,25 @@
       "resumen": "Por primera vez en casi una década las autoridades venezolanas presentaron un informe sobre el estado de las cuentas públicas, revelando la existencia de la mayor deuda externa del mundo."
     },
     {
+      "titulo": "El homenaje de Banksy al fallecido actor Michael Caine que apareció en Londres",
+      "enlace": "https://www.bbc.com/mundo/articles/cqde15wlx7ejo?at_medium=RSS&at_campaign=rss",
+      "fuente": "BBC Mundo",
+      "fecha": "2026-12-07T22:52:58Z",
+      "resumen": "El grafiti apareció en una pared de ladrillos de la capital británica y utiliza dos cámaras de seguridad como ojos."
+    },
+    {
+      "titulo": "Por qué se reinició la búsqueda del vuelo MH370 más de una década después de que desapareciera",
+      "enlace": "https://www.bbc.com/mundo/articles/c9p83dln0152o?at_medium=RSS&at_campaign=rss",
+      "fuente": "BBC Mundo",
+      "fecha": "2026-12-07T22:15:50Z",
+      "resumen": "El avión de Malaysia Airlines desapareció en 2014, desencadenando una de las mayores operaciones de búsqueda en la historia de la aviación."
+    },
+    {
       "titulo": "La asesina que se escapó de una prisión en Bélgica intercambiándose la ropa con su hija",
       "enlace": "https://www.bbc.com/mundo/articles/cm20vdyv7nv1o?at_medium=RSS&at_campaign=rss",
       "fuente": "BBC Mundo",
       "fecha": "2026-12-07T21:46:00Z",
       "resumen": "Jessica Lancini cumplía una condena de 30 años de prisión cerca de Bruselas por el asesinato de su exmarido en 2019."
-    },
-    {
-      "titulo": "\"Tengo 21 años y me diagnosticaron un cáncer incurable en el intestino. Nunca se es demasiado joven para esta enfermedad\"",
-      "enlace": "https://www.bbc.com/mundo/articles/c61wr4lr94jwo?at_medium=RSS&at_campaign=rss",
-      "fuente": "BBC Mundo",
-      "fecha": "2026-12-07T19:31:19Z",
-      "resumen": "Sophie es una de las personas jóvenes, cada vez más numerosas, a las que se les ha diagnosticado cáncer de intestino."
-    },
-    {
-      "titulo": "Los restos de 6 indígenas devueltos por Francia a Sudamérica que rememoran la infame historia de los zoológicos humanos en Europa",
-      "enlace": "https://www.bbc.com/mundo/articles/c5j9m480mzl9o?at_medium=RSS&at_campaign=rss",
-      "fuente": "BBC Mundo",
-      "fecha": "2026-12-07T17:30:46Z",
-      "resumen": "Fueron llevados a Europa para ser exhibidos como parte de muestras de personas de otras etnias. Muchos murieron en esos lugares."
     }
   ]
 }
