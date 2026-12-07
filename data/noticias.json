@@ -1,6 +1,27 @@
 {
-  "actualizado": "2026-12-06T23:41:49Z",
+  "actualizado": "2026-12-07T01:02:09Z",
   "noticias": [
+    {
+      "titulo": "Jóvenes, mujeres y pensionistas, los más insatisfechos tras el 29-N",
+      "enlace": "https://www.elmundo.es/espana/encuestas/2026/12/07/6b159d46e4d4d81f0e8b4596.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-07T00:00:40Z",
+      "resumen": "Las elecciones no han zanjado la división de la ciudadanía. Evitar que triunfara el partido rival fue la principal motivación para el 36% y el 41% de los votantes del PP trató de poner nota de castigo al Gobierno Leer"
+    },
+    {
+      "titulo": "El grito de las urnas contra el PSOE y Pedro Sánchez tras la dana: \"La sensación de abandono no se ha olvidado\"",
+      "enlace": "https://www.elmundo.es/comunidad-valenciana/2026/12/07/6b15ac67e9cf4af6548b4570.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-06T23:53:06Z",
+      "resumen": "Ha perdido las elecciones en nueve de los diez municipios que más fondos de reconstrucción han recibido, como Aldaia o Benetússer, donde gobiernan. \"Quien no gestiona, no se equivoca\", explican los alcaldes sobre el auge de Vox. Leer"
+    },
+    {
+      "titulo": "España y Argelia aumentan la capacidad de su gasoducto \"al máximo posible\" y abren el primer frente energético a Feijóo",
+      "enlace": "https://www.elmundo.es/economia/empresas/2026/12/07/6b11996ee4d4d8dc338b45a1.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-06T23:49:59Z",
+      "resumen": "El compromiso que Sánchez selló en Argel en julio se ha traducido en una ampliación del Medgaz del 7%, pero con un permiso temporal que tendrá que renovar el nuevo Gobierno Leer"
+    },
     {
       "titulo": "EE.UU. derribó por error uno de sus propios cazas F-16 cerca del estrecho de Ormuz",
       "enlace": "https://www.elmundo.es/internacional/2026/12/06/6b15e1f7e4d4d8b6368b4572.html",
@@ -9,32 +30,11 @@
       "resumen": "El Gobierno afirma que la investigación del incidente está abierta y que el piloto afectado está en buenas condiciones Leer"
     },
     {
-      "titulo": "Washington habría advertido a Machado por los acuerdos petroleros y apostaría por retrasar las elecciones a 2028",
-      "enlace": "https://www.elmundo.es/internacional/2026/12/06/6b15da61e85ece1f648b4572.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-06T22:01:02Z",
-      "resumen": "La Casa Blanca quiere frenar cualquier intento de alterar lo que Trump considera uno de los mayores éxitos de su presidencia Leer"
-    },
-    {
-      "titulo": "El primer ministro británico dice que \"no confraternizará con Vox\" si entra en el Gobierno",
-      "enlace": "https://www.elmundo.es/espana/2026/12/06/6b1589a5e9cf4a552f8b456e.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-06T21:02:00Z",
-      "resumen": "Andy Burnham promete en Westminster \"desafiar las políticas\" de la formación española, de Marine Le Pen y de la derecha radical alemana tras una pregunta de los conservadores Leer"
-    },
-    {
       "titulo": "Eisenkot anuncia que está preparado para formar gobierno en Israel y reemplazar a Netanyahu",
       "enlace": "https://www.bbc.com/mundo/articles/c6n90qg8yj2qo?at_medium=RSS&at_campaign=rss",
       "fuente": "BBC Mundo",
       "fecha": "2026-12-06T20:15:44Z",
       "resumen": "Gadi Eisenkot afirma contar con el respaldo para formar un nuevo gobierno israelí, que deberá ser sometido a votación en la Knéset antes de ser confirmado."
-    },
-    {
-      "titulo": "Eisenkot anuncia que ha formado Gobierno y abre la vía a una investidura sin Netanyahu",
-      "enlace": "https://www.elmundo.es/internacional/2026/12/06/6b15af0ce9cf4adc4d8b4572.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-06T19:42:06Z",
-      "resumen": "El líder centrista aspira a sacar adelante en los próximos días un Gobierno en minoría en una ajustada votación parlamentaria Leer"
     },
     {
       "titulo": "Ucrania - Rusia, última hora de la guerra | Zelenski anuncia nuevas sanciones contra Putin y sus principales aliados en el Kremlin",
@@ -72,18 +72,18 @@
       "resumen": "El padre de Greta Otteson sigue buscando respuestas dos años después de que una bebida que contenía metanol envenenara a su hija y a su prometido."
     },
     {
-      "titulo": "Irán permitirá a las mujeres conducir motocicletas, solo si usan hiyab",
-      "enlace": "https://www.bbc.com/mundo/articles/c6x294ljjz57o?at_medium=RSS&at_campaign=rss",
-      "fuente": "BBC Mundo",
-      "fecha": "2026-12-06T17:46:49Z",
-      "resumen": "Teherán ha puesto en marcha un programa que permite a las mujeres obtener un permiso de conducir motocicletas, sujeto a condiciones impuestas por la policía."
-    },
-    {
       "titulo": "Ejecutan a Nidal Hasan, el primer militar ajusticiado en EE.UU. con pelotón de fusilamiento desde la II Guerra Mundial",
       "enlace": "https://www.bbc.com/mundo/articles/cmgrez1dkq4po?at_medium=RSS&at_campaign=rss",
       "fuente": "BBC Mundo",
       "fecha": "2026-12-05T20:44:07Z",
       "resumen": "El excomandante del Ejército de EE.UU y autor del ataque en Fort Hood, fue ejecutado este sábado a las 19:00 GMT, en la misma base militar de Texas donde, en 2009, mató a 13 soldados desarmados e hirió a decenas más."
+    },
+    {
+      "titulo": "Qué puede cambiar para los inmigrantes en España tras la victoria de PP y Vox en las elecciones",
+      "enlace": "https://www.bbc.com/mundo/articles/ck24e6dmjdglo?at_medium=RSS&at_campaign=rss",
+      "fuente": "BBC Mundo",
+      "fecha": "2026-12-04T05:01:09Z",
+      "resumen": "El tema migratorio fue clave durante la campaña electoral en España y Vox ya adelantó que sus líneas clave serán la \"prioridad nacional\" y la \"remigración\"."
     }
   ]
 }
