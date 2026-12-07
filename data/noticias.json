@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-07T05:17:31Z",
+  "actualizado": "2026-12-07T06:42:56Z",
   "noticias": [
     {
       "titulo": "Jóvenes, mujeres y pensionistas, los más insatisfechos tras el 29-N",
@@ -14,20 +14,6 @@
       "fuente": "El Mundo",
       "fecha": "2026-12-07T01:11:11Z",
       "resumen": "El líder centrista aspira a sacar adelante en los próximos días un Gobierno en minoría en una ajustada votación parlamentaria Leer"
-    },
-    {
-      "titulo": "El grito de las urnas contra el PSOE y Pedro Sánchez tras la dana: \"La sensación de abandono no se ha olvidado\"",
-      "enlace": "https://www.elmundo.es/comunidad-valenciana/2026/12/07/6b15ac67e9cf4af6548b4570.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-06T23:53:06Z",
-      "resumen": "Ha perdido las elecciones en nueve de los diez municipios que más fondos de reconstrucción han recibido, como Aldaia o Benetússer, donde gobiernan. \"Quien no gestiona, no se equivoca\", explican los alcaldes sobre el auge de Vox. Leer"
-    },
-    {
-      "titulo": "España y Argelia aumentan la capacidad de su gasoducto \"al máximo posible\" y abren el primer frente energético a Feijóo",
-      "enlace": "https://www.elmundo.es/economia/empresas/2026/12/07/6b11996ee4d4d8dc338b45a1.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-06T23:49:59Z",
-      "resumen": "El compromiso que Sánchez selló en Argel en julio se ha traducido en una ampliación del Medgaz del 7%, pero con un permiso temporal que tendrá que renovar el nuevo Gobierno Leer"
     },
     {
       "titulo": "Ucrania - Rusia, última hora de la guerra | Zelenski anuncia nuevas sanciones contra Putin y sus principales aliados en el Kremlin",
@@ -56,6 +42,20 @@
       "fuente": "RTVE",
       "fecha": "2022-06-09T12:55:00Z",
       "resumen": "El Banco Central Europeo adapta su política monetaria por el incremento de la inflación y la guerra en Ucrania Rebaja sus previsiones de crecimiento del PIB de la eurozona al 2,8 % para este año Leer la noticia completa"
+    },
+    {
+      "titulo": "El grito de las urnas contra el PSOE y Pedro Sánchez tras la dana: \"La sensación de abandono no se ha olvidado\"",
+      "enlace": "https://www.elmundo.es/comunidad-valenciana/2026/12/07/6b15ac67e9cf4af6548b4570.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-06T23:53:06Z",
+      "resumen": "Ha perdido las elecciones en nueve de los diez municipios que más fondos de reconstrucción han recibido, como Aldaia o Benetússer, donde gobiernan. \"Quien no gestiona, no se equivoca\", explican los alcaldes sobre el auge de Vox. Leer"
+    },
+    {
+      "titulo": "España y Argelia aumentan la capacidad de su gasoducto \"al máximo posible\" y abren el primer frente energético a Feijóo",
+      "enlace": "https://www.elmundo.es/economia/empresas/2026/12/07/6b11996ee4d4d8dc338b45a1.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-06T23:49:59Z",
+      "resumen": "El compromiso que Sánchez selló en Argel en julio se ha traducido en una ampliación del Medgaz del 7%, pero con un permiso temporal que tendrá que renovar el nuevo Gobierno Leer"
     },
     {
       "titulo": "Eisenkot anuncia que está preparado para formar gobierno en Israel y reemplazar a Netanyahu",
