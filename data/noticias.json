@@ -1,19 +1,19 @@
 {
-  "actualizado": "2026-12-07T16:40:43Z",
+  "actualizado": "2026-12-07T17:59:54Z",
   "noticias": [
     {
-      "titulo": "Así será la gestión de Hernández de Cos al frente del BCE: \"Actuar con contundencia\" ante la inflación y ve \"crítico\" que los países rebajan su deuda pública",
+      "titulo": "El ministro de Defensa israelí acusa a Eisenkot de \"apresurarse\" a la investidura de Gobierno para evitar un posible ataque en Irán",
+      "enlace": "https://www.elmundo.es/internacional/2026/12/07/6b16e02ee4d4d86e7f8b456d.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-07T16:51:34Z",
+      "resumen": "El líder centrista replica que Katz miente y dice que él nunca permitirá que \"las consideraciones políticas influyan en las decisiones sobre la seguridad de Israel\" Leer"
+    },
+    {
+      "titulo": "Así será la gestión de Hernández de Cos al frente del BCE: actuará \"con contundencia\" ante la inflación y ve \"crítico\" que los países rebajen su deuda pública",
       "enlace": "https://www.elmundo.es/economia/2026/12/07/6b16c4a221efa01c1d8b4590.html",
       "fuente": "El Mundo",
       "fecha": "2026-12-07T15:45:51Z",
-      "resumen": "El ex gobernador del Banco de España respalda la política de subida de tipos marcada por su antecesora Lagarde, y también ha dado una gran importancia al impacto de la IA sobre la economía Leer"
-    },
-    {
-      "titulo": "Shirin Ebadi, Premio Nobel de la Paz: \"El gobierno de Irán es hoy más peligroso que el de Corea del Norte. Espero no tener que presenciar otro Hitler\"",
-      "enlace": "https://www.elmundo.es/la-lectura/2026/12/06/6b095cbae4d4d8fc078b459a.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-06T21:21:10Z",
-      "resumen": "Fue la primera jueza de Irán, pero tras la Revolución Islámica la destituyeron. Recibió el Nobel de la Paz en 2003 y se exilió en Londres. Hoy apoya sin fisuras la intervención de EEUU en su país: \"No defiendo la guerra, pero sin duda, ha debilitado al régimen\" Leer"
+      "resumen": "El ex gobernador se pone el traje de 'halcón' monetario y respalda la política de subida de tipos marcada por Lagarde. Y quiere también \"mejorar el atractivo de Europa para la inversión\" Leer"
     },
     {
       "titulo": "Marlaska no recogerá su acta de diputado y se incorporará al Tribunal Supremo",
@@ -28,13 +28,6 @@
       "fuente": "El Mundo",
       "fecha": "2026-12-07T13:32:14Z",
       "resumen": "Carlos Adolfo Benet es el único superviviente del escándalo de 1989. Asegura que, aunque los socialistas \"siempre han hecho trampa\", esta vez han ganado las elecciones gracias al líder de los musulmanes, que no ha podido presentarse al estar condenado por manipular comicios Leer"
-    },
-    {
-      "titulo": "Cómo afectará la deuda de 242% del PIB reconocida por el chavismo a la recuperación de la economía de Venezuela",
-      "enlace": "https://www.bbc.com/mundo/articles/crkgv1522zqjo?at_medium=RSS&at_campaign=rss",
-      "fuente": "BBC Mundo",
-      "fecha": "2026-12-07T11:57:14Z",
-      "resumen": "Por primera vez en casi una década las autoridades venezolanas presentaron un informe sobre el estado de las cuentas públicas, revelando la existencia de la mayor deuda externa del mundo."
     },
     {
       "titulo": "Ucrania - Rusia, última hora de la guerra | Zelenski anuncia nuevas sanciones contra Putin y sus principales aliados en el Kremlin",
@@ -65,6 +58,20 @@
       "resumen": "El Banco Central Europeo adapta su política monetaria por el incremento de la inflación y la guerra en Ucrania Rebaja sus previsiones de crecimiento del PIB de la eurozona al 2,8 % para este año Leer la noticia completa"
     },
     {
+      "titulo": "Cómo afectará la deuda de 242% del PIB reconocida por el chavismo a la recuperación de la economía de Venezuela",
+      "enlace": "https://www.bbc.com/mundo/articles/crkgv1522zqjo?at_medium=RSS&at_campaign=rss",
+      "fuente": "BBC Mundo",
+      "fecha": "2026-12-07T11:57:14Z",
+      "resumen": "Por primera vez en casi una década las autoridades venezolanas presentaron un informe sobre el estado de las cuentas públicas, revelando la existencia de la mayor deuda externa del mundo."
+    },
+    {
+      "titulo": "Los restos de 6 indígenas devueltos por Francia a Sudamérica que rememoran la infame historia de los zoológicos humanos en Europa",
+      "enlace": "https://www.bbc.com/mundo/articles/c5j9m480mzl9o?at_medium=RSS&at_campaign=rss",
+      "fuente": "BBC Mundo",
+      "fecha": "2026-12-07T17:30:46Z",
+      "resumen": "Fueron llevados a Europa para ser exhibidos como parte de muestras de personas de otras etnias. Muchos murieron en esos lugares."
+    },
+    {
       "titulo": "\"La Odisea\", \"La bola negra\" y \"La invitación\" dominan las nominaciones de los Globos de Oro: esta es la lista completa de candidaturas de 2027",
       "enlace": "https://www.bbc.com/mundo/articles/c54gnwnj7lp7o?at_medium=RSS&at_campaign=rss",
       "fuente": "BBC Mundo",
@@ -77,13 +84,6 @@
       "fuente": "BBC Mundo",
       "fecha": "2026-12-06T20:15:44Z",
       "resumen": "Gadi Eisenkot afirma contar con el respaldo para formar un nuevo gobierno israelí, que deberá ser sometido a votación en la Knéset antes de ser confirmado."
-    },
-    {
-      "titulo": "Denuncian que mercenarios colombianos fueron entrenados por Emiratos Árabes Unidos para una fuerza acusada de cometer atrocidades en Sudán",
-      "enlace": "https://www.bbc.com/mundo/articles/crx27w077ge6o?at_medium=RSS&at_campaign=rss",
-      "fuente": "BBC Mundo",
-      "fecha": "2026-12-07T11:29:05Z",
-      "resumen": "La investigación señala que fueron entrenados en Abu Dabi y después enviados al país africano."
     }
   ]
 }
