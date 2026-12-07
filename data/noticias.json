@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-07T06:42:56Z",
+  "actualizado": "2026-12-07T08:42:07Z",
   "noticias": [
     {
       "titulo": "Jóvenes, mujeres y pensionistas, los más insatisfechos tras el 29-N",
@@ -7,13 +7,6 @@
       "fuente": "El Mundo",
       "fecha": "2026-12-07T00:00:40Z",
       "resumen": "Las elecciones no han zanjado la división de la ciudadanía. Evitar que triunfara el partido rival fue la principal motivación para el 36% y el 41% de los votantes del PP trató de poner nota de castigo al Gobierno Leer"
-    },
-    {
-      "titulo": "Eisenkot anuncia que ha formado Gobierno y abre la vía a una investidura sin Netanyahu",
-      "enlace": "https://www.elmundo.es/internacional/2026/12/06/6b15af0ce9cf4adc4d8b4572.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-07T01:11:11Z",
-      "resumen": "El líder centrista aspira a sacar adelante en los próximos días un Gobierno en minoría en una ajustada votación parlamentaria Leer"
     },
     {
       "titulo": "Ucrania - Rusia, última hora de la guerra | Zelenski anuncia nuevas sanciones contra Putin y sus principales aliados en el Kremlin",
@@ -44,6 +37,13 @@
       "resumen": "El Banco Central Europeo adapta su política monetaria por el incremento de la inflación y la guerra en Ucrania Rebaja sus previsiones de crecimiento del PIB de la eurozona al 2,8 % para este año Leer la noticia completa"
     },
     {
+      "titulo": "Eisenkot anuncia que ha formado Gobierno y abre la vía a una investidura sin Netanyahu",
+      "enlace": "https://www.elmundo.es/internacional/2026/12/06/6b15af0ce9cf4adc4d8b4572.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-07T01:11:11Z",
+      "resumen": "El líder centrista aspira a sacar adelante en los próximos días un Gobierno en minoría en una ajustada votación parlamentaria Leer"
+    },
+    {
       "titulo": "El grito de las urnas contra el PSOE y Pedro Sánchez tras la dana: \"La sensación de abandono no se ha olvidado\"",
       "enlace": "https://www.elmundo.es/comunidad-valenciana/2026/12/07/6b15ac67e9cf4af6548b4570.html",
       "fuente": "El Mundo",
@@ -72,18 +72,18 @@
       "resumen": "Los grupos yihadistas parecen estar centrándose en problemas locales en lugar de en el terrorismo global. ¿Significa esto un cambio real?"
     },
     {
-      "titulo": "Indignación y tristeza en Nueva York por la muerte de un chef chino golpeado por un grupo de adolescentes",
-      "enlace": "https://www.bbc.com/mundo/articles/cq4gnv9zrrzyo?at_medium=RSS&at_campaign=rss",
-      "fuente": "BBC Mundo",
-      "fecha": "2026-12-07T01:19:43Z",
-      "resumen": "Liang Jie Cai, un chef de 42 años e inmigrante chino, viajaba en tren de regreso a casa después del trabajo cuando tres adolescentes lo atacaron en el metro."
-    },
-    {
       "titulo": "Ejecutan a Nidal Hasan, el primer militar ajusticiado en EE.UU. con pelotón de fusilamiento desde la II Guerra Mundial",
       "enlace": "https://www.bbc.com/mundo/articles/cmgrez1dkq4po?at_medium=RSS&at_campaign=rss",
       "fuente": "BBC Mundo",
       "fecha": "2026-12-05T20:44:07Z",
       "resumen": "El excomandante del Ejército de EE.UU y autor del ataque en Fort Hood, fue ejecutado este sábado a las 19:00 GMT, en la misma base militar de Texas donde, en 2009, mató a 13 soldados desarmados e hirió a decenas más."
+    },
+    {
+      "titulo": "Qué puede cambiar para los inmigrantes en España tras la victoria de PP y Vox en las elecciones",
+      "enlace": "https://www.bbc.com/mundo/articles/ck24e6dmjdglo?at_medium=RSS&at_campaign=rss",
+      "fuente": "BBC Mundo",
+      "fecha": "2026-12-04T05:01:09Z",
+      "resumen": "El tema migratorio fue clave durante la campaña electoral en España y Vox ya adelantó que sus líneas clave serán la \"prioridad nacional\" y la \"remigración\"."
     }
   ]
 }
