@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-07T08:42:07Z",
+  "actualizado": "2026-12-07T11:27:52Z",
   "noticias": [
     {
       "titulo": "Jóvenes, mujeres y pensionistas, los más insatisfechos tras el 29-N",
@@ -7,6 +7,13 @@
       "fuente": "El Mundo",
       "fecha": "2026-12-07T00:00:40Z",
       "resumen": "Las elecciones no han zanjado la división de la ciudadanía. Evitar que triunfara el partido rival fue la principal motivación para el 36% y el 41% de los votantes del PP trató de poner nota de castigo al Gobierno Leer"
+    },
+    {
+      "titulo": "PP y Vox impulsarán una Comisión de Investigación sobre las garantías del sistema electoral ante las \"irregularidades\" de la victoria del PSOE en Melilla",
+      "enlace": "https://www.elmundo.es/espana/2026/12/07/6b167b6de4d4d895318b457b.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-07T09:36:11Z",
+      "resumen": "Los partidos de Feijóo y Abascal adoptan su primera medida conjunta mientras negocian su acuerdo para un Gobierno de coalición Leer"
     },
     {
       "titulo": "Ucrania - Rusia, última hora de la guerra | Zelenski anuncia nuevas sanciones contra Putin y sus principales aliados en el Kremlin",
@@ -44,13 +51,6 @@
       "resumen": "El líder centrista aspira a sacar adelante en los próximos días un Gobierno en minoría en una ajustada votación parlamentaria Leer"
     },
     {
-      "titulo": "El grito de las urnas contra el PSOE y Pedro Sánchez tras la dana: \"La sensación de abandono no se ha olvidado\"",
-      "enlace": "https://www.elmundo.es/comunidad-valenciana/2026/12/07/6b15ac67e9cf4af6548b4570.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-06T23:53:06Z",
-      "resumen": "Ha perdido las elecciones en nueve de los diez municipios que más fondos de reconstrucción han recibido, como Aldaia o Benetússer, donde gobiernan. \"Quien no gestiona, no se equivoca\", explican los alcaldes sobre el auge de Vox. Leer"
-    },
-    {
       "titulo": "España y Argelia aumentan la capacidad de su gasoducto \"al máximo posible\" y abren el primer frente energético a Feijóo",
       "enlace": "https://www.elmundo.es/economia/empresas/2026/12/07/6b11996ee4d4d8dc338b45a1.html",
       "fuente": "El Mundo",
@@ -65,11 +65,18 @@
       "resumen": "Gadi Eisenkot afirma contar con el respaldo para formar un nuevo gobierno israelí, que deberá ser sometido a votación en la Knéset antes de ser confirmado."
     },
     {
-      "titulo": "¿Ha fallado el yihadismo global, o el extremismo islámico simplemente está cambiando de forma?",
-      "enlace": "https://www.bbc.com/mundo/articles/cmkgklygx545o?at_medium=RSS&at_campaign=rss",
+      "titulo": "Tempest: qué se sabe del avanzado avión de combate que desarrollan Reino Unido, Italia y Japón (y por qué dicen que será el último tripulado por humanos)",
+      "enlace": "https://www.bbc.com/mundo/articles/ckg5rgvyj9ljo?at_medium=RSS&at_campaign=rss",
       "fuente": "BBC Mundo",
-      "fecha": "2026-12-07T04:43:16Z",
-      "resumen": "Los grupos yihadistas parecen estar centrándose en problemas locales en lugar de en el terrorismo global. ¿Significa esto un cambio real?"
+      "fecha": "2026-12-07T11:25:57Z",
+      "resumen": "La futura aeronave no solo será prácticamente indetectable para los radares, sino que también podrá actuar como centro de mando para drones que la acompañen en combate."
+    },
+    {
+      "titulo": "Dejé que un agente de IA organizara mi vida y se volvió extrañamente protector conmigo",
+      "enlace": "https://www.bbc.com/mundo/articles/c3x29r1750rxo?at_medium=RSS&at_campaign=rss",
+      "fuente": "BBC Mundo",
+      "fecha": "2026-12-07T10:37:46Z",
+      "resumen": "¿Podría un agente de IA hacerme sentir como un maestro zen de la administración de mi vida? Durante un mes, le di acceso a mi tecnología y mis datos para ver qué sucedía."
     },
     {
       "titulo": "Ejecutan a Nidal Hasan, el primer militar ajusticiado en EE.UU. con pelotón de fusilamiento desde la II Guerra Mundial",
@@ -77,13 +84,6 @@
       "fuente": "BBC Mundo",
       "fecha": "2026-12-05T20:44:07Z",
       "resumen": "El excomandante del Ejército de EE.UU y autor del ataque en Fort Hood, fue ejecutado este sábado a las 19:00 GMT, en la misma base militar de Texas donde, en 2009, mató a 13 soldados desarmados e hirió a decenas más."
-    },
-    {
-      "titulo": "Qué puede cambiar para los inmigrantes en España tras la victoria de PP y Vox en las elecciones",
-      "enlace": "https://www.bbc.com/mundo/articles/ck24e6dmjdglo?at_medium=RSS&at_campaign=rss",
-      "fuente": "BBC Mundo",
-      "fecha": "2026-12-04T05:01:09Z",
-      "resumen": "El tema migratorio fue clave durante la campaña electoral en España y Vox ya adelantó que sus líneas clave serán la \"prioridad nacional\" y la \"remigración\"."
     }
   ]
 }
