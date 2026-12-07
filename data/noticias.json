@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-07T01:02:09Z",
+  "actualizado": "2026-12-07T02:31:09Z",
   "noticias": [
     {
       "titulo": "Jóvenes, mujeres y pensionistas, los más insatisfechos tras el 29-N",
@@ -7,6 +7,13 @@
       "fuente": "El Mundo",
       "fecha": "2026-12-07T00:00:40Z",
       "resumen": "Las elecciones no han zanjado la división de la ciudadanía. Evitar que triunfara el partido rival fue la principal motivación para el 36% y el 41% de los votantes del PP trató de poner nota de castigo al Gobierno Leer"
+    },
+    {
+      "titulo": "Eisenkot anuncia que ha formado Gobierno y abre la vía a una investidura sin Netanyahu",
+      "enlace": "https://www.elmundo.es/internacional/2026/12/06/6b15af0ce9cf4adc4d8b4572.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-07T01:11:11Z",
+      "resumen": "El líder centrista aspira a sacar adelante en los próximos días un Gobierno en minoría en una ajustada votación parlamentaria Leer"
     },
     {
       "titulo": "El grito de las urnas contra el PSOE y Pedro Sánchez tras la dana: \"La sensación de abandono no se ha olvidado\"",
@@ -21,20 +28,6 @@
       "fuente": "El Mundo",
       "fecha": "2026-12-06T23:49:59Z",
       "resumen": "El compromiso que Sánchez selló en Argel en julio se ha traducido en una ampliación del Medgaz del 7%, pero con un permiso temporal que tendrá que renovar el nuevo Gobierno Leer"
-    },
-    {
-      "titulo": "EE.UU. derribó por error uno de sus propios cazas F-16 cerca del estrecho de Ormuz",
-      "enlace": "https://www.elmundo.es/internacional/2026/12/06/6b15e1f7e4d4d8b6368b4572.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-06T22:32:56Z",
-      "resumen": "El Gobierno afirma que la investigación del incidente está abierta y que el piloto afectado está en buenas condiciones Leer"
-    },
-    {
-      "titulo": "Eisenkot anuncia que está preparado para formar gobierno en Israel y reemplazar a Netanyahu",
-      "enlace": "https://www.bbc.com/mundo/articles/c6n90qg8yj2qo?at_medium=RSS&at_campaign=rss",
-      "fuente": "BBC Mundo",
-      "fecha": "2026-12-06T20:15:44Z",
-      "resumen": "Gadi Eisenkot afirma contar con el respaldo para formar un nuevo gobierno israelí, que deberá ser sometido a votación en la Knéset antes de ser confirmado."
     },
     {
       "titulo": "Ucrania - Rusia, última hora de la guerra | Zelenski anuncia nuevas sanciones contra Putin y sus principales aliados en el Kremlin",
@@ -65,11 +58,18 @@
       "resumen": "El Banco Central Europeo adapta su política monetaria por el incremento de la inflación y la guerra en Ucrania Rebaja sus previsiones de crecimiento del PIB de la eurozona al 2,8 % para este año Leer la noticia completa"
     },
     {
-      "titulo": "Un limoncello envenenado mató a mi hija; dos años después, sigo luchando por la justicia",
-      "enlace": "https://www.bbc.com/mundo/articles/crx27w4e29jdo?at_medium=RSS&at_campaign=rss",
+      "titulo": "Eisenkot anuncia que está preparado para formar gobierno en Israel y reemplazar a Netanyahu",
+      "enlace": "https://www.bbc.com/mundo/articles/c6n90qg8yj2qo?at_medium=RSS&at_campaign=rss",
       "fuente": "BBC Mundo",
-      "fecha": "2026-12-06T19:25:51Z",
-      "resumen": "El padre de Greta Otteson sigue buscando respuestas dos años después de que una bebida que contenía metanol envenenara a su hija y a su prometido."
+      "fecha": "2026-12-06T20:15:44Z",
+      "resumen": "Gadi Eisenkot afirma contar con el respaldo para formar un nuevo gobierno israelí, que deberá ser sometido a votación en la Knéset antes de ser confirmado."
+    },
+    {
+      "titulo": "Indignación y tristeza en Nueva York por la muerte de un chef chino golpeado por un grupo de adolescentes",
+      "enlace": "https://www.bbc.com/mundo/articles/cq4gnv9zrrzyo?at_medium=RSS&at_campaign=rss",
+      "fuente": "BBC Mundo",
+      "fecha": "2026-12-07T01:19:43Z",
+      "resumen": "Liang Jie Cai, un chef de 42 años e inmigrante chino, viajaba en tren de regreso a casa después del trabajo cuando tres adolescentes lo atacaron en el metro."
     },
     {
       "titulo": "Ejecutan a Nidal Hasan, el primer militar ajusticiado en EE.UU. con pelotón de fusilamiento desde la II Guerra Mundial",
