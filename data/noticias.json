@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-08T17:06:11Z",
+  "actualizado": "2026-12-08T18:10:46Z",
   "noticias": [
     {
       "titulo": "Guerra abierta del narco a los guardias civiles en Huelva incluso fuera de servicio: \"Sé quién eres y a qué te dedicas\"",
@@ -16,6 +16,13 @@
       "resumen": "Los opositores intentaron impedir que la AfD formara su primer gobierno regional en Sajonia-Anhalt, en Alemania oriental, pero los legisladores finalmente votaron a favor de que su líder, Ulrich Siegmund, se convirtiera en primer ministro estatal."
     },
     {
+      "titulo": "Entrenándose para manejar el ejército de robots de Ucrania",
+      "enlace": "https://www.elmundo.es/internacional/2026/12/07/6b12929521efa005248b45bb.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-08T17:50:35Z",
+      "resumen": "La proliferación de los drones terrestres, que ya se cuentan por decenas de miles en esta guerra, lleva la instrucción sobre su manejo a las academias, mientras se multiplica su fabricación en todo el país Leer"
+    },
+    {
       "titulo": "Crisis entre Tajani y Meloni a cuenta de su acercamiento a Le Pen",
       "enlace": "https://www.elmundo.es/internacional/2026/12/08/6b182b31fdddff662e8b4579.html",
       "fuente": "El Mundo",
@@ -28,13 +35,6 @@
       "fuente": "El Mundo",
       "fecha": "2026-12-08T15:42:34Z",
       "resumen": "Al menos cinco diputados de otras formaciones lo han hecho posible en una votación secreta Leer"
-    },
-    {
-      "titulo": "El PP denunciará ante la Oficina Antifraude la adjudicación a dedo de una beca literaria del Ayuntamiento de Barcelona de hasta 80.000 euros",
-      "enlace": "https://www.elmundo.es/cataluna/2026/12/08/6b17f49421efa0fc7f8b4575.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-08T13:45:41Z",
-      "resumen": "El Gobierno municipal del PSC admite la concesión sin concurso público de la beca Narrar Barcelona a la escritora colombiana Piedad Bonnett para escribir una obra vinculada a la ciudad tras una estancia literaria de dos meses Leer"
     },
     {
       "titulo": "Ucrania - Rusia, última hora de la guerra | Zelenski anuncia nuevas sanciones contra Putin y sus principales aliados en el Kremlin",
@@ -72,18 +72,18 @@
       "resumen": "Excomandantes israelíes voluntarios están intentando detener los ataques contra los palestinos que recolectan aceitunas tras el aumento de la violencia de los colonos este año. Estuvimos allí."
     },
     {
+      "titulo": "\"Les molesta compartir el aire que respiran conmigo\": cómo el auge de la ultraderecha en Alemania está afectando a los migrantes latinoamericanos",
+      "enlace": "https://www.bbc.com/mundo/articles/c95yn80g6l72o?at_medium=RSS&at_campaign=rss",
+      "fuente": "BBC Mundo",
+      "fecha": "2026-12-08T17:24:28Z",
+      "resumen": "Varios migrantes latinoamericanos en Alemania le contaron a BBC Mundo cómo la discriminación y el temor al avance de la ultraderecha en el país están afectando sus vidas."
+    },
+    {
       "titulo": "Investigación de la BBC cuestiona la seguridad de la IA: chatbots explican cómo construir y detonar una bomba",
       "enlace": "https://www.bbc.com/mundo/articles/c6n0lpd5v507o?at_medium=RSS&at_campaign=rss",
       "fuente": "BBC Mundo",
       "fecha": "2026-12-08T14:19:33Z",
       "resumen": "Una investigación de la BBC reveló que, durante una prueba de seguridad de plataformas de inteligencia artificial, varios sistemas fueron capaces de explicar a reporteros y expertos cómo armar y detonar una bomba."
-    },
-    {
-      "titulo": "Quién es Luis Carlos Rúa, el senador colombiano que se disfraza de elefante blanco y al que la revista Time considera una \"estrella emergente\"",
-      "enlace": "https://www.bbc.com/mundo/articles/ckd71xdq5pleo?at_medium=RSS&at_campaign=rss",
-      "fuente": "BBC Mundo",
-      "fecha": "2026-12-08T12:11:14Z",
-      "resumen": "Luis Carlos Rúa obtuvo un escaño en el Senado colombiano gracias a las denuncias que hace disfrazado de elefante blanco. Hablamos con él."
     }
   ]
 }
