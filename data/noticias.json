@@ -1,6 +1,13 @@
 {
-  "actualizado": "2026-12-08T11:58:49Z",
+  "actualizado": "2026-12-08T13:19:27Z",
   "noticias": [
+    {
+      "titulo": "La extrema derecha llega al poder en un estado alemán por primera vez desde la derrota de los nazis en la Segunda Guerra Mundial",
+      "enlace": "https://www.bbc.com/mundo/articles/cm4gn07gwwpzo?at_medium=RSS&at_campaign=rss",
+      "fuente": "BBC Mundo",
+      "fecha": "2026-12-08T12:51:34Z",
+      "resumen": "Los opositores habían intentado impedir que la AfD formara su primer gobierno regional en Sajonia-Anhalt."
+    },
     {
       "titulo": "El hepatólogo que alerta de la \"tormenta perfecta\": \"Los europeos tienen cada vez más obesidad y el mayor consumo de alcohol del mundo\"",
       "enlace": "https://www.elmundo.es/salud/2026/12/07/6b117896e4d4d8123f8b4585.html",
@@ -9,18 +16,25 @@
       "resumen": "Leer"
     },
     {
+      "titulo": "El PP denunciará ante la Oficina Antifraude la adjudicación a dedo de una beca literaria del Ayuntamiento de Barcelona de hasta 80.000 euros",
+      "enlace": "https://www.elmundo.es/cataluna/2026/12/08/6b17f49421efa0fc7f8b4575.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-08T13:16:16Z",
+      "resumen": "El Gobierno municipal del PSC admite la concesión sin concurso público de la beca Narrar Barcelona a la escritora colombiana Piedad Bonnett para escribir una obra vinculada a la ciudad tras una estancia literaria de dos meses Leer"
+    },
+    {
+      "titulo": "Las calles en las que sobrevive el muro: del 'Moscú sevillano' a la gran isla pepera de los taxistas en Vallecas",
+      "enlace": "https://www.elmundo.es/cronica/2026/12/08/6b130a9be9cf4a053e8b4594.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-08T13:14:59Z",
+      "resumen": "El PP, que por primera vez se ha impuesto en la provincia de Sevilla, se ha quedado en las murallas de San Julián, el reducto electoral izquierdista del centro de Sevilla forjado en la Guerra Civil. Estas 'islas' se reproducen por toda españa. En Pamplona hay un 'muro de Berlín' entre EH Bildu y la…"
+    },
+    {
       "titulo": "La ultraderechista AfD rompe el cordón sanitario y conquista su primer Gobierno regional en Alemania",
       "enlace": "https://www.elmundo.es/internacional/2026/12/08/6b17cff9e9cf4a91588b456d.html",
       "fuente": "El Mundo",
-      "fecha": "2026-12-08T11:37:36Z",
-      "resumen": "El candidato de Alternativa para Alemania (AfD) no ha conseguido los apoyos necesarios en la primera votación en el Parlamento Leer"
-    },
-    {
-      "titulo": "Trump chantajea a los Demócratas en la negociación presupuestaria: \"Si fuerzan un cierre del Gobierno, nos veremos obligados a retirar nuestras tropas, incluidas Ucrania y la OTAN\"",
-      "enlace": "https://www.elmundo.es/internacional/2026/12/07/6b170e4cfdddff15458b4573.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-08T06:24:50Z",
-      "resumen": "Si se produjera, sería el cuarto desde que Trump regresara a la Casa Blanca en enero de 2025 Leer"
+      "fecha": "2026-12-08T12:06:51Z",
+      "resumen": "El candidato de Alternativa para Alemania (AfD) no había conseguido los apoyos necesarios en la primera votación en el Parlamento Leer"
     },
     {
       "titulo": "Ucrania - Rusia, última hora de la guerra | Zelenski anuncia nuevas sanciones contra Putin y sus principales aliados en el Kremlin",
@@ -58,11 +72,11 @@
       "resumen": "Excomandantes israelíes voluntarios están intentando detener los ataques contra los palestinos que recolectan aceitunas tras el aumento de la violencia de los colonos este año. Estuvimos allí."
     },
     {
-      "titulo": "El problema corso, \"nitroglicerina\" para el Gobierno de París",
-      "enlace": "https://www.elmundo.es/internacional/2026/12/08/6b1185a8fc6c83e6068b458e.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-07T23:57:16Z",
-      "resumen": "El proceso de negociación para dar respuesta a las reivindicaciones históricas del nacionalismo corso está fracasando por la negativa del Senado francés a conceder mayor autonomía a la isla Leer"
+      "titulo": "Quién es Luis Carlos Rúa, el senador colombiano que se disfraza de elefante blanco y que la revista Time considera una estrella emergente",
+      "enlace": "https://www.bbc.com/mundo/articles/ckd71xdq5pleo?at_medium=RSS&at_campaign=rss",
+      "fuente": "BBC Mundo",
+      "fecha": "2026-12-08T12:11:14Z",
+      "resumen": "Luis Carlos Rúa obtuvo un escaño en el Senado colombiano gracias a las denuncias que hace disfrazado de elefante blanco. Hablamos con él."
     },
     {
       "titulo": "\"Felicítenme por mis 500 rechazos laborales\": ¿por qué hay gente que comparte sus fracasos en LinkedIn?",
@@ -70,20 +84,6 @@
       "fuente": "BBC Mundo",
       "fecha": "2026-12-08T11:31:00Z",
       "resumen": "LinkedIn ha sido durante mucho tiempo una plataforma donde los usuarios muestran sus éxitos profesionales y logros. Pero cada vez más personas parecen usarla para hablar abiertamente sobre el agotamiento, el rechazo y otras dificultades personales."
-    },
-    {
-      "titulo": "Qué consecuencias puede tener para la humanidad la carrera armamentística que se está desarrollando en el espacio",
-      "enlace": "https://www.bbc.com/mundo/articles/cqm2j57pgv1no?at_medium=RSS&at_campaign=rss",
-      "fuente": "BBC Mundo",
-      "fecha": "2026-12-08T10:40:42Z",
-      "resumen": "EE.UU., China, Rusia e India han completado pruebas cinéticas antisatélite destructivas en órbita. Otros nueve países también están desarrollando sistemas similares de \"contramedidas espaciales\"."
-    },
-    {
-      "titulo": "Cómo afectará la deuda de 242% del PIB reconocida por el chavismo a la recuperación de la economía de Venezuela",
-      "enlace": "https://www.bbc.com/mundo/articles/crkgv1522zqjo?at_medium=RSS&at_campaign=rss",
-      "fuente": "BBC Mundo",
-      "fecha": "2026-12-07T11:57:14Z",
-      "resumen": "Por primera vez en casi una década las autoridades venezolanas presentaron un informe sobre el estado de las cuentas públicas, revelando la existencia de la mayor deuda externa del mundo."
     }
   ]
 }
