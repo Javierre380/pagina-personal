@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-08T20:30:26Z",
+  "actualizado": "2026-12-08T21:31:50Z",
   "noticias": [
     {
       "titulo": "Guerra abierta del narco a los guardias civiles en Huelva incluso fuera de servicio: \"Sé quién eres y a qué te dedicas\"",
@@ -16,6 +16,13 @@
       "resumen": "Los opositores intentaron impedir que la AfD formara su primer gobierno regional en Sajonia-Anhalt, en Alemania oriental, pero los legisladores finalmente votaron a favor de que su líder, Ulrich Siegmund, se convirtiera en primer ministro estatal."
     },
     {
+      "titulo": "Quién es Ulrich Siegmund, el primer político de extrema derecha en gobernar un estado alemán desde 1945",
+      "enlace": "https://www.bbc.com/mundo/articles/cmedqp2we1v4o?at_medium=RSS&at_campaign=rss",
+      "fuente": "BBC Mundo",
+      "fecha": "2026-12-08T21:10:21Z",
+      "resumen": "Nacido en un pueblo cercano a Berlín poco después de la reunificación alemana, Ulrich Siegmund militó en la centroderecha y vendió fragancias para comercios antes de ganar por primera vez una elecciones estatales para la AfD."
+    },
+    {
       "titulo": "Los turcochipriotas respaldan en las urnas a los partidarios de la reunificación de Chipre",
       "enlace": "https://www.elmundo.es/internacional/2026/12/08/6b184594e9cf4a48728b458a.html",
       "fuente": "El Mundo",
@@ -23,18 +30,11 @@
       "resumen": "El partido de centroizquierda que defiende una solución federal gana las elecciones en el norte de la isla, reforzando las expectativas de que se retomen las negociaciones Leer"
     },
     {
-      "titulo": "Entrenándose para manejar el ejército de robots de Ucrania",
-      "enlace": "https://www.elmundo.es/internacional/2026/12/07/6b12929521efa005248b45bb.html",
+      "titulo": "La ultraderechista AfD rompe el cordón sanitario y conquista su primer Gobierno regional en Alemania",
+      "enlace": "https://www.elmundo.es/internacional/2026/12/08/6b17cff9e9cf4a91588b456d.html",
       "fuente": "El Mundo",
-      "fecha": "2026-12-08T17:50:35Z",
-      "resumen": "La proliferación de los drones terrestres, que ya se cuentan por decenas de miles en esta guerra, lleva la instrucción sobre su manejo a las academias, mientras se multiplica su fabricación en todo el país Leer"
-    },
-    {
-      "titulo": "Crisis entre Tajani y Meloni a cuenta de su acercamiento a Le Pen",
-      "enlace": "https://www.elmundo.es/internacional/2026/12/08/6b182b31fdddff662e8b4579.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-08T16:37:07Z",
-      "resumen": "El vicepresidente italiano alerta del riesgo que supondría para la cohesión de la UE la llegada de la ultraderecha al poder en Francia, apenas dos días después de que la primera ministra recibiera a la líder de Agrupación Nacional en Roma Leer"
+      "fecha": "2026-12-08T15:42:34Z",
+      "resumen": "Al menos cinco diputados de otras formaciones lo han hecho posible en una votación secreta Leer"
     },
     {
       "titulo": "Ucrania - Rusia, última hora de la guerra | Zelenski anuncia nuevas sanciones contra Putin y sus principales aliados en el Kremlin",
@@ -65,6 +65,13 @@
       "resumen": "El Banco Central Europeo adapta su política monetaria por el incremento de la inflación y la guerra en Ucrania Rebaja sus previsiones de crecimiento del PIB de la eurozona al 2,8 % para este año Leer la noticia completa"
     },
     {
+      "titulo": "¿Necesita Europa un Julio César? \"En tiempos de guerra, quizá; en tiempos de paz sería algo terrible para la democracia\"",
+      "enlace": "https://www.elmundo.es/papel/historias/2026/12/08/6b12b9a7fdddff5a208b4588.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-08T13:19:32Z",
+      "resumen": "El paleontólogo, historiador y divulgador italiano Alberto Angela reconstruye en 'César. La conquista de la eternidad' (La Esfera de los Libros) al hombre más allá del mito y explora la complejidad de una figura que transformó Roma y cuyo eco sigue resonando en el presente. \"Su historia nos enseña…"
+    },
+    {
       "titulo": "\"El gobierno está apoyando el terrorismo judío\": los exgenerales israelíes que protegen a los palestinos en Cisjordania de los ataques de colonos",
       "enlace": "https://www.bbc.com/mundo/articles/cxzd9gpg204qo?at_medium=RSS&at_campaign=rss",
       "fuente": "BBC Mundo",
@@ -77,13 +84,6 @@
       "fuente": "BBC Mundo",
       "fecha": "2026-12-08T19:20:20Z",
       "resumen": "A partir del próximo marzo, los adultos que mantengan relaciones sexuales con menores de 16 años podrán ser condenados por violación independientemente del consentimiento."
-    },
-    {
-      "titulo": "El extraordinario descubrimiento del bosque tropical submarino más grande del mundo frente a las costas de Brasil",
-      "enlace": "https://www.bbc.com/mundo/watch/cm3eg2v45nx8o?at_medium=RSS&at_campaign=rss",
-      "fuente": "BBC Mundo",
-      "fecha": "2026-12-08T18:45:40Z",
-      "resumen": "Los investigadores brasileños que identificaron este ecosistema afirman que este bosque recién descubierto contribuye a evitar que la temperatura del planeta siga aumentando."
     }
   ]
 }
