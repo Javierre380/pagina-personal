@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-08T21:31:50Z",
+  "actualizado": "2026-12-08T22:37:24Z",
   "noticias": [
     {
       "titulo": "Guerra abierta del narco a los guardias civiles en Huelva incluso fuera de servicio: \"Sé quién eres y a qué te dedicas\"",
@@ -30,13 +30,6 @@
       "resumen": "El partido de centroizquierda que defiende una solución federal gana las elecciones en el norte de la isla, reforzando las expectativas de que se retomen las negociaciones Leer"
     },
     {
-      "titulo": "La ultraderechista AfD rompe el cordón sanitario y conquista su primer Gobierno regional en Alemania",
-      "enlace": "https://www.elmundo.es/internacional/2026/12/08/6b17cff9e9cf4a91588b456d.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-08T15:42:34Z",
-      "resumen": "Al menos cinco diputados de otras formaciones lo han hecho posible en una votación secreta Leer"
-    },
-    {
       "titulo": "Ucrania - Rusia, última hora de la guerra | Zelenski anuncia nuevas sanciones contra Putin y sus principales aliados en el Kremlin",
       "enlace": "http://www.rtve.es/noticias/20220610/ucrania-rusia-ultima-hora-guerra-zelenski-anuncia-nuevas-sanciones-contra-putin-principales-aliados-kremlin/2372402.shtml",
       "fuente": "RTVE",
@@ -65,6 +58,13 @@
       "resumen": "El Banco Central Europeo adapta su política monetaria por el incremento de la inflación y la guerra en Ucrania Rebaja sus previsiones de crecimiento del PIB de la eurozona al 2,8 % para este año Leer la noticia completa"
     },
     {
+      "titulo": "La ultraderechista AfD rompe el cordón sanitario y conquista su primer Gobierno regional en Alemania",
+      "enlace": "https://www.elmundo.es/internacional/2026/12/08/6b17cff9e9cf4a91588b456d.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-08T15:42:34Z",
+      "resumen": "Al menos cinco diputados de otras formaciones lo han hecho posible en una votación secreta Leer"
+    },
+    {
       "titulo": "¿Necesita Europa un Julio César? \"En tiempos de guerra, quizá; en tiempos de paz sería algo terrible para la democracia\"",
       "enlace": "https://www.elmundo.es/papel/historias/2026/12/08/6b12b9a7fdddff5a208b4588.html",
       "fuente": "El Mundo",
@@ -79,11 +79,11 @@
       "resumen": "Excomandantes israelíes voluntarios están intentando detener los ataques contra los palestinos que recolectan aceitunas tras el aumento de la violencia de los colonos este año. Estuvimos allí."
     },
     {
-      "titulo": "¿Cómo pudo el hombre acusado de violarme alegar que consentí mantener relaciones sexuales si yo tenía 14 años?",
-      "enlace": "https://www.bbc.com/mundo/articles/cxe89pv46rr2o?at_medium=RSS&at_campaign=rss",
+      "titulo": "El ejecutivo acusado en EE.UU. de desviar chips de Nvidia a China valorados en miles de millones de dólares",
+      "enlace": "https://www.bbc.com/mundo/articles/c623j2m4g83jo?at_medium=RSS&at_campaign=rss",
       "fuente": "BBC Mundo",
-      "fecha": "2026-12-08T19:20:20Z",
-      "resumen": "A partir del próximo marzo, los adultos que mantengan relaciones sexuales con menores de 16 años podrán ser condenados por violación independientemente del consentimiento."
+      "fecha": "2026-12-08T22:11:24Z",
+      "resumen": "Megaspeed es una empresa singapurense que se encuentra en el centro del escándalo que rodea a Nvidia."
     }
   ]
 }
