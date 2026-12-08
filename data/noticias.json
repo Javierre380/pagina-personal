@@ -1,26 +1,33 @@
 {
-  "actualizado": "2026-12-08T13:19:27Z",
+  "actualizado": "2026-12-08T14:38:07Z",
   "noticias": [
     {
-      "titulo": "La extrema derecha llega al poder en un estado alemán por primera vez desde la derrota de los nazis en la Segunda Guerra Mundial",
+      "titulo": "La extrema derecha llega al poder en un estado de Alemania por primera vez desde la derrota de los nazis en la Segunda Guerra Mundial",
       "enlace": "https://www.bbc.com/mundo/articles/cm4gn07gwwpzo?at_medium=RSS&at_campaign=rss",
       "fuente": "BBC Mundo",
       "fecha": "2026-12-08T12:51:34Z",
-      "resumen": "Los opositores habían intentado impedir que la AfD formara su primer gobierno regional en Sajonia-Anhalt."
-    },
-    {
-      "titulo": "El hepatólogo que alerta de la \"tormenta perfecta\": \"Los europeos tienen cada vez más obesidad y el mayor consumo de alcohol del mundo\"",
-      "enlace": "https://www.elmundo.es/salud/2026/12/07/6b117896e4d4d8123f8b4585.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-07T21:15:22Z",
-      "resumen": "Leer"
+      "resumen": "Los opositores intentaron impedir que la AfD formara su primer gobierno regional en Sajonia-Anhalt, en Alemania oriental, pero los legisladores finalmente votaron a favor de que su líder, Ulrich Siegmund, se convirtiera en primer ministro estatal."
     },
     {
       "titulo": "El PP denunciará ante la Oficina Antifraude la adjudicación a dedo de una beca literaria del Ayuntamiento de Barcelona de hasta 80.000 euros",
       "enlace": "https://www.elmundo.es/cataluna/2026/12/08/6b17f49421efa0fc7f8b4575.html",
       "fuente": "El Mundo",
-      "fecha": "2026-12-08T13:16:16Z",
+      "fecha": "2026-12-08T13:45:41Z",
       "resumen": "El Gobierno municipal del PSC admite la concesión sin concurso público de la beca Narrar Barcelona a la escritora colombiana Piedad Bonnett para escribir una obra vinculada a la ciudad tras una estancia literaria de dos meses Leer"
+    },
+    {
+      "titulo": "La ultraderechista AfD rompe el cordón sanitario y conquista su primer Gobierno regional en Alemania",
+      "enlace": "https://www.elmundo.es/internacional/2026/12/08/6b17cff9e9cf4a91588b456d.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-08T13:24:59Z",
+      "resumen": "Al menos cinco diputados de otras formaciones lo han hecho posible en una votación secreta Leer"
+    },
+    {
+      "titulo": "¿Necesita Europa un Julio César? \"En tiempos de guerra, quizá; en tiempos de paz sería algo terrible para la democracia\"",
+      "enlace": "https://www.elmundo.es/papel/historias/2026/12/08/6b12b9a7fdddff5a208b4588.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-08T13:19:32Z",
+      "resumen": "El paleontólogo, historiador y divulgador italiano Alberto Angela reconstruye en 'César. La conquista de la eternidad' (La Esfera de los Libros) al hombre más allá del mito y explora la complejidad de una figura que transformó Roma y cuyo eco sigue resonando en el presente. \"Su historia nos enseña…"
     },
     {
       "titulo": "Las calles en las que sobrevive el muro: del 'Moscú sevillano' a la gran isla pepera de los taxistas en Vallecas",
@@ -28,13 +35,6 @@
       "fuente": "El Mundo",
       "fecha": "2026-12-08T13:14:59Z",
       "resumen": "El PP, que por primera vez se ha impuesto en la provincia de Sevilla, se ha quedado en las murallas de San Julián, el reducto electoral izquierdista del centro de Sevilla forjado en la Guerra Civil. Estas 'islas' se reproducen por toda españa. En Pamplona hay un 'muro de Berlín' entre EH Bildu y la…"
-    },
-    {
-      "titulo": "La ultraderechista AfD rompe el cordón sanitario y conquista su primer Gobierno regional en Alemania",
-      "enlace": "https://www.elmundo.es/internacional/2026/12/08/6b17cff9e9cf4a91588b456d.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-08T12:06:51Z",
-      "resumen": "El candidato de Alternativa para Alemania (AfD) no había conseguido los apoyos necesarios en la primera votación en el Parlamento Leer"
     },
     {
       "titulo": "Ucrania - Rusia, última hora de la guerra | Zelenski anuncia nuevas sanciones contra Putin y sus principales aliados en el Kremlin",
@@ -72,18 +72,18 @@
       "resumen": "Excomandantes israelíes voluntarios están intentando detener los ataques contra los palestinos que recolectan aceitunas tras el aumento de la violencia de los colonos este año. Estuvimos allí."
     },
     {
+      "titulo": "Investigación de la BBC cuestiona la seguridad de la IA: chatbots explican cómo construir y detonar una bomba",
+      "enlace": "https://www.bbc.com/mundo/articles/c6n0lpd5v507o?at_medium=RSS&at_campaign=rss",
+      "fuente": "BBC Mundo",
+      "fecha": "2026-12-08T14:19:33Z",
+      "resumen": "Una investigación de la BBC reveló que, durante una prueba de seguridad de plataformas de inteligencia artificial, varios sistemas fueron capaces de explicar a reporteros y expertos cómo armar y detonar una bomba."
+    },
+    {
       "titulo": "Quién es Luis Carlos Rúa, el senador colombiano que se disfraza de elefante blanco y que la revista Time considera una estrella emergente",
       "enlace": "https://www.bbc.com/mundo/articles/ckd71xdq5pleo?at_medium=RSS&at_campaign=rss",
       "fuente": "BBC Mundo",
       "fecha": "2026-12-08T12:11:14Z",
       "resumen": "Luis Carlos Rúa obtuvo un escaño en el Senado colombiano gracias a las denuncias que hace disfrazado de elefante blanco. Hablamos con él."
-    },
-    {
-      "titulo": "\"Felicítenme por mis 500 rechazos laborales\": ¿por qué hay gente que comparte sus fracasos en LinkedIn?",
-      "enlace": "https://www.bbc.com/mundo/articles/ckqx5djw5zjwo?at_medium=RSS&at_campaign=rss",
-      "fuente": "BBC Mundo",
-      "fecha": "2026-12-08T11:31:00Z",
-      "resumen": "LinkedIn ha sido durante mucho tiempo una plataforma donde los usuarios muestran sus éxitos profesionales y logros. Pero cada vez más personas parecen usarla para hablar abiertamente sobre el agotamiento, el rechazo y otras dificultades personales."
     }
   ]
 }
