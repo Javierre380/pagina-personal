@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-08T18:10:46Z",
+  "actualizado": "2026-12-08T19:28:12Z",
   "noticias": [
     {
       "titulo": "Guerra abierta del narco a los guardias civiles en Huelva incluso fuera de servicio: \"Sé quién eres y a qué te dedicas\"",
@@ -16,6 +16,13 @@
       "resumen": "Los opositores intentaron impedir que la AfD formara su primer gobierno regional en Sajonia-Anhalt, en Alemania oriental, pero los legisladores finalmente votaron a favor de que su líder, Ulrich Siegmund, se convirtiera en primer ministro estatal."
     },
     {
+      "titulo": "Los turcochipriotas respaldan en las urnas a los partidarios de la reunificación de Chipre",
+      "enlace": "https://www.elmundo.es/internacional/2026/12/08/6b184594e9cf4a48728b458a.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-08T18:34:47Z",
+      "resumen": "El partido de centroizquierda que defiende una solución federal gana las elecciones en el norte de la isla, reforzando las expectativas de que se retomen las negociaciones Leer"
+    },
+    {
       "titulo": "Entrenándose para manejar el ejército de robots de Ucrania",
       "enlace": "https://www.elmundo.es/internacional/2026/12/07/6b12929521efa005248b45bb.html",
       "fuente": "El Mundo",
@@ -28,13 +35,6 @@
       "fuente": "El Mundo",
       "fecha": "2026-12-08T16:37:07Z",
       "resumen": "El vicepresidente italiano alerta del riesgo que supondría para la cohesión de la UE la llegada de la ultraderecha al poder en Francia, apenas dos días después de que la primera ministra recibiera a la líder de Agrupación Nacional en Roma Leer"
-    },
-    {
-      "titulo": "La ultraderechista AfD rompe el cordón sanitario y conquista su primer Gobierno regional en Alemania",
-      "enlace": "https://www.elmundo.es/internacional/2026/12/08/6b17cff9e9cf4a91588b456d.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-08T15:42:34Z",
-      "resumen": "Al menos cinco diputados de otras formaciones lo han hecho posible en una votación secreta Leer"
     },
     {
       "titulo": "Ucrania - Rusia, última hora de la guerra | Zelenski anuncia nuevas sanciones contra Putin y sus principales aliados en el Kremlin",
@@ -72,18 +72,18 @@
       "resumen": "Excomandantes israelíes voluntarios están intentando detener los ataques contra los palestinos que recolectan aceitunas tras el aumento de la violencia de los colonos este año. Estuvimos allí."
     },
     {
-      "titulo": "\"Les molesta compartir el aire que respiran conmigo\": cómo el auge de la ultraderecha en Alemania está afectando a los migrantes latinoamericanos",
-      "enlace": "https://www.bbc.com/mundo/articles/c95yn80g6l72o?at_medium=RSS&at_campaign=rss",
+      "titulo": "¿Cómo pudo el hombre acusado de violarme alegar con éxito que consentí tener relaciones sexuales si yo tenía 14 años?",
+      "enlace": "https://www.bbc.com/mundo/articles/cxe89pv46rr2o?at_medium=RSS&at_campaign=rss",
       "fuente": "BBC Mundo",
-      "fecha": "2026-12-08T17:24:28Z",
-      "resumen": "Varios migrantes latinoamericanos en Alemania le contaron a BBC Mundo cómo la discriminación y el temor al avance de la ultraderecha en el país están afectando sus vidas."
+      "fecha": "2026-12-08T19:20:20Z",
+      "resumen": "A partir del próximo marzo, los adultos que mantengan relaciones sexuales con menores de 16 años podrán ser condenados por violación independientemente del consentimiento."
     },
     {
-      "titulo": "Investigación de la BBC cuestiona la seguridad de la IA: chatbots explican cómo construir y detonar una bomba",
-      "enlace": "https://www.bbc.com/mundo/articles/c6n0lpd5v507o?at_medium=RSS&at_campaign=rss",
+      "titulo": "El extraordinario descubrimiento del bosque tropical submarino más grande del mundo frente a las costas de Brasil",
+      "enlace": "https://www.bbc.com/mundo/watch/cm3eg2v45nx8o?at_medium=RSS&at_campaign=rss",
       "fuente": "BBC Mundo",
-      "fecha": "2026-12-08T14:19:33Z",
-      "resumen": "Una investigación de la BBC reveló que, durante una prueba de seguridad de plataformas de inteligencia artificial, varios sistemas fueron capaces de explicar a reporteros y expertos cómo armar y detonar una bomba."
+      "fecha": "2026-12-08T18:45:40Z",
+      "resumen": "Los investigadores brasileños que identificaron este ecosistema afirman que este bosque recién descubierto contribuye a evitar que la temperatura del planeta siga aumentando."
     }
   ]
 }
