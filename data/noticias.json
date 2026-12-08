@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-08T03:41:35Z",
+  "actualizado": "2026-12-08T05:03:29Z",
   "noticias": [
     {
       "titulo": "El hepatólogo que alerta de la \"tormenta perfecta\": \"Los europeos tienen cada vez más obesidad y el mayor consumo de alcohol del mundo\"",
@@ -7,6 +7,13 @@
       "fuente": "El Mundo",
       "fecha": "2026-12-07T21:15:22Z",
       "resumen": "Leer"
+    },
+    {
+      "titulo": "\"El gobierno está apoyando el terrorismo judío\": los exgenerales israelíes que protegen a los palestinos en Cisjordania de los ataques de colonos",
+      "enlace": "https://www.bbc.com/mundo/articles/cxzd9gpg204qo?at_medium=RSS&at_campaign=rss",
+      "fuente": "BBC Mundo",
+      "fecha": "2026-12-08T04:51:40Z",
+      "resumen": "Excomandantes israelíes voluntarios están intentando detener los ataques contra los palestinos que recolectan aceitunas tras el aumento de la violencia de los colonos este año. Estuvimos allí."
     },
     {
       "titulo": "Dos años después de la caída de Asad, la recuperación en Siria sigue muy lejos",
@@ -72,18 +79,11 @@
       "resumen": "Echa un vistazo a las primeras fotos de nuestro universo captadas por el superpoderoso telescopio Nancy Grace Roman de la NASA."
     },
     {
-      "titulo": "El homenaje de Banksy al fallecido actor Michael Caine que apareció en Londres",
-      "enlace": "https://www.bbc.com/mundo/articles/cqde15wlx7ejo?at_medium=RSS&at_campaign=rss",
+      "titulo": "Ejecutan a Nidal Hasan, el primer militar ajusticiado en EE.UU. con pelotón de fusilamiento desde la II Guerra Mundial",
+      "enlace": "https://www.bbc.com/mundo/articles/cmgrez1dkq4po?at_medium=RSS&at_campaign=rss",
       "fuente": "BBC Mundo",
-      "fecha": "2026-12-07T22:52:58Z",
-      "resumen": "El grafiti apareció en una pared de ladrillos de la capital británica y utiliza dos cámaras de seguridad como ojos."
-    },
-    {
-      "titulo": "Por qué se reinició la búsqueda del vuelo MH370 más de una década después de que desapareciera",
-      "enlace": "https://www.bbc.com/mundo/articles/c9p83dln0152o?at_medium=RSS&at_campaign=rss",
-      "fuente": "BBC Mundo",
-      "fecha": "2026-12-07T22:15:50Z",
-      "resumen": "El avión de Malaysia Airlines desapareció en 2014, desencadenando una de las mayores operaciones de búsqueda en la historia de la aviación."
+      "fecha": "2026-12-05T20:44:07Z",
+      "resumen": "El excomandante del Ejército de EE.UU y autor del ataque en Fort Hood, fue ejecutado este sábado a las 19:00 GMT, en la misma base militar de Texas donde, en 2009, mató a 13 soldados desarmados e hirió a decenas más."
     }
   ]
 }
