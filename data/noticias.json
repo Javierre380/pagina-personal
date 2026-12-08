@@ -1,12 +1,33 @@
 {
-  "actualizado": "2026-12-07T22:59:35Z",
+  "actualizado": "2026-12-08T01:15:38Z",
   "noticias": [
     {
-      "titulo": "Trump chantajea a los Demócratas en la negociación presupuestaria: \"Si fuerzan un cierre del Gobierno, nos veremos obligados a retirar nuestras tropas, incluidas Ucrania y la OTAN\"",
-      "enlace": "https://www.elmundo.es/internacional/2026/12/07/6b170e4cfdddff15458b4573.html",
+      "titulo": "El hepatólogo que alerta de la \"tormenta perfecta\": \"Los europeos tienen cada vez más obesidad y el mayor consumo de alcohol del mundo\"",
+      "enlace": "https://www.elmundo.es/salud/2026/12/07/6b117896e4d4d8123f8b4585.html",
       "fuente": "El Mundo",
-      "fecha": "2026-12-07T20:30:48Z",
-      "resumen": "Si se produjera, sería el cuarto desde que Trump regresara a la Casa Blanca en enero de 2025 Leer"
+      "fecha": "2026-12-07T21:15:22Z",
+      "resumen": "Leer"
+    },
+    {
+      "titulo": "Dos años después de la caída de Asad, la recuperación en Siria sigue muy lejos",
+      "enlace": "https://www.elmundo.es/internacional/2026/12/08/6b12cb32e4d4d850428b4595.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-08T00:00:45Z",
+      "resumen": "La caída del régimen abrió una etapa de apertura diplomática y de retorno de refugiados, pero la crisis económica, la concentración del poder y las continuas incursiones israelíes ponen a prueba al Gobierno de Ahmed al Sharaa Leer"
+    },
+    {
+      "titulo": "El problema corso, \"nitroglicerina\" para el Gobierno de París",
+      "enlace": "https://www.elmundo.es/internacional/2026/12/08/6b1185a8fc6c83e6068b458e.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-07T23:57:16Z",
+      "resumen": "El proceso de negociación para dar respuesta a las reivindicaciones históricas del nacionalismo corso está fracasando por la negativa del Senado francés a conceder mayor autonomía a la isla Leer"
+    },
+    {
+      "titulo": "Feijóo exige a Sánchez los nombres de los 100 mayores agraciados con los Fondos UE y los importes recibidos",
+      "enlace": "https://www.elmundo.es/espana/2026/12/07/6b16d3ba21efa0cf278b4576.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-07T21:31:31Z",
+      "resumen": "El PP reclama al Gobierno en funciones todas las cuentas del Plan de Recuperación: hitos pendientes, ejecución efectiva... Leer"
     },
     {
       "titulo": "Ucrania - Rusia, última hora de la guerra | Zelenski anuncia nuevas sanciones contra Putin y sus principales aliados en el Kremlin",
@@ -37,32 +58,18 @@
       "resumen": "El Banco Central Europeo adapta su política monetaria por el incremento de la inflación y la guerra en Ucrania Rebaja sus previsiones de crecimiento del PIB de la eurozona al 2,8 % para este año Leer la noticia completa"
     },
     {
-      "titulo": "El ministro de Defensa israelí acusa a Eisenkot de \"apresurarse\" a la investidura de Gobierno para evitar un posible ataque en Irán",
-      "enlace": "https://www.elmundo.es/internacional/2026/12/07/6b16e02ee4d4d86e7f8b456d.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-07T16:51:34Z",
-      "resumen": "El líder centrista replica que Katz miente y dice que él nunca permitirá que \"las consideraciones políticas influyan en las decisiones sobre la seguridad de Israel\" Leer"
-    },
-    {
-      "titulo": "Así será la gestión de Hernández de Cos al frente del BCE: actuará \"con contundencia\" ante la inflación y ve \"crítico\" que los países rebajen su deuda pública",
-      "enlace": "https://www.elmundo.es/economia/2026/12/07/6b16c4a221efa01c1d8b4590.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-07T15:45:51Z",
-      "resumen": "El ex gobernador se pone el traje de 'halcón' monetario y respalda la política de subida de tipos marcada por Lagarde. El Europarlamento le da su aval para dirigir el organismo a partir del 7 de febrero Leer"
-    },
-    {
-      "titulo": "Marlaska no recogerá su acta de diputado y se incorporará al Tribunal Supremo",
-      "enlace": "https://www.elmundo.es/espana/2026/12/07/6b16a0f2e85eceb2488b4591.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-07T14:49:14Z",
-      "resumen": "Había concurrido a las elecciones como número cinco del PSOE por Madrid Leer"
-    },
-    {
       "titulo": "Cómo afectará la deuda de 242% del PIB reconocida por el chavismo a la recuperación de la economía de Venezuela",
       "enlace": "https://www.bbc.com/mundo/articles/crkgv1522zqjo?at_medium=RSS&at_campaign=rss",
       "fuente": "BBC Mundo",
       "fecha": "2026-12-07T11:57:14Z",
       "resumen": "Por primera vez en casi una década las autoridades venezolanas presentaron un informe sobre el estado de las cuentas públicas, revelando la existencia de la mayor deuda externa del mundo."
+    },
+    {
+      "titulo": "\"Es realmente emocionante\": la NASA publica las primeras imágenes del universo captadas por su nuevo telescopio espacial",
+      "enlace": "https://www.bbc.com/mundo/articles/cmy861e5jye7o?at_medium=RSS&at_campaign=rss",
+      "fuente": "BBC Mundo",
+      "fecha": "2026-12-08T00:04:55Z",
+      "resumen": "Echa un vistazo a las primeras fotos de nuestro universo captadas por el superpoderoso telescopio Nancy Grace Roman de la NASA."
     },
     {
       "titulo": "El homenaje de Banksy al fallecido actor Michael Caine que apareció en Londres",
@@ -77,13 +84,6 @@
       "fuente": "BBC Mundo",
       "fecha": "2026-12-07T22:15:50Z",
       "resumen": "El avión de Malaysia Airlines desapareció en 2014, desencadenando una de las mayores operaciones de búsqueda en la historia de la aviación."
-    },
-    {
-      "titulo": "La asesina que se escapó de una prisión en Bélgica intercambiándose la ropa con su hija",
-      "enlace": "https://www.bbc.com/mundo/articles/cm20vdyv7nv1o?at_medium=RSS&at_campaign=rss",
-      "fuente": "BBC Mundo",
-      "fecha": "2026-12-07T21:46:00Z",
-      "resumen": "Jessica Lancini cumplía una condena de 30 años de prisión cerca de Bruselas por el asesinato de su exmarido en 2019."
     }
   ]
 }
