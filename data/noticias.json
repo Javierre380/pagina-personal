@@ -1,6 +1,20 @@
 {
-  "actualizado": "2026-12-09T19:49:47Z",
+  "actualizado": "2026-12-09T21:07:04Z",
   "noticias": [
+    {
+      "titulo": "El ala nacionalista gana peso entre los estudiantes serbios con su apuesta para primer ministro",
+      "enlace": "https://www.elmundo.es/internacional/2026/12/09/6b196bea21efa0b3308b458c.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-09T20:52:23Z",
+      "resumen": "La nominación del médico Jugoslav Gasic, que debe ser ratificada por los diputados, mantiene la línea inflexible sobre Kosovo y sugiere continuismo en política exterior respecto al Gobierno anterior Leer"
+    },
+    {
+      "titulo": "Escrivá (Banco de España), sobre la relación con el próximo Gobierno: \"Es clave para nuestra independencia desligar el cargo del gobernador y su mandato del ciclo político\"",
+      "enlace": "https://www.elmundo.es/economia/empresas/2026/12/09/6b19a2a0e85ece9a0f8b458a.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-09T20:02:48Z",
+      "resumen": "Sostiene que España tiene una senda de deuda y déficit público sostenibles, y urge a reforzarla ante un entorno \"muy retador\" Leer"
+    },
     {
       "titulo": "La última gran maniobra de Pedro Sánchez en RTVE: un rescate de 1.000 millones que condiciona los planes de PP y Vox",
       "enlace": "https://www.elmundo.es/economia/empresas/2026/12/09/6b19231be85eced7398b457e.html",
@@ -14,20 +28,6 @@
       "fuente": "El Mundo",
       "fecha": "2026-12-09T19:02:09Z",
       "resumen": "Las consultas en Urgencias por el consumo de estas drogas sintéticas se han multiplicado en los últimos años Leer"
-    },
-    {
-      "titulo": "El ala nacionalista gana peso entre los estudiantes serbios con su apuesta para primer ministro",
-      "enlace": "https://www.elmundo.es/internacional/2026/12/09/6b196bea21efa0b3308b458c.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-09T18:53:36Z",
-      "resumen": "La elección del médico Jugoslav Gasic, que debe ser ratificada por los diputados, mantiene la línea inflexible sobre Kosovo y sugiere continuismo en política exterior respecto al Gobierno anterior Leer"
-    },
-    {
-      "titulo": "El ministro Urtasun renuncia a ser diputado para dejar que otras personas lideren la nueva etapa que se abre en la izquierda",
-      "enlace": "https://www.elmundo.es/espana/2026/12/09/6b1998d4e4d4d804758b45a2.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-09T18:34:36Z",
-      "resumen": "El que fuera mano derecha de Yolanda Díaz en el Gobierno y Sumar era el número 2 del Frente Amplio por Barcelona Leer"
     },
     {
       "titulo": "La extrema derecha gobernará en un estado de Alemania por primera vez desde el fin de la Segunda Guerra Mundial",
@@ -65,6 +65,13 @@
       "resumen": "El Banco Central Europeo adapta su política monetaria por el incremento de la inflación y la guerra en Ucrania Rebaja sus previsiones de crecimiento del PIB de la eurozona al 2,8 % para este año Leer la noticia completa"
     },
     {
+      "titulo": "Por qué los dos adolescentes acusados de matar a golpes a un chef chino en el metro de Nueva York se enfrentan a castigos muy diferentes",
+      "enlace": "https://www.bbc.com/mundo/articles/cmkgvppj79jjo?at_medium=RSS&at_campaign=rss",
+      "fuente": "BBC Mundo",
+      "fecha": "2026-12-09T20:11:01Z",
+      "resumen": "El adolescente que es acusado de pisotear el cuello de la víctima podría quedar en libertad mucho antes que su coacusado."
+    },
+    {
       "titulo": "\"Tememos por nuestra vida\": los cubanos expulsados por EE.UU. que viven en un limbo en República Centroafricana",
       "enlace": "https://www.bbc.com/mundo/articles/cjwy5202xv92o?at_medium=RSS&at_campaign=rss",
       "fuente": "BBC Mundo",
@@ -77,13 +84,6 @@
       "fuente": "BBC Mundo",
       "fecha": "2026-12-09T18:50:50Z",
       "resumen": "Las familias de dos adolescentes quieren crear conciencia sobre los riesgos a los que se pueden enfrentar los jóvenes si tratan a la IA como una amiga, mentora o terapeuta."
-    },
-    {
-      "titulo": "El icónico \"vestido de la venganza\" de la princesa Diana de Gales se vende por US$5,8 millones en una subasta en Nueva York",
-      "enlace": "https://www.bbc.com/mundo/articles/c624l137qypo?at_medium=RSS&at_campaign=rss",
-      "fuente": "BBC Mundo",
-      "fecha": "2026-12-09T17:36:20Z",
-      "resumen": "La casa de subastas Sotheby's esperaba que alcanzara un precio máximo de US$300.000, pero sumándole las comisiones, el compardor pagará un total de US$7,1 millones."
     }
   ]
 }
