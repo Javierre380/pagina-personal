@@ -1,6 +1,20 @@
 {
-  "actualizado": "2026-12-09T09:52:24Z",
+  "actualizado": "2026-12-09T11:39:32Z",
   "noticias": [
+    {
+      "titulo": "Qué he aprendido de la guerra tras retratar durante décadas conflictos en todo el mundo y perder mis piernas en Afganistán",
+      "enlace": "https://www.bbc.com/mundo/articles/c5j9mwpdwmzzo?at_medium=RSS&at_campaign=rss",
+      "fuente": "BBC Mundo",
+      "fecha": "2026-12-09T11:35:12Z",
+      "resumen": "El fotógrafo habló con BBC Mundo sobre sus imágenes, su misión en la vida, y la forma de pensar que tras su accidente lo salvó de la autodestrucción y lo sostiene cada día."
+    },
+    {
+      "titulo": "Madrid denuncia al delegado del Gobierno en Ceuta por \"prevaricar\" en el reparto de los menores inmigrantes que llegaron en la entrada masiva de julio",
+      "enlace": "https://www.elmundo.es/madrid/2026/12/09/6b193ab3fc6c83dd3b8b4593.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-09T11:25:41Z",
+      "resumen": "Hasta el momento se han dictado \"doce resoluciones de traslado\", cuatro de las cuales ya han sido ejecutadas, y \"presuntamente incumpliendo tanto los requisitos formales de tramitación como las exigencias de justificación jurídica de fondo\" Leer"
+    },
     {
       "titulo": "Moncloa se planta ante las exigencias \"ilegales\" del PP: \"El traspaso de poderes se hará después de la investidura\"",
       "enlace": "https://www.elmundo.es/espana/2026/12/08/6b185b81e9cf4a7c688b457c.html",
@@ -28,13 +42,6 @@
       "fuente": "El Mundo",
       "fecha": "2026-12-09T06:09:12Z",
       "resumen": "El presidente niega que haya inflación en EEUU y presiona por email a los miembros de la Reserva Federal exigiendo relajación monetaria, pero por el momento respeta a su elegido: \"es un gran tipo\" Leer"
-    },
-    {
-      "titulo": "Viaje al corazón del rearme de Japón: la isla donde se prepara la próxima guerra del Pacífico",
-      "enlace": "https://www.elmundo.es/internacional/2026/12/08/6b1147c5e4d4d887668b45a6.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-09T04:25:19Z",
-      "resumen": "EL MUNDO entra en las bases militares de Okinawa, primera línea defensiva ante China y una posible invasión de Taiwán. Tokio acelera su mayor rearme desde la Segunda Guerra Mundial mientras la población, marcada por la presencia estadounidense, teme volver a convertirse en un campo de batalla Leer"
     },
     {
       "titulo": "Ucrania - Rusia, última hora de la guerra | Zelenski anuncia nuevas sanciones contra Putin y sus principales aliados en el Kremlin",
@@ -72,18 +79,11 @@
       "resumen": "Nacido en un pueblo cercano a Berlín poco después de la reunificación alemana, Ulrich Siegmund militó en la centroderecha y vendió fragancias para comercios antes de ganar por primera vez una elecciones estatales para la AfD."
     },
     {
-      "titulo": "\"La autoridad del líder es casi divina, por eso no pueden permitir dioses\": las denuncias de persecución contra los cristianos en Corea del Norte",
-      "enlace": "https://www.bbc.com/mundo/articles/cmd71843zeqgo?at_medium=RSS&at_campaign=rss",
+      "titulo": "Por qué los españoles se besan tanto en público",
+      "enlace": "https://www.bbc.com/mundo/articles/cqm262mvk44zo?at_medium=RSS&at_campaign=rss",
       "fuente": "BBC Mundo",
-      "fecha": "2026-12-09T04:35:45Z",
-      "resumen": "Un nuevo informe recoge testimonios de cientos de desertores que afirman haber sido perseguidos a causa de su fe."
-    },
-    {
-      "titulo": "\"El gobierno está apoyando el terrorismo judío\": los exgenerales israelíes que protegen a los palestinos en Cisjordania de los ataques de colonos",
-      "enlace": "https://www.bbc.com/mundo/articles/cxzd9gpg204qo?at_medium=RSS&at_campaign=rss",
-      "fuente": "BBC Mundo",
-      "fecha": "2026-12-08T04:51:40Z",
-      "resumen": "Excomandantes israelíes voluntarios están intentando detener los ataques contra los palestinos que recolectan aceitunas tras el aumento de la violencia de los colonos este año. Estuvimos allí."
+      "fecha": "2026-12-09T10:37:02Z",
+      "resumen": "En España, besarse en público es algo habitual. Sin embargo, la naturalidad con la que se vive el afecto en público en este país revela una sorprendente historia de represión y rebeldía."
     }
   ]
 }
