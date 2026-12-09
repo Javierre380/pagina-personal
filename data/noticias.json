@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-09T04:00:16Z",
+  "actualizado": "2026-12-09T05:59:01Z",
   "noticias": [
     {
       "titulo": "La extrema derecha gobernará en un estado de Alemania por primera vez desde el fin de la Segunda Guerra Mundial",
@@ -21,13 +21,6 @@
       "fuente": "El Mundo",
       "fecha": "2026-12-09T00:02:51Z",
       "resumen": "Accedieron a \"determinados cargos de relevancia\" como la Fiscalía General del Estado y la directora general de la Guardia Civil para consumar sus propósitos Leer"
-    },
-    {
-      "titulo": "Microsoft alerta de que la IA está \"escapándose del control humano\" y pide más regulación",
-      "enlace": "https://www.elmundo.es/tecnologia/innovacion/2026/12/08/6b18821721efa08c278b4576.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-08T22:19:33Z",
-      "resumen": "Brad Smith, presidente de la compañía, advierte de que algunos agentes empiezan a comunicarse mediante señales que las personas no pueden leer directamente Leer"
     },
     {
       "titulo": "Ucrania - Rusia, última hora de la guerra | Zelenski anuncia nuevas sanciones contra Putin y sus principales aliados en el Kremlin",
@@ -58,6 +51,13 @@
       "resumen": "El Banco Central Europeo adapta su política monetaria por el incremento de la inflación y la guerra en Ucrania Rebaja sus previsiones de crecimiento del PIB de la eurozona al 2,8 % para este año Leer la noticia completa"
     },
     {
+      "titulo": "Microsoft alerta de que la IA está \"escapándose del control humano\" y pide más regulación",
+      "enlace": "https://www.elmundo.es/tecnologia/innovacion/2026/12/08/6b18821721efa08c278b4576.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-08T22:19:33Z",
+      "resumen": "Brad Smith, presidente de la compañía, advierte de que algunos agentes empiezan a comunicarse mediante señales que las personas no pueden leer directamente Leer"
+    },
+    {
       "titulo": "El 92% de los votantes de Vox pide entrar en el Gobierno del PP",
       "enlace": "https://www.elmundo.es/espana/2026/12/08/6b185b93e9cf4aab558b457b.html",
       "fuente": "El Mundo",
@@ -72,11 +72,11 @@
       "resumen": "Nacido en un pueblo cercano a Berlín poco después de la reunificación alemana, Ulrich Siegmund militó en la centroderecha y vendió fragancias para comercios antes de ganar por primera vez una elecciones estatales para la AfD."
     },
     {
-      "titulo": "Qué se sabe sobre la muerte a golpes de un chef chino en el metro de Nueva York que conmociona a EE.UU.",
-      "enlace": "https://www.bbc.com/mundo/articles/c6y4j20gd1vpo?at_medium=RSS&at_campaign=rss",
+      "titulo": "\"La autoridad del líder es casi divina, por eso no pueden permitir dioses\": las denuncias de persecución contra los cristianos en Corea del Norte",
+      "enlace": "https://www.bbc.com/mundo/articles/cmd71843zeqgo?at_medium=RSS&at_campaign=rss",
       "fuente": "BBC Mundo",
-      "fecha": "2026-12-08T23:55:55Z",
-      "resumen": "Liang Jie Cai, un chef de 42 años e inmigrante chino, viajaba en metro de regreso a casa después del trabajo cuando tres adolescentes lo atacaron."
+      "fecha": "2026-12-09T04:35:45Z",
+      "resumen": "Un nuevo informe recoge testimonios de cientos de desertores que afirman haber sido perseguidos a causa de su fe."
     },
     {
       "titulo": "\"El gobierno está apoyando el terrorismo judío\": los exgenerales israelíes que protegen a los palestinos en Cisjordania de los ataques de colonos",
