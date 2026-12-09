@@ -1,6 +1,20 @@
 {
-  "actualizado": "2026-12-09T22:30:56Z",
+  "actualizado": "2026-12-09T23:42:21Z",
   "noticias": [
+    {
+      "titulo": "Marco Rubio llama \"desagradecido\" al presidente Zelensky por cuestionar el apoyo de Trump a Ucrania",
+      "enlace": "https://www.bbc.com/mundo/articles/cm2kl2kxw21vo?at_medium=RSS&at_campaign=rss",
+      "fuente": "BBC Mundo",
+      "fecha": "2026-12-09T23:01:00Z",
+      "resumen": "En una entrevista, Zelensky acusó al gobierno de Trump de no querer que Ucrania ganara la guerra contra Rusia."
+    },
+    {
+      "titulo": "Rubio mantiene la hoja de ruta con las elecciones en 2027, pero advierte a Machado sobre los contratos petroleros: \"Tendrían un problema con nosotros\"",
+      "enlace": "https://www.elmundo.es/internacional/2026/12/10/6b19dc77fc6c8331278b4581.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-09T23:10:51Z",
+      "resumen": "Rubio lo tiene muy claro: constitución de un nuevo TSJ, renovación del CNE, declaración por el TSJ de ausencia absoluta en la presidencia y convocatoria de elecciones presidenciales Leer"
+    },
     {
       "titulo": "El ala nacionalista gana peso entre los estudiantes serbios con su apuesta para primer ministro",
       "enlace": "https://www.elmundo.es/internacional/2026/12/09/6b196bea21efa0b3308b458c.html",
@@ -21,13 +35,6 @@
       "fuente": "El Mundo",
       "fecha": "2026-12-09T19:44:40Z",
       "resumen": "El Consejo de Ministros solicita un dictamen urgente al Consejo de Estado antes del 17 de diciembre para sacar adelante por vía reglamentaria la medida que tumbó el Congreso en julio Leer"
-    },
-    {
-      "titulo": "Sanidad lanza una alerta ante el incremento de las intoxicaciones por 'polvo de mono'",
-      "enlace": "https://www.elmundo.es/salud/2026/12/09/6b19a2ebe9cf4a21368b45c1.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-09T19:02:09Z",
-      "resumen": "Las consultas en Urgencias por el consumo de estas drogas sintéticas se han multiplicado en los últimos años Leer"
     },
     {
       "titulo": "La extrema derecha gobernará en un estado de Alemania por primera vez desde el fin de la Segunda Guerra Mundial",
@@ -65,25 +72,18 @@
       "resumen": "El Banco Central Europeo adapta su política monetaria por el incremento de la inflación y la guerra en Ucrania Rebaja sus previsiones de crecimiento del PIB de la eurozona al 2,8 % para este año Leer la noticia completa"
     },
     {
-      "titulo": "\"Nunca les dije a mis hermanos que mi mamá había fallecido\": habla por primera vez en TV la niña que sobrevivió durante 40 días en la selva amazónica junto a sus tres hermanos menores",
+      "titulo": "\"Nunca les dije que mamá había fallecido\": habla por primera vez la niña colombiana que sobrevivió 40 días en la selva junto a sus tres hermanos menores",
       "enlace": "https://www.bbc.com/mundo/articles/cm702vp288n2o?at_medium=RSS&at_campaign=rss",
       "fuente": "BBC Mundo",
-      "fecha": "2026-12-09T21:34:25Z",
+      "fecha": "2026-12-09T22:57:45Z",
       "resumen": "Cuatro años después de la tragedia, Lesly habló públicamente por primera vez ante las cámaras de Noticias Caracol, junto a su tía y el esposo de esta, quienes recibieron la custodia de los cuatro hermanos luego de un complejo proceso legal."
     },
     {
-      "titulo": "Por qué los dos adolescentes acusados de matar a golpes a un chef chino en el metro de Nueva York se enfrentan a castigos muy diferentes",
-      "enlace": "https://www.bbc.com/mundo/articles/cmkgvppj79jjo?at_medium=RSS&at_campaign=rss",
+      "titulo": "Por qué la Reserva Federal subió de nuevo las tasas de interés en EE.UU. pese a la firme oposición de Trump",
+      "enlace": "https://www.bbc.com/mundo/articles/cqgm3pmjd8ngo?at_medium=RSS&at_campaign=rss",
       "fuente": "BBC Mundo",
-      "fecha": "2026-12-09T20:11:01Z",
-      "resumen": "El adolescente que es acusado de pisotear el cuello de la víctima podría quedar en libertad mucho antes que su coacusado."
-    },
-    {
-      "titulo": "\"Tememos por nuestra vida\": los cubanos expulsados por EE.UU. que viven en un limbo en República Centroafricana",
-      "enlace": "https://www.bbc.com/mundo/articles/cjwy5202xv92o?at_medium=RSS&at_campaign=rss",
-      "fuente": "BBC Mundo",
-      "fecha": "2026-12-09T19:29:47Z",
-      "resumen": "Ocho cubanos fueron entrevistados por la BBC después de que fueran expulsados desde EE.UU. a varios países africanos. Dicen que están en un \"limbo jurídico\"."
+      "fecha": "2026-12-09T22:42:35Z",
+      "resumen": "La Reserva Federal de Estados Unidos subió las tasas de interés e indicó que es probable que se produzcan más aumentos, a pesar de la presión del presidente Donald Trump para que, por el contrario, las reduzca."
     }
   ]
 }
