@@ -1,33 +1,26 @@
 {
-  "actualizado": "2026-12-09T16:59:33Z",
+  "actualizado": "2026-12-09T18:22:41Z",
   "noticias": [
+    {
+      "titulo": "El ala nacionalista gana peso entre los estudiantes serbios con su apuesta para primer ministro",
+      "enlace": "https://www.elmundo.es/internacional/2026/12/09/6b196bea21efa0b3308b458c.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-09T18:06:56Z",
+      "resumen": "La elección del médico Jugoslav Gasic, que debe ser ratificada por los diputados, mantiene la línea inflexible sobre Kosovo y sugiere continuismo en política exterior respecto al Gobierno anterior Leer"
+    },
+    {
+      "titulo": "Airbus alerta sobre fallos en interruptores contra incendios de 13.600 aviones: \"Pueden apagar los motores en pleno vuelo, hay que inspeccionarlos y sustituirlos\"",
+      "enlace": "https://www.elmundo.es/economia/2026/12/09/6b19924be9cf4a5b1d8b459e.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-09T17:39:29Z",
+      "resumen": "La investigación se inició tras el apagado de un motor de un avión de Air New Zealand en 2024 y ha identificado otros cinco incidentes similares en distintos modelos del fabricante europeo Leer"
+    },
     {
       "titulo": "Sánchez y Feijóo se reunirán el lunes 14 en La Moncloa para \"empezar a trabajar\" en el traspaso de poderes",
       "enlace": "https://www.elmundo.es/espana/2026/12/09/6b194af6e85ece10308b457b.html",
       "fuente": "El Mundo",
       "fecha": "2026-12-09T13:50:46Z",
       "resumen": "Después de ese primer encuentro, habrá otro entre los equipos negociadores del Gobierno y de Génova Leer"
-    },
-    {
-      "titulo": "El Gobierno de Gadi Eisenkot será sometido a votación este jueves en el Parlamento israelí tras pactar con un partido ultraortodoxo",
-      "enlace": "https://www.elmundo.es/internacional/2026/12/09/6b195152e9cf4a21368b45aa.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-09T13:21:19Z",
-      "resumen": "El líder centrista cierra el último acuerdo de coalición antes de la investidura que desbancará del poder a Netanyahu Leer"
-    },
-    {
-      "titulo": "Récord histórico de consumo de hipnosedantes y opioides en España mientras caen el alcohol, el tabaco y las drogas ilegales",
-      "enlace": "https://www.elmundo.es/salud/2026/12/09/6b12f09821efa049088b4592.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-09T12:13:38Z",
-      "resumen": "La encuesta EDADES 2026 alerta del máximo de ansiolíticos y analgésicos opioides, aunque baja el uso sin receta. En paralelo, descienden alcohol, tabaco y cannabis y preocupa el uso de redes sociales Leer"
-    },
-    {
-      "titulo": "\"Lo que documento es amor\": las imágenes que reflejan las lecciones de vida que aprendió el fotógrafo de guerra Giles Duley tras perder las piernas en Afganistán",
-      "enlace": "https://www.bbc.com/mundo/articles/c5j9mwpdwmzzo?at_medium=RSS&at_campaign=rss",
-      "fuente": "BBC Mundo",
-      "fecha": "2026-12-09T11:35:12Z",
-      "resumen": "El fotógrafo habló con BBC Mundo sobre sus imágenes, su misión en la vida, y la forma de pensar que tras su accidente lo salvó de la autodestrucción y lo sostiene cada día."
     },
     {
       "titulo": "La extrema derecha gobernará en un estado de Alemania por primera vez desde el fin de la Segunda Guerra Mundial",
@@ -65,25 +58,32 @@
       "resumen": "El Banco Central Europeo adapta su política monetaria por el incremento de la inflación y la guerra en Ucrania Rebaja sus previsiones de crecimiento del PIB de la eurozona al 2,8 % para este año Leer la noticia completa"
     },
     {
-      "titulo": "Un belén de una empresa de Granada desata la polémica al recrear los accidentes de Adamuz y Urda",
-      "enlace": "https://www.elmundo.es/andalucia/2026/12/09/6b197e4521efa00f318b45b5.html",
+      "titulo": "\"Lo que documento es amor\": las imágenes que reflejan las lecciones de vida que aprendió el fotógrafo de guerra Giles Duley tras perder las piernas en Afganistán",
+      "enlace": "https://www.bbc.com/mundo/articles/c5j9mwpdwmzzo?at_medium=RSS&at_campaign=rss",
+      "fuente": "BBC Mundo",
+      "fecha": "2026-12-09T11:35:12Z",
+      "resumen": "El fotógrafo habló con BBC Mundo sobre sus imágenes, su misión en la vida, y la forma de pensar que tras su accidente lo salvó de la autodestrucción y lo sostiene cada día."
+    },
+    {
+      "titulo": "El regreso de Carles Puigdemont comienza con polémica: acusa al cine Kinepolis de \"boicot\" a su despedida en Bélgica",
+      "enlace": "https://www.elmundo.es/cataluna/2026/12/09/6b198ce8e4d4d895658b4570.html",
       "fuente": "El Mundo",
-      "fecha": "2026-12-09T16:18:17Z",
-      "resumen": "Las críticas denuncian la politización de la tragedia y la falta de sensibilidad hacia las familias de las víctimas Leer"
+      "fecha": "2026-12-09T18:13:19Z",
+      "resumen": "El ex presidente catalán dice que la sala belga ha vetado el documental 'El exilio en el corazón de Europa', cuya proyección ha sido trasladada a un hotel Leer"
     },
     {
-      "titulo": "\"Hemos tenido el agua hasta arriba durante dos semanas\": las inundaciones por El Niño en Ecuador dejan al menos 47 muertos",
-      "enlace": "https://www.bbc.com/mundo/articles/c6d91p2w4597o?at_medium=RSS&at_campaign=rss",
+      "titulo": "El icónico \"vestido de la venganza\" de la princesa Diana de Gales se vende por US$5,8 millones en una subasta en Nueva York",
+      "enlace": "https://www.bbc.com/mundo/articles/c624l137qypo?at_medium=RSS&at_campaign=rss",
       "fuente": "BBC Mundo",
-      "fecha": "2026-12-09T15:13:24Z",
-      "resumen": "La Secretaría de Gestión de Riesgo de Ecuador señaló que, desde agosto de este año, un total de 47 personas han muerto debido a las fuertes lluvias, que se han intensificado a causa de el súper El Niño."
+      "fecha": "2026-12-09T17:36:20Z",
+      "resumen": "La casa de subastas Sotheby's esperaba que alcanzara un precio máximo de US$300.000, pero sumándole las comisiones, el compardor pagará un total de US$7,1 millones."
     },
     {
-      "titulo": "Quién es Ulrich Siegmund, el primer político de extrema derecha en gobernar un estado alemán desde 1945",
-      "enlace": "https://www.bbc.com/mundo/articles/cmedqp2we1v4o?at_medium=RSS&at_campaign=rss",
+      "titulo": "Irán entra en confinamiento con cierre de escuelas y oficinas por un brote de gripe y escasez de combustible",
+      "enlace": "https://www.bbc.com/mundo/articles/c6wy92e1v297o?at_medium=RSS&at_campaign=rss",
       "fuente": "BBC Mundo",
-      "fecha": "2026-12-08T21:10:21Z",
-      "resumen": "Nacido en un pueblo cercano a Berlín poco después de la reunificación alemana, Ulrich Siegmund militó en la centroderecha y vendió fragancias para comercios antes de ganar por primera vez una elecciones estatales para la AfD."
+      "fecha": "2026-12-09T17:09:08Z",
+      "resumen": "Los líderes iraníes han advertido a la población de que este invierno será peor debido a los ataques estadounidenses contra sus infraestructuras de gas."
     }
   ]
 }
