@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-10T20:27:54Z",
+  "actualizado": "2026-12-10T23:20:53Z",
   "noticias": [
     {
       "titulo": "Medio millón de muertos, 130.000 desaparecidos y un país militarizado: el alto costo de la guerra contra el narco iniciada hace 20 años en México",
@@ -7,6 +7,20 @@
       "fuente": "BBC Mundo",
       "fecha": "2026-12-10T17:57:10Z",
       "resumen": "Hace 20 años el gobierno mexicano puso al ejército en las calles para combatir el narcotráfico con resultados que todavía causan un fuerte debate en el país."
+    },
+    {
+      "titulo": "\"Vivo para pagar el alquiler y ahora me tengo que mudar a un lugar más barato\": los profesores universitarios que sufren los recortes del gobierno de Milei",
+      "enlace": "https://www.bbc.com/mundo/articles/c6174z5q5q4do?at_medium=RSS&at_campaign=rss",
+      "fuente": "BBC Mundo",
+      "fecha": "2026-12-10T22:43:46Z",
+      "resumen": "Desde la asunción del economista libertario, autoridades universitarias, docentes y estudiantes han reclamado más recursos para las casas de estudio, que figuran entre las más prestigiosas de América Latina."
+    },
+    {
+      "titulo": "Pánico en Caracas y en La Guaira tras registrarse un terremoto de magnitud 4,3 cerca de la zona cero",
+      "enlace": "https://www.elmundo.es/internacional/2026/12/10/6b1b1c8e21efa07d168b45cc.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-10T21:59:56Z",
+      "resumen": "La gente se lanzó a las calles tras sentir un movimiento sísmico corto y fuerte Leer"
     },
     {
       "titulo": "Gadi Eisenkot, el nuevo primer ministro de Israel: estratega, sosegado y tenaz",
@@ -30,25 +44,11 @@
       "resumen": "El presidente del Gobierno en funciones se contradice al pedir ahora borrarse por una ley de 1997 Leer"
     },
     {
-      "titulo": "\"Vivo para pagar el alquiler y ahora me tengo que mudar a un lugar más barato\": los profesores universitarios que sufren los recortes del gobierno de Milei",
-      "enlace": "https://www.bbc.com/mundo/articles/c6174z5q5q4do?at_medium=RSS&at_campaign=rss",
-      "fuente": "BBC Mundo",
-      "fecha": "2026-12-10T17:51:14Z",
-      "resumen": "Desde la asunción del economista libertario, autoridades universitarias, docentes y estudiantes han reclamado más recursos para las casas de estudio, que figuran entre las más prestigiosas de América Latina."
-    },
-    {
       "titulo": "Putin asegura que la conquista del este de Ucrania es \"inevitable\" pese al lento avance de la guerra",
       "enlace": "https://www.bbc.com/mundo/articles/c5x2wdxm0mkdo?at_medium=RSS&at_campaign=rss",
       "fuente": "BBC Mundo",
       "fecha": "2026-12-10T17:38:37Z",
       "resumen": "En su maratoniana intervención televisiva anual, el líder ruso prometió continuar la guerra hasta lograr la victoria."
-    },
-    {
-      "titulo": "Pedraz respalda a la UCO en el 'caso Cloacas' y recuerda que tenía la \"obligación\" de informar de los indicios contra Pedro Sánchez",
-      "enlace": "https://www.elmundo.es/espana/2026/12/10/6b1a9c02fc6c8333088b459d.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-10T16:28:52Z",
-      "resumen": "El magistrado de la Audiencia Nacional acuerda interrogar a Cerdán, 'la fontanera' y Pérez Dolset antes de decidir si propone al Supremo investigar al presidente del Gobierno Leer"
     },
     {
       "titulo": "Ucrania - Rusia, última hora de la guerra | Zelenski anuncia nuevas sanciones contra Putin y sus principales aliados en el Kremlin",
