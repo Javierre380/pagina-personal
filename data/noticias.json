@@ -1,6 +1,13 @@
 {
-  "actualizado": "2026-12-10T13:41:28Z",
+  "actualizado": "2026-12-10T17:29:32Z",
   "noticias": [
+    {
+      "titulo": "Eisenkot promete que Israel impedirá que Irán desarrolle armas nucleares antes del voto de confianza sobre su Gobierno",
+      "enlace": "https://www.elmundo.es/internacional/2026/12/10/6b1ad0cafc6c8338608b45a3.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-10T17:01:58Z",
+      "resumen": "El líder centrista se compromete a completar el desarme de Hamas y a sanar las fracturas de la sociedad israelí tras esta última etapa de Netanyahu Leer"
+    },
     {
       "titulo": "Marco Rubio llama \"desagradecido\" al presidente Zelensky por cuestionar el apoyo de Trump a Ucrania",
       "enlace": "https://www.bbc.com/mundo/articles/cm2kl2kxw21vo?at_medium=RSS&at_campaign=rss",
@@ -9,39 +16,25 @@
       "resumen": "En una entrevista, Zelensky acusó al gobierno de Trump de no querer que Ucrania ganara la guerra contra Rusia."
     },
     {
-      "titulo": "Costa acepta la petición de Sánchez y retrasa a enero el Consejo Europeo que decide el presupuesto de la UE para que pueda acudir Feijóo ya como presidente",
-      "enlace": "https://www.elmundo.es/espana/2026/12/10/6b1a95f021efa09b5c8b457e.html",
+      "titulo": "Pedraz respalda a la UCO en el 'caso Cloacas' y recuerda que tenía la \"obligación\" de informar de los indicios contra Pedro Sánchez",
+      "enlace": "https://www.elmundo.es/espana/2026/12/10/6b1a9c02fc6c8333088b459d.html",
       "fuente": "El Mundo",
-      "fecha": "2026-12-10T12:37:35Z",
-      "resumen": "El presidente del Gobierno en funciones había solicitado el aplazamiento por carta. Costa ha hablado con Feijóo y otros dirigentes europeos Leer"
+      "fecha": "2026-12-10T16:28:52Z",
+      "resumen": "El magistrado de la Audiencia Nacional acuerda interrogar a Cerdán, 'la fontanera' y Pérez Dolset antes de decidir si propone al Supremo investigar al presidente del Gobierno Leer"
     },
     {
-      "titulo": "Vox reprocha al PP su postura en Europa y exhibe el primer roce en plena negociación de gobierno",
-      "enlace": "https://www.elmundo.es/espana/2026/12/10/6b1a8931fc6c8333088b458c.html",
+      "titulo": "PP y Vox se recelan mutuamente",
+      "enlace": "https://www.elmundo.es/espana/2026/12/10/6b1ac6e4e9cf4aad118b458b.html",
       "fuente": "El Mundo",
-      "fecha": "2026-12-10T11:45:03Z",
-      "resumen": "La cúpula de Abascal, reunida este jueves, muestra \"perplejidad\" por el último pacto sellado en Bruselas y presiona así para mover el papel del PP en la UE Leer"
+      "fecha": "2026-12-10T15:58:17Z",
+      "resumen": "Mientras se pacta un Gobierno de cine mudo, el PSOE le hace la 13-14 a Feijóo dejando en trampantojo el ánimo de \"traspaso de papeles impecable\" Leer"
     },
     {
-      "titulo": "¿Qué puede hacer el partido de extrema derecha AfD con su nuevo poder en el este de Alemania?",
-      "enlace": "https://www.bbc.com/mundo/articles/cqrlgwkwlen3o?at_medium=RSS&at_campaign=rss",
-      "fuente": "BBC Mundo",
-      "fecha": "2026-12-10T11:16:27Z",
-      "resumen": "El AfD ya está al frente de un gobierno local en Alemania, lo que despierta las preguntas sobre su capacidad de influir en las políticas públicas de la región."
-    },
-    {
-      "titulo": "Emmanuel Macron insta a los países europeos a invertir en la creación de \"hiperejércitos\"",
-      "enlace": "https://www.elmundo.es/internacional/2026/12/10/6b1a81e8e9cf4a927c8b459f.html",
+      "titulo": "Un informe del SJM alerta de que los Centros de Internamiento de Extranjeros se utilizan para gestionar la expulsión de personas con arraigo en España",
+      "enlace": "https://www.elmundo.es/espana/2026/12/10/6b1aca76e9cf4a94458b45ae.html",
       "fuente": "El Mundo",
-      "fecha": "2026-12-10T10:53:01Z",
-      "resumen": "\"Ucrania es una guerra de trincheras y una guerra tecnológica\", asegura el presidente en un discurso sobre el combate en siglo XXI Leer"
-    },
-    {
-      "titulo": "La Policía ve como hipótesis más probable que \"una parte del Gobierno marroquí\" participara en la crisis migratoria de Ceuta",
-      "enlace": "https://www.elmundo.es/espana/2026/12/10/6b1a723cfc6c8323068b459f.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-10T10:25:32Z",
-      "resumen": "Así consta en un informe de la Comisaría General de Información enviado a la Audiencia Nacional, que descarta la opción de que se tratara de un movimiento espontáneo o impulsado por redes de inmigración Leer"
+      "fecha": "2026-12-10T15:51:24Z",
+      "resumen": "El Servicio Jesuita a Migrantes denuncia la falta de información de los procedimientos, la falta de asistencia jurídica efectiva o el deterioro de la salud mental en los centros Leer"
     },
     {
       "titulo": "Ucrania - Rusia, última hora de la guerra | Zelenski anuncia nuevas sanciones contra Putin y sus principales aliados en el Kremlin",
@@ -70,6 +63,13 @@
       "fuente": "RTVE",
       "fecha": "2022-06-09T12:55:00Z",
       "resumen": "El Banco Central Europeo adapta su política monetaria por el incremento de la inflación y la guerra en Ucrania Rebaja sus previsiones de crecimiento del PIB de la eurozona al 2,8 % para este año Leer la noticia completa"
+    },
+    {
+      "titulo": "¿Qué puede hacer el partido de extrema derecha AfD con su nuevo poder en el este de Alemania?",
+      "enlace": "https://www.bbc.com/mundo/articles/cqrlgwkwlen3o?at_medium=RSS&at_campaign=rss",
+      "fuente": "BBC Mundo",
+      "fecha": "2026-12-10T11:16:27Z",
+      "resumen": "El AfD ya está al frente de un gobierno local en Alemania, lo que despierta las preguntas sobre su capacidad de influir en las políticas públicas de la región."
     },
     {
       "titulo": "He cubierto la guerra en Ucrania desde el principio… este fue mi momento más aterrador",
