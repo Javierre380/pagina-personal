@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-10T11:40:30Z",
+  "actualizado": "2026-12-10T13:41:28Z",
   "noticias": [
     {
       "titulo": "Marco Rubio llama \"desagradecido\" al presidente Zelensky por cuestionar el apoyo de Trump a Ucrania",
@@ -7,6 +7,20 @@
       "fuente": "BBC Mundo",
       "fecha": "2026-12-09T23:01:00Z",
       "resumen": "En una entrevista, Zelensky acusó al gobierno de Trump de no querer que Ucrania ganara la guerra contra Rusia."
+    },
+    {
+      "titulo": "Costa acepta la petición de Sánchez y retrasa a enero el Consejo Europeo que decide el presupuesto de la UE para que pueda acudir Feijóo ya como presidente",
+      "enlace": "https://www.elmundo.es/espana/2026/12/10/6b1a95f021efa09b5c8b457e.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-10T12:37:35Z",
+      "resumen": "El presidente del Gobierno en funciones había solicitado el aplazamiento por carta. Costa ha hablado con Feijóo y otros dirigentes europeos Leer"
+    },
+    {
+      "titulo": "Vox reprocha al PP su postura en Europa y exhibe el primer roce en plena negociación de gobierno",
+      "enlace": "https://www.elmundo.es/espana/2026/12/10/6b1a8931fc6c8333088b458c.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-10T11:45:03Z",
+      "resumen": "La cúpula de Abascal, reunida este jueves, muestra \"perplejidad\" por el último pacto sellado en Bruselas y presiona así para mover el papel del PP en la UE Leer"
     },
     {
       "titulo": "¿Qué puede hacer el partido de extrema derecha AfD con su nuevo poder en el este de Alemania?",
@@ -28,13 +42,6 @@
       "fuente": "El Mundo",
       "fecha": "2026-12-10T10:25:32Z",
       "resumen": "Así consta en un informe de la Comisaría General de Información enviado a la Audiencia Nacional, que descarta la opción de que se tratara de un movimiento espontáneo o impulsado por redes de inmigración Leer"
-    },
-    {
-      "titulo": "Madrid concentra más de la mitad de los grupos violentos de extrema derecha: ultras del fútbol, moteros y más de 50 personas que \"han recibido entrenamiento o han combatido\" en Ucrania",
-      "enlace": "https://www.elmundo.es/madrid/2026/12/10/6b19abbdfc6c8338608b456f.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-10T08:31:00Z",
-      "resumen": "Un informe del Real Instituto Elcano elaborado a partir de fuentes policiales y de inteligencia documenta la presencia de 51 organizaciones y los desplazamientos a la zona de guerra: \"Incrementa el riesgo de violencia y de incorporación a redes de crimen organizado con su retorno\" Leer"
     },
     {
       "titulo": "Ucrania - Rusia, última hora de la guerra | Zelenski anuncia nuevas sanciones contra Putin y sus principales aliados en el Kremlin",
@@ -72,18 +79,11 @@
       "resumen": "Durante los últimos cinco años, desde que el presidente ruso Vladimir Putin lanzó su invasión a gran escala de Ucrania, la periodista de la BBC Daria Taradai ha vivido y trabajado tanto en Lviv como en la capital, Kyiv."
     },
     {
-      "titulo": "España se aleja de converger con la UE en renta real per cápita tras una década perdida: la distancia es mayor ahora que en 2016",
-      "enlace": "https://www.elmundo.es/economia/2026/12/10/6b1995dbe85ece23778b4572.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-10T00:19:26Z",
-      "resumen": "La cuarta economía del euro se sitúa a 6.000 per cápita de la media, cuando hace diez años se encontraba a 4.900, según los últimos datos actualizados del \"PIB real per cápita\" de Eurostat Leer"
-    },
-    {
-      "titulo": "Las ingeniosas mantas con las que se busca frenar la creciente amenaza de los socavones en el Ártico",
-      "enlace": "https://www.bbc.com/mundo/articles/cmp3vp53kdwqo?at_medium=RSS&at_campaign=rss",
+      "titulo": "\"Con este costo de vida nuestro sueldo es irrisorio\": la profunda crisis que enfrentan los docentes e investigadores de las universidades argentinas por las medidas de Milei",
+      "enlace": "https://www.bbc.com/mundo/articles/c6174z5q5q4do?at_medium=RSS&at_campaign=rss",
       "fuente": "BBC Mundo",
-      "fecha": "2026-12-10T10:42:04Z",
-      "resumen": "Los socavones pueden causar estragos, ya que no solo destruyen infraestructuras sino que liberan toxinas, patógenos y gases de efecto invernadero que calientan aún más el clima."
+      "fecha": "2026-12-10T12:01:49Z",
+      "resumen": "Desde la asunción del economista libertario, autoridades universitarias, docentes y estudiantes han reclamado más recursos para las casas de estudio, que figuran entre las más prestigiosas de América Latina."
     }
   ]
 }
