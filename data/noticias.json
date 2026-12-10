@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-09T23:42:21Z",
+  "actualizado": "2026-12-10T01:30:48Z",
   "noticias": [
     {
       "titulo": "Marco Rubio llama \"desagradecido\" al presidente Zelensky por cuestionar el apoyo de Trump a Ucrania",
@@ -9,6 +9,20 @@
       "resumen": "En una entrevista, Zelensky acusó al gobierno de Trump de no querer que Ucrania ganara la guerra contra Rusia."
     },
     {
+      "titulo": "España se aleja de converger con la UE en renta real per cápita tras una década perdida: la distancia es mayor ahora que en 2016",
+      "enlace": "https://www.elmundo.es/economia/2026/12/10/6b1995dbe85ece23778b4572.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-10T00:19:26Z",
+      "resumen": "La cuarta economía del euro se sitúa a 6.000 per cápita de la media, cuando hace diez años se encontraba a 4.900, según los últimos datos actualizados del \"PIB real per cápita\" de Eurostat Leer"
+    },
+    {
+      "titulo": "Paraguay, en estado de emergencia tras un feroz temporal que ha dejado 12 muertos: \"El panorama es desolador\"",
+      "enlace": "https://www.elmundo.es/internacional/2026/12/10/6b19e3c9e85ece84608b45b1.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-09T23:32:39Z",
+      "resumen": "El presidente, Pedro Alliana, suspendió un viaje al Vaticano por el impacto del temporal Leer"
+    },
+    {
       "titulo": "Rubio mantiene la hoja de ruta con las elecciones en 2027, pero advierte a Machado sobre los contratos petroleros: \"Tendrían un problema con nosotros\"",
       "enlace": "https://www.elmundo.es/internacional/2026/12/10/6b19dc77fc6c8331278b4581.html",
       "fuente": "El Mundo",
@@ -16,25 +30,11 @@
       "resumen": "Rubio lo tiene muy claro: constitución de un nuevo TSJ, renovación del CNE, declaración por el TSJ de ausencia absoluta en la presidencia y convocatoria de elecciones presidenciales Leer"
     },
     {
-      "titulo": "El ala nacionalista gana peso entre los estudiantes serbios con su apuesta para primer ministro",
-      "enlace": "https://www.elmundo.es/internacional/2026/12/09/6b196bea21efa0b3308b458c.html",
+      "titulo": "La fundación Vox defiende proyectar una alianza con Le Pen y Meloni en su \"coalición\" con Feijóo",
+      "enlace": "https://www.elmundo.es/espana/2026/12/09/6b19b96921efa07d168b4592.html",
       "fuente": "El Mundo",
-      "fecha": "2026-12-09T20:52:23Z",
-      "resumen": "La nominación del médico Jugoslav Gasic, que debe ser ratificada por los diputados, mantiene la línea inflexible sobre Kosovo y sugiere continuismo en política exterior respecto al Gobierno anterior Leer"
-    },
-    {
-      "titulo": "Escrivá (Banco de España), sobre la relación con el próximo Gobierno: \"Es clave para nuestra independencia desligar el cargo del gobernador y su mandato del ciclo político\"",
-      "enlace": "https://www.elmundo.es/economia/empresas/2026/12/09/6b19a2a0e85ece9a0f8b458a.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-09T20:02:48Z",
-      "resumen": "Sostiene que España tiene una senda de deuda y déficit público sostenibles, y urge a reforzarla ante un entorno \"muy retador\" Leer"
-    },
-    {
-      "titulo": "La última gran maniobra de Pedro Sánchez en RTVE: un rescate de 1.000 millones que condiciona los planes de PP y Vox",
-      "enlace": "https://www.elmundo.es/economia/empresas/2026/12/09/6b19231be85eced7398b457e.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-09T19:44:40Z",
-      "resumen": "El Consejo de Ministros solicita un dictamen urgente al Consejo de Estado antes del 17 de diciembre para sacar adelante por vía reglamentaria la medida que tumbó el Congreso en julio Leer"
+      "fecha": "2026-12-09T21:46:18Z",
+      "resumen": "Disenso, presidida por Abascal, aboga por proyectar los lazos internacionales de Vox en el futuro gobierno de España Leer"
     },
     {
       "titulo": "La extrema derecha gobernará en un estado de Alemania por primera vez desde el fin de la Segunda Guerra Mundial",
@@ -72,18 +72,18 @@
       "resumen": "El Banco Central Europeo adapta su política monetaria por el incremento de la inflación y la guerra en Ucrania Rebaja sus previsiones de crecimiento del PIB de la eurozona al 2,8 % para este año Leer la noticia completa"
     },
     {
+      "titulo": "El cementerio de elefantes prehistórico que ayuda a entender el comportamiento de los primeros humanos",
+      "enlace": "https://www.bbc.com/mundo/articles/cv4gn0gykl3po?at_medium=RSS&at_campaign=rss",
+      "fuente": "BBC Mundo",
+      "fecha": "2026-12-10T01:11:46Z",
+      "resumen": "Los restos de un elefante gigante han proporcionado una visión excepcional sobre la vida y la alimentación de algunos de los primeros humanos."
+    },
+    {
       "titulo": "\"Nunca les dije que mamá había fallecido\": habla por primera vez la niña colombiana que sobrevivió 40 días en la selva junto a sus tres hermanos menores",
       "enlace": "https://www.bbc.com/mundo/articles/cm702vp288n2o?at_medium=RSS&at_campaign=rss",
       "fuente": "BBC Mundo",
       "fecha": "2026-12-09T22:57:45Z",
       "resumen": "Cuatro años después de la tragedia, Lesly habló públicamente por primera vez ante las cámaras de Noticias Caracol, junto a su tía y el esposo de esta, quienes recibieron la custodia de los cuatro hermanos luego de un complejo proceso legal."
-    },
-    {
-      "titulo": "Por qué la Reserva Federal subió de nuevo las tasas de interés en EE.UU. pese a la firme oposición de Trump",
-      "enlace": "https://www.bbc.com/mundo/articles/cqgm3pmjd8ngo?at_medium=RSS&at_campaign=rss",
-      "fuente": "BBC Mundo",
-      "fecha": "2026-12-09T22:42:35Z",
-      "resumen": "La Reserva Federal de Estados Unidos subió las tasas de interés e indicó que es probable que se produzcan más aumentos, a pesar de la presión del presidente Donald Trump para que, por el contrario, las reduzca."
     }
   ]
 }
