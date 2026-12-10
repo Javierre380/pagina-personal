@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-10T18:56:38Z",
+  "actualizado": "2026-12-10T20:27:54Z",
   "noticias": [
     {
       "titulo": "Medio millón de muertos, 130.000 desaparecidos y un país militarizado: el alto costo de la guerra contra el narco iniciada hace 20 años en México",
@@ -9,18 +9,32 @@
       "resumen": "Hace 20 años el gobierno mexicano puso al ejército en las calles para combatir el narcotráfico con resultados que todavía causan un fuerte debate en el país."
     },
     {
+      "titulo": "Gadi Eisenkot, el nuevo primer ministro de Israel: estratega, sosegado y tenaz",
+      "enlace": "https://www.elmundo.es/internacional/2026/12/10/6b1adc60e85ecedd488b458e.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-10T20:20:54Z",
+      "resumen": "Un gran amigo del líder centrista señala a EL MUNDO que la muerte de su hijo Gal en la guerra le empujó hacia el liderazgo con el compromiso de \"la reparación de Israel\" Leer"
+    },
+    {
+      "titulo": "Gadi Eisenkot se convierte en el nuevo primer ministro de Israel en lugar de Benjamin Netanyahu",
+      "enlace": "https://www.elmundo.es/internacional/2026/12/10/6b1ad0cafc6c8338608b45a3.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-10T20:19:53Z",
+      "resumen": "\"El objetivo primordial del próximo Gobierno, que hoy se somete aquí a votación, es cambiar el rumbo del país, apaciguar las tensiones y sanar las fracturas\", ha dicho el nuevo 'premier' Leer"
+    },
+    {
+      "titulo": "La excusa de Sánchez para no votar el reparto presupuestario europeo: alega que no puede ir en funciones tras haber acudido así a cuatro cumbres en el pasado",
+      "enlace": "https://www.elmundo.es/espana/2026/12/10/6b1afe9421efa067168b456d.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-10T19:39:59Z",
+      "resumen": "El presidente del Gobierno en funciones se contradice al pedir ahora borrarse por una ley de 1997 Leer"
+    },
+    {
       "titulo": "\"Vivo para pagar el alquiler y ahora me tengo que mudar a un lugar más barato\": los profesores universitarios que sufren los recortes del gobierno de Milei",
       "enlace": "https://www.bbc.com/mundo/articles/c6174z5q5q4do?at_medium=RSS&at_campaign=rss",
       "fuente": "BBC Mundo",
       "fecha": "2026-12-10T17:51:14Z",
       "resumen": "Desde la asunción del economista libertario, autoridades universitarias, docentes y estudiantes han reclamado más recursos para las casas de estudio, que figuran entre las más prestigiosas de América Latina."
-    },
-    {
-      "titulo": "Eisenkot, en su discurso antes de la votación: \"No podemos cambiar el pasado ni borrar el dolor de la guerra, pero podemos escribir el futuro\"",
-      "enlace": "https://www.elmundo.es/internacional/2026/12/10/6b1ad0cafc6c8338608b45a3.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-10T17:42:37Z",
-      "resumen": "El líder centrista promete que Israel impedirá que Irán desarrolle armas nucleares, que completará el desarme de Hamas y sanará las fracturas de la socieda tras esta última etapa de Netanyahu Leer"
     },
     {
       "titulo": "Putin asegura que la conquista del este de Ucrania es \"inevitable\" pese al lento avance de la guerra",
@@ -35,20 +49,6 @@
       "fuente": "El Mundo",
       "fecha": "2026-12-10T16:28:52Z",
       "resumen": "El magistrado de la Audiencia Nacional acuerda interrogar a Cerdán, 'la fontanera' y Pérez Dolset antes de decidir si propone al Supremo investigar al presidente del Gobierno Leer"
-    },
-    {
-      "titulo": "PP y Vox se recelan mutuamente",
-      "enlace": "https://www.elmundo.es/espana/2026/12/10/6b1ac6e4e9cf4aad118b458b.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-10T15:58:17Z",
-      "resumen": "Mientras se pacta un Gobierno de cine mudo, el PSOE le hace la 13-14 a Feijóo dejando en trampantojo el ánimo de \"traspaso de papeles impecable\" Leer"
-    },
-    {
-      "titulo": "Un informe del SJM alerta de que los Centros de Internamiento de Extranjeros se utilizan para gestionar la expulsión de personas con arraigo en España",
-      "enlace": "https://www.elmundo.es/espana/2026/12/10/6b1aca76e9cf4a94458b45ae.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-10T15:51:24Z",
-      "resumen": "El Servicio Jesuita a Migrantes denuncia la falta de información de los procedimientos, la falta de asistencia jurídica efectiva o el deterioro de la salud mental en los centros Leer"
     },
     {
       "titulo": "Ucrania - Rusia, última hora de la guerra | Zelenski anuncia nuevas sanciones contra Putin y sus principales aliados en el Kremlin",
