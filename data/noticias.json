@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-11T02:49:03Z",
+  "actualizado": "2026-12-11T04:38:47Z",
   "noticias": [
     {
       "titulo": "Medio millón de muertos, 130.000 desaparecidos y un país militarizado: el alto costo de la guerra contra el narco iniciada hace 20 años en México",
@@ -21,20 +21,6 @@
       "fuente": "BBC Mundo",
       "fecha": "2026-12-10T22:43:46Z",
       "resumen": "Desde la asunción del economista libertario, autoridades universitarias, docentes y estudiantes han reclamado más recursos para las casas de estudio, que figuran entre las más prestigiosas de América Latina."
-    },
-    {
-      "titulo": "Pánico en Caracas y en La Guaira tras registrarse un terremoto de magnitud 4,3 cerca de la zona cero",
-      "enlace": "https://www.elmundo.es/internacional/2026/12/10/6b1b1c8e21efa07d168b45cc.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-10T21:59:56Z",
-      "resumen": "La gente se lanzó a las calles tras sentir un movimiento sísmico corto y fuerte Leer"
-    },
-    {
-      "titulo": "Sánchez y Feijóo tensan al máximo el traspaso de poderes pero anticipan un gobierno a principios de enero",
-      "enlace": "https://www.elmundo.es/espana/2026/12/10/6b1ae7c2fdddff205b8b457e.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-10T21:45:13Z",
-      "resumen": "El presidente en funciones logra, sin consultar con su sucesor, que se aplace el Consejo Europeo sobre el presupuesto de la UE, lo que fuerza un estreno difícil en Europa del nuevo jefe del Ejecutivo Leer"
     },
     {
       "titulo": "Ucrania - Rusia, última hora de la guerra | Zelenski anuncia nuevas sanciones contra Putin y sus principales aliados en el Kremlin",
@@ -63,6 +49,20 @@
       "fuente": "RTVE",
       "fecha": "2022-06-09T12:55:00Z",
       "resumen": "El Banco Central Europeo adapta su política monetaria por el incremento de la inflación y la guerra en Ucrania Rebaja sus previsiones de crecimiento del PIB de la eurozona al 2,8 % para este año Leer la noticia completa"
+    },
+    {
+      "titulo": "Pánico en Caracas y en La Guaira tras registrarse un terremoto de magnitud 4,3 cerca de la zona cero",
+      "enlace": "https://www.elmundo.es/internacional/2026/12/10/6b1b1c8e21efa07d168b45cc.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-10T21:59:56Z",
+      "resumen": "La gente se lanzó a las calles tras sentir un movimiento sísmico corto y fuerte Leer"
+    },
+    {
+      "titulo": "Sánchez y Feijóo tensan al máximo el traspaso de poderes pero anticipan un gobierno a principios de enero",
+      "enlace": "https://www.elmundo.es/espana/2026/12/10/6b1ae7c2fdddff205b8b457e.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-10T21:45:13Z",
+      "resumen": "El presidente en funciones logra, sin consultar con su sucesor, que se aplace el Consejo Europeo sobre el presupuesto de la UE, lo que fuerza un estreno difícil en Europa del nuevo jefe del Ejecutivo Leer"
     },
     {
       "titulo": "Gadi Eisenkot, el nuevo primer ministro de Israel: estratega, sosegado y tenaz",
