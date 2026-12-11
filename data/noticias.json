@@ -1,6 +1,13 @@
 {
-  "actualizado": "2026-12-11T21:45:40Z",
+  "actualizado": "2026-12-11T23:04:15Z",
   "noticias": [
+    {
+      "titulo": "El gobierno de Delcy Rodríguez responde ante los \"condicionamientos externos\" de Feijóo",
+      "enlace": "https://www.elmundo.es/espana/2026/12/11/6b1c78c5fdddff90038b457a.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-11T22:27:19Z",
+      "resumen": "\"Venezuela continuará apostando por el cultivo fecundo de sus relaciones internacionales\", aseguró el canciller Leer"
+    },
     {
       "titulo": "Así quedaron los grupos para el Mundial Femenino de Fútbol Brasil 2027: ¿contra quién se enfrenta tu selección?",
       "enlace": "https://www.bbc.com/mundo/articles/c6kgv4gy2w31o?at_medium=RSS&at_campaign=rss",
@@ -72,18 +79,11 @@
       "resumen": "Un grupo de dirigentes sindicales dicen que fue detenido por hombres armados y encapuchados en medio de una huelga en Ferrominera Orinoco."
     },
     {
-      "titulo": "Amer, el pueblo donde sí esperan a Puigdemont, frente a la indiferencia general: \"Queremos darle el abrazo que ha aguardado nueve años\"",
-      "enlace": "https://www.elmundo.es/cataluna/2026/12/11/6b1bfbdffdddffca3d8b458c.html",
+      "titulo": "Eisenkot estrena el poder en un Israel fracturado mientras Netanyahu agita la calle para volver",
+      "enlace": "https://www.elmundo.es/internacional/2026/12/11/6b1c3283e85ececd0b8b4588.html",
       "fuente": "El Mundo",
-      "fecha": "2026-12-11T21:14:16Z",
-      "resumen": "El ex presidente de la Generalitat regresa este sábado a su villa natal, de la que es hijo predilecto, por primera vez desde su huida a Bélgica en 2017 Leer"
-    },
-    {
-      "titulo": "Al menos dos muertos y un herido en un tiroteo en un centro islámico de Milwaukee: el autor de los disparos también habría fallecido",
-      "enlace": "https://www.elmundo.es/internacional/2026/12/11/6b1c5d5efc6c83af728b4591.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-11T21:04:11Z",
-      "resumen": "El Departamento de Policía de Milwaukee ha confirmado que se está desarrollando un gran despliegue Leer"
+      "fecha": "2026-12-11T22:46:12Z",
+      "resumen": "En su primer día, el nuevo primer ministro israelí llama a la concordia nacional, habla con Trump y homenajea a su hijo caído en Gaza, mientras su antecesor convoca protestas en Tel Aviv Leer"
     }
   ]
 }
