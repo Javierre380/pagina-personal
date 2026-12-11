@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-11T08:38:08Z",
+  "actualizado": "2026-12-11T10:22:58Z",
   "noticias": [
     {
       "titulo": "Netanyahu deja un Israel polarizado y marcado por el trauma del 7-O",
@@ -16,11 +16,18 @@
       "resumen": "Hace 20 años el gobierno mexicano puso al ejército en las calles para combatir el narcotráfico con resultados que todavía causan un fuerte debate en el país."
     },
     {
-      "titulo": "Muere un operario de 66 años electrocutado cuando hacía labores de mantenimiento en una línea ferroviaria de Girona",
-      "enlace": "https://www.elmundo.es/cataluna/2026/12/11/6b1bacd9fc6c831f3e8b4584.html",
+      "titulo": "La reentrada de un cohete chino a la atmósfera deja una 'lluvia de estrellas' en Galicia este jueves",
+      "enlace": "https://www.elmundo.es/galicia/2026/12/11/6b1bc881e4d4d86c258b4589.html",
       "fuente": "El Mundo",
-      "fecha": "2026-12-11T07:59:07Z",
-      "resumen": "Tras sufrir la descarga eléctrica, un compañero del operario lo ha trasladado a la estación de Camallera donde, pese a una rápida actuación de los servicios de emergencias no le han podido salvar la vida Leer"
+      "fecha": "2026-12-11T10:00:27Z",
+      "resumen": "Varias llamadas alertaron al 112 Galicia de lo que estaba pasando, llegando desde localidades pontevedresas como Nigrán, O Grove u O Rosal Leer"
+    },
+    {
+      "titulo": "Los 'riders' van a la huelga en Navidad y Año Nuevo y llaman al boicot a Glovo, Just Eat y Uber Eats: \"La sociedad se juega un modelo de consumo con dignidad\"",
+      "enlace": "https://www.elmundo.es/economia/2026/12/11/6b1bb8dae85eceda4e8b4575.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-11T08:50:24Z",
+      "resumen": "CCOO convoca los primeros paros a nivel nacional en el sector del reparto a domicilio tras la incorporación de los repartidores a las plantillas Leer"
     },
     {
       "titulo": "El secretario general del Partido Comunista de España, Enrique Santiago, denuncia que el Gobierno de Milei le ha deportado de Argentina",
@@ -70,13 +77,6 @@
       "fuente": "BBC Mundo",
       "fecha": "2026-12-10T22:43:46Z",
       "resumen": "Desde la asunción del economista libertario, autoridades universitarias, docentes y estudiantes han reclamado más recursos para las casas de estudio, que figuran entre las más prestigiosas de América Latina."
-    },
-    {
-      "titulo": "Sánchez y Feijóo tensan al máximo el traspaso de poderes pero anticipan un gobierno a principios de enero",
-      "enlace": "https://www.elmundo.es/espana/2026/12/10/6b1ae7c2fdddff205b8b457e.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-10T21:45:13Z",
-      "resumen": "El presidente en funciones logra, sin consultar con su sucesor, que se aplace el Consejo Europeo sobre el presupuesto de la UE, lo que fuerza un estreno difícil en Europa del nuevo jefe del Ejecutivo Leer"
     },
     {
       "titulo": "Putin asegura que la conquista del este de Ucrania es \"inevitable\" pese al lento avance de la guerra",
