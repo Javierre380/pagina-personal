@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-11T00:45:07Z",
+  "actualizado": "2026-12-11T02:49:03Z",
   "noticias": [
     {
       "titulo": "Medio millón de muertos, 130.000 desaparecidos y un país militarizado: el alto costo de la guerra contra el narco iniciada hace 20 años en México",
@@ -7,6 +7,13 @@
       "fuente": "BBC Mundo",
       "fecha": "2026-12-10T17:57:10Z",
       "resumen": "Hace 20 años el gobierno mexicano puso al ejército en las calles para combatir el narcotráfico con resultados que todavía causan un fuerte debate en el país."
+    },
+    {
+      "titulo": "Netanyahu promete una \"lucha diaria\" para derribar al nuevo gobierno de Eisenkot en Israel",
+      "enlace": "https://www.bbc.com/mundo/articles/c3kgd0n1qv55o?at_medium=RSS&at_campaign=rss",
+      "fuente": "BBC Mundo",
+      "fecha": "2026-12-11T00:51:00Z",
+      "resumen": "Netanyahu calificó como un \"gobierno de mentiras\" a la coalición de su sucesor y auguró que caerá \"mucho antes de lo que creen\"."
     },
     {
       "titulo": "\"Vivo para pagar el alquiler y ahora me tengo que mudar a un lugar más barato\": los profesores universitarios que sufren los recortes del gobierno de Milei",
@@ -28,20 +35,6 @@
       "fuente": "El Mundo",
       "fecha": "2026-12-10T21:45:13Z",
       "resumen": "El presidente en funciones logra, sin consultar con su sucesor, que se aplace el Consejo Europeo sobre el presupuesto de la UE, lo que fuerza un estreno difícil en Europa del nuevo jefe del Ejecutivo Leer"
-    },
-    {
-      "titulo": "Gadi Eisenkot, el nuevo primer ministro de Israel: estratega, sosegado y tenaz",
-      "enlace": "https://www.elmundo.es/internacional/2026/12/10/6b1adc60e85ecedd488b458e.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-10T20:20:54Z",
-      "resumen": "Un gran amigo del líder centrista señala a EL MUNDO que la muerte de su hijo Gal en la guerra le empujó hacia el liderazgo con el compromiso de \"la reparación de Israel\" Leer"
-    },
-    {
-      "titulo": "Gadi Eisenkot se convierte en el nuevo primer ministro de Israel en lugar de Benjamin Netanyahu",
-      "enlace": "https://www.elmundo.es/internacional/2026/12/10/6b1ad0cafc6c8338608b45a3.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-10T20:19:53Z",
-      "resumen": "\"El objetivo primordial del próximo Gobierno, que hoy se somete aquí a votación, es cambiar el rumbo del país, apaciguar las tensiones y sanar las fracturas\", ha dicho el nuevo 'premier' Leer"
     },
     {
       "titulo": "Ucrania - Rusia, última hora de la guerra | Zelenski anuncia nuevas sanciones contra Putin y sus principales aliados en el Kremlin",
@@ -72,18 +65,25 @@
       "resumen": "El Banco Central Europeo adapta su política monetaria por el incremento de la inflación y la guerra en Ucrania Rebaja sus previsiones de crecimiento del PIB de la eurozona al 2,8 % para este año Leer la noticia completa"
     },
     {
+      "titulo": "Gadi Eisenkot, el nuevo primer ministro de Israel: estratega, sosegado y tenaz",
+      "enlace": "https://www.elmundo.es/internacional/2026/12/10/6b1adc60e85ecedd488b458e.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-10T20:20:54Z",
+      "resumen": "Un gran amigo del líder centrista señala a EL MUNDO que la muerte de su hijo Gal en la guerra le empujó hacia el liderazgo con el compromiso de \"la reparación de Israel\" Leer"
+    },
+    {
+      "titulo": "Gadi Eisenkot se convierte en el nuevo primer ministro de Israel en lugar de Benjamin Netanyahu",
+      "enlace": "https://www.elmundo.es/internacional/2026/12/10/6b1ad0cafc6c8338608b45a3.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-10T20:19:53Z",
+      "resumen": "\"El objetivo primordial del próximo Gobierno, que hoy se somete aquí a votación, es cambiar el rumbo del país, apaciguar las tensiones y sanar las fracturas\", ha dicho el nuevo 'premier' Leer"
+    },
+    {
       "titulo": "Putin asegura que la conquista del este de Ucrania es \"inevitable\" pese al lento avance de la guerra",
       "enlace": "https://www.bbc.com/mundo/articles/c5x2wdxm0mkdo?at_medium=RSS&at_campaign=rss",
       "fuente": "BBC Mundo",
       "fecha": "2026-12-10T17:38:37Z",
       "resumen": "En su maratoniana intervención televisiva anual, el líder ruso prometió continuar la guerra hasta lograr la victoria."
-    },
-    {
-      "titulo": "¿Qué puede hacer el partido de extrema derecha AfD con su nuevo poder en el este de Alemania?",
-      "enlace": "https://www.bbc.com/mundo/articles/cqrlgwkwlen3o?at_medium=RSS&at_campaign=rss",
-      "fuente": "BBC Mundo",
-      "fecha": "2026-12-10T11:16:27Z",
-      "resumen": "El AfD ya está al frente de un gobierno local en Alemania, lo que despierta las preguntas sobre su capacidad de influir en las políticas públicas de la región."
     }
   ]
 }
