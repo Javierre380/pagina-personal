@@ -1,6 +1,20 @@
 {
-  "actualizado": "2026-12-11T14:04:50Z",
+  "actualizado": "2026-12-11T15:54:15Z",
   "noticias": [
+    {
+      "titulo": "El gobierno de Milei le impide la entrada al diputado español Enrique Santiago acusándolo de \"falso turismo\"",
+      "enlace": "https://www.elmundo.es/espana/2026/12/11/6b1c1a2ce4d4d898048b4571.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-11T15:43:45Z",
+      "resumen": "Enrique Santiago, líder del Partido Comunista español y exsecretario de Estado del gobierno de Pedro Sánchez, vio impedido su ingreso a Argentina y obligado a regresar a España por \"falso turismo\", según las autoridades argentinas. Leer"
+    },
+    {
+      "titulo": "Qué es la Operación Enjambre, la ofensiva del gobierno de Sheinbaum contra la narcopolítica que ya deja 138 funcionarios arrestados en México",
+      "enlace": "https://www.bbc.com/mundo/articles/c6evrl8vdzkro?at_medium=RSS&at_campaign=rss",
+      "fuente": "BBC Mundo",
+      "fecha": "2026-12-11T14:49:35Z",
+      "resumen": "Decenas de funcionarios han sido detenidos como parte de la iniciativa del gobierno de Claudia Sheinbaum para romper el nexo corrupto del crimen organizado con autoridades locales en México."
+    },
     {
       "titulo": "Feijóo exige a Sánchez rechazar que se levanten las sanciones a Delcy Rodríguez y Moncloa desafía al PP a que asuma las consecuencias de romper la \"unanimidad\" en la UE",
       "enlace": "https://www.elmundo.es/espana/2026/12/11/6b1be19ee85ece7e1f8b45a8.html",
@@ -9,7 +23,7 @@
       "resumen": "Es una de las decisiones que deben votar los 27 este lunes. Sánchez propone seguir la votación dejando constancia de la posición del nuevo Gobierno o pedir aplazar la votación Leer"
     },
     {
-      "titulo": "\"Nos dijeron que nos iban a desaparecer\": sindicalistas en Venezuela denuncian una detención que abre interrogantes sobre los límites de la apertura política",
+      "titulo": "\"Nos dijeron que nos iban a desaparecer\": sindicalistas en Venezuela denuncian una detención que abre interrogantes sobre la apertura política",
       "enlace": "https://www.bbc.com/mundo/articles/cw0k6y1453k0o?at_medium=RSS&at_campaign=rss",
       "fuente": "BBC Mundo",
       "fecha": "2026-12-11T12:20:21Z",
@@ -28,13 +42,6 @@
       "fuente": "El Mundo",
       "fecha": "2026-12-11T11:12:58Z",
       "resumen": "Logra su apoyo al indexar íntegramente las pensiones a la inflación en el presupuesto de la Seguridad Social Leer"
-    },
-    {
-      "titulo": "Éric Cantona: \"El gobierno de Pedro Sánchez ha sido ejemplar. Ha estado del lado correcto\"",
-      "enlace": "https://www.elmundo.es/deportes/futbol/2026/12/11/6b1bd1f7e85ece54168b45aa.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-11T10:35:37Z",
-      "resumen": "El crack francés presentó 'La retirada', donde Éric, Jean-Marie y Joël Cantona reconstruyen la huida desde Martorell (Barcelona) hacia Francia en 1939 de sus abuelos, Pere Raurich y Francesca Farnós, a partir de una fotografía tomada por Robert Capa en el campo de refugiados de Argelès-sur-Mer Leer"
     },
     {
       "titulo": "Del adiós al \"carnicero\" a la esperanza: así recibe Oriente Próximo al nuevo primer ministro israelí",
@@ -77,13 +84,6 @@
       "fuente": "BBC Mundo",
       "fecha": "2026-12-11T00:51:00Z",
       "resumen": "Netanyahu calificó como un \"gobierno de mentiras\" a la coalición de su sucesor y auguró que caerá \"mucho antes de lo que creen\"."
-    },
-    {
-      "titulo": "\"Vivo para pagar el alquiler y ahora me tengo que mudar a un lugar más barato\": los profesores universitarios que sufren los recortes del gobierno de Milei",
-      "enlace": "https://www.bbc.com/mundo/articles/c6174z5q5q4do?at_medium=RSS&at_campaign=rss",
-      "fuente": "BBC Mundo",
-      "fecha": "2026-12-10T22:43:46Z",
-      "resumen": "Desde la asunción del economista libertario, autoridades universitarias, docentes y estudiantes han reclamado más recursos para las casas de estudio, que figuran entre las más prestigiosas de América Latina."
     }
   ]
 }
