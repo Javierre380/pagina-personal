@@ -1,33 +1,19 @@
 {
-  "actualizado": "2026-12-11T20:26:32Z",
+  "actualizado": "2026-12-11T21:45:40Z",
   "noticias": [
+    {
+      "titulo": "Así quedaron los grupos para el Mundial Femenino de Fútbol Brasil 2027: ¿contra quién se enfrenta tu selección?",
+      "enlace": "https://www.bbc.com/mundo/articles/c6kgv4gy2w31o?at_medium=RSS&at_campaign=rss",
+      "fuente": "BBC Mundo",
+      "fecha": "2026-12-11T20:33:40Z",
+      "resumen": "Un total de 32 selecciones disputarán la edición femenina del Mundial FIFA del 24 de junio al 25 de julio del año que viene en Brasil."
+    },
     {
       "titulo": "Carmen Iglesias abandona la dirección de la Academia de la Historia tras 12 años y dos reelecciones",
       "enlace": "https://www.elmundo.es/cultura/2026/12/11/6b1c4000e85ece970f8b4573.html",
       "fuente": "El Mundo",
       "fecha": "2026-12-11T18:33:20Z",
       "resumen": "La historiadora concluyó el 'Diccionario Biográfico Español' y lanzó el portal 'Historia Hispánica' y amplió la relevancia de a institución. Leer"
-    },
-    {
-      "titulo": "Así quedaron los grupos para el Mundial Femenino de Fútbol Brasil 2027: ¿contra quién se enfrenta tu selección?",
-      "enlace": "https://www.bbc.com/mundo/articles/c6kgv4gy2w31o?at_medium=RSS&at_campaign=rss",
-      "fuente": "BBC Mundo",
-      "fecha": "2026-12-11T18:04:01Z",
-      "resumen": "Un total de 32 selecciones disputarán la edición femenina del Mundial FIFA del 24 de junio al 25 de julio del año que viene en Brasil."
-    },
-    {
-      "titulo": "El gobierno de Milei le impide la entrada al diputado español Enrique Santiago acusándolo de \"falso turismo\"",
-      "enlace": "https://www.elmundo.es/espana/2026/12/11/6b1c1a2ce4d4d898048b4571.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-11T15:43:45Z",
-      "resumen": "Enrique Santiago, líder del Partido Comunista español y exsecretario de Estado del gobierno de Pedro Sánchez, vio impedido su ingreso a Argentina y obligado a regresar a España por \"falso turismo\", según las autoridades argentinas. Leer"
-    },
-    {
-      "titulo": "Qué es la Operación Enjambre, la ofensiva del gobierno de Sheinbaum contra la narcopolítica que ya deja 138 funcionarios arrestados en México",
-      "enlace": "https://www.bbc.com/mundo/articles/c6evrl8vdzkro?at_medium=RSS&at_campaign=rss",
-      "fuente": "BBC Mundo",
-      "fecha": "2026-12-11T14:49:35Z",
-      "resumen": "Decenas de funcionarios han sido detenidos como parte de la iniciativa del gobierno de Claudia Sheinbaum para romper el nexo corrupto del crimen organizado con autoridades locales en México."
     },
     {
       "titulo": "Medio millón de muertos, 130.000 desaparecidos y un país militarizado: el alto costo de la guerra contra el narco iniciada hace 20 años en México",
@@ -65,6 +51,20 @@
       "resumen": "El Banco Central Europeo adapta su política monetaria por el incremento de la inflación y la guerra en Ucrania Rebaja sus previsiones de crecimiento del PIB de la eurozona al 2,8 % para este año Leer la noticia completa"
     },
     {
+      "titulo": "El gobierno de Milei le impide la entrada al diputado español Enrique Santiago acusándolo de \"falso turismo\"",
+      "enlace": "https://www.elmundo.es/espana/2026/12/11/6b1c1a2ce4d4d898048b4571.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-11T15:43:45Z",
+      "resumen": "Enrique Santiago, líder del Partido Comunista español y exsecretario de Estado del gobierno de Pedro Sánchez, vio impedido su ingreso a Argentina y obligado a regresar a España por \"falso turismo\", según las autoridades argentinas. Leer"
+    },
+    {
+      "titulo": "Qué es la Operación Enjambre, la ofensiva del gobierno de Sheinbaum contra la narcopolítica que ya deja 138 funcionarios arrestados en México",
+      "enlace": "https://www.bbc.com/mundo/articles/c6evrl8vdzkro?at_medium=RSS&at_campaign=rss",
+      "fuente": "BBC Mundo",
+      "fecha": "2026-12-11T14:49:35Z",
+      "resumen": "Decenas de funcionarios han sido detenidos como parte de la iniciativa del gobierno de Claudia Sheinbaum para romper el nexo corrupto del crimen organizado con autoridades locales en México."
+    },
+    {
       "titulo": "\"Nos dijeron que nos iban a desaparecer\": sindicalistas en Venezuela denuncian una detención que abre interrogantes sobre la apertura política",
       "enlace": "https://www.bbc.com/mundo/articles/cw0k6y1453k0o?at_medium=RSS&at_campaign=rss",
       "fuente": "BBC Mundo",
@@ -75,15 +75,15 @@
       "titulo": "Amer, el pueblo donde sí esperan a Puigdemont, frente a la indiferencia general: \"Queremos darle el abrazo que ha aguardado nueve años\"",
       "enlace": "https://www.elmundo.es/cataluna/2026/12/11/6b1bfbdffdddffca3d8b458c.html",
       "fuente": "El Mundo",
-      "fecha": "2026-12-11T20:14:09Z",
+      "fecha": "2026-12-11T21:14:16Z",
       "resumen": "El ex presidente de la Generalitat regresa este sábado a su villa natal, de la que es hijo predilecto, por primera vez desde su huida a Bélgica en 2017 Leer"
     },
     {
-      "titulo": "El PP de Cádiz ofreció al alcalde de Algeciras intentar frenar una denuncia por agresión sexual si dimitía de todos sus cargos",
-      "enlace": "https://www.elmundo.es/andalucia/2026/12/11/6b1c46a521efa099108b45be.html",
+      "titulo": "Al menos dos muertos y un herido en un tiroteo en un centro islámico de Milwaukee: el autor de los disparos también habría fallecido",
+      "enlace": "https://www.elmundo.es/internacional/2026/12/11/6b1c5d5efc6c83af728b4591.html",
       "fuente": "El Mundo",
-      "fecha": "2026-12-11T19:41:36Z",
-      "resumen": "El presidente provincial sostiene que la decisión de acusar o no formalmente era siempre de la víctima y no suya Leer"
+      "fecha": "2026-12-11T21:04:11Z",
+      "resumen": "El Departamento de Policía de Milwaukee ha confirmado que se está desarrollando un gran despliegue Leer"
     }
   ]
 }
