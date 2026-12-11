@@ -1,6 +1,20 @@
 {
-  "actualizado": "2026-12-11T17:22:42Z",
+  "actualizado": "2026-12-11T18:51:47Z",
   "noticias": [
+    {
+      "titulo": "Carmen Iglesias abandona la dirección de la Academia de la Historia tras 12 años y dos reelecciones",
+      "enlace": "https://www.elmundo.es/cultura/2026/12/11/6b1c4000e85ece970f8b4573.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-11T18:33:20Z",
+      "resumen": "La historiadora concluyó el 'Diccionario Biográfico Español' y lanzó el portal 'Historia Hispánica' y amplió la relevancia de a institución. Leer"
+    },
+    {
+      "titulo": "Así quedaron los grupos para el Mundial Femenino de Fútbol Brasil 2027: ¿contra quién se enfrenta tu selección?",
+      "enlace": "https://www.bbc.com/mundo/articles/c6kgv4gy2w31o?at_medium=RSS&at_campaign=rss",
+      "fuente": "BBC Mundo",
+      "fecha": "2026-12-11T18:04:01Z",
+      "resumen": "Un total de 32 selecciones disputarán la edición femenina del Mundial FIFA del 24 de junio al 25 de julio del año que viene en Brasil."
+    },
     {
       "titulo": "El gobierno de Milei le impide la entrada al diputado español Enrique Santiago acusándolo de \"falso turismo\"",
       "enlace": "https://www.elmundo.es/espana/2026/12/11/6b1c1a2ce4d4d898048b4571.html",
@@ -14,13 +28,6 @@
       "fuente": "BBC Mundo",
       "fecha": "2026-12-11T14:49:35Z",
       "resumen": "Decenas de funcionarios han sido detenidos como parte de la iniciativa del gobierno de Claudia Sheinbaum para romper el nexo corrupto del crimen organizado con autoridades locales en México."
-    },
-    {
-      "titulo": "\"Nos dijeron que nos iban a desaparecer\": sindicalistas en Venezuela denuncian una detención que abre interrogantes sobre la apertura política",
-      "enlace": "https://www.bbc.com/mundo/articles/cw0k6y1453k0o?at_medium=RSS&at_campaign=rss",
-      "fuente": "BBC Mundo",
-      "fecha": "2026-12-11T12:20:21Z",
-      "resumen": "Un grupo de dirigentes sindicales dicen que fue detenido por hombres armados y encapuchados en medio de una huelga en Ferrominera Orinoco."
     },
     {
       "titulo": "Medio millón de muertos, 130.000 desaparecidos y un país militarizado: el alto costo de la guerra contra el narco iniciada hace 20 años en México",
@@ -58,32 +65,25 @@
       "resumen": "El Banco Central Europeo adapta su política monetaria por el incremento de la inflación y la guerra en Ucrania Rebaja sus previsiones de crecimiento del PIB de la eurozona al 2,8 % para este año Leer la noticia completa"
     },
     {
-      "titulo": "Netanyahu promete una \"lucha diaria\" para derribar al nuevo gobierno de Eisenkot en Israel",
-      "enlace": "https://www.bbc.com/mundo/articles/c3kgd0n1qv55o?at_medium=RSS&at_campaign=rss",
+      "titulo": "\"Nos dijeron que nos iban a desaparecer\": sindicalistas en Venezuela denuncian una detención que abre interrogantes sobre la apertura política",
+      "enlace": "https://www.bbc.com/mundo/articles/cw0k6y1453k0o?at_medium=RSS&at_campaign=rss",
       "fuente": "BBC Mundo",
-      "fecha": "2026-12-11T00:51:00Z",
-      "resumen": "Netanyahu calificó como un \"gobierno de mentiras\" a la coalición de su sucesor y auguró que caerá \"mucho antes de lo que creen\"."
+      "fecha": "2026-12-11T12:20:21Z",
+      "resumen": "Un grupo de dirigentes sindicales dicen que fue detenido por hombres armados y encapuchados en medio de una huelga en Ferrominera Orinoco."
     },
     {
-      "titulo": "La gran amenaza detrás del pirateo masivo de libros por la IA: \"Si la máquina devora la memoria colectiva, la máquina debe pertenecer a todos\"",
-      "enlace": "https://www.elmundo.es/papel/futuro/2026/12/11/6b12e004e85ecef4078b45a6.html",
+      "titulo": "Angelina Jolie, Bill Gates, Harry y Meghan y Macron, entre los afectados por un hackeo masivo de pasaportes",
+      "enlace": "https://www.elmundo.es/tecnologia/2026/12/11/6b1c3e09e4d4d898048b457e.html",
       "fuente": "El Mundo",
-      "fecha": "2026-12-11T00:10:26Z",
-      "resumen": "Los gigantes tecnológicos están fagocitando el conocimiento de bibliotecas y librerías de viejo para revenderlo como suscripción a los modelos de IA. Xavier Nueno ha dedicado la última década a analizar esta mercantilización: \"Estamos ante una economía de rapiña... y nos tenemos que defender\" Leer"
+      "fecha": "2026-12-11T18:34:04Z",
+      "resumen": "Entre los afectados, Harry y Meghan Markle, Angelina Jolie, Bill Gates, el primer ministro indio Narendra Modi, Emmanuel Macron, la reina Mary de Dinamarca y el presidente alemán Frank-Walter Steinmeier Leer"
     },
     {
-      "titulo": "Amer, el pueblo donde sí esperan a Puigdemont, frente a la indiferencia general: \"Queremos darle el abrazo que ha aguardado nueve años\"",
-      "enlace": "https://www.elmundo.es/cataluna/2026/12/11/6b1bfbdffdddffca3d8b458c.html",
+      "titulo": "Trump anuncia dos treguas navideñas entre Rusia y Ucrania y un intercambio de 3.400 prisioneros",
+      "enlace": "https://www.elmundo.es/internacional/2026/12/11/6b1c3be8e85ece10038b45a5.html",
       "fuente": "El Mundo",
-      "fecha": "2026-12-11T17:12:02Z",
-      "resumen": "El ex presidente de la Generalitat regresa este sábado a su villa natal, de la que es hijo predilecto, por primera vez desde su huida a Bélgica en 2017 Leer"
-    },
-    {
-      "titulo": "Gal Beckerman, el periodista que anima a ser contestatario: \"Los humanos estamos programados para encajar y quien disiente es un rarito\"",
-      "enlace": "https://www.elmundo.es/papel/el-mundo-que-viene/2026/12/11/6b12daede85ecea4068b45bb.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-10T23:05:27Z",
-      "resumen": "El reportero de 'The Atlantic' y autor del ensayo superventas 'Antes de la tormenta' publica ahora una guía para (sobre)vivir en tiempos de deriva autoritaria a partir del ejemplo de Sócrates, Mandela, Hannah Arendt o Ai Weiwei Leer"
+      "fecha": "2026-12-11T18:17:06Z",
+      "resumen": "Celebra \"una conversación muy productiva\" con Putin el mismo día en que un ataque ruso a un autobús mata a 20 civiles en Zaporiyia y un coche bomba explota en Kiev Leer"
     }
   ]
 }
