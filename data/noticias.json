@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-11T15:54:15Z",
+  "actualizado": "2026-12-11T17:22:42Z",
   "noticias": [
     {
       "titulo": "El gobierno de Milei le impide la entrada al diputado español Enrique Santiago acusándolo de \"falso turismo\"",
@@ -16,13 +16,6 @@
       "resumen": "Decenas de funcionarios han sido detenidos como parte de la iniciativa del gobierno de Claudia Sheinbaum para romper el nexo corrupto del crimen organizado con autoridades locales en México."
     },
     {
-      "titulo": "Feijóo exige a Sánchez rechazar que se levanten las sanciones a Delcy Rodríguez y Moncloa desafía al PP a que asuma las consecuencias de romper la \"unanimidad\" en la UE",
-      "enlace": "https://www.elmundo.es/espana/2026/12/11/6b1be19ee85ece7e1f8b45a8.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-11T13:09:22Z",
-      "resumen": "Es una de las decisiones que deben votar los 27 este lunes. Sánchez propone seguir la votación dejando constancia de la posición del nuevo Gobierno o pedir aplazar la votación Leer"
-    },
-    {
       "titulo": "\"Nos dijeron que nos iban a desaparecer\": sindicalistas en Venezuela denuncian una detención que abre interrogantes sobre la apertura política",
       "enlace": "https://www.bbc.com/mundo/articles/cw0k6y1453k0o?at_medium=RSS&at_campaign=rss",
       "fuente": "BBC Mundo",
@@ -35,20 +28,6 @@
       "fuente": "BBC Mundo",
       "fecha": "2026-12-10T17:57:10Z",
       "resumen": "Hace 20 años el gobierno mexicano puso al ejército en las calles para combatir el narcotráfico con resultados que todavía causan un fuerte debate en el país."
-    },
-    {
-      "titulo": "Sébastian Lecornu sobrevive a una doble moción de censura gracias a la abstención de Le Pen",
-      "enlace": "https://www.elmundo.es/internacional/2026/12/11/6b1bd11ae85ece54168b45a3.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-11T11:12:58Z",
-      "resumen": "Logra su apoyo al indexar íntegramente las pensiones a la inflación en el presupuesto de la Seguridad Social Leer"
-    },
-    {
-      "titulo": "Del adiós al \"carnicero\" a la esperanza: así recibe Oriente Próximo al nuevo primer ministro israelí",
-      "enlace": "https://www.elmundo.es/internacional/2026/12/11/6b1bc52721efa07f2d8b4585.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-11T09:58:32Z",
-      "resumen": "Irán celebra la caída de Netanyahu como una victoria propia, los palestinos exigen que se cumpla el alto el fuego mientras los gobiernos del Golfo muestran cautela Leer"
     },
     {
       "titulo": "Ucrania - Rusia, última hora de la guerra | Zelenski anuncia nuevas sanciones contra Putin y sus principales aliados en el Kremlin",
@@ -84,6 +63,27 @@
       "fuente": "BBC Mundo",
       "fecha": "2026-12-11T00:51:00Z",
       "resumen": "Netanyahu calificó como un \"gobierno de mentiras\" a la coalición de su sucesor y auguró que caerá \"mucho antes de lo que creen\"."
+    },
+    {
+      "titulo": "La gran amenaza detrás del pirateo masivo de libros por la IA: \"Si la máquina devora la memoria colectiva, la máquina debe pertenecer a todos\"",
+      "enlace": "https://www.elmundo.es/papel/futuro/2026/12/11/6b12e004e85ecef4078b45a6.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-11T00:10:26Z",
+      "resumen": "Los gigantes tecnológicos están fagocitando el conocimiento de bibliotecas y librerías de viejo para revenderlo como suscripción a los modelos de IA. Xavier Nueno ha dedicado la última década a analizar esta mercantilización: \"Estamos ante una economía de rapiña... y nos tenemos que defender\" Leer"
+    },
+    {
+      "titulo": "Amer, el pueblo donde sí esperan a Puigdemont, frente a la indiferencia general: \"Queremos darle el abrazo que ha aguardado nueve años\"",
+      "enlace": "https://www.elmundo.es/cataluna/2026/12/11/6b1bfbdffdddffca3d8b458c.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-11T17:12:02Z",
+      "resumen": "El ex presidente de la Generalitat regresa este sábado a su villa natal, de la que es hijo predilecto, por primera vez desde su huida a Bélgica en 2017 Leer"
+    },
+    {
+      "titulo": "Gal Beckerman, el periodista que anima a ser contestatario: \"Los humanos estamos programados para encajar y quien disiente es un rarito\"",
+      "enlace": "https://www.elmundo.es/papel/el-mundo-que-viene/2026/12/11/6b12daede85ecea4068b45bb.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-10T23:05:27Z",
+      "resumen": "El reportero de 'The Atlantic' y autor del ensayo superventas 'Antes de la tormenta' publica ahora una guía para (sobre)vivir en tiempos de deriva autoritaria a partir del ejemplo de Sócrates, Mandela, Hannah Arendt o Ai Weiwei Leer"
     }
   ]
 }
