@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-10T23:20:53Z",
+  "actualizado": "2026-12-11T00:45:07Z",
   "noticias": [
     {
       "titulo": "Medio millón de muertos, 130.000 desaparecidos y un país militarizado: el alto costo de la guerra contra el narco iniciada hace 20 años en México",
@@ -23,6 +23,13 @@
       "resumen": "La gente se lanzó a las calles tras sentir un movimiento sísmico corto y fuerte Leer"
     },
     {
+      "titulo": "Sánchez y Feijóo tensan al máximo el traspaso de poderes pero anticipan un gobierno a principios de enero",
+      "enlace": "https://www.elmundo.es/espana/2026/12/10/6b1ae7c2fdddff205b8b457e.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-10T21:45:13Z",
+      "resumen": "El presidente en funciones logra, sin consultar con su sucesor, que se aplace el Consejo Europeo sobre el presupuesto de la UE, lo que fuerza un estreno difícil en Europa del nuevo jefe del Ejecutivo Leer"
+    },
+    {
       "titulo": "Gadi Eisenkot, el nuevo primer ministro de Israel: estratega, sosegado y tenaz",
       "enlace": "https://www.elmundo.es/internacional/2026/12/10/6b1adc60e85ecedd488b458e.html",
       "fuente": "El Mundo",
@@ -35,20 +42,6 @@
       "fuente": "El Mundo",
       "fecha": "2026-12-10T20:19:53Z",
       "resumen": "\"El objetivo primordial del próximo Gobierno, que hoy se somete aquí a votación, es cambiar el rumbo del país, apaciguar las tensiones y sanar las fracturas\", ha dicho el nuevo 'premier' Leer"
-    },
-    {
-      "titulo": "La excusa de Sánchez para no votar el reparto presupuestario europeo: alega que no puede ir en funciones tras haber acudido así a cuatro cumbres en el pasado",
-      "enlace": "https://www.elmundo.es/espana/2026/12/10/6b1afe9421efa067168b456d.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-10T19:39:59Z",
-      "resumen": "El presidente del Gobierno en funciones se contradice al pedir ahora borrarse por una ley de 1997 Leer"
-    },
-    {
-      "titulo": "Putin asegura que la conquista del este de Ucrania es \"inevitable\" pese al lento avance de la guerra",
-      "enlace": "https://www.bbc.com/mundo/articles/c5x2wdxm0mkdo?at_medium=RSS&at_campaign=rss",
-      "fuente": "BBC Mundo",
-      "fecha": "2026-12-10T17:38:37Z",
-      "resumen": "En su maratoniana intervención televisiva anual, el líder ruso prometió continuar la guerra hasta lograr la victoria."
     },
     {
       "titulo": "Ucrania - Rusia, última hora de la guerra | Zelenski anuncia nuevas sanciones contra Putin y sus principales aliados en el Kremlin",
@@ -77,6 +70,13 @@
       "fuente": "RTVE",
       "fecha": "2022-06-09T12:55:00Z",
       "resumen": "El Banco Central Europeo adapta su política monetaria por el incremento de la inflación y la guerra en Ucrania Rebaja sus previsiones de crecimiento del PIB de la eurozona al 2,8 % para este año Leer la noticia completa"
+    },
+    {
+      "titulo": "Putin asegura que la conquista del este de Ucrania es \"inevitable\" pese al lento avance de la guerra",
+      "enlace": "https://www.bbc.com/mundo/articles/c5x2wdxm0mkdo?at_medium=RSS&at_campaign=rss",
+      "fuente": "BBC Mundo",
+      "fecha": "2026-12-10T17:38:37Z",
+      "resumen": "En su maratoniana intervención televisiva anual, el líder ruso prometió continuar la guerra hasta lograr la victoria."
     },
     {
       "titulo": "¿Qué puede hacer el partido de extrema derecha AfD con su nuevo poder en el este de Alemania?",
