@@ -1,12 +1,19 @@
 {
-  "actualizado": "2026-12-11T12:03:03Z",
+  "actualizado": "2026-12-11T14:04:50Z",
   "noticias": [
     {
-      "titulo": "Netanyahu deja un Israel polarizado y marcado por el trauma del 7-O",
-      "enlace": "https://www.elmundo.es/internacional/2026/12/10/6b1ac810e85ece23778b459f.html",
+      "titulo": "Feijóo exige a Sánchez rechazar que se levanten las sanciones a Delcy Rodríguez y Moncloa desafía al PP a que asuma las consecuencias de romper la \"unanimidad\" en la UE",
+      "enlace": "https://www.elmundo.es/espana/2026/12/11/6b1be19ee85ece7e1f8b45a8.html",
       "fuente": "El Mundo",
-      "fecha": "2026-12-11T00:07:15Z",
-      "resumen": "El dirigente más longevo al frente del Gobierno israelí abandona el poder tras una legislatura marcada por la guerra y el deterioro de la imagen internacional del país, sin renunciar a regresar Leer"
+      "fecha": "2026-12-11T13:09:22Z",
+      "resumen": "Es una de las decisiones que deben votar los 27 este lunes. Sánchez propone seguir la votación dejando constancia de la posición del nuevo Gobierno o pedir aplazar la votación Leer"
+    },
+    {
+      "titulo": "\"Nos dijeron que nos iban a desaparecer\": sindicalistas en Venezuela denuncian una detención que abre interrogantes sobre los límites de la apertura política",
+      "enlace": "https://www.bbc.com/mundo/articles/cw0k6y1453k0o?at_medium=RSS&at_campaign=rss",
+      "fuente": "BBC Mundo",
+      "fecha": "2026-12-11T12:20:21Z",
+      "resumen": "Un grupo de dirigentes sindicales dicen que fue detenido por hombres armados y encapuchados en medio de una huelga en Ferrominera Orinoco."
     },
     {
       "titulo": "Medio millón de muertos, 130.000 desaparecidos y un país militarizado: el alto costo de la guerra contra el narco iniciada hace 20 años en México",
@@ -77,13 +84,6 @@
       "fuente": "BBC Mundo",
       "fecha": "2026-12-10T22:43:46Z",
       "resumen": "Desde la asunción del economista libertario, autoridades universitarias, docentes y estudiantes han reclamado más recursos para las casas de estudio, que figuran entre las más prestigiosas de América Latina."
-    },
-    {
-      "titulo": "Putin asegura que la conquista del este de Ucrania es \"inevitable\" pese al lento avance de la guerra",
-      "enlace": "https://www.bbc.com/mundo/articles/c5x2wdxm0mkdo?at_medium=RSS&at_campaign=rss",
-      "fuente": "BBC Mundo",
-      "fecha": "2026-12-10T17:38:37Z",
-      "resumen": "En su maratoniana intervención televisiva anual, el líder ruso prometió continuar la guerra hasta lograr la victoria."
     }
   ]
 }
