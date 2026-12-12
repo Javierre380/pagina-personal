@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-12T22:12:46Z",
+  "actualizado": "2026-12-12T23:22:07Z",
   "noticias": [
     {
       "titulo": "Abascal apuesta por un \"cambio tranquilo\" en España y una Europa con \"decisión\"",
@@ -7,13 +7,6 @@
       "fuente": "El Mundo",
       "fecha": "2026-12-12T19:42:20Z",
       "resumen": "\"¡Santiago! ¡Santiago! ¡Santiago!\". El líder de Vox, aclamado en el congreso anual del partido de Meloni, en su primer viaje fuera de España tras las elecciones Leer"
-    },
-    {
-      "titulo": "Una enorme explosión en una fábrica de explosivos en Serbia deja al menos 11 muertos y 1.700 heridos y se investiga un posible sabotaje vinculado a la guerra de Ucrania",
-      "enlace": "https://www.elmundo.es/internacional/2026/12/12/6b1cebd721efa09f7c8b4580.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-12T16:23:56Z",
-      "resumen": "La Fiscalía contra el Crimen Organizado asume la investigación de las detonaciones en Prva Iskra. Entre los muertos hay un bombero, y la onda expansiva ha destruido el centro de la localidad de Baric, a 30 kilómetros de Belgrado Leer"
     },
     {
       "titulo": "Medio millón de muertos, 130.000 desaparecidos y un país militarizado: el alto costo de la guerra contra el narco iniciada hace 20 años en México",
@@ -51,6 +44,20 @@
       "resumen": "El Banco Central Europeo adapta su política monetaria por el incremento de la inflación y la guerra en Ucrania Rebaja sus previsiones de crecimiento del PIB de la eurozona al 2,8 % para este año Leer la noticia completa"
     },
     {
+      "titulo": "Una enorme explosión en una fábrica de explosivos en Serbia deja al menos 11 muertos y 1.800 heridos y se investiga un posible sabotaje vinculado a la guerra de Ucrania",
+      "enlace": "https://www.elmundo.es/internacional/2026/12/12/6b1cebd721efa09f7c8b4580.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-12T16:23:56Z",
+      "resumen": "La Fiscalía contra el Crimen Organizado asume la investigación de las detonaciones en Prva Iskra. Entre los muertos hay un bombero, y la onda expansiva ha destruido el centro de la localidad de Baric, a 30 kilómetros de Belgrado Leer"
+    },
+    {
+      "titulo": "Por qué viven células de otros seres humanos en nuestro cuerpo y cómo están moldeando nuestra salud",
+      "enlace": "https://www.bbc.com/mundo/articles/c62kl721y3eko?at_medium=RSS&at_campaign=rss",
+      "fuente": "BBC Mundo",
+      "fecha": "2026-12-12T22:51:53Z",
+      "resumen": "Las llamadas células quiméricas podrían dar nuevas pistas sobre nuestra herencia genética y sobre cómo funcionan nuestros cuerpos"
+    },
+    {
       "titulo": "El Barça golea al colista sin Lamine ni Pedri y mantiene su marcha triunfal",
       "enlace": "https://www.elmundo.es/deportes/futbol/primera-division/2026/12/12/6b1da1c6fdddff30628b4585.html",
       "fuente": "El Mundo",
@@ -77,13 +84,6 @@
       "fuente": "BBC Mundo",
       "fecha": "2026-12-12T18:52:58Z",
       "resumen": "Las autoridades han evacuado a decenas de personas que viven cerca del complejo industrial Prva Iskra, especializado en la producción de explosivos."
-    },
-    {
-      "titulo": "\"Es más fácil imaginar el fin del mundo que el fin del capitalismo\": el activista medioambiental para el que la protesta pacífica ya no es suficiente",
-      "enlace": "https://www.bbc.com/mundo/articles/c6regpx42zd8o?at_medium=RSS&at_campaign=rss",
-      "fuente": "BBC Mundo",
-      "fecha": "2026-12-12T16:21:35Z",
-      "resumen": "Deportado por Francia y vetado por Reino Unido, el académico y activista sueco Andreas Malm aboga por la idea controversial de que los grupos ambientalistas incorporen actos de sabotaje contra instalaciones o bienes que sirvan a la industria de los combustibles fósiles."
     }
   ]
 }
