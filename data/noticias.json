@@ -1,19 +1,19 @@
 {
-  "actualizado": "2026-12-12T13:09:25Z",
+  "actualizado": "2026-12-12T14:41:43Z",
   "noticias": [
+    {
+      "titulo": "Una enorme explosión en una fábrica de explosivos en Serbia deja al menos 11 muertos y 1.600 heridos y se investiga un posible sabotaje vinculado a la guerra de Ucrania",
+      "enlace": "https://www.elmundo.es/internacional/2026/12/12/6b1cebd721efa09f7c8b4580.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-12T14:26:21Z",
+      "resumen": "La Fiscalía contra el Crimen Organizado asume la investigación de las detonaciones en Prva Iskra. Entre los muertos hay un bombero, y la onda expansiva ha destruido el centro de la localidad de Baric, a 30 kilómetros de Belgrado Leer"
+    },
     {
       "titulo": "Maíllo llama a los críticos a la \"máxima cohesión\" para encarar las elecciones de mayo y promete un proceso para \"refundar\" IU después",
       "enlace": "https://www.elmundo.es/espana/2026/12/12/6b1d39a0e85ecefa1d8b4577.html",
       "fuente": "El Mundo",
       "fecha": "2026-12-12T12:13:24Z",
       "resumen": "Anuncia para ya primeros cambios en la forma de comunicar y tiende la mano a los \"huérfanos\" de Podemos Leer"
-    },
-    {
-      "titulo": "Una enorme explosión en una fábrica de explosivos en Serbia deja al menos siete muertos y 1.300 heridos y se investiga un posible sabotaje vinculado a la guerra de Ucrania",
-      "enlace": "https://www.elmundo.es/internacional/2026/12/12/6b1cebd721efa09f7c8b4580.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-12T12:04:16Z",
-      "resumen": "La Fiscalía contra el Crimen Organizado asume la investigación de las detonaciones en Prva Iskra. Entre los muertos hay un bombero, y la onda expansiva ha destruido el centro de la localidad de Baric, a 30 kilómetros de Belgrado Leer"
     },
     {
       "titulo": "El Senado de Estados Unidos evita el cierre y deja para marzo las grandes negociaciones",
@@ -58,6 +58,13 @@
       "resumen": "El Banco Central Europeo adapta su política monetaria por el incremento de la inflación y la guerra en Ucrania Rebaja sus previsiones de crecimiento del PIB de la eurozona al 2,8 % para este año Leer la noticia completa"
     },
     {
+      "titulo": "Rubén, con uniforme militar de la URSS para recibir a Puigdemont: \"Me identifico con él para lograr la independencia y poder hacer la revolución de clase en Cataluña\"",
+      "enlace": "https://www.elmundo.es/cataluna/2026/12/12/6b1d4ccfe4d4d8d9108b457d.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-12T14:35:16Z",
+      "resumen": "Los asistentes al parque de la Ciutadella confían en que el retorno del ex presidente de la Generalitat impulse de nuevo al independentismo Leer"
+    },
+    {
       "titulo": "Así quedaron los grupos para el Mundial Femenino de Fútbol Brasil 2027: ¿contra quién se enfrenta tu selección?",
       "enlace": "https://www.bbc.com/mundo/articles/c6kgv4gy2w31o?at_medium=RSS&at_campaign=rss",
       "fuente": "BBC Mundo",
@@ -65,11 +72,11 @@
       "resumen": "Un total de 32 selecciones disputarán la edición femenina del Mundial FIFA del 24 de junio al 25 de julio del año que viene en Brasil."
     },
     {
-      "titulo": "El PP, sobre la vuelta de Puigdemont: \"Regresa en los últimos días del sanchismo como ejemplo de la degradación a la que el PSOE ha sometido al país\"",
-      "enlace": "https://www.elmundo.es/espana/2026/12/12/6b1d3dae21efa0e7088b4584.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-12T12:39:15Z",
-      "resumen": "Vox considera el regreso del ex president como \"la exaltación de una forma de corrupción\" Leer"
+      "titulo": "\"Es una catástrofe\": una serie de explosiones en una fábrica en Serbia deja 11 muertos y más de 1.600 heridos",
+      "enlace": "https://www.bbc.com/mundo/articles/c64gnd8d8kdlo?at_medium=RSS&at_campaign=rss",
+      "fuente": "BBC Mundo",
+      "fecha": "2026-12-12T14:01:29Z",
+      "resumen": "Las autoridades han evacuado a decenas de personas que viven cerca del complejo industrial Prva Iskra, especializado en la producción de explosivos."
     },
     {
       "titulo": "El sextante, el utensilio de hace 300 años clave en el espacio si falla la tecnología más sofisticada",
@@ -77,13 +84,6 @@
       "fuente": "BBC Mundo",
       "fecha": "2026-12-12T11:39:31Z",
       "resumen": "Un antiguo instrumento de navegación marítima ha resultado ser una alternativa para los astronautas en sus misiones cada vez más lejanas y peligrosas."
-    },
-    {
-      "titulo": "Una \"aterradora\" explosión en una fábrica de explosivos deja varios muertos y más de 1.000 heridos en Serbia",
-      "enlace": "https://www.bbc.com/mundo/articles/c64gnd8d8kdlo?at_medium=RSS&at_campaign=rss",
-      "fuente": "BBC Mundo",
-      "fecha": "2026-12-12T11:23:32Z",
-      "resumen": "Las autoridades han evacuado a decenas de personas que viven cerca del complejo industrial Prva Iskra, especializado en la producción de explosivos."
     }
   ]
 }
