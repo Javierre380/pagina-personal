@@ -1,26 +1,12 @@
 {
-  "actualizado": "2026-12-12T14:41:43Z",
+  "actualizado": "2026-12-12T15:59:46Z",
   "noticias": [
     {
       "titulo": "Una enorme explosión en una fábrica de explosivos en Serbia deja al menos 11 muertos y 1.600 heridos y se investiga un posible sabotaje vinculado a la guerra de Ucrania",
       "enlace": "https://www.elmundo.es/internacional/2026/12/12/6b1cebd721efa09f7c8b4580.html",
       "fuente": "El Mundo",
-      "fecha": "2026-12-12T14:26:21Z",
+      "fecha": "2026-12-12T15:04:50Z",
       "resumen": "La Fiscalía contra el Crimen Organizado asume la investigación de las detonaciones en Prva Iskra. Entre los muertos hay un bombero, y la onda expansiva ha destruido el centro de la localidad de Baric, a 30 kilómetros de Belgrado Leer"
-    },
-    {
-      "titulo": "Maíllo llama a los críticos a la \"máxima cohesión\" para encarar las elecciones de mayo y promete un proceso para \"refundar\" IU después",
-      "enlace": "https://www.elmundo.es/espana/2026/12/12/6b1d39a0e85ecefa1d8b4577.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-12T12:13:24Z",
-      "resumen": "Anuncia para ya primeros cambios en la forma de comunicar y tiende la mano a los \"huérfanos\" de Podemos Leer"
-    },
-    {
-      "titulo": "El Senado de Estados Unidos evita el cierre y deja para marzo las grandes negociaciones",
-      "enlace": "https://www.elmundo.es/internacional/2026/12/12/6b1ce9dfe9cf4a90118b4597.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-12T09:17:09Z",
-      "resumen": "Un acuerdo de última hora y una renuncia de los republicanos permite mantener abiertas las principales agencias federales hasta marzo Leer"
     },
     {
       "titulo": "Medio millón de muertos, 130.000 desaparecidos y un país militarizado: el alto costo de la guerra contra el narco iniciada hace 20 años en México",
@@ -58,10 +44,24 @@
       "resumen": "El Banco Central Europeo adapta su política monetaria por el incremento de la inflación y la guerra en Ucrania Rebaja sus previsiones de crecimiento del PIB de la eurozona al 2,8 % para este año Leer la noticia completa"
     },
     {
+      "titulo": "Un catedrático de Psiquiatría advierte del impacto de la inteligencia artificial: \"En pocos años se perderá la habilidad de leer y sintetizar textos porque la IA lo hará por nosotros\"",
+      "enlace": "https://www.elmundo.es/salud/2026/12/11/6b1c1cf7e4d4d89b058b4586.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-11T21:51:20Z",
+      "resumen": "El psiquiatra Javier García Campayo alerta de que delegar de forma habitual el esfuerzo mental en estas herramientas atrofia el pensamiento crítico, daña las relaciones sociales y puede agravar ciertos trastornos mentales Leer"
+    },
+    {
+      "titulo": "La Junta Electoral Central desestima todos los recursos de Vox contra el escrutinio del voto exterior en 35 provincias",
+      "enlace": "https://www.elmundo.es/espana/2026/12/12/6b1d5338e9cf4ab07e8b4584.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-12T15:34:28Z",
+      "resumen": "El organismo arbitral rechaza las pretensiones de la formación de Abascal de realizar comprobaciones documentales generalizadas sobre la regularidad del escrutinio Leer"
+    },
+    {
       "titulo": "Rubén, con uniforme militar de la URSS para recibir a Puigdemont: \"Me identifico con él para lograr la independencia y poder hacer la revolución de clase en Cataluña\"",
       "enlace": "https://www.elmundo.es/cataluna/2026/12/12/6b1d4ccfe4d4d8d9108b457d.html",
       "fuente": "El Mundo",
-      "fecha": "2026-12-12T14:35:16Z",
+      "fecha": "2026-12-12T15:32:52Z",
       "resumen": "Los asistentes al parque de la Ciutadella confían en que el retorno del ex presidente de la Generalitat impulse de nuevo al independentismo Leer"
     },
     {
