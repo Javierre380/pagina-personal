@@ -1,12 +1,19 @@
 {
-  "actualizado": "2026-12-11T23:04:15Z",
+  "actualizado": "2026-12-12T02:29:10Z",
   "noticias": [
     {
-      "titulo": "El gobierno de Delcy Rodríguez responde ante los \"condicionamientos externos\" de Feijóo",
-      "enlace": "https://www.elmundo.es/espana/2026/12/11/6b1c78c5fdddff90038b457a.html",
+      "titulo": "Del abastecimiento de los supermercados al reparto de comida a domicilio: las huelgas cercan el consumo en plena campaña navideña",
+      "enlace": "https://www.elmundo.es/economia/2026/12/12/6b1bdcd3fc6c83a1688b45b3.html",
       "fuente": "El Mundo",
-      "fecha": "2026-12-11T22:27:19Z",
-      "resumen": "\"Venezuela continuará apostando por el cultivo fecundo de sus relaciones internacionales\", aseguró el canciller Leer"
+      "fecha": "2026-12-12T00:20:38Z",
+      "resumen": "Los sindicatos intensifican la presión sobre las empresas en las semanas de mayor actividad comercial, con paros en el transporte de mercancías, la logística y las plataformas digitales de reparto Leer"
+    },
+    {
+      "titulo": "Vox eleva la presión tras el 29N y fuerza a Moreno a entrar en sus \"batallas culturales\": contra la agenda climática, contra el aborto y contra el andalucismo",
+      "enlace": "https://www.elmundo.es/andalucia/2026/12/11/6b1aeee2e9cf4ac23e8b459c.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-11T21:52:44Z",
+      "resumen": "La \"sintonía\" en el gobierno de coalición contrasta con el tono desafiante de los portavoces de la derecha populista contra el PP-A en el Parlamento Leer"
     },
     {
       "titulo": "Así quedaron los grupos para el Mundial Femenino de Fútbol Brasil 2027: ¿contra quién se enfrenta tu selección?",
@@ -14,13 +21,6 @@
       "fuente": "BBC Mundo",
       "fecha": "2026-12-11T20:33:40Z",
       "resumen": "Un total de 32 selecciones disputarán la edición femenina del Mundial FIFA del 24 de junio al 25 de julio del año que viene en Brasil."
-    },
-    {
-      "titulo": "Carmen Iglesias abandona la dirección de la Academia de la Historia tras 12 años y dos reelecciones",
-      "enlace": "https://www.elmundo.es/cultura/2026/12/11/6b1c4000e85ece970f8b4573.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-11T18:33:20Z",
-      "resumen": "La historiadora concluyó el 'Diccionario Biográfico Español' y lanzó el portal 'Historia Hispánica' y amplió la relevancia de a institución. Leer"
     },
     {
       "titulo": "Medio millón de muertos, 130.000 desaparecidos y un país militarizado: el alto costo de la guerra contra el narco iniciada hace 20 años en México",
@@ -58,11 +58,11 @@
       "resumen": "El Banco Central Europeo adapta su política monetaria por el incremento de la inflación y la guerra en Ucrania Rebaja sus previsiones de crecimiento del PIB de la eurozona al 2,8 % para este año Leer la noticia completa"
     },
     {
-      "titulo": "El gobierno de Milei le impide la entrada al diputado español Enrique Santiago acusándolo de \"falso turismo\"",
-      "enlace": "https://www.elmundo.es/espana/2026/12/11/6b1c1a2ce4d4d898048b4571.html",
+      "titulo": "Y si no, elecciones",
+      "enlace": "https://www.elmundo.es/podcasts/yira-yira/2026/12/11/6b1c1cf9e85ecee0288b4573.html",
       "fuente": "El Mundo",
-      "fecha": "2026-12-11T15:43:45Z",
-      "resumen": "Enrique Santiago, líder del Partido Comunista español y exsecretario de Estado del gobierno de Pedro Sánchez, vio impedido su ingreso a Argentina y obligado a regresar a España por \"falso turismo\", según las autoridades argentinas. Leer"
+      "fecha": "2026-12-11T16:10:18Z",
+      "resumen": "Leer"
     },
     {
       "titulo": "Qué es la Operación Enjambre, la ofensiva del gobierno de Sheinbaum contra la narcopolítica que ya deja 138 funcionarios arrestados en México",
@@ -79,11 +79,11 @@
       "resumen": "Un grupo de dirigentes sindicales dicen que fue detenido por hombres armados y encapuchados en medio de una huelga en Ferrominera Orinoco."
     },
     {
-      "titulo": "Eisenkot estrena el poder en un Israel fracturado mientras Netanyahu agita la calle para volver",
-      "enlace": "https://www.elmundo.es/internacional/2026/12/11/6b1c3283e85ececd0b8b4588.html",
+      "titulo": "Un político marroquí anexionista entre los asaltantes de Ceuta",
+      "enlace": "https://www.elmundo.es/espana/2026/12/12/6b1c5117e9cf4aeb158b45ad.html",
       "fuente": "El Mundo",
-      "fecha": "2026-12-11T22:46:12Z",
-      "resumen": "En su primer día, el nuevo primer ministro israelí llama a la concordia nacional, habla con Trump y homenajea a su hijo caído en Gaza, mientras su antecesor convoca protestas en Tel Aviv Leer"
+      "fecha": "2026-12-12T00:20:39Z",
+      "resumen": "Un informe policial localiza a Al Shaer en la frontera junto a mando a de Rabat Leer"
     }
   ]
 }
