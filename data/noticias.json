@@ -1,12 +1,26 @@
 {
-  "actualizado": "2026-12-12T15:59:46Z",
+  "actualizado": "2026-12-12T17:11:00Z",
   "noticias": [
     {
-      "titulo": "Una enorme explosión en una fábrica de explosivos en Serbia deja al menos 11 muertos y 1.600 heridos y se investiga un posible sabotaje vinculado a la guerra de Ucrania",
+      "titulo": "Los médicos consiguen salvar en Gaza a un bebé gracias a una cesárea de emergencia a su madre, fallecida en un ataque israelí junto a su esposo",
+      "enlace": "https://www.elmundo.es/internacional/2026/12/12/6b1d79ae21efa0c60f8b45a9.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-12T16:52:34Z",
+      "resumen": "El bebé se encuentra en estado crítico ya que tiene un trozo de metralla en la espalda Leer"
+    },
+    {
+      "titulo": "Una enorme explosión en una fábrica de explosivos en Serbia deja al menos 11 muertos y 1.700 heridos y se investiga un posible sabotaje vinculado a la guerra de Ucrania",
       "enlace": "https://www.elmundo.es/internacional/2026/12/12/6b1cebd721efa09f7c8b4580.html",
       "fuente": "El Mundo",
-      "fecha": "2026-12-12T15:04:50Z",
+      "fecha": "2026-12-12T16:23:56Z",
       "resumen": "La Fiscalía contra el Crimen Organizado asume la investigación de las detonaciones en Prva Iskra. Entre los muertos hay un bombero, y la onda expansiva ha destruido el centro de la localidad de Baric, a 30 kilómetros de Belgrado Leer"
+    },
+    {
+      "titulo": "EEUU tiene lista una operación militar contra la cúpula cubana a la espera de la orden presidencial, según 'The Atlantic': \"Necesita urgentemente una victoria\"",
+      "enlace": "https://www.elmundo.es/internacional/2026/12/12/6b1d6dbbe85ececd0b8b459f.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-12T15:57:23Z",
+      "resumen": "Todo parece dispuesto e incluso se puede llevar a cabo antes de Año Nuevo, antes de la asunción del nuevo Congreso estadounidense el 3 de enero, con mayoría demócrata Leer"
     },
     {
       "titulo": "Medio millón de muertos, 130.000 desaparecidos y un país militarizado: el alto costo de la guerra contra el narco iniciada hace 20 años en México",
@@ -44,25 +58,18 @@
       "resumen": "El Banco Central Europeo adapta su política monetaria por el incremento de la inflación y la guerra en Ucrania Rebaja sus previsiones de crecimiento del PIB de la eurozona al 2,8 % para este año Leer la noticia completa"
     },
     {
-      "titulo": "Un catedrático de Psiquiatría advierte del impacto de la inteligencia artificial: \"En pocos años se perderá la habilidad de leer y sintetizar textos porque la IA lo hará por nosotros\"",
-      "enlace": "https://www.elmundo.es/salud/2026/12/11/6b1c1cf7e4d4d89b058b4586.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-11T21:51:20Z",
-      "resumen": "El psiquiatra Javier García Campayo alerta de que delegar de forma habitual el esfuerzo mental en estas herramientas atrofia el pensamiento crítico, daña las relaciones sociales y puede agravar ciertos trastornos mentales Leer"
-    },
-    {
-      "titulo": "La Junta Electoral Central desestima todos los recursos de Vox contra el escrutinio del voto exterior en 35 provincias",
-      "enlace": "https://www.elmundo.es/espana/2026/12/12/6b1d5338e9cf4ab07e8b4584.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-12T15:34:28Z",
-      "resumen": "El organismo arbitral rechaza las pretensiones de la formación de Abascal de realizar comprobaciones documentales generalizadas sobre la regularidad del escrutinio Leer"
-    },
-    {
       "titulo": "Rubén, con uniforme militar de la URSS para recibir a Puigdemont: \"Me identifico con él para lograr la independencia y poder hacer la revolución de clase en Cataluña\"",
       "enlace": "https://www.elmundo.es/cataluna/2026/12/12/6b1d4ccfe4d4d8d9108b457d.html",
       "fuente": "El Mundo",
-      "fecha": "2026-12-12T15:32:52Z",
+      "fecha": "2026-12-12T16:37:31Z",
       "resumen": "Los asistentes al parque de la Ciutadella confían en que el retorno del ex presidente de la Generalitat impulse de nuevo al independentismo Leer"
+    },
+    {
+      "titulo": "\"Es más fácil imaginar el fin del mundo que el fin del capitalismo\": el activista medioambiental para el que la protesta pacífica ya no es suficiente",
+      "enlace": "https://www.bbc.com/mundo/articles/c6regpx42zd8o?at_medium=RSS&at_campaign=rss",
+      "fuente": "BBC Mundo",
+      "fecha": "2026-12-12T16:21:35Z",
+      "resumen": "Deportado por Francia y vetado por Reino Unido, el académico y activista sueco Andreas Malm aboga por la idea controversial de que los grupos ambientalistas incorporen actos de sabotaje contra instalaciones o bienes que sirvan a la industria de los combustibles fósiles."
     },
     {
       "titulo": "Así quedaron los grupos para el Mundial Femenino de Fútbol Brasil 2027: ¿contra quién se enfrenta tu selección?",
@@ -77,13 +84,6 @@
       "fuente": "BBC Mundo",
       "fecha": "2026-12-12T14:01:29Z",
       "resumen": "Las autoridades han evacuado a decenas de personas que viven cerca del complejo industrial Prva Iskra, especializado en la producción de explosivos."
-    },
-    {
-      "titulo": "El sextante, el utensilio de hace 300 años clave en el espacio si falla la tecnología más sofisticada",
-      "enlace": "https://www.bbc.com/mundo/articles/cr50vzm6e3no?at_medium=RSS&at_campaign=rss",
-      "fuente": "BBC Mundo",
-      "fecha": "2026-12-12T11:39:31Z",
-      "resumen": "Un antiguo instrumento de navegación marítima ha resultado ser una alternativa para los astronautas en sus misiones cada vez más lejanas y peligrosas."
     }
   ]
 }
