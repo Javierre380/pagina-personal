@@ -1,6 +1,20 @@
 {
-  "actualizado": "2026-12-12T11:48:06Z",
+  "actualizado": "2026-12-12T13:09:25Z",
   "noticias": [
+    {
+      "titulo": "Maíllo llama a los críticos a la \"máxima cohesión\" para encarar las elecciones de mayo y promete un proceso para \"refundar\" IU después",
+      "enlace": "https://www.elmundo.es/espana/2026/12/12/6b1d39a0e85ecefa1d8b4577.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-12T12:13:24Z",
+      "resumen": "Anuncia para ya primeros cambios en la forma de comunicar y tiende la mano a los \"huérfanos\" de Podemos Leer"
+    },
+    {
+      "titulo": "Una enorme explosión en una fábrica de explosivos en Serbia deja al menos siete muertos y 1.300 heridos y se investiga un posible sabotaje vinculado a la guerra de Ucrania",
+      "enlace": "https://www.elmundo.es/internacional/2026/12/12/6b1cebd721efa09f7c8b4580.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-12T12:04:16Z",
+      "resumen": "La Fiscalía contra el Crimen Organizado asume la investigación de las detonaciones en Prva Iskra. Entre los muertos hay un bombero, y la onda expansiva ha destruido el centro de la localidad de Baric, a 30 kilómetros de Belgrado Leer"
+    },
     {
       "titulo": "El Senado de Estados Unidos evita el cierre y deja para marzo las grandes negociaciones",
       "enlace": "https://www.elmundo.es/internacional/2026/12/12/6b1ce9dfe9cf4a90118b4597.html",
@@ -51,6 +65,13 @@
       "resumen": "Un total de 32 selecciones disputarán la edición femenina del Mundial FIFA del 24 de junio al 25 de julio del año que viene en Brasil."
     },
     {
+      "titulo": "El PP, sobre la vuelta de Puigdemont: \"Regresa en los últimos días del sanchismo como ejemplo de la degradación a la que el PSOE ha sometido al país\"",
+      "enlace": "https://www.elmundo.es/espana/2026/12/12/6b1d3dae21efa0e7088b4584.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-12T12:39:15Z",
+      "resumen": "Vox considera el regreso del ex president como \"la exaltación de una forma de corrupción\" Leer"
+    },
+    {
       "titulo": "El sextante, el utensilio de hace 300 años clave en el espacio si falla la tecnología más sofisticada",
       "enlace": "https://www.bbc.com/mundo/articles/cr50vzm6e3no?at_medium=RSS&at_campaign=rss",
       "fuente": "BBC Mundo",
@@ -63,27 +84,6 @@
       "fuente": "BBC Mundo",
       "fecha": "2026-12-12T11:23:32Z",
       "resumen": "Las autoridades han evacuado a decenas de personas que viven cerca del complejo industrial Prva Iskra, especializado en la producción de explosivos."
-    },
-    {
-      "titulo": "Una enorme explosión en una fabrica de explosivos en Baric deja al menos un muerto y 700 heridos y se investiga un posible sabotaje",
-      "enlace": "https://www.elmundo.es/internacional/2026/12/12/6b1cebd721efa09f7c8b4580.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-12T11:21:29Z",
-      "resumen": "La primera detonación se produjo a las 03:30 horas de la mañana, hora local, y la siguieron otros estallidos de menor intensidad. La localidad ha sido evacuada Leer"
-    },
-    {
-      "titulo": "Carlos Cuerpo viaja \"en representación\" de Sánchez a la única reunión del G20 de todo el año a la que Trump les ha invitado",
-      "enlace": "https://www.elmundo.es/economia/2026/12/12/6b1d25e2e4d4d8146e8b45a2.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-12T11:04:27Z",
-      "resumen": "El presidente en funciones se borra definitivamente y el vicepresidente primero reivindicará \"el modelo económico y social de España\" y su alto crecimiento económico Leer"
-    },
-    {
-      "titulo": "El dictador Daniel Ortega, hospitalizado en estado grave, según medios independientes",
-      "enlace": "https://www.elmundo.es/internacional/2026/12/12/6b1d1fc3e4d4d8095d8b456f.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-12T10:24:18Z",
-      "resumen": "La alarma saltó hace un mes, cuando apareció en público con una delgadez inusual y problemas de orientación Leer"
     }
   ]
 }
