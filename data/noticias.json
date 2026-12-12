@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-12T07:26:06Z",
+  "actualizado": "2026-12-12T09:04:43Z",
   "noticias": [
     {
       "titulo": "Medio millón de muertos, 130.000 desaparecidos y un país militarizado: el alto costo de la guerra contra el narco iniciada hace 20 años en México",
@@ -65,25 +65,25 @@
       "resumen": "Leer"
     },
     {
+      "titulo": "Una serie de explosiones en una fábrica de explosivos cerca de Belgrado, capital de Serbia, deja al menos 700 heridos",
+      "enlace": "https://www.bbc.com/mundo/articles/c64gnd8d8kdlo?at_medium=RSS&at_campaign=rss",
+      "fuente": "BBC Mundo",
+      "fecha": "2026-12-12T08:57:41Z",
+      "resumen": "Las autoridades han evacuado a decenas de personas que viven cerca del complejo industrial Prva Iskra, especializado en la producción de explosivos."
+    },
+    {
+      "titulo": "Al menos un muerto y 700 heridos tras fuertes detonaciones en una fábrica de explosivos en Baric (Serbia)",
+      "enlace": "https://www.elmundo.es/internacional/2026/12/12/6b1cebd721efa09f7c8b4580.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-12T08:54:15Z",
+      "resumen": "La primera detonación se produjo a las 03:30 horas de la mañana, hora local, y la siguieron otros estallidos de menor intensidad. La localidad ha sido evacuada Leer"
+    },
+    {
       "titulo": "Qué es la Operación Enjambre, la ofensiva del gobierno de Sheinbaum contra la narcopolítica que ya deja 138 funcionarios arrestados en México",
       "enlace": "https://www.bbc.com/mundo/articles/c6evrl8vdzkro?at_medium=RSS&at_campaign=rss",
       "fuente": "BBC Mundo",
       "fecha": "2026-12-11T14:49:35Z",
       "resumen": "Decenas de funcionarios han sido detenidos como parte de la iniciativa del gobierno de Claudia Sheinbaum para romper el nexo corrupto del crimen organizado con autoridades locales en México."
-    },
-    {
-      "titulo": "Una enorme explosión en una fábrica de explosivos en Serbia causa numerosos heridos y obliga a evacuar la zona",
-      "enlace": "https://www.elmundo.es/internacional/2026/12/12/6b1cebd721efa09f7c8b4580.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-12T06:40:12Z",
-      "resumen": "Tras la primera detonación se produjeron varias explosiones de menor intensidad Leer"
-    },
-    {
-      "titulo": "\"Nos dijeron que nos iban a desaparecer\": sindicalistas en Venezuela denuncian una detención que abre interrogantes sobre la apertura política",
-      "enlace": "https://www.bbc.com/mundo/articles/cw0k6y1453k0o?at_medium=RSS&at_campaign=rss",
-      "fuente": "BBC Mundo",
-      "fecha": "2026-12-11T12:20:21Z",
-      "resumen": "Un grupo de dirigentes sindicales dicen que fue detenido por hombres armados y encapuchados en medio de una huelga en Ferrominera Orinoco."
     }
   ]
 }
