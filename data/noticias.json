@@ -1,13 +1,6 @@
 {
-  "actualizado": "2026-12-12T04:10:52Z",
+  "actualizado": "2026-12-12T07:26:06Z",
   "noticias": [
-    {
-      "titulo": "Del abastecimiento de los supermercados al reparto de comida a domicilio: las huelgas cercan el consumo en plena campaña navideña",
-      "enlace": "https://www.elmundo.es/economia/2026/12/12/6b1bdcd3fc6c83a1688b45b3.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-12T00:20:38Z",
-      "resumen": "Los sindicatos intensifican la presión sobre las empresas en las semanas de mayor actividad comercial, con paros en el transporte de mercancías, la logística y las plataformas digitales de reparto Leer"
-    },
     {
       "titulo": "Medio millón de muertos, 130.000 desaparecidos y un país militarizado: el alto costo de la guerra contra el narco iniciada hace 20 años en México",
       "enlace": "https://www.bbc.com/mundo/articles/cq9vw2ggj2lno?at_medium=RSS&at_campaign=rss",
@@ -44,6 +37,13 @@
       "resumen": "El Banco Central Europeo adapta su política monetaria por el incremento de la inflación y la guerra en Ucrania Rebaja sus previsiones de crecimiento del PIB de la eurozona al 2,8 % para este año Leer la noticia completa"
     },
     {
+      "titulo": "Del abastecimiento de los supermercados al reparto de comida a domicilio: las huelgas cercan el consumo en plena campaña navideña",
+      "enlace": "https://www.elmundo.es/economia/2026/12/12/6b1bdcd3fc6c83a1688b45b3.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-12T00:20:38Z",
+      "resumen": "Los sindicatos intensifican la presión sobre las empresas en las semanas de mayor actividad comercial, con paros en el transporte de mercancías, la logística y las plataformas digitales de reparto Leer"
+    },
+    {
       "titulo": "Vox eleva la presión tras el 29N y fuerza a Moreno a entrar en sus \"batallas culturales\": contra la agenda climática, contra el aborto y contra el andalucismo",
       "enlace": "https://www.elmundo.es/andalucia/2026/12/11/6b1aeee2e9cf4ac23e8b459c.html",
       "fuente": "El Mundo",
@@ -72,18 +72,18 @@
       "resumen": "Decenas de funcionarios han sido detenidos como parte de la iniciativa del gobierno de Claudia Sheinbaum para romper el nexo corrupto del crimen organizado con autoridades locales en México."
     },
     {
+      "titulo": "Una enorme explosión en una fábrica de explosivos en Serbia causa numerosos heridos y obliga a evacuar la zona",
+      "enlace": "https://www.elmundo.es/internacional/2026/12/12/6b1cebd721efa09f7c8b4580.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-12T06:40:12Z",
+      "resumen": "Tras la primera detonación se produjeron varias explosiones de menor intensidad Leer"
+    },
+    {
       "titulo": "\"Nos dijeron que nos iban a desaparecer\": sindicalistas en Venezuela denuncian una detención que abre interrogantes sobre la apertura política",
       "enlace": "https://www.bbc.com/mundo/articles/cw0k6y1453k0o?at_medium=RSS&at_campaign=rss",
       "fuente": "BBC Mundo",
       "fecha": "2026-12-11T12:20:21Z",
       "resumen": "Un grupo de dirigentes sindicales dicen que fue detenido por hombres armados y encapuchados en medio de una huelga en Ferrominera Orinoco."
-    },
-    {
-      "titulo": "Un político marroquí anexionista entre los asaltantes de Ceuta",
-      "enlace": "https://www.elmundo.es/espana/2026/12/12/6b1c5117e9cf4aeb158b45ad.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-12T00:20:39Z",
-      "resumen": "Un informe policial localiza a Al Shaer en la frontera junto a mando a de Rabat Leer"
     }
   ]
 }
