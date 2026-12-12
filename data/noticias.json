@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-12T10:39:45Z",
+  "actualizado": "2026-12-12T11:48:06Z",
   "noticias": [
     {
       "titulo": "El Senado de Estados Unidos evita el cierre y deja para marzo las grandes negociaciones",
@@ -44,13 +44,6 @@
       "resumen": "El Banco Central Europeo adapta su política monetaria por el incremento de la inflación y la guerra en Ucrania Rebaja sus previsiones de crecimiento del PIB de la eurozona al 2,8 % para este año Leer la noticia completa"
     },
     {
-      "titulo": "Vox eleva la presión tras el 29N y fuerza a Moreno a entrar en sus \"batallas culturales\": contra la agenda climática, contra el aborto y contra el andalucismo",
-      "enlace": "https://www.elmundo.es/andalucia/2026/12/11/6b1aeee2e9cf4ac23e8b459c.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-11T21:52:44Z",
-      "resumen": "La \"sintonía\" en el gobierno de coalición contrasta con el tono desafiante de los portavoces de la derecha populista contra el PP-A en el Parlamento Leer"
-    },
-    {
       "titulo": "Así quedaron los grupos para el Mundial Femenino de Fútbol Brasil 2027: ¿contra quién se enfrenta tu selección?",
       "enlace": "https://www.bbc.com/mundo/articles/c6kgv4gy2w31o?at_medium=RSS&at_campaign=rss",
       "fuente": "BBC Mundo",
@@ -58,11 +51,32 @@
       "resumen": "Un total de 32 selecciones disputarán la edición femenina del Mundial FIFA del 24 de junio al 25 de julio del año que viene en Brasil."
     },
     {
-      "titulo": "Al menos un muerto y 700 heridos tras fuertes detonaciones en una fábrica de explosivos en Baric (Serbia)",
+      "titulo": "El sextante, el utensilio de hace 300 años clave en el espacio si falla la tecnología más sofisticada",
+      "enlace": "https://www.bbc.com/mundo/articles/cr50vzm6e3no?at_medium=RSS&at_campaign=rss",
+      "fuente": "BBC Mundo",
+      "fecha": "2026-12-12T11:39:31Z",
+      "resumen": "Un antiguo instrumento de navegación marítima ha resultado ser una alternativa para los astronautas en sus misiones cada vez más lejanas y peligrosas."
+    },
+    {
+      "titulo": "Una \"aterradora\" explosión en una fábrica de explosivos deja varios muertos y más de 1.000 heridos en Serbia",
+      "enlace": "https://www.bbc.com/mundo/articles/c64gnd8d8kdlo?at_medium=RSS&at_campaign=rss",
+      "fuente": "BBC Mundo",
+      "fecha": "2026-12-12T11:23:32Z",
+      "resumen": "Las autoridades han evacuado a decenas de personas que viven cerca del complejo industrial Prva Iskra, especializado en la producción de explosivos."
+    },
+    {
+      "titulo": "Una enorme explosión en una fabrica de explosivos en Baric deja al menos un muerto y 700 heridos y se investiga un posible sabotaje",
       "enlace": "https://www.elmundo.es/internacional/2026/12/12/6b1cebd721efa09f7c8b4580.html",
       "fuente": "El Mundo",
-      "fecha": "2026-12-12T10:29:44Z",
+      "fecha": "2026-12-12T11:21:29Z",
       "resumen": "La primera detonación se produjo a las 03:30 horas de la mañana, hora local, y la siguieron otros estallidos de menor intensidad. La localidad ha sido evacuada Leer"
+    },
+    {
+      "titulo": "Carlos Cuerpo viaja \"en representación\" de Sánchez a la única reunión del G20 de todo el año a la que Trump les ha invitado",
+      "enlace": "https://www.elmundo.es/economia/2026/12/12/6b1d25e2e4d4d8146e8b45a2.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-12T11:04:27Z",
+      "resumen": "El presidente en funciones se borra definitivamente y el vicepresidente primero reivindicará \"el modelo económico y social de España\" y su alto crecimiento económico Leer"
     },
     {
       "titulo": "El dictador Daniel Ortega, hospitalizado en estado grave, según medios independientes",
@@ -70,20 +84,6 @@
       "fuente": "El Mundo",
       "fecha": "2026-12-12T10:24:18Z",
       "resumen": "La alarma saltó hace un mes, cuando apareció en público con una delgadez inusual y problemas de orientación Leer"
-    },
-    {
-      "titulo": "Giana Monami, la doctora que examina científicamente los milagros del santuario de Lourdes",
-      "enlace": "https://www.bbc.com/mundo/articles/c539gd1dddj3o?at_medium=RSS&at_campaign=rss",
-      "fuente": "BBC Mundo",
-      "fecha": "2026-12-12T10:14:22Z",
-      "resumen": "La doctora italiana Giana Monami se dedica a aplicar la ciencia para poner a prueba las afirmaciones de curaciones instantáneas, inexplicables y permanentes."
-    },
-    {
-      "titulo": "Una serie de explosiones en una fábrica de explosivos cerca de Belgrado, capital de Serbia, deja al menos 700 heridos",
-      "enlace": "https://www.bbc.com/mundo/articles/c64gnd8d8kdlo?at_medium=RSS&at_campaign=rss",
-      "fuente": "BBC Mundo",
-      "fecha": "2026-12-12T08:57:41Z",
-      "resumen": "Las autoridades han evacuado a decenas de personas que viven cerca del complejo industrial Prva Iskra, especializado en la producción de explosivos."
     }
   ]
 }
