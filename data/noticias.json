@@ -1,13 +1,6 @@
 {
-  "actualizado": "2026-12-12T18:18:30Z",
+  "actualizado": "2026-12-12T19:43:12Z",
   "noticias": [
-    {
-      "titulo": "Los médicos consiguen salvar en Gaza a un bebé gracias a una cesárea de emergencia a su madre, fallecida en un ataque israelí junto a su esposo",
-      "enlace": "https://www.elmundo.es/internacional/2026/12/12/6b1d79ae21efa0c60f8b45a9.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-12T16:52:34Z",
-      "resumen": "El bebé se encuentra en estado crítico ya que tiene un trozo de metralla en la espalda Leer"
-    },
     {
       "titulo": "Una enorme explosión en una fábrica de explosivos en Serbia deja al menos 11 muertos y 1.700 heridos y se investiga un posible sabotaje vinculado a la guerra de Ucrania",
       "enlace": "https://www.elmundo.es/internacional/2026/12/12/6b1cebd721efa09f7c8b4580.html",
@@ -58,11 +51,32 @@
       "resumen": "El Banco Central Europeo adapta su política monetaria por el incremento de la inflación y la guerra en Ucrania Rebaja sus previsiones de crecimiento del PIB de la eurozona al 2,8 % para este año Leer la noticia completa"
     },
     {
+      "titulo": "Abascal apuesta por un \"cambio tranquilo\" en España y una Europa con \"decisión\"",
+      "enlace": "https://www.elmundo.es/espana/2026/12/12/6b1d9fcde9cf4ab5508b458b.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-12T19:36:36Z",
+      "resumen": "Leer"
+    },
+    {
       "titulo": "Rubén, con uniforme militar de la URSS para recibir a Puigdemont: \"Me identifico con él para lograr la independencia y poder hacer la revolución de clase en Cataluña\"",
       "enlace": "https://www.elmundo.es/cataluna/2026/12/12/6b1d4ccfe4d4d8d9108b457d.html",
       "fuente": "El Mundo",
-      "fecha": "2026-12-12T18:10:29Z",
+      "fecha": "2026-12-12T19:15:17Z",
       "resumen": "Los asistentes al parque de la Ciutadella confían en que el retorno del ex presidente de la Generalitat impulse de nuevo al independentismo Leer"
+    },
+    {
+      "titulo": "Gene Savoy, el \"verdadero Indiana Jones\" que descubrió Vilcabamba, el refugio del último rey inca",
+      "enlace": "https://www.bbc.com/mundo/articles/cly8k34d2vvo?at_medium=RSS&at_campaign=rss",
+      "fuente": "BBC Mundo",
+      "fecha": "2026-12-12T19:03:33Z",
+      "resumen": "En 1911, un profesor estadounidense afirmó haber descubierto la antigua fortaleza de montaña del último rey inca. 53 años después, otro explorador demostró que estaba equivocado."
+    },
+    {
+      "titulo": "\"Es una catástrofe\": al menos 11 muertos y cerca de 1.800 heridos tras una serie de explosiones en una fábrica de municiones en Serbia",
+      "enlace": "https://www.bbc.com/mundo/articles/c64gnd8d8kdlo?at_medium=RSS&at_campaign=rss",
+      "fuente": "BBC Mundo",
+      "fecha": "2026-12-12T18:52:58Z",
+      "resumen": "Las autoridades han evacuado a decenas de personas que viven cerca del complejo industrial Prva Iskra, especializado en la producción de explosivos."
     },
     {
       "titulo": "\"Es más fácil imaginar el fin del mundo que el fin del capitalismo\": el activista medioambiental para el que la protesta pacífica ya no es suficiente",
@@ -70,20 +84,6 @@
       "fuente": "BBC Mundo",
       "fecha": "2026-12-12T16:21:35Z",
       "resumen": "Deportado por Francia y vetado por Reino Unido, el académico y activista sueco Andreas Malm aboga por la idea controversial de que los grupos ambientalistas incorporen actos de sabotaje contra instalaciones o bienes que sirvan a la industria de los combustibles fósiles."
-    },
-    {
-      "titulo": "Así quedaron los grupos para el Mundial Femenino de Fútbol Brasil 2027: ¿contra quién se enfrenta tu selección?",
-      "enlace": "https://www.bbc.com/mundo/articles/c6kgv4gy2w31o?at_medium=RSS&at_campaign=rss",
-      "fuente": "BBC Mundo",
-      "fecha": "2026-12-11T20:33:40Z",
-      "resumen": "Un total de 32 selecciones disputarán la edición femenina del Mundial FIFA del 24 de junio al 25 de julio del año que viene en Brasil."
-    },
-    {
-      "titulo": "\"Es una catástrofe\": una serie de explosiones en una fábrica en Serbia deja 11 muertos y más de 1.600 heridos",
-      "enlace": "https://www.bbc.com/mundo/articles/c64gnd8d8kdlo?at_medium=RSS&at_campaign=rss",
-      "fuente": "BBC Mundo",
-      "fecha": "2026-12-12T14:01:29Z",
-      "resumen": "Las autoridades han evacuado a decenas de personas que viven cerca del complejo industrial Prva Iskra, especializado en la producción de explosivos."
     }
   ]
 }
