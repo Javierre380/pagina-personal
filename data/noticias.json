@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-12T02:29:10Z",
+  "actualizado": "2026-12-12T04:10:52Z",
   "noticias": [
     {
       "titulo": "Del abastecimiento de los supermercados al reparto de comida a domicilio: las huelgas cercan el consumo en plena campaña navideña",
@@ -7,20 +7,6 @@
       "fuente": "El Mundo",
       "fecha": "2026-12-12T00:20:38Z",
       "resumen": "Los sindicatos intensifican la presión sobre las empresas en las semanas de mayor actividad comercial, con paros en el transporte de mercancías, la logística y las plataformas digitales de reparto Leer"
-    },
-    {
-      "titulo": "Vox eleva la presión tras el 29N y fuerza a Moreno a entrar en sus \"batallas culturales\": contra la agenda climática, contra el aborto y contra el andalucismo",
-      "enlace": "https://www.elmundo.es/andalucia/2026/12/11/6b1aeee2e9cf4ac23e8b459c.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-11T21:52:44Z",
-      "resumen": "La \"sintonía\" en el gobierno de coalición contrasta con el tono desafiante de los portavoces de la derecha populista contra el PP-A en el Parlamento Leer"
-    },
-    {
-      "titulo": "Así quedaron los grupos para el Mundial Femenino de Fútbol Brasil 2027: ¿contra quién se enfrenta tu selección?",
-      "enlace": "https://www.bbc.com/mundo/articles/c6kgv4gy2w31o?at_medium=RSS&at_campaign=rss",
-      "fuente": "BBC Mundo",
-      "fecha": "2026-12-11T20:33:40Z",
-      "resumen": "Un total de 32 selecciones disputarán la edición femenina del Mundial FIFA del 24 de junio al 25 de julio del año que viene en Brasil."
     },
     {
       "titulo": "Medio millón de muertos, 130.000 desaparecidos y un país militarizado: el alto costo de la guerra contra el narco iniciada hace 20 años en México",
@@ -56,6 +42,20 @@
       "fuente": "RTVE",
       "fecha": "2022-06-09T12:55:00Z",
       "resumen": "El Banco Central Europeo adapta su política monetaria por el incremento de la inflación y la guerra en Ucrania Rebaja sus previsiones de crecimiento del PIB de la eurozona al 2,8 % para este año Leer la noticia completa"
+    },
+    {
+      "titulo": "Vox eleva la presión tras el 29N y fuerza a Moreno a entrar en sus \"batallas culturales\": contra la agenda climática, contra el aborto y contra el andalucismo",
+      "enlace": "https://www.elmundo.es/andalucia/2026/12/11/6b1aeee2e9cf4ac23e8b459c.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-11T21:52:44Z",
+      "resumen": "La \"sintonía\" en el gobierno de coalición contrasta con el tono desafiante de los portavoces de la derecha populista contra el PP-A en el Parlamento Leer"
+    },
+    {
+      "titulo": "Así quedaron los grupos para el Mundial Femenino de Fútbol Brasil 2027: ¿contra quién se enfrenta tu selección?",
+      "enlace": "https://www.bbc.com/mundo/articles/c6kgv4gy2w31o?at_medium=RSS&at_campaign=rss",
+      "fuente": "BBC Mundo",
+      "fecha": "2026-12-11T20:33:40Z",
+      "resumen": "Un total de 32 selecciones disputarán la edición femenina del Mundial FIFA del 24 de junio al 25 de julio del año que viene en Brasil."
     },
     {
       "titulo": "Y si no, elecciones",
