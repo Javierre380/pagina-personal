@@ -1,6 +1,13 @@
 {
-  "actualizado": "2026-12-13T12:02:26Z",
+  "actualizado": "2026-12-13T13:52:05Z",
   "noticias": [
+    {
+      "titulo": "Qué era la xenía, la obligación griega de tratar bien a los extraños que se contrapone a la xenofobia",
+      "enlace": "https://www.bbc.com/mundo/articles/c7839k9rydpo?at_medium=RSS&at_campaign=rss",
+      "fuente": "BBC Mundo",
+      "fecha": "2026-12-13T12:03:36Z",
+      "resumen": "La ley sagrada de la hospitalidad, pasó de desatar la guerra de Troya en Homero a convertirse en pilar de la ciudad ideal de Platón."
+    },
     {
       "titulo": "Medio millón de muertos, 130.000 desaparecidos y un país militarizado: el alto costo de la guerra contra el narco iniciada hace 20 años en México",
       "enlace": "https://www.bbc.com/mundo/articles/cq9vw2ggj2lno?at_medium=RSS&at_campaign=rss",
@@ -51,18 +58,25 @@
       "resumen": "Torres ha recibido ya el aval del PSOE canario, la opción de Morant se estudia en Valencia y López podría hacer lo propio tras las elecciones en Madrid Leer"
     },
     {
-      "titulo": "Los siete frentes abiertos que hereda Gadi Eisenkot",
-      "enlace": "https://www.elmundo.es/internacional/2026/12/13/6b1d953de85ece263e8b457b.html",
+      "titulo": "Sánchez se enclaustra en Moncloa, renuncia a tutelar su relevo y cunde la preocupación en el PSOE: \"No convence ninguno de los nombres para sucederle\"",
+      "enlace": "https://www.elmundo.es/espana/2026/12/13/6b1d725cfdddff055f8b4579.html",
       "fuente": "El Mundo",
-      "fecha": "2026-12-13T00:18:07Z",
-      "resumen": "El líder centrista no seguirá la política del anterior Gobierno que no supo -o no quiso- cerrar los frentes abiertos tras el ataque del 7 de octubre del 2023 Leer"
+      "fecha": "2026-12-12T23:04:48Z",
+      "resumen": "El baile de candidatos a secretario general será inevitable. Y es probable que interfiera en las elecciones municipales y autonómicas, en las que el PSOE se examina por primera vez tras Sánchez Leer"
     },
     {
-      "titulo": "El papa León XIV anuncia sus primeros cardenales y suma siete nuevos prelados, incluido el arzobispo de Nueva York",
-      "enlace": "https://www.elmundo.es/internacional/2026/12/13/6b1e81ace4d4d8a02a8b4593.html",
+      "titulo": "La madera de héroe de José Vicente 'Riba', el \"cachorro\" del cuartel de Bétera asesinado por defender a un mujer: \"Si volviera a nacer, volvería a hacer lo que hizo\"",
+      "enlace": "https://www.elmundo.es/cronica/2026/12/13/6b1c59ccfc6c8381318b457b.html",
       "fuente": "El Mundo",
-      "fecha": "2026-12-13T11:53:18Z",
-      "resumen": "Al nombramiento de Ronald Hicks se añadirían el del arzobispo de París, Laurent Ulrich y el del reemplazo de León en la oficina vaticana de obispos, el arzobispo Filippo Iannone Leer"
+      "fecha": "2026-12-13T13:42:52Z",
+      "resumen": "A quienes le conocieron no les extraña nada que saliera en defensa de la joven que estaba siendo agredida por Jovan, Antonio y Dario, los supuestos turistas que le mataron. \"Era el primero en intentar solucionar, en meterse a separar...\" Leer"
+    },
+    {
+      "titulo": "Qué se sabe de las explosiones en una fábrica de municiones en Serbia que dejaron 13 muertos y 1.800 heridos",
+      "enlace": "https://www.bbc.com/mundo/articles/cjx2rz47d2qyo?at_medium=RSS&at_campaign=rss",
+      "fuente": "BBC Mundo",
+      "fecha": "2026-12-13T12:55:43Z",
+      "resumen": "Las autoridades no han descartado que un acto de sabotaje haya provocado las múltiples explosiones que arrasaron la planta y la localidad vecina."
     },
     {
       "titulo": "\"Me estoy borrando uno a uno los 250 tatuajes que mi abusiva expareja me hizo en todo el cuerpo\"",
@@ -70,20 +84,6 @@
       "fuente": "BBC Mundo",
       "fecha": "2026-12-13T11:04:09Z",
       "resumen": "Según Joke, los cerca de 250 tatuajes que tenía en la cara y el cuerpo la hacían sentir como \"una especie de propiedad\" y \"sucia\"."
-    },
-    {
-      "titulo": "\"Es una catástrofe\": al menos 13 muertos y más de 1.800 heridos tras una serie de explosiones en una fábrica de municiones en Serbia",
-      "enlace": "https://www.bbc.com/mundo/articles/c64gnd8d8kdlo?at_medium=RSS&at_campaign=rss",
-      "fuente": "BBC Mundo",
-      "fecha": "2026-12-13T10:55:14Z",
-      "resumen": "Las autoridades han evacuado a decenas de personas que viven cerca del complejo industrial Prva Iskra, especializado en la producción de explosivos."
-    },
-    {
-      "titulo": "Qué es la Operación Enjambre, la ofensiva del gobierno de Sheinbaum contra la narcopolítica que ya deja 138 funcionarios arrestados en México",
-      "enlace": "https://www.bbc.com/mundo/articles/c6evrl8vdzkro?at_medium=RSS&at_campaign=rss",
-      "fuente": "BBC Mundo",
-      "fecha": "2026-12-11T14:49:35Z",
-      "resumen": "Decenas de funcionarios han sido detenidos como parte de la iniciativa del gobierno de Claudia Sheinbaum para romper el nexo corrupto del crimen organizado con autoridades locales en México."
     }
   ]
 }
