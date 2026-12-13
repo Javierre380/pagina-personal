@@ -1,6 +1,13 @@
 {
-  "actualizado": "2026-12-13T19:03:54Z",
+  "actualizado": "2026-12-13T20:28:43Z",
   "noticias": [
+    {
+      "titulo": "Renfe acepta restablecer el tráfico en la línea del AVE Madrid-Sevilla pero avisa a Adif de que hay \"anomalías\" en la vía",
+      "enlace": "https://www.elmundo.es/economia/2026/12/13/6b1ec957fdddff35148b459d.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-13T20:03:04Z",
+      "resumen": "El operador acepta que Adif ha mitigado los riesgos operativos en la línea Madrid Sevilla pero su tren auditor activó por sorpresa el freno de emergencia en Calatrava por fallos en la señalización Leer"
+    },
     {
       "titulo": "Serbia blinda su industria militar bajo la sombra del sabotaje ruso tras la tragedia en una fábrica de explosivos",
       "enlace": "https://www.elmundo.es/internacional/2026/12/13/6b1eb8cfe85ece6b6c8b458a.html",
@@ -58,11 +65,11 @@
       "resumen": "La ley sagrada de la hospitalidad, pasó de desatar la guerra de Troya en Homero a convertirse en pilar de la ciudad ideal de Platón."
     },
     {
-      "titulo": "Los ministros candidatos de Sánchez se recolocan en el Senado para no perder visibilidad",
-      "enlace": "https://www.elmundo.es/espana/2026/12/13/6b1d25c9e85ece00208b45a7.html",
+      "titulo": "El ex príncipe Andrés, investigado por posible abuso de cargo público en sus tratos con la Libia de Gadafi",
+      "enlace": "https://www.elmundo.es/internacional/2026/12/13/6b1efb37fc6c83921f8b457a.html",
       "fuente": "El Mundo",
-      "fecha": "2026-12-13T00:18:08Z",
-      "resumen": "Torres ha recibido ya el aval del PSOE canario, la opción de Morant se estudia en Valencia y López podría hacer lo propio tras las elecciones en Madrid Leer"
+      "fecha": "2026-12-13T20:13:43Z",
+      "resumen": "Los hechos se remontan al periodo 2001-2011, cuando el hermano menor del rey Carlos III era representante especial del Reino Unido para Comercio e Inversión Leer"
     },
     {
       "titulo": "John McCarthy, el científico estadounidense que hace más de 70 años acuñó el término \"inteligencia artificial\" y predijo la actual revolución de la IA",
@@ -70,13 +77,6 @@
       "fuente": "BBC Mundo",
       "fecha": "2026-12-13T18:11:56Z",
       "resumen": "McCarthy imaginó máquinas capaces de razonar y aprender; hoy, en plena revolución de la IA, una de sus grandes preguntas sigue sin respuesta: ¿qué significa realmente ser inteligente?"
-    },
-    {
-      "titulo": "España llora por quinta vez ante el maldito Mundial sub'17 que se lleva Italia",
-      "enlace": "https://www.elmundo.es/deportes/futbol/2026/12/13/6b1ec06be4d4d8391f8b4575.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-13T17:55:41Z",
-      "resumen": "Los de Cubillo, siempre a remolque, no pueden con un conjunto italiano que controló el partido desde el tanto de Landi. Tunkara Leer"
     },
     {
       "titulo": "Por qué viven células de otros seres humanos en nuestro cuerpo y cómo pueden estar moldeando nuestra salud",
