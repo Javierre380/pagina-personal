@@ -1,19 +1,19 @@
 {
-  "actualizado": "2026-12-13T17:40:13Z",
+  "actualizado": "2026-12-13T19:03:54Z",
   "noticias": [
+    {
+      "titulo": "Serbia blinda su industria militar bajo la sombra del sabotaje ruso tras la tragedia en una fábrica de explosivos",
+      "enlace": "https://www.elmundo.es/internacional/2026/12/13/6b1eb8cfe85ece6b6c8b458a.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-13T18:29:43Z",
+      "resumen": "La explosión del sábado deja al menos 13 muertos y cerca de 1.800 heridos. En los últimos meses, los organismos de seguridad han alertado sobre las amenazas a las empresas de defensa europeas que suministran armas y municiones a Ucrania Leer"
+    },
     {
       "titulo": "Dos profesores detenidos por increpar a Ayuso en la firma de su libro en el Corte Inglés de Goya y pedirle que se siente a negociar con el comité de huelga",
       "enlace": "https://www.elmundo.es/madrid/2026/12/13/6b1ed05be85ecec0188b457d.html",
       "fuente": "El Mundo",
       "fecha": "2026-12-13T17:16:26Z",
       "resumen": "Han sido arrestados por los presuntos delitos de atentado y resistencia a la autoridad Leer"
-    },
-    {
-      "titulo": "Qué era la xenía, la obligación griega de tratar bien a los extraños que se contrapone a la xenofobia",
-      "enlace": "https://www.bbc.com/mundo/articles/c7839k9rydpo?at_medium=RSS&at_campaign=rss",
-      "fuente": "BBC Mundo",
-      "fecha": "2026-12-13T12:03:36Z",
-      "resumen": "La ley sagrada de la hospitalidad, pasó de desatar la guerra de Troya en Homero a convertirse en pilar de la ciudad ideal de Platón."
     },
     {
       "titulo": "Medio millón de muertos, 130.000 desaparecidos y un país militarizado: el alto costo de la guerra contra el narco iniciada hace 20 años en México",
@@ -51,6 +51,13 @@
       "resumen": "El Banco Central Europeo adapta su política monetaria por el incremento de la inflación y la guerra en Ucrania Rebaja sus previsiones de crecimiento del PIB de la eurozona al 2,8 % para este año Leer la noticia completa"
     },
     {
+      "titulo": "Qué era la xenía, la obligación griega de tratar bien a los extraños que se contrapone a la xenofobia",
+      "enlace": "https://www.bbc.com/mundo/articles/c7839k9rydpo?at_medium=RSS&at_campaign=rss",
+      "fuente": "BBC Mundo",
+      "fecha": "2026-12-13T12:03:36Z",
+      "resumen": "La ley sagrada de la hospitalidad, pasó de desatar la guerra de Troya en Homero a convertirse en pilar de la ciudad ideal de Platón."
+    },
+    {
       "titulo": "Los ministros candidatos de Sánchez se recolocan en el Senado para no perder visibilidad",
       "enlace": "https://www.elmundo.es/espana/2026/12/13/6b1d25c9e85ece00208b45a7.html",
       "fuente": "El Mundo",
@@ -58,18 +65,18 @@
       "resumen": "Torres ha recibido ya el aval del PSOE canario, la opción de Morant se estudia en Valencia y López podría hacer lo propio tras las elecciones en Madrid Leer"
     },
     {
-      "titulo": "Hallan muerto en su coche en Valdemingómez al cantante de Los Calis, la voz del mítico tema 'Heroína'",
-      "enlace": "https://www.elmundo.es/madrid/2026/12/13/6b1ecd0ce9cf4aae498b4570.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-13T17:13:03Z",
-      "resumen": "El músico, José Hernández, de 64 años, fue encontrado por un amigo en la Cañada Real Galiana. Los sanitarios del Samur no pudieron reanimarlo tras sufrir una supuesta sobredosis Leer"
+      "titulo": "John McCarthy, el científico estadounidense que hace más de 70 años acuñó el término \"inteligencia artificial\" y predijo la actual revolución de la IA",
+      "enlace": "https://www.bbc.com/mundo/articles/cqm2dml7xv2wo?at_medium=RSS&at_campaign=rss",
+      "fuente": "BBC Mundo",
+      "fecha": "2026-12-13T18:11:56Z",
+      "resumen": "McCarthy imaginó máquinas capaces de razonar y aprender; hoy, en plena revolución de la IA, una de sus grandes preguntas sigue sin respuesta: ¿qué significa realmente ser inteligente?"
     },
     {
-      "titulo": "Sánchez se enclaustra en Moncloa, renuncia a tutelar su relevo y cunde la preocupación en el PSOE: \"No convence ninguno de los nombres para sucederle\"",
-      "enlace": "https://www.elmundo.es/espana/2026/12/13/6b1d725cfdddff055f8b4579.html",
+      "titulo": "España llora por quinta vez ante el maldito Mundial sub'17 que se lleva Italia",
+      "enlace": "https://www.elmundo.es/deportes/futbol/2026/12/13/6b1ec06be4d4d8391f8b4575.html",
       "fuente": "El Mundo",
-      "fecha": "2026-12-12T23:04:48Z",
-      "resumen": "El baile de candidatos a secretario general será inevitable. Y es probable que interfiera en las elecciones municipales y autonómicas, en las que el PSOE se examina por primera vez tras Sánchez Leer"
+      "fecha": "2026-12-13T17:55:41Z",
+      "resumen": "Los de Cubillo, siempre a remolque, no pueden con un conjunto italiano que controló el partido desde el tanto de Landi. Tunkara Leer"
     },
     {
       "titulo": "Por qué viven células de otros seres humanos en nuestro cuerpo y cómo pueden estar moldeando nuestra salud",
@@ -77,13 +84,6 @@
       "fuente": "BBC Mundo",
       "fecha": "2026-12-13T16:43:57Z",
       "resumen": "Las llamadas células quiméricas podrían dar nuevas pistas sobre nuestra herencia genética y sobre cómo funcionan nuestros cuerpos."
-    },
-    {
-      "titulo": "De \"El gran debut\" a \"La bola negra\": las 26 mejores películas de 2026, según los críticos de la BBC",
-      "enlace": "https://www.bbc.com/mundo/articles/c6j9mg9ermrdo?at_medium=RSS&at_campaign=rss",
-      "fuente": "BBC Mundo",
-      "fecha": "2026-12-13T16:30:21Z",
-      "resumen": "Los críticos de cine de la BBC Caryn James y Nicholas Barber eligen lo más destacado del año en el ámbito cinematográfico: desde una comedia dramática con Julianne Moore que ha cautivado al público, hasta una épica histórica española de temática gay y el audaz \"documental\" del que todo el mundo…"
     }
   ]
 }
