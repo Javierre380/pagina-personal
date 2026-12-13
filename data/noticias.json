@@ -1,6 +1,13 @@
 {
-  "actualizado": "2026-12-12T23:22:07Z",
+  "actualizado": "2026-12-13T00:48:22Z",
   "noticias": [
+    {
+      "titulo": "Un invitado incómodo en el corazón del federalismo alemán",
+      "enlace": "https://www.elmundo.es/internacional/2026/12/12/6b1c2aeae4d4d8806e8b4577.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-12T21:51:58Z",
+      "resumen": "La elección de Ulrich Siegmund en Sajonia-Anhalt traslada el bloqueo a la ultraderecha desde los partidos hasta las relaciones entre gobiernos y divide a conservadores y socialdemócratas sobre cómo contenerla Leer"
+    },
     {
       "titulo": "Abascal apuesta por un \"cambio tranquilo\" en España y una Europa con \"decisión\"",
       "enlace": "https://www.elmundo.es/espana/2026/12/12/6b1d9fcde9cf4ab5508b458b.html",
@@ -51,25 +58,18 @@
       "resumen": "La Fiscalía contra el Crimen Organizado asume la investigación de las detonaciones en Prva Iskra. Entre los muertos hay un bombero, y la onda expansiva ha destruido el centro de la localidad de Baric, a 30 kilómetros de Belgrado Leer"
     },
     {
-      "titulo": "Por qué viven células de otros seres humanos en nuestro cuerpo y cómo están moldeando nuestra salud",
+      "titulo": "Dos mensajes en 48 horas contra el \"cordón del miedo\": Vox presiona al PP para cambiar las alianzas de España en Europa",
+      "enlace": "https://www.elmundo.es/espana/2026/12/13/6b1d7d3be85eced1338b45a0.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-13T00:23:46Z",
+      "resumen": "La formación de Abascal y su fundación, Disenso, abogan por una nueva mayoría con Meloni y Le Pen Leer"
+    },
+    {
+      "titulo": "Por qué viven células de otros seres humanos en nuestro cuerpo y cómo pueden estar moldeando nuestra salud",
       "enlace": "https://www.bbc.com/mundo/articles/c62kl721y3eko?at_medium=RSS&at_campaign=rss",
       "fuente": "BBC Mundo",
       "fecha": "2026-12-12T22:51:53Z",
       "resumen": "Las llamadas células quiméricas podrían dar nuevas pistas sobre nuestra herencia genética y sobre cómo funcionan nuestros cuerpos"
-    },
-    {
-      "titulo": "El Barça golea al colista sin Lamine ni Pedri y mantiene su marcha triunfal",
-      "enlace": "https://www.elmundo.es/deportes/futbol/primera-division/2026/12/12/6b1da1c6fdddff30628b4585.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-12T19:41:26Z",
-      "resumen": "El líder, guiado por los dobletes de Fermín y Gabriel Jesus, castiga a un Málaga sin recursos (0-6). Leer"
-    },
-    {
-      "titulo": "Rubén, con uniforme militar de la URSS para recibir a Puigdemont: \"Me identifico con él para lograr la independencia y poder hacer la revolución de clase en Cataluña\"",
-      "enlace": "https://www.elmundo.es/cataluna/2026/12/12/6b1d4ccfe4d4d8d9108b457d.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-12T19:15:17Z",
-      "resumen": "Los asistentes al parque de la Ciutadella confían en que el retorno del ex presidente de la Generalitat impulse de nuevo al independentismo Leer"
     },
     {
       "titulo": "Gene Savoy, el \"verdadero Indiana Jones\" que descubrió Vilcabamba, el refugio del último rey inca",
