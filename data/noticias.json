@@ -1,13 +1,6 @@
 {
-  "actualizado": "2026-12-13T02:43:41Z",
+  "actualizado": "2026-12-13T04:47:25Z",
   "noticias": [
-    {
-      "titulo": "Un invitado incómodo en el corazón del federalismo alemán",
-      "enlace": "https://www.elmundo.es/internacional/2026/12/12/6b1c2aeae4d4d8806e8b4577.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-12T21:51:58Z",
-      "resumen": "La elección de Ulrich Siegmund en Sajonia-Anhalt traslada el bloqueo a la ultraderecha desde los partidos hasta las relaciones entre gobiernos y divide a conservadores y socialdemócratas sobre cómo contenerla Leer"
-    },
     {
       "titulo": "Medio millón de muertos, 130.000 desaparecidos y un país militarizado: el alto costo de la guerra contra el narco iniciada hace 20 años en México",
       "enlace": "https://www.bbc.com/mundo/articles/cq9vw2ggj2lno?at_medium=RSS&at_campaign=rss",
@@ -42,6 +35,13 @@
       "fuente": "RTVE",
       "fecha": "2022-06-09T12:55:00Z",
       "resumen": "El Banco Central Europeo adapta su política monetaria por el incremento de la inflación y la guerra en Ucrania Rebaja sus previsiones de crecimiento del PIB de la eurozona al 2,8 % para este año Leer la noticia completa"
+    },
+    {
+      "titulo": "Un invitado incómodo en el corazón del federalismo alemán",
+      "enlace": "https://www.elmundo.es/internacional/2026/12/12/6b1c2aeae4d4d8806e8b4577.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-12T21:51:58Z",
+      "resumen": "La elección de Ulrich Siegmund en Sajonia-Anhalt traslada el bloqueo a la ultraderecha desde los partidos hasta las relaciones entre gobiernos y divide a conservadores y socialdemócratas sobre cómo contenerla Leer"
     },
     {
       "titulo": "Abascal apuesta por un \"cambio tranquilo\" en España y una Europa con \"decisión\"",
