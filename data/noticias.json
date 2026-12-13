@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-13T13:52:05Z",
+  "actualizado": "2026-12-13T15:01:34Z",
   "noticias": [
     {
       "titulo": "Qué era la xenía, la obligación griega de tratar bien a los extraños que se contrapone a la xenofobia",
@@ -44,13 +44,6 @@
       "resumen": "El Banco Central Europeo adapta su política monetaria por el incremento de la inflación y la guerra en Ucrania Rebaja sus previsiones de crecimiento del PIB de la eurozona al 2,8 % para este año Leer la noticia completa"
     },
     {
-      "titulo": "Un invitado incómodo en el corazón del federalismo alemán",
-      "enlace": "https://www.elmundo.es/internacional/2026/12/12/6b1c2aeae4d4d8806e8b4577.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-13T00:37:07Z",
-      "resumen": "La elección de Ulrich Siegmund en Sajonia-Anhalt traslada el bloqueo a la ultraderecha desde los partidos hasta las relaciones entre gobiernos y divide a conservadores y socialdemócratas sobre cómo contenerla Leer"
-    },
-    {
       "titulo": "Los ministros candidatos de Sánchez se recolocan en el Senado para no perder visibilidad",
       "enlace": "https://www.elmundo.es/espana/2026/12/13/6b1d25c9e85ece00208b45a7.html",
       "fuente": "El Mundo",
@@ -58,18 +51,25 @@
       "resumen": "Torres ha recibido ya el aval del PSOE canario, la opción de Morant se estudia en Valencia y López podría hacer lo propio tras las elecciones en Madrid Leer"
     },
     {
-      "titulo": "Sánchez se enclaustra en Moncloa, renuncia a tutelar su relevo y cunde la preocupación en el PSOE: \"No convence ninguno de los nombres para sucederle\"",
-      "enlace": "https://www.elmundo.es/espana/2026/12/13/6b1d725cfdddff055f8b4579.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-12T23:04:48Z",
-      "resumen": "El baile de candidatos a secretario general será inevitable. Y es probable que interfiera en las elecciones municipales y autonómicas, en las que el PSOE se examina por primera vez tras Sánchez Leer"
-    },
-    {
       "titulo": "La madera de héroe de José Vicente 'Riba', el \"cachorro\" del cuartel de Bétera asesinado por defender a un mujer: \"Si volviera a nacer, volvería a hacer lo que hizo\"",
       "enlace": "https://www.elmundo.es/cronica/2026/12/13/6b1c59ccfc6c8381318b457b.html",
       "fuente": "El Mundo",
       "fecha": "2026-12-13T13:42:52Z",
       "resumen": "A quienes le conocieron no les extraña nada que saliera en defensa de la joven que estaba siendo agredida por Jovan, Antonio y Dario, los supuestos turistas que le mataron. \"Era el primero en intentar solucionar, en meterse a separar...\" Leer"
+    },
+    {
+      "titulo": "Pólipos nasales, así es vivir con una uva que crece y crece dentro de la nariz",
+      "enlace": "https://www.elmundo.es/salud/2026/12/13/6b1bf0ece4d4d823168b45af.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-13T13:37:09Z",
+      "resumen": "Cerca de tres millones de personas en España ven condicionada su vida por este problema que puede llegar a bloquear el paso del aire y que además no tiene fácil solución Leer"
+    },
+    {
+      "titulo": "Renuncian los miembros del Departamento de Policía de Oklahoma después de que un agente utilizara una pistola Taser contra una mujer de 70 años",
+      "enlace": "https://www.elmundo.es/internacional/2026/12/13/6b1e984afdddff0a3f8b457a.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-13T13:22:44Z",
+      "resumen": "La señora había sido detenida por haber excedido el límite de velocidad y conducir sin licencia. Fue trasladada al hospital después de varias descargas Leer"
     },
     {
       "titulo": "Qué se sabe de las explosiones en una fábrica de municiones en Serbia que dejaron 13 muertos y 1.800 heridos",
