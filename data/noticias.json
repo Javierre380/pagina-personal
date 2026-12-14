@@ -1,19 +1,33 @@
 {
-  "actualizado": "2026-12-14T09:14:55Z",
+  "actualizado": "2026-12-14T11:21:39Z",
   "noticias": [
+    {
+      "titulo": "El Gobierno en funciones aprobará este martes la subida de las pensiones de 2027: 775 euros más al año para los jubilados",
+      "enlace": "https://www.elmundo.es/economia/2026/12/14/6b1fb4bee85ece134e8b4589.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-14T09:31:42Z",
+      "resumen": "El Ejecutivo plasmará mañana el incremento con el dato de inflación confirmado por el INE Leer"
+    },
+    {
+      "titulo": "Mueren al menos 61 personas tras un terremoto de magnitud 5,8 en China",
+      "enlace": "https://www.bbc.com/mundo/articles/cr894j8jv35eo?at_medium=RSS&at_campaign=rss",
+      "fuente": "BBC Mundo",
+      "fecha": "2026-12-14T10:42:52Z",
+      "resumen": "Se cree que decenas de personas quedaron atrapadas tras el derrumbe de edificios y viviendas provocado por el terremoto en Gansu."
+    },
+    {
+      "titulo": "El Instituto de Estudios Económicos calcula que el Estado puede ahorrar 75.000 millones al año si eleva la eficiencia del gasto público a la media europea",
+      "enlace": "https://www.elmundo.es/economia/2026/12/14/6b1ee0e2e4d4d8aa418b4589.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-14T09:20:09Z",
+      "resumen": "El servicio de estudios de CEOE ve amplio margen al futuro Gobierno para un ajuste de las cuentas públicas que ve necesario Leer"
+    },
     {
       "titulo": "La UE retrasa la votación sobre las sanciones a Delcy a petición de España pero Kallas insiste en que se deben levantar: \"No solemos sancionar a los jefes de Estado\"",
       "enlace": "https://www.elmundo.es/espana/2026/12/14/6b1f954ce4d4d84d4b8b459b.html",
       "fuente": "El Mundo",
       "fecha": "2026-12-14T07:15:27Z",
       "resumen": "Feijóo había exigido a Sánchez que no se votase este punto en la reunión de ministros de Exteriores, y el Gobierno en funciones lo ha pedido. \"Por supuesto, respetaremos su decisión\", ha dicho Kallas Leer"
-    },
-    {
-      "titulo": "Al menos 61 muertos tras un fuerte terremoto en una de las regiones más pobres del noroeste de China",
-      "enlace": "https://www.elmundo.es/internacional/2026/12/14/6b1f40d5fc6c83f3458b459b.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-14T05:49:20Z",
-      "resumen": "La nieve y las bajas temperaturas dificultan las labores de rescate en un condado de la provincia de Gansu, donde un seísmo de magnitud 5,8 ha dejado también cientos de heridos y decenas de personas atrapadas bajo los escombros Leer"
     },
     {
       "titulo": "Medio millón de muertos, 130.000 desaparecidos y un país militarizado: el alto costo de la guerra contra el narco iniciada hace 20 años en México",
@@ -65,25 +79,11 @@
       "resumen": "Hay una simpatía natural de los padres hacia el profesor con el que dejan a sus hijos siete horas al día, pero es inevitable la colisión entre el derecho a la huelga y el derecho a la educación Leer"
     },
     {
-      "titulo": "Un G-20 a la medida de Donald Trump",
-      "enlace": "https://www.elmundo.es/internacional/2026/12/13/6b1e8491e4d4d8a02a8b459b.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-13T21:46:30Z",
-      "resumen": "La cita se centrará en los intereses nacionales de EEUU y se reunirá con los líderes afines. Además vuelve a calentar el tema de la guerra de Ucrania invitando a Putin por videoconferencia y atancando a Zelenski Leer"
-    },
-    {
-      "titulo": "Qué era la xenía, la obligación griega de tratar bien a los extraños que se contrapone a la xenofobia",
-      "enlace": "https://www.bbc.com/mundo/articles/c7839k9rydpo?at_medium=RSS&at_campaign=rss",
+      "titulo": "Ohitorisama: el arte japonés de comer a solas y por qué es algo que merece la pena disfrutar",
+      "enlace": "https://www.bbc.com/mundo/articles/c6z74g1850q2o?at_medium=RSS&at_campaign=rss",
       "fuente": "BBC Mundo",
-      "fecha": "2026-12-13T12:03:36Z",
-      "resumen": "La ley sagrada de la hospitalidad, pasó de desatar la guerra de Troya en Homero a convertirse en pilar de la ciudad ideal de Platón."
-    },
-    {
-      "titulo": "\"Aún era una niña y me obligaron a tener sexo con un hombre\": la isla donde las adolescentes son obligadas a tener hijos para ser \"esclavizados\"",
-      "enlace": "https://www.bbc.com/mundo/articles/cmze76j0518jo?at_medium=RSS&at_campaign=rss",
-      "fuente": "BBC Mundo",
-      "fecha": "2026-12-14T04:36:41Z",
-      "resumen": "En la isla indonesia de Sumba, muchos sufren abusos horribles debido a un antiguo sistema de creencias que hace que algunos sean tratados como poco más que posesiones de los ricos."
+      "fecha": "2026-12-14T10:47:59Z",
+      "resumen": "En Japón, sentirse bienvenido en un restaurante cuando se acude sin compañía suele empezar en la puerta."
     }
   ]
 }
