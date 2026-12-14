@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-14T02:11:15Z",
+  "actualizado": "2026-12-14T04:02:30Z",
   "noticias": [
     {
       "titulo": "500 aplicaciones y cero ofertas: el drama de los jóvenes chinos que no encuentran trabajo tras acabar la universidad",
@@ -28,13 +28,6 @@
       "fuente": "El Mundo",
       "fecha": "2026-12-14T00:35:56Z",
       "resumen": "Hay una simpatía natural de los padres hacia el profesor con el que dejan a sus hijos siete horas al día, pero es inevitable la colisión entre el derecho a la huelga y el derecho a la educación Leer"
-    },
-    {
-      "titulo": "Un G-20 a la medida de Donald Trump",
-      "enlace": "https://www.elmundo.es/internacional/2026/12/13/6b1e8491e4d4d8a02a8b459b.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-13T21:46:30Z",
-      "resumen": "La cita se centrará en los intereses nacionales de EEUU y se reunirá con los líderes afines. Además vuelve a calentar el tema de la guerra de Ucrania invitando a Putin por videoconferencia y atancando a Zelenski Leer"
     },
     {
       "titulo": "Medio millón de muertos, 130.000 desaparecidos y un país militarizado: el alto costo de la guerra contra el narco iniciada hace 20 años en México",
@@ -72,6 +65,13 @@
       "resumen": "El Banco Central Europeo adapta su política monetaria por el incremento de la inflación y la guerra en Ucrania Rebaja sus previsiones de crecimiento del PIB de la eurozona al 2,8 % para este año Leer la noticia completa"
     },
     {
+      "titulo": "Un G-20 a la medida de Donald Trump",
+      "enlace": "https://www.elmundo.es/internacional/2026/12/13/6b1e8491e4d4d8a02a8b459b.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-13T21:46:30Z",
+      "resumen": "La cita se centrará en los intereses nacionales de EEUU y se reunirá con los líderes afines. Además vuelve a calentar el tema de la guerra de Ucrania invitando a Putin por videoconferencia y atancando a Zelenski Leer"
+    },
+    {
       "titulo": "Qué era la xenía, la obligación griega de tratar bien a los extraños que se contrapone a la xenofobia",
       "enlace": "https://www.bbc.com/mundo/articles/c7839k9rydpo?at_medium=RSS&at_campaign=rss",
       "fuente": "BBC Mundo",
@@ -79,11 +79,11 @@
       "resumen": "La ley sagrada de la hospitalidad, pasó de desatar la guerra de Troya en Homero a convertirse en pilar de la ciudad ideal de Platón."
     },
     {
-      "titulo": "Qué se sabe de las explosiones en una fábrica de municiones en Serbia que dejaron 14 muertos y más de 1.700 heridos",
-      "enlace": "https://www.bbc.com/mundo/articles/cjx2rz47d2qyo?at_medium=RSS&at_campaign=rss",
+      "titulo": "\"Nos dijeron que nos iban a desaparecer\": sindicalistas en Venezuela denuncian una detención que abre interrogantes sobre la apertura política",
+      "enlace": "https://www.bbc.com/mundo/articles/cw0k6y1453k0o?at_medium=RSS&at_campaign=rss",
       "fuente": "BBC Mundo",
-      "fecha": "2026-12-13T21:36:14Z",
-      "resumen": "El suceso sigue bajo investigación y autoridades no han descartado que un acto de sabotaje haya provocado las múltiples explosiones que arrasaron la planta y la localidad vecina."
+      "fecha": "2026-12-11T12:20:21Z",
+      "resumen": "Un grupo de dirigentes sindicales dicen que fue detenido por hombres armados y encapuchados en medio de una huelga en Ferrominera Orinoco."
     }
   ]
 }
