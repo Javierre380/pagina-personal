@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-14T11:21:39Z",
+  "actualizado": "2026-12-14T13:20:53Z",
   "noticias": [
     {
       "titulo": "El Gobierno en funciones aprobará este martes la subida de las pensiones de 2027: 775 euros más al año para los jubilados",
@@ -7,6 +7,34 @@
       "fuente": "El Mundo",
       "fecha": "2026-12-14T09:31:42Z",
       "resumen": "El Ejecutivo plasmará mañana el incremento con el dato de inflación confirmado por el INE Leer"
+    },
+    {
+      "titulo": "Vox participará en las reuniones del traspaso de poder con el Gobierno a petición de Feijóo",
+      "enlace": "https://www.elmundo.es/espana/2026/12/14/6b1fdf84fdddff42278b456d.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-14T13:13:49Z",
+      "resumen": "El líder del PP reclama a Sánchez información sobre Gibraltar, Marruecos, los Presupuestos y los indultos en una reunión \"cordial\" e \"institucional\" Leer"
+    },
+    {
+      "titulo": "Los gráficos que muestran cómo el número de argentinos viviendo en Brasil se duplicó durante el gobierno de Javier Milei",
+      "enlace": "https://www.bbc.com/mundo/articles/c9vg2jgrj4l6o?at_medium=RSS&at_campaign=rss",
+      "fuente": "BBC Mundo",
+      "fecha": "2026-12-14T12:28:23Z",
+      "resumen": "El deterioro del mercado laboral argentino y una mayor movilidad de personas entre los países figuran entre las causas señaladas por expertos consultados por la BBC."
+    },
+    {
+      "titulo": "\"Los niños no deben morir en guerras de adultos\": el nuevo canciller de Israel admite que el sufrimiento de los palestinos en Gaza es una tragedia humana",
+      "enlace": "https://www.bbc.com/mundo/articles/c6g7lkym5gvvo?at_medium=RSS&at_campaign=rss",
+      "fuente": "BBC Mundo",
+      "fecha": "2026-12-14T12:27:08Z",
+      "resumen": "En su primer discurso importante, Yair Lapid afirma que la difícil situación de los palestinos en la Franja \"no contribuyó en nada a la seguridad de Israel\"."
+    },
+    {
+      "titulo": "El Gobierno israelí aprueba por unanimidad la creación de la comisión estatal de investigación del ataque del 7-O",
+      "enlace": "https://www.elmundo.es/internacional/2026/12/14/6b1fcba7fc6c8359078b4570.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-14T11:10:20Z",
+      "resumen": "Se trata de la primera decisión en la primera reunión del Ejecutivo de Gadi Eisenkot Leer"
     },
     {
       "titulo": "Mueren al menos 61 personas tras un terremoto de magnitud 5,8 en China",
@@ -21,13 +49,6 @@
       "fuente": "El Mundo",
       "fecha": "2026-12-14T09:20:09Z",
       "resumen": "El servicio de estudios de CEOE ve amplio margen al futuro Gobierno para un ajuste de las cuentas públicas que ve necesario Leer"
-    },
-    {
-      "titulo": "La UE retrasa la votación sobre las sanciones a Delcy a petición de España pero Kallas insiste en que se deben levantar: \"No solemos sancionar a los jefes de Estado\"",
-      "enlace": "https://www.elmundo.es/espana/2026/12/14/6b1f954ce4d4d84d4b8b459b.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-14T07:15:27Z",
-      "resumen": "Feijóo había exigido a Sánchez que no se votase este punto en la reunión de ministros de Exteriores, y el Gobierno en funciones lo ha pedido. \"Por supuesto, respetaremos su decisión\", ha dicho Kallas Leer"
     },
     {
       "titulo": "Medio millón de muertos, 130.000 desaparecidos y un país militarizado: el alto costo de la guerra contra el narco iniciada hace 20 años en México",
@@ -63,27 +84,6 @@
       "fuente": "RTVE",
       "fecha": "2022-06-09T12:55:00Z",
       "resumen": "El Banco Central Europeo adapta su política monetaria por el incremento de la inflación y la guerra en Ucrania Rebaja sus previsiones de crecimiento del PIB de la eurozona al 2,8 % para este año Leer la noticia completa"
-    },
-    {
-      "titulo": "500 aplicaciones y cero ofertas: el drama de los jóvenes chinos que no encuentran trabajo tras acabar la universidad",
-      "enlace": "https://www.bbc.com/mundo/articles/cjy5xzrz0kygo?at_medium=RSS&at_campaign=rss",
-      "fuente": "BBC Mundo",
-      "fecha": "2026-12-14T01:43:39Z",
-      "resumen": "Para los graduados chinos, la creencia de que un título universitario les brindará una vida mejor se está desmoronando en una economía en plena desaceleración."
-    },
-    {
-      "titulo": "Las familias, rehenes de una huelga educativa",
-      "enlace": "https://www.elmundo.es/espana/2026/12/14/6b1ee40ce9cf4a0b218b4587.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-14T00:35:56Z",
-      "resumen": "Hay una simpatía natural de los padres hacia el profesor con el que dejan a sus hijos siete horas al día, pero es inevitable la colisión entre el derecho a la huelga y el derecho a la educación Leer"
-    },
-    {
-      "titulo": "Ohitorisama: el arte japonés de comer a solas y por qué es algo que merece la pena disfrutar",
-      "enlace": "https://www.bbc.com/mundo/articles/c6z74g1850q2o?at_medium=RSS&at_campaign=rss",
-      "fuente": "BBC Mundo",
-      "fecha": "2026-12-14T10:47:59Z",
-      "resumen": "En Japón, sentirse bienvenido en un restaurante cuando se acude sin compañía suele empezar en la puerta."
     }
   ]
 }
