@@ -1,6 +1,13 @@
 {
-  "actualizado": "2026-12-14T20:16:57Z",
+  "actualizado": "2026-12-14T22:53:59Z",
   "noticias": [
+    {
+      "titulo": "Putin asegura que la guerra de Ucrania \"no es una invasión ilegal\" en una desafiante intervención en la cumbre del G-20",
+      "enlace": "https://www.bbc.com/mundo/articles/c6z0kzvm27dyo?at_medium=RSS&at_campaign=rss",
+      "fuente": "BBC Mundo",
+      "fecha": "2026-12-14T22:15:43Z",
+      "resumen": "El presidente Vladimir Putin negó que Rusia hubiera invadido Ucrania, en una desafiante intervención durante la cumbre del G-20, organizada por Trump en su complejo de golf en Florida."
+    },
     {
       "titulo": "Putin aprovecha el altavoz que le ofrece Trump en el G-20 para hacer revisionismo sobre Ucrania: \"No es una invasión\"",
       "enlace": "https://www.elmundo.es/internacional/2026/12/14/6b201ca1e4d4d84b258b4591.html",
@@ -77,13 +84,6 @@
       "fuente": "BBC Mundo",
       "fecha": "2026-12-14T12:28:23Z",
       "resumen": "El deterioro del mercado laboral argentino y una mayor movilidad de personas entre los países figuran entre las causas señaladas por expertos consultados por la BBC."
-    },
-    {
-      "titulo": "\"Los niños no deben morir en guerras de adultos\": el nuevo canciller de Israel reconoce la \"tragedia humana\" en Gaza",
-      "enlace": "https://www.bbc.com/mundo/articles/c6g7lkym5gvvo?at_medium=RSS&at_campaign=rss",
-      "fuente": "BBC Mundo",
-      "fecha": "2026-12-14T12:27:08Z",
-      "resumen": "En su primer discurso importante, Yair Lapid afirma que la difícil situación de los palestinos en la Franja \"no contribuyó en nada a la seguridad de Israel\"."
     }
   ]
 }
