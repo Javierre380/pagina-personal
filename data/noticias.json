@@ -1,6 +1,27 @@
 {
-  "actualizado": "2026-12-14T15:35:53Z",
+  "actualizado": "2026-12-14T17:16:21Z",
   "noticias": [
+    {
+      "titulo": "Trump dice en el G-20 que ve \"señales de un intento de alcanzar un acuerdo de paz\" y Putin que la guerra \"no es una invasión\"",
+      "enlace": "https://www.elmundo.es/internacional/2026/12/14/6b201ca1e4d4d84b258b4591.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-14T17:12:48Z",
+      "resumen": "El primer ministro británico, Andy Burnham, insta al presidente ruso a poner fin a la guerra en Ucrania, afirmando que es \"la única persona que podría detener la matanza ahora mismo\" Leer"
+    },
+    {
+      "titulo": "Dos jefes de Gabinete, un ministro y la 'número tres' del PP: los elegidos de Sánchez y Feijóo para pilotar el relevo en La Moncloa, a la espera del nombre de Abascal",
+      "enlace": "https://www.elmundo.es/espana/2026/12/14/6b1fecb6e4d4d8864e8b4596.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-14T16:29:51Z",
+      "resumen": "Los jefes de Gabinete del presidente del Gobierno y del líder de la oposición harán tándem con dos perfiles más conocidos: Bolaños y Ezcurra Leer"
+    },
+    {
+      "titulo": "El Gobierno francés sobrevive a cuatro mociones de censura en un solo día gracias al grupo parlamentario de Le Pen",
+      "enlace": "https://www.elmundo.es/internacional/2026/12/14/6b200b47e9cf4aab368b459e.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-14T15:35:27Z",
+      "resumen": "Lecornu activó la semana pasada el llamado \"Artículo 49.3\" que le permite adoptar los presupuestos sin el voto del Parlament o . Su objetivo es tenerlos aprobados para antes de Navidad Leer"
+    },
     {
       "titulo": "Vox participará en las reuniones del traspaso de poder con el Gobierno a petición de Feijóo",
       "enlace": "https://www.elmundo.es/espana/2026/12/14/6b1fdf84fdddff42278b456d.html",
@@ -9,32 +30,18 @@
       "resumen": "El líder del PP reclama a Sánchez información sobre Gibraltar, Marruecos, los Presupuestos y los indultos en una reunión \"cordial\" e \"institucional\" Leer"
     },
     {
-      "titulo": "Los gráficos que muestran cómo el número de argentinos viviendo en Brasil se duplicó durante el gobierno de Javier Milei",
+      "titulo": "Los gráficos que muestran cómo el número de argentinos que viven en Brasil se duplicó durante el gobierno de Javier Milei",
       "enlace": "https://www.bbc.com/mundo/articles/c9vg2jgrj4l6o?at_medium=RSS&at_campaign=rss",
       "fuente": "BBC Mundo",
       "fecha": "2026-12-14T12:28:23Z",
       "resumen": "El deterioro del mercado laboral argentino y una mayor movilidad de personas entre los países figuran entre las causas señaladas por expertos consultados por la BBC."
     },
     {
-      "titulo": "El nuevo gobierno de Israel reconoce la \"tragedia humana\" en Gaza y anuncia una investigación sobre los fallos de seguridad en los ataques del 7 de octubre",
+      "titulo": "El nuevo gobierno de Israel reconoce la \"tragedia humana\" en Gaza",
       "enlace": "https://www.bbc.com/mundo/articles/c6g7lkym5gvvo?at_medium=RSS&at_campaign=rss",
       "fuente": "BBC Mundo",
       "fecha": "2026-12-14T12:27:08Z",
       "resumen": "En su primer discurso importante, Yair Lapid afirma que la difícil situación de los palestinos en la Franja \"no contribuyó en nada a la seguridad de Israel\"."
-    },
-    {
-      "titulo": "El Gobierno israelí aprueba por unanimidad la creación de la comisión estatal de investigación del ataque del 7-O",
-      "enlace": "https://www.elmundo.es/internacional/2026/12/14/6b1fcba7fc6c8359078b4570.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-14T11:10:20Z",
-      "resumen": "Se trata de la primera decisión en la primera reunión del Ejecutivo de Gadi Eisenkot Leer"
-    },
-    {
-      "titulo": "Mueren al menos 61 personas tras un terremoto de magnitud 5,8 en China",
-      "enlace": "https://www.bbc.com/mundo/articles/cr894j8jv35eo?at_medium=RSS&at_campaign=rss",
-      "fuente": "BBC Mundo",
-      "fecha": "2026-12-14T10:42:52Z",
-      "resumen": "Se cree que decenas de personas quedaron atrapadas tras el derrumbe de edificios y viviendas provocado por el terremoto en Gansu."
     },
     {
       "titulo": "Medio millón de muertos, 130.000 desaparecidos y un país militarizado: el alto costo de la guerra contra el narco iniciada hace 20 años en México",
@@ -72,18 +79,11 @@
       "resumen": "El Banco Central Europeo adapta su política monetaria por el incremento de la inflación y la guerra en Ucrania Rebaja sus previsiones de crecimiento del PIB de la eurozona al 2,8 % para este año Leer la noticia completa"
     },
     {
-      "titulo": "Factura de 61.000 euros y \"en plena Navidad\": la lucha vecinal contra el Gobierno para evitar el derribo 'in extremis' de casas en la playa",
-      "enlace": "https://www.elmundo.es/comunidad-valenciana/2026/12/14/6b1e6b61fdddffce1d8b4596.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-14T00:50:21Z",
-      "resumen": "Los dueños de las viviendas de la playa de Babilonia de Guardamar denuncian las prisas del Ejecutivo en funciones por ejecutar las órdenes de demolición: \"Ya no existe obstáculo legal\" Leer"
-    },
-    {
-      "titulo": "Ginés de Rus: \"Descuidar el mantenimiento de las infraestructuras abona el terreno para que ocurran cosas inconcebibles\"",
-      "enlace": "https://www.elmundo.es/economia/macroeconomia/2026/12/14/6b1ec94ce9cf4a13708b4576.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-13T23:01:19Z",
-      "resumen": "Doctor en Economía por la Universidad de Leeds e investigador asociado en Fedea y Funcas, es uno de los principales expertos en infraestructuras en España. Transporte, electricidad, agua... Advierte de que cambiar de modelo de gestión es determinante para evitar otro annus horribilis como 2026 Leer"
+      "titulo": "Mueren al menos 61 personas tras un terremoto de magnitud 5,8 en China",
+      "enlace": "https://www.bbc.com/mundo/articles/cr894j8jv35eo?at_medium=RSS&at_campaign=rss",
+      "fuente": "BBC Mundo",
+      "fecha": "2026-12-14T10:42:52Z",
+      "resumen": "Se cree que decenas de personas quedaron atrapadas tras el derrumbe de edificios y viviendas provocado por el terremoto en Gansu."
     }
   ]
 }
