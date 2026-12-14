@@ -1,19 +1,40 @@
 {
-  "actualizado": "2026-12-14T00:01:58Z",
+  "actualizado": "2026-12-14T02:11:15Z",
   "noticias": [
     {
-      "titulo": "Renfe acepta restablecer el tráfico en la línea del AVE Madrid-Sevilla pero avisa a Adif de que hay \"anomalías\" en la vía",
-      "enlace": "https://www.elmundo.es/economia/2026/12/13/6b1ec957fdddff35148b459d.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-13T20:03:04Z",
-      "resumen": "El operador acepta que Adif ha mitigado los riesgos operativos en la línea Madrid Sevilla pero su tren auditor activó por sorpresa el freno de emergencia en Calatrava por fallos en la señalización Leer"
+      "titulo": "500 aplicaciones y cero ofertas: el drama de los jóvenes chinos que no encuentran trabajo tras acabar la universidad",
+      "enlace": "https://www.bbc.com/mundo/articles/cjy5xzrz0kygo?at_medium=RSS&at_campaign=rss",
+      "fuente": "BBC Mundo",
+      "fecha": "2026-12-14T01:43:39Z",
+      "resumen": "Para los graduados chinos, la creencia de que un título universitario les brindará una vida mejor se está desmoronando en una economía en plena desaceleración."
     },
     {
-      "titulo": "Serbia blinda su industria militar bajo la sombra del sabotaje ruso tras la tragedia en una fábrica de explosivos",
-      "enlace": "https://www.elmundo.es/internacional/2026/12/13/6b1eb8cfe85ece6b6c8b458a.html",
+      "titulo": "Al menos 16 muertos por un terremoto de magnitud 5,8 en el noroeste de China",
+      "enlace": "https://www.elmundo.es/internacional/2026/12/14/6b1f40d5fc6c83f3458b459b.html",
       "fuente": "El Mundo",
-      "fecha": "2026-12-13T18:29:43Z",
-      "resumen": "La explosión del sábado deja al menos 13 muertos y cerca de 1.800 heridos. En los últimos meses, los organismos de seguridad han alertado sobre las amenazas a las empresas de defensa europeas que suministran armas y municiones a Ucrania Leer"
+      "fecha": "2026-12-14T01:38:48Z",
+      "resumen": "El temblor ha provocado derrumbes de viviendas y ha dejado personas atrapadas bajo los escombros Leer"
+    },
+    {
+      "titulo": "David Lisnard, el 'tercer hombre' de las elecciones francesas",
+      "enlace": "https://www.elmundo.es/internacional/2026/12/14/6b1e8f3e21efa009418b456f.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-14T00:51:45Z",
+      "resumen": "El 66% de los ciudadanos no quiere un duelo entre Le Pen y Mélenchon y ahí surge con importantes respaldos el líder de Nueva Energía Leer"
+    },
+    {
+      "titulo": "Las familias, rehenes de una huelga educativa",
+      "enlace": "https://www.elmundo.es/espana/2026/12/14/6b1ee40ce9cf4a0b218b4587.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-14T00:35:56Z",
+      "resumen": "Hay una simpatía natural de los padres hacia el profesor con el que dejan a sus hijos siete horas al día, pero es inevitable la colisión entre el derecho a la huelga y el derecho a la educación Leer"
+    },
+    {
+      "titulo": "Un G-20 a la medida de Donald Trump",
+      "enlace": "https://www.elmundo.es/internacional/2026/12/13/6b1e8491e4d4d8a02a8b459b.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-13T21:46:30Z",
+      "resumen": "La cita se centrará en los intereses nacionales de EEUU y se reunirá con los líderes afines. Además vuelve a calentar el tema de la guerra de Ucrania invitando a Putin por videoconferencia y atancando a Zelenski Leer"
     },
     {
       "titulo": "Medio millón de muertos, 130.000 desaparecidos y un país militarizado: el alto costo de la guerra contra el narco iniciada hace 20 años en México",
@@ -51,13 +72,6 @@
       "resumen": "El Banco Central Europeo adapta su política monetaria por el incremento de la inflación y la guerra en Ucrania Rebaja sus previsiones de crecimiento del PIB de la eurozona al 2,8 % para este año Leer la noticia completa"
     },
     {
-      "titulo": "Dos profesores detenidos por increpar a Ayuso en la firma de su libro en el Corte Inglés de Goya y pedirle que se siente a negociar con el comité de huelga",
-      "enlace": "https://www.elmundo.es/madrid/2026/12/13/6b1ed05be85ecec0188b457d.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-13T17:16:26Z",
-      "resumen": "Han sido arrestados por los presuntos delitos de atentado y resistencia a la autoridad Leer"
-    },
-    {
       "titulo": "Qué era la xenía, la obligación griega de tratar bien a los extraños que se contrapone a la xenofobia",
       "enlace": "https://www.bbc.com/mundo/articles/c7839k9rydpo?at_medium=RSS&at_campaign=rss",
       "fuente": "BBC Mundo",
@@ -65,25 +79,11 @@
       "resumen": "La ley sagrada de la hospitalidad, pasó de desatar la guerra de Troya en Homero a convertirse en pilar de la ciudad ideal de Platón."
     },
     {
-      "titulo": "Muere Pasqual Maragall, alcalde de la Barcelona olímpica y 'president' del Estatut",
-      "enlace": "https://www.elmundo.es/cataluna/2026/12/13/6b1d4ebae85eced17b8b457a.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-13T22:47:34Z",
-      "resumen": "Bajo su alcaldía, la ciudad se situó en el mapa a una escala superior con los Juegos Olímpicos de 1992 Leer"
-    },
-    {
       "titulo": "Qué se sabe de las explosiones en una fábrica de municiones en Serbia que dejaron 14 muertos y más de 1.700 heridos",
       "enlace": "https://www.bbc.com/mundo/articles/cjx2rz47d2qyo?at_medium=RSS&at_campaign=rss",
       "fuente": "BBC Mundo",
       "fecha": "2026-12-13T21:36:14Z",
       "resumen": "El suceso sigue bajo investigación y autoridades no han descartado que un acto de sabotaje haya provocado las múltiples explosiones que arrasaron la planta y la localidad vecina."
-    },
-    {
-      "titulo": "John McCarthy, el científico estadounidense que hace más de 70 años acuñó el término \"inteligencia artificial\" y predijo la actual revolución de la IA",
-      "enlace": "https://www.bbc.com/mundo/articles/cqm2dml7xv2wo?at_medium=RSS&at_campaign=rss",
-      "fuente": "BBC Mundo",
-      "fecha": "2026-12-13T18:11:56Z",
-      "resumen": "McCarthy imaginó máquinas capaces de razonar y aprender; hoy, en plena revolución de la IA, una de sus grandes preguntas sigue sin respuesta: ¿qué significa realmente ser inteligente?"
     }
   ]
 }
