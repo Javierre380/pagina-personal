@@ -1,18 +1,11 @@
 {
-  "actualizado": "2026-12-14T13:20:53Z",
+  "actualizado": "2026-12-14T15:35:53Z",
   "noticias": [
-    {
-      "titulo": "El Gobierno en funciones aprobará este martes la subida de las pensiones de 2027: 775 euros más al año para los jubilados",
-      "enlace": "https://www.elmundo.es/economia/2026/12/14/6b1fb4bee85ece134e8b4589.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-14T09:31:42Z",
-      "resumen": "El Ejecutivo plasmará mañana el incremento con el dato de inflación confirmado por el INE Leer"
-    },
     {
       "titulo": "Vox participará en las reuniones del traspaso de poder con el Gobierno a petición de Feijóo",
       "enlace": "https://www.elmundo.es/espana/2026/12/14/6b1fdf84fdddff42278b456d.html",
       "fuente": "El Mundo",
-      "fecha": "2026-12-14T13:13:49Z",
+      "fecha": "2026-12-14T14:52:01Z",
       "resumen": "El líder del PP reclama a Sánchez información sobre Gibraltar, Marruecos, los Presupuestos y los indultos en una reunión \"cordial\" e \"institucional\" Leer"
     },
     {
@@ -23,7 +16,7 @@
       "resumen": "El deterioro del mercado laboral argentino y una mayor movilidad de personas entre los países figuran entre las causas señaladas por expertos consultados por la BBC."
     },
     {
-      "titulo": "\"Los niños no deben morir en guerras de adultos\": el nuevo canciller de Israel admite que el sufrimiento de los palestinos en Gaza es una tragedia humana",
+      "titulo": "El nuevo gobierno de Israel reconoce la \"tragedia humana\" en Gaza y anuncia una investigación sobre los fallos de seguridad en los ataques del 7 de octubre",
       "enlace": "https://www.bbc.com/mundo/articles/c6g7lkym5gvvo?at_medium=RSS&at_campaign=rss",
       "fuente": "BBC Mundo",
       "fecha": "2026-12-14T12:27:08Z",
@@ -42,13 +35,6 @@
       "fuente": "BBC Mundo",
       "fecha": "2026-12-14T10:42:52Z",
       "resumen": "Se cree que decenas de personas quedaron atrapadas tras el derrumbe de edificios y viviendas provocado por el terremoto en Gansu."
-    },
-    {
-      "titulo": "El Instituto de Estudios Económicos calcula que el Estado puede ahorrar 75.000 millones al año si eleva la eficiencia del gasto público a la media europea",
-      "enlace": "https://www.elmundo.es/economia/2026/12/14/6b1ee0e2e4d4d8aa418b4589.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-14T09:20:09Z",
-      "resumen": "El servicio de estudios de CEOE ve amplio margen al futuro Gobierno para un ajuste de las cuentas públicas que ve necesario Leer"
     },
     {
       "titulo": "Medio millón de muertos, 130.000 desaparecidos y un país militarizado: el alto costo de la guerra contra el narco iniciada hace 20 años en México",
@@ -84,6 +70,20 @@
       "fuente": "RTVE",
       "fecha": "2022-06-09T12:55:00Z",
       "resumen": "El Banco Central Europeo adapta su política monetaria por el incremento de la inflación y la guerra en Ucrania Rebaja sus previsiones de crecimiento del PIB de la eurozona al 2,8 % para este año Leer la noticia completa"
+    },
+    {
+      "titulo": "Factura de 61.000 euros y \"en plena Navidad\": la lucha vecinal contra el Gobierno para evitar el derribo 'in extremis' de casas en la playa",
+      "enlace": "https://www.elmundo.es/comunidad-valenciana/2026/12/14/6b1e6b61fdddffce1d8b4596.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-14T00:50:21Z",
+      "resumen": "Los dueños de las viviendas de la playa de Babilonia de Guardamar denuncian las prisas del Ejecutivo en funciones por ejecutar las órdenes de demolición: \"Ya no existe obstáculo legal\" Leer"
+    },
+    {
+      "titulo": "Ginés de Rus: \"Descuidar el mantenimiento de las infraestructuras abona el terreno para que ocurran cosas inconcebibles\"",
+      "enlace": "https://www.elmundo.es/economia/macroeconomia/2026/12/14/6b1ec94ce9cf4a13708b4576.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-13T23:01:19Z",
+      "resumen": "Doctor en Economía por la Universidad de Leeds e investigador asociado en Fedea y Funcas, es uno de los principales expertos en infraestructuras en España. Transporte, electricidad, agua... Advierte de que cambiar de modelo de gestión es determinante para evitar otro annus horribilis como 2026 Leer"
     }
   ]
 }
