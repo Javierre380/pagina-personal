@@ -1,33 +1,19 @@
 {
-  "actualizado": "2026-12-14T06:20:30Z",
+  "actualizado": "2026-12-14T09:14:55Z",
   "noticias": [
+    {
+      "titulo": "La UE retrasa la votación sobre las sanciones a Delcy a petición de España pero Kallas insiste en que se deben levantar: \"No solemos sancionar a los jefes de Estado\"",
+      "enlace": "https://www.elmundo.es/espana/2026/12/14/6b1f954ce4d4d84d4b8b459b.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-14T07:15:27Z",
+      "resumen": "Feijóo había exigido a Sánchez que no se votase este punto en la reunión de ministros de Exteriores, y el Gobierno en funciones lo ha pedido. \"Por supuesto, respetaremos su decisión\", ha dicho Kallas Leer"
+    },
     {
       "titulo": "Al menos 61 muertos tras un fuerte terremoto en una de las regiones más pobres del noroeste de China",
       "enlace": "https://www.elmundo.es/internacional/2026/12/14/6b1f40d5fc6c83f3458b459b.html",
       "fuente": "El Mundo",
       "fecha": "2026-12-14T05:49:20Z",
       "resumen": "La nieve y las bajas temperaturas dificultan las labores de rescate en un condado de la provincia de Gansu, donde un seísmo de magnitud 5,8 ha dejado también cientos de heridos y decenas de personas atrapadas bajo los escombros Leer"
-    },
-    {
-      "titulo": "500 aplicaciones y cero ofertas: el drama de los jóvenes chinos que no encuentran trabajo tras acabar la universidad",
-      "enlace": "https://www.bbc.com/mundo/articles/cjy5xzrz0kygo?at_medium=RSS&at_campaign=rss",
-      "fuente": "BBC Mundo",
-      "fecha": "2026-12-14T01:43:39Z",
-      "resumen": "Para los graduados chinos, la creencia de que un título universitario les brindará una vida mejor se está desmoronando en una economía en plena desaceleración."
-    },
-    {
-      "titulo": "David Lisnard, el 'tercer hombre' de las elecciones francesas",
-      "enlace": "https://www.elmundo.es/internacional/2026/12/14/6b1e8f3e21efa009418b456f.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-14T00:51:45Z",
-      "resumen": "El 66% de los ciudadanos no quiere un duelo entre Le Pen y Mélenchon y ahí surge con importantes respaldos el líder de Nueva Energía Leer"
-    },
-    {
-      "titulo": "Las familias, rehenes de una huelga educativa",
-      "enlace": "https://www.elmundo.es/espana/2026/12/14/6b1ee40ce9cf4a0b218b4587.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-14T00:35:56Z",
-      "resumen": "Hay una simpatía natural de los padres hacia el profesor con el que dejan a sus hijos siete horas al día, pero es inevitable la colisión entre el derecho a la huelga y el derecho a la educación Leer"
     },
     {
       "titulo": "Medio millón de muertos, 130.000 desaparecidos y un país militarizado: el alto costo de la guerra contra el narco iniciada hace 20 años en México",
@@ -63,6 +49,20 @@
       "fuente": "RTVE",
       "fecha": "2022-06-09T12:55:00Z",
       "resumen": "El Banco Central Europeo adapta su política monetaria por el incremento de la inflación y la guerra en Ucrania Rebaja sus previsiones de crecimiento del PIB de la eurozona al 2,8 % para este año Leer la noticia completa"
+    },
+    {
+      "titulo": "500 aplicaciones y cero ofertas: el drama de los jóvenes chinos que no encuentran trabajo tras acabar la universidad",
+      "enlace": "https://www.bbc.com/mundo/articles/cjy5xzrz0kygo?at_medium=RSS&at_campaign=rss",
+      "fuente": "BBC Mundo",
+      "fecha": "2026-12-14T01:43:39Z",
+      "resumen": "Para los graduados chinos, la creencia de que un título universitario les brindará una vida mejor se está desmoronando en una economía en plena desaceleración."
+    },
+    {
+      "titulo": "Las familias, rehenes de una huelga educativa",
+      "enlace": "https://www.elmundo.es/espana/2026/12/14/6b1ee40ce9cf4a0b218b4587.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-14T00:35:56Z",
+      "resumen": "Hay una simpatía natural de los padres hacia el profesor con el que dejan a sus hijos siete horas al día, pero es inevitable la colisión entre el derecho a la huelga y el derecho a la educación Leer"
     },
     {
       "titulo": "Un G-20 a la medida de Donald Trump",
