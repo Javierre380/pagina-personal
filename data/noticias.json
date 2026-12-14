@@ -1,19 +1,19 @@
 {
-  "actualizado": "2026-12-14T04:02:30Z",
+  "actualizado": "2026-12-14T06:20:30Z",
   "noticias": [
+    {
+      "titulo": "Al menos 61 muertos tras un fuerte terremoto en una de las regiones más pobres del noroeste de China",
+      "enlace": "https://www.elmundo.es/internacional/2026/12/14/6b1f40d5fc6c83f3458b459b.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-14T05:49:20Z",
+      "resumen": "La nieve y las bajas temperaturas dificultan las labores de rescate en un condado de la provincia de Gansu, donde un seísmo de magnitud 5,8 ha dejado también cientos de heridos y decenas de personas atrapadas bajo los escombros Leer"
+    },
     {
       "titulo": "500 aplicaciones y cero ofertas: el drama de los jóvenes chinos que no encuentran trabajo tras acabar la universidad",
       "enlace": "https://www.bbc.com/mundo/articles/cjy5xzrz0kygo?at_medium=RSS&at_campaign=rss",
       "fuente": "BBC Mundo",
       "fecha": "2026-12-14T01:43:39Z",
       "resumen": "Para los graduados chinos, la creencia de que un título universitario les brindará una vida mejor se está desmoronando en una economía en plena desaceleración."
-    },
-    {
-      "titulo": "Al menos 16 muertos por un terremoto de magnitud 5,8 en el noroeste de China",
-      "enlace": "https://www.elmundo.es/internacional/2026/12/14/6b1f40d5fc6c83f3458b459b.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-14T01:38:48Z",
-      "resumen": "El temblor ha provocado derrumbes de viviendas y ha dejado personas atrapadas bajo los escombros Leer"
     },
     {
       "titulo": "David Lisnard, el 'tercer hombre' de las elecciones francesas",
@@ -79,11 +79,11 @@
       "resumen": "La ley sagrada de la hospitalidad, pasó de desatar la guerra de Troya en Homero a convertirse en pilar de la ciudad ideal de Platón."
     },
     {
-      "titulo": "\"Nos dijeron que nos iban a desaparecer\": sindicalistas en Venezuela denuncian una detención que abre interrogantes sobre la apertura política",
-      "enlace": "https://www.bbc.com/mundo/articles/cw0k6y1453k0o?at_medium=RSS&at_campaign=rss",
+      "titulo": "\"Aún era una niña y me obligaron a tener sexo con un hombre\": la isla donde las adolescentes son obligadas a tener hijos para ser \"esclavizados\"",
+      "enlace": "https://www.bbc.com/mundo/articles/cmze76j0518jo?at_medium=RSS&at_campaign=rss",
       "fuente": "BBC Mundo",
-      "fecha": "2026-12-11T12:20:21Z",
-      "resumen": "Un grupo de dirigentes sindicales dicen que fue detenido por hombres armados y encapuchados en medio de una huelga en Ferrominera Orinoco."
+      "fecha": "2026-12-14T04:36:41Z",
+      "resumen": "En la isla indonesia de Sumba, muchos sufren abusos horribles debido a un antiguo sistema de creencias que hace que algunos sean tratados como poco más que posesiones de los ricos."
     }
   ]
 }
