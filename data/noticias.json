@@ -1,19 +1,19 @@
 {
-  "actualizado": "2026-12-15T03:57:44Z",
+  "actualizado": "2026-12-15T05:42:55Z",
   "noticias": [
+    {
+      "titulo": "\"Los cubanos viven en un estado continuo de alerta y supervivencia\": la crisis silenciosa que provoca el colapso económico de la isla",
+      "enlace": "https://www.bbc.com/mundo/articles/c64gnjx5yw25o?at_medium=RSS&at_campaign=rss",
+      "fuente": "BBC Mundo",
+      "fecha": "2026-12-15T04:29:32Z",
+      "resumen": "La política de \"máxima presión\" del gobierno de Trump sobre Cuba ha empeorado una crisis energética que ya era grave."
+    },
     {
       "titulo": "De la Espriella rompe relaciones con Cuba y Nicaragua, y pide a sus diplomáticos abandonar Colombia",
       "enlace": "https://www.bbc.com/mundo/articles/cr62py335jvxo?at_medium=RSS&at_campaign=rss",
       "fuente": "BBC Mundo",
-      "fecha": "2026-12-15T03:07:18Z",
+      "fecha": "2026-12-15T04:12:33Z",
       "resumen": "De la Espriella acusó a los gobiernos de ambos países de violar los derechos humanos y refugiar a criminales."
-    },
-    {
-      "titulo": "Putin asegura que la guerra de Ucrania \"no es una invasión ilegal\" en una desafiante intervención en la cumbre del G-20",
-      "enlace": "https://www.bbc.com/mundo/articles/c6z0kzvm27dyo?at_medium=RSS&at_campaign=rss",
-      "fuente": "BBC Mundo",
-      "fecha": "2026-12-14T22:15:43Z",
-      "resumen": "El presidente Vladimir Putin negó que Rusia hubiera invadido Ucrania, en una desafiante intervención durante la cumbre del G-20, organizada por Trump en su complejo de golf en Florida."
     },
     {
       "titulo": "Medio millón de muertos, 130.000 desaparecidos y un país militarizado: el alto costo de la guerra contra el narco iniciada hace 20 años en México",
@@ -51,6 +51,13 @@
       "resumen": "El Banco Central Europeo adapta su política monetaria por el incremento de la inflación y la guerra en Ucrania Rebaja sus previsiones de crecimiento del PIB de la eurozona al 2,8 % para este año Leer la noticia completa"
     },
     {
+      "titulo": "Putin asegura que la guerra de Ucrania \"no es una invasión ilegal\" en una desafiante intervención en la cumbre del G-20",
+      "enlace": "https://www.bbc.com/mundo/articles/c6z0kzvm27dyo?at_medium=RSS&at_campaign=rss",
+      "fuente": "BBC Mundo",
+      "fecha": "2026-12-14T22:15:43Z",
+      "resumen": "El presidente Vladimir Putin negó que Rusia hubiera invadido Ucrania, en una desafiante intervención durante la cumbre del G-20, organizada por Trump en su complejo de golf en Florida."
+    },
+    {
       "titulo": "El Gobierno renueva la vía exprés para contratar electricistas o gruistas en el extranjero en pleno choque migratorio entre PP y Vox",
       "enlace": "https://www.elmundo.es/economia/2026/12/14/6b1c261ce9cf4a10458b4599.html",
       "fuente": "El Mundo",
@@ -70,13 +77,6 @@
       "fuente": "El Mundo",
       "fecha": "2026-12-14T21:36:56Z",
       "resumen": "Tienen fichados a medio millar de delincuentes y alertan de la llegada de bandas itinerantes que desembarcan en la capital por Navidad Leer"
-    },
-    {
-      "titulo": "El nuevo gobierno de Israel aprueba investigar posibles fallas de seguridad en el ataque de Hamás del 7 de octubre de 2023",
-      "enlace": "https://www.bbc.com/mundo/articles/cw5y1mednv51o?at_medium=RSS&at_campaign=rss",
-      "fuente": "BBC Mundo",
-      "fecha": "2026-12-14T18:19:26Z",
-      "resumen": "Es la primera vez que Israel investigará los errores de las autoridades que no lograron impedir el mortal ataque liderado por Hamás."
     },
     {
       "titulo": "Delcy Rodríguez anuncia el \"indulto más grande de la historia\" para 300 presos políticos",
