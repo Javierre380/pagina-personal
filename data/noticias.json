@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-15T09:57:01Z",
+  "actualizado": "2026-12-15T11:39:44Z",
   "noticias": [
     {
       "titulo": "La inflación cae casi un punto en noviembre, hasta el 4%, por el abaratamiento de los carburantes",
@@ -21,13 +21,6 @@
       "fuente": "El Mundo",
       "fecha": "2026-12-15T09:23:17Z",
       "resumen": "Los populares sostienen que el anuncio de Delcy Rodríguez responde a la negativa de su líder a respaldar que la UE levantara los castigos a la mandataria venezolana, una votación que el Gobierno en funciones terminó posponiendo Leer"
-    },
-    {
-      "titulo": "De la Espriella rompe relaciones con Cuba y Nicaragua, y pide a sus diplomáticos abandonar Colombia",
-      "enlace": "https://www.bbc.com/mundo/articles/cr62py335jvxo?at_medium=RSS&at_campaign=rss",
-      "fuente": "BBC Mundo",
-      "fecha": "2026-12-15T04:12:33Z",
-      "resumen": "De la Espriella acusó a los gobiernos de ambos países de violar los derechos humanos y refugiar a criminales."
     },
     {
       "titulo": "Medio millón de muertos, 130.000 desaparecidos y un país militarizado: el alto costo de la guerra contra el narco iniciada hace 20 años en México",
@@ -65,6 +58,13 @@
       "resumen": "El Banco Central Europeo adapta su política monetaria por el incremento de la inflación y la guerra en Ucrania Rebaja sus previsiones de crecimiento del PIB de la eurozona al 2,8 % para este año Leer la noticia completa"
     },
     {
+      "titulo": "De la Espriella rompe relaciones con Cuba y Nicaragua, y pide a sus diplomáticos abandonar Colombia",
+      "enlace": "https://www.bbc.com/mundo/articles/cr62py335jvxo?at_medium=RSS&at_campaign=rss",
+      "fuente": "BBC Mundo",
+      "fecha": "2026-12-15T04:12:33Z",
+      "resumen": "De la Espriella acusó a los gobiernos de ambos países de violar los derechos humanos y refugiar a criminales."
+    },
+    {
       "titulo": "Putin asegura que la guerra de Ucrania \"no es una invasión ilegal\" en una desafiante intervención en la cumbre del G-20",
       "enlace": "https://www.bbc.com/mundo/articles/c6z0kzvm27dyo?at_medium=RSS&at_campaign=rss",
       "fuente": "BBC Mundo",
@@ -72,18 +72,18 @@
       "resumen": "El presidente Vladimir Putin negó que Rusia hubiera invadido Ucrania, en una desafiante intervención durante la cumbre del G-20, organizada por Trump en su complejo de golf en Florida."
     },
     {
-      "titulo": "El Gobierno renueva la vía exprés para contratar electricistas o gruistas en el extranjero en pleno choque migratorio entre PP y Vox",
-      "enlace": "https://www.elmundo.es/economia/2026/12/14/6b1c261ce9cf4a10458b4599.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-14T21:37:22Z",
-      "resumen": "El Ministerio de Trabajo actualiza el Catálogo de Ocupaciones de Difícil Cobertura mientras Feijóo y Abascal negocian el alcance de la \"remigración\" Leer"
-    },
-    {
       "titulo": "Dos siglos de enemistad: así se ha reavivado la 'guerra fría' histórica entre Reino Unido y Rusia",
       "enlace": "https://www.elmundo.es/internacional/2026/12/14/6b20040821efa07b568b4583.html",
       "fuente": "El Mundo",
       "fecha": "2026-12-14T21:37:05Z",
       "resumen": "Los ciberataques contra la red eléctrica británica y el apoyo de Londres a Ucrania resucitan un pulso geopolítico e histórico que dura desde el siglo XIX Leer"
+    },
+    {
+      "titulo": "De patrulla con Focus, el grupo anti carteristas de la Policía que lucha contra el 'turismo criminal': \"Vienen tres meses, roban todo lo que pueden y se marchan\"",
+      "enlace": "https://www.elmundo.es/madrid/2026/12/14/6b1fd311e4d4d8837e8b4592.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-14T21:36:56Z",
+      "resumen": "Tienen fichados a medio millar de delincuentes y alertan de la llegada de bandas itinerantes que desembarcan en la capital por Navidad Leer"
     }
   ]
 }
