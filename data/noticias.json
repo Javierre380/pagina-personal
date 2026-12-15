@@ -1,12 +1,26 @@
 {
-  "actualizado": "2026-12-15T07:48:23Z",
+  "actualizado": "2026-12-15T09:57:01Z",
   "noticias": [
+    {
+      "titulo": "La inflación cae casi un punto en noviembre, hasta el 4%, por el abaratamiento de los carburantes",
+      "enlace": "https://www.elmundo.es/economia/2026/12/15/6b20f5bbfc6c830a2c8b457f.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-15T08:12:40Z",
+      "resumen": "El INE rebaja una décima el dato adelantado y confirma que la subyacente baja al 2,6%, el mismo nivel que antes de la guerra Leer"
+    },
     {
       "titulo": "\"Los cubanos viven en un estado continuo de alerta y supervivencia\": la crisis silenciosa que provoca el colapso económico de la isla",
       "enlace": "https://www.bbc.com/mundo/articles/c64gnjx5yw25o?at_medium=RSS&at_campaign=rss",
       "fuente": "BBC Mundo",
       "fecha": "2026-12-15T04:29:32Z",
       "resumen": "La política de \"máxima presión\" del gobierno de Trump sobre Cuba ha empeorado una crisis energética que ya era grave."
+    },
+    {
+      "titulo": "Feijóo celebra la liberación de 300 presos políticos en Venezuela y el PP la atribuye a su \"valentía\"",
+      "enlace": "https://www.elmundo.es/espana/2026/12/15/6b21058c21efa0fd558b45a1.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-15T09:23:17Z",
+      "resumen": "Los populares sostienen que el anuncio de Delcy Rodríguez responde a la negativa de su líder a respaldar que la UE levantara los castigos a la mandataria venezolana, una votación que el Gobierno en funciones terminó posponiendo Leer"
     },
     {
       "titulo": "De la Espriella rompe relaciones con Cuba y Nicaragua, y pide a sus diplomáticos abandonar Colombia",
@@ -70,20 +84,6 @@
       "fuente": "El Mundo",
       "fecha": "2026-12-14T21:37:05Z",
       "resumen": "Los ciberataques contra la red eléctrica británica y el apoyo de Londres a Ucrania resucitan un pulso geopolítico e histórico que dura desde el siglo XIX Leer"
-    },
-    {
-      "titulo": "De patrulla con Focus, el grupo anti carteristas de la Policía que lucha contra el 'turismo criminal': \"Vienen tres meses, roban todo lo que pueden y se marchan\"",
-      "enlace": "https://www.elmundo.es/madrid/2026/12/14/6b1fd311e4d4d8837e8b4592.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-14T21:36:56Z",
-      "resumen": "Tienen fichados a medio millar de delincuentes y alertan de la llegada de bandas itinerantes que desembarcan en la capital por Navidad Leer"
-    },
-    {
-      "titulo": "Corea del Sur inaugura la era de la IA universal: un asistente personal gratuito que llama al médico, compra billetes y solicita ayudas públicas",
-      "enlace": "https://www.elmundo.es/economia/empresas/2026/12/15/6b20c9f5e85ece09218b45b1.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-15T06:19:42Z",
-      "resumen": "Seúl lanza una iniciativa gubernamental pionera en el mundo que permite delegar en agentes de IA desde llamadas telefónicas hasta pagos digitales y trámites administrativos Leer"
     }
   ]
 }
