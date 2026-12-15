@@ -1,13 +1,6 @@
 {
-  "actualizado": "2026-12-15T13:07:09Z",
+  "actualizado": "2026-12-15T15:06:47Z",
   "noticias": [
-    {
-      "titulo": "La inflación cae casi un punto en noviembre, hasta el 4%, por el abaratamiento de los carburantes",
-      "enlace": "https://www.elmundo.es/economia/2026/12/15/6b20f5bbfc6c830a2c8b457f.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-15T08:12:40Z",
-      "resumen": "El INE rebaja una décima el dato adelantado y confirma que la subyacente baja al 2,6%, el mismo nivel que antes de la guerra Leer"
-    },
     {
       "titulo": "\"Los cubanos viven en un estado continuo de alerta y supervivencia\": la crisis silenciosa que provoca el colapso económico de la isla",
       "enlace": "https://www.bbc.com/mundo/articles/c64gnjx5yw25o?at_medium=RSS&at_campaign=rss",
@@ -16,18 +9,25 @@
       "resumen": "La política de \"máxima presión\" del gobierno de Trump sobre Cuba ha empeorado una crisis energética que ya era grave."
     },
     {
+      "titulo": "Nuevo mensaje a Marruecos: el Jefe de Estado Mayor de la Armada visita Ceuta y Melilla en un barco de guerra",
+      "enlace": "https://www.elmundo.es/espana/2026/12/15/6b2141e1e4d4d8152b8b45b2.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-15T13:48:27Z",
+      "resumen": "El almirante viaja a bordo de la Álvaro de Bazán, una de las fragata de la clase F-100 Leer"
+    },
+    {
+      "titulo": "Por qué la deuda de México alcanzó un récord y cómo se compara con otros países de América Latina",
+      "enlace": "https://www.bbc.com/mundo/articles/cq0k6lx8nl1ro?at_medium=RSS&at_campaign=rss",
+      "fuente": "BBC Mundo",
+      "fecha": "2026-12-15T13:40:47Z",
+      "resumen": "La deuda pública alcanzó un máximo en 35 años que ha encendido alertas sobre qué puede pasar en el futuro si el endeudamiento continúa creciendo."
+    },
+    {
       "titulo": "Feijóo celebra la liberación de 300 presos políticos en Venezuela y el PP la atribuye a su \"valentía\"",
       "enlace": "https://www.elmundo.es/espana/2026/12/15/6b21058c21efa0fd558b45a1.html",
       "fuente": "El Mundo",
       "fecha": "2026-12-15T09:23:17Z",
       "resumen": "Los populares sostienen que el anuncio de Delcy Rodríguez responde a la negativa de su líder a respaldar que la UE levantara los castigos a la mandataria venezolana, una votación que el Gobierno en funciones terminó posponiendo Leer"
-    },
-    {
-      "titulo": "Medio millón de muertos, 130.000 desaparecidos y un país militarizado: el alto costo de la guerra contra el narco iniciada hace 20 años en México",
-      "enlace": "https://www.bbc.com/mundo/articles/cq9vw2ggj2lno?at_medium=RSS&at_campaign=rss",
-      "fuente": "BBC Mundo",
-      "fecha": "2026-12-10T17:57:10Z",
-      "resumen": "Hace 20 años el gobierno mexicano puso al ejército en las calles para combatir el narcotráfico con resultados que todavía causan un fuerte debate en el país."
     },
     {
       "titulo": "Ucrania - Rusia, última hora de la guerra | Zelenski anuncia nuevas sanciones contra Putin y sus principales aliados en el Kremlin",
@@ -72,18 +72,18 @@
       "resumen": "El presidente Vladimir Putin negó que Rusia hubiera invadido Ucrania, en una desafiante intervención durante la cumbre del G-20, organizada por Trump en su complejo de golf en Florida."
     },
     {
-      "titulo": "De patrulla con Focus, el grupo anti carteristas de la Policía que lucha contra el 'turismo criminal': \"Vienen tres meses, roban todo lo que pueden y se marchan\"",
-      "enlace": "https://www.elmundo.es/madrid/2026/12/14/6b1fd311e4d4d8837e8b4592.html",
+      "titulo": "Europa está al borde de la guerra, pero nadie quiere admitirlo",
+      "enlace": "https://www.elmundo.es/internacional/2026/12/14/6b2013b1fc6c83f3458b45c0.html",
       "fuente": "El Mundo",
-      "fecha": "2026-12-14T21:36:56Z",
-      "resumen": "Tienen fichados a medio millar de delincuentes y alertan de la llegada de bandas itinerantes que desembarcan en la capital por Navidad Leer"
+      "fecha": "2026-12-14T21:25:13Z",
+      "resumen": "Rusia intensifica su contienda en la sombra ante el creciente temor de que alguna de sus acciones pueda provocar un elevado número de víctimas Leer"
     },
     {
-      "titulo": "Moreno exige al Ministerio más garantías y \"transparencia\" para la reanudación del AVE y el alcalde de Sevilla habla de \"temeridad\"",
-      "enlace": "https://www.elmundo.es/andalucia/2026/12/15/6b213390e4d4d85e3a8b45be.html",
+      "titulo": "La intrahistoria del bofetón del ingeniero Bosio al magnate Bolloré: guerra por los trenes y el poder de África",
+      "enlace": "https://www.elmundo.es/cronica/2026/12/14/6b1c36e3fdddffdd728b457b.html",
       "fuente": "El Mundo",
-      "fecha": "2026-12-15T12:59:14Z",
-      "resumen": "Reclama las certificaciones emitidas que acrediten que el corredor del AVE está \"en perfecto estado para operar\" Leer"
+      "fecha": "2026-12-14T21:20:39Z",
+      "resumen": "El ingeniero Michel Bosio se colocó entre los periodistas, llamó la atención del acusado Bolloré y, cuando parecía que iban a darse un apretón de manos, le propinó un bofetón. El juicio al empresario, conocido en España por sus lazos con medios de comunicación, indaga en la financiación de campañas…"
     }
   ]
 }
