@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-15T18:19:31Z",
+  "actualizado": "2026-12-15T19:53:30Z",
   "noticias": [
     {
       "titulo": "\"Los cubanos viven en un estado continuo de alerta y supervivencia\": la crisis silenciosa que provoca el colapso económico de la isla",
@@ -9,32 +9,18 @@
       "resumen": "La política de \"máxima presión\" del gobierno de Trump sobre Cuba ha empeorado una crisis energética que ya era grave."
     },
     {
+      "titulo": "Europa está al borde de la guerra, pero nadie quiere admitirlo",
+      "enlace": "https://www.elmundo.es/internacional/2026/12/14/6b2013b1fc6c83f3458b45c0.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-15T18:48:18Z",
+      "resumen": "Rusia intensifica su contienda en la sombra ante el creciente temor de que alguna de sus acciones pueda provocar un elevado número de víctimas Leer"
+    },
+    {
       "titulo": "De la Espriella rompe relaciones con Cuba y Nicaragua, y pide a sus diplomáticos abandonar Colombia",
       "enlace": "https://www.bbc.com/mundo/articles/cr62py335jvxo?at_medium=RSS&at_campaign=rss",
       "fuente": "BBC Mundo",
       "fecha": "2026-12-15T18:02:52Z",
       "resumen": "De la Espriella acusó a los gobiernos de ambos países de violar los derechos humanos y refugiar a criminales."
-    },
-    {
-      "titulo": "Nuevo mensaje a Marruecos: el Jefe de Estado Mayor de la Armada visita Ceuta y Melilla en un barco de guerra",
-      "enlace": "https://www.elmundo.es/espana/2026/12/15/6b2141e1e4d4d8152b8b45b2.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-15T13:48:27Z",
-      "resumen": "El almirante viaja a bordo de la Álvaro de Bazán, una de las fragata de la clase F-100 Leer"
-    },
-    {
-      "titulo": "Por qué la deuda de México alcanzó un récord y cómo se compara con otros países de América Latina",
-      "enlace": "https://www.bbc.com/mundo/articles/cq0k6lx8nl1ro?at_medium=RSS&at_campaign=rss",
-      "fuente": "BBC Mundo",
-      "fecha": "2026-12-15T13:40:47Z",
-      "resumen": "La deuda pública alcanzó un máximo en 35 años que ha encendido alertas sobre qué puede pasar en el futuro si el endeudamiento continúa creciendo."
-    },
-    {
-      "titulo": "El juez Calama autoriza a los peritos de Zapatero a examinar las joyas para elaborar su propio informe",
-      "enlace": "https://www.elmundo.es/espana/2026/12/15/6b213cb9e4d4d8a2418b45ae.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-15T13:30:02Z",
-      "resumen": "El magistrado permite fotografiar, medir y analizar con rayos X las piezas halladas en la caja fuerte del ex presidente del Gobierno, pero no revisar el análisis previo de Yanes Leer"
     },
     {
       "titulo": "Ucrania - Rusia, última hora de la guerra | Zelenski anuncia nuevas sanciones contra Putin y sus principales aliados en el Kremlin",
@@ -65,25 +51,39 @@
       "resumen": "El Banco Central Europeo adapta su política monetaria por el incremento de la inflación y la guerra en Ucrania Rebaja sus previsiones de crecimiento del PIB de la eurozona al 2,8 % para este año Leer la noticia completa"
     },
     {
+      "titulo": "Nuevo mensaje a Marruecos: el Jefe de Estado Mayor de la Armada visita Ceuta y Melilla en un barco de guerra",
+      "enlace": "https://www.elmundo.es/espana/2026/12/15/6b2141e1e4d4d8152b8b45b2.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-15T13:48:27Z",
+      "resumen": "El almirante viaja a bordo de la Álvaro de Bazán, una de las fragata de la clase F-100 Leer"
+    },
+    {
+      "titulo": "Por qué la deuda de México alcanzó un récord y cómo se compara con otros países de América Latina",
+      "enlace": "https://www.bbc.com/mundo/articles/cq0k6lx8nl1ro?at_medium=RSS&at_campaign=rss",
+      "fuente": "BBC Mundo",
+      "fecha": "2026-12-15T13:40:47Z",
+      "resumen": "La deuda pública alcanzó un máximo en 35 años que ha encendido alertas sobre qué puede pasar en el futuro si el endeudamiento continúa creciendo."
+    },
+    {
+      "titulo": "El juez Calama autoriza a los peritos de Zapatero a examinar las joyas para elaborar su propio informe",
+      "enlace": "https://www.elmundo.es/espana/2026/12/15/6b213cb9e4d4d8a2418b45ae.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-15T13:30:02Z",
+      "resumen": "El magistrado permite fotografiar, medir y analizar con rayos X las piezas halladas en la caja fuerte del ex presidente del Gobierno, pero no revisar el análisis previo de Yanes Leer"
+    },
+    {
       "titulo": "La Generalitat y el Parlament despiden con honores y carga simbólica a Pasqual Maragall",
       "enlace": "https://www.elmundo.es/cataluna/2026/12/15/6b21738621efa0550c8b458c.html",
       "fuente": "El Mundo",
-      "fecha": "2026-12-15T18:11:10Z",
+      "fecha": "2026-12-15T19:41:51Z",
       "resumen": "La capilla ardiente estará abierta este miércoles para todos los ciudadanos y los actos institucionales de homenaje durarán hasta este jueves Leer"
     },
     {
-      "titulo": "La hoja de ruta de la longevidad: \"El envejecimiento saludable no empieza a los 65 años, se construye durante toda la vida, desde la infancia\"",
-      "enlace": "https://www.elmundo.es/salud/2026/12/15/6b217bd7fdddff5c018b459b.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-15T18:10:35Z",
-      "resumen": "El Foro Pilares de la Salud, promovido por Unidad Editorial, ha sido esta mañana el punto de encuentro no solo para hablar de vivir más años, sino para conseguir que ese tiempo se disfrute con \"autonomía y calidad de vida\" Leer"
-    },
-    {
-      "titulo": "Más venezolanos regresando que saliendo de su país: qué hay detrás de esta nueva tendencia",
-      "enlace": "https://www.bbc.com/mundo/watch/cmz74xl3x7eeo?at_medium=RSS&at_campaign=rss",
+      "titulo": "La polémica en un pueblo de Oklahoma por el violento control de tráfico a una mujer y la posterior renuncia de toda la policía",
+      "enlace": "https://www.bbc.com/mundo/articles/cv36g951erkpo?at_medium=RSS&at_campaign=rss",
       "fuente": "BBC Mundo",
-      "fecha": "2026-12-15T17:46:56Z",
-      "resumen": "Por segundo año consecutivo, fueron más los venezolanos que retornaron al país que los que se fueron."
+      "fecha": "2026-12-15T18:39:28Z",
+      "resumen": "Un agente de policía utilizó una pistola eléctrica contra una mujer de 70 años, lo que provocó una serie de incidentes que"
     }
   ]
 }
