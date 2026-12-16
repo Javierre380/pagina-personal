@@ -1,6 +1,13 @@
 {
-  "actualizado": "2026-12-16T03:21:48Z",
+  "actualizado": "2026-12-16T04:22:26Z",
   "noticias": [
+    {
+      "titulo": "De la Espriella rompe relaciones con Cuba y Nicaragua, y pide a sus diplomáticos abandonar Colombia",
+      "enlace": "https://www.bbc.com/mundo/articles/cr62py335jvxo?at_medium=RSS&at_campaign=rss",
+      "fuente": "BBC Mundo",
+      "fecha": "2026-12-16T03:38:59Z",
+      "resumen": "De la Espriella acusó a los gobiernos de ambos países de violar los derechos humanos y refugiar a criminales."
+    },
     {
       "titulo": "Cuba anuncia el indulto de 709 presos por Navidad en plena tensión con EE.UU.",
       "enlace": "https://www.bbc.com/mundo/articles/c893rzn12x30o?at_medium=RSS&at_campaign=rss",
@@ -28,13 +35,6 @@
       "fuente": "BBC Mundo",
       "fecha": "2026-12-15T04:29:32Z",
       "resumen": "La política de \"máxima presión\" del gobierno de Trump sobre Cuba ha empeorado una crisis energética que ya era grave."
-    },
-    {
-      "titulo": "Vox no decidirá si entra en el Gobierno hasta cerrar el pacto programático con Feijóo",
-      "enlace": "https://www.elmundo.es/espana/2026/12/15/6b2173d621efa073148b4587.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-15T21:49:00Z",
-      "resumen": "Las negociaciones con el PP van bien, pero Bambú supedita la coalición a que el acuerdo sobre las medidas contenga todos sus mínimos Leer"
     },
     {
       "titulo": "Ucrania - Rusia, última hora de la guerra | Zelenski anuncia nuevas sanciones contra Putin y sus principales aliados en el Kremlin",
@@ -65,11 +65,11 @@
       "resumen": "El Banco Central Europeo adapta su política monetaria por el incremento de la inflación y la guerra en Ucrania Rebaja sus previsiones de crecimiento del PIB de la eurozona al 2,8 % para este año Leer la noticia completa"
     },
     {
-      "titulo": "De la Espriella rompe relaciones con Cuba y Nicaragua, y pide a sus diplomáticos abandonar Colombia",
-      "enlace": "https://www.bbc.com/mundo/articles/cr62py335jvxo?at_medium=RSS&at_campaign=rss",
-      "fuente": "BBC Mundo",
-      "fecha": "2026-12-15T18:02:52Z",
-      "resumen": "De la Espriella acusó a los gobiernos de ambos países de violar los derechos humanos y refugiar a criminales."
+      "titulo": "Vox no decidirá si entra en el Gobierno hasta cerrar el pacto programático con Feijóo",
+      "enlace": "https://www.elmundo.es/espana/2026/12/15/6b2173d621efa073148b4587.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-15T21:49:00Z",
+      "resumen": "Las negociaciones con el PP van bien, pero Bambú supedita la coalición a que el acuerdo sobre las medidas contenga todos sus mínimos Leer"
     },
     {
       "titulo": "Por qué la deuda de México alcanzó su mayor nivel en décadas y cómo se compara con otros países de América Latina",
