@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-16T16:17:00Z",
+  "actualizado": "2026-12-16T17:52:31Z",
   "noticias": [
     {
       "titulo": "Los transportistas levantan la huelga de Navidad pero pactan un paro indefinido desde el 15 de enero y abren un conflicto al próximo Gobierno",
@@ -9,10 +9,24 @@
       "resumen": "Los sindicatos acuerdan redoblar la presión sobre la Seguridad Social por el bloqueo en la jubilación anticipada Leer"
     },
     {
+      "titulo": "Mi hija fue asesinada por un joven de 14 años, pero la justicia lo absolvió",
+      "enlace": "https://www.bbc.com/mundo/articles/cqgm3020y14do?at_medium=RSS&at_campaign=rss",
+      "fuente": "BBC Mundo",
+      "fecha": "2026-12-16T17:32:16Z",
+      "resumen": "Aapple Wong, la madre de la adolescente asesinada, ha demandado al niño, a sus padres, a los funcionarios escolares y al gobierno malasio."
+    },
+    {
+      "titulo": "El Instituto de Ciberseguridad (Incibe) alerta de anuncios en Instagram que toman el control de dispositivos iPhone sin actualizar",
+      "enlace": "https://www.elmundo.es/tecnologia/2026/12/16/6b22c921fdddffb5668b4570.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-16T17:32:10Z",
+      "resumen": "Con la información que guarda el dispositivo, el hacker suele pedir dinero a los contactos de la víctima haciéndose pasar por ella Leer"
+    },
+    {
       "titulo": "Largas colas en Barcelona para despedir a Pasqual Maragall en el Palau de la Generalitat: \"El mejor alcalde y un gigante de la política\"",
       "enlace": "https://www.elmundo.es/cataluna/2026/12/16/6b225d73fc6c836c608b459b.html",
       "fuente": "El Mundo",
-      "fecha": "2026-12-16T15:58:02Z",
+      "fecha": "2026-12-16T17:28:22Z",
       "resumen": "El presidente del Gobierno en funciones, Pedro Sánchez, ha visitado la capilla ardiente antes de viajar a Bruselas Leer"
     },
     {
@@ -21,13 +35,6 @@
       "fuente": "El Mundo",
       "fecha": "2026-12-16T15:36:02Z",
       "resumen": "Se reunirá mañana con los representantes del Gobierno y del PP en la comisión encargada de coordinar el cambio de signo en el Ejecutivo Leer"
-    },
-    {
-      "titulo": "Bruselas prorroga las sanciones a Delcy Rodríguez hasta el 31 de enero y el Gobierno de Feijóo tendrá margen para pronunciarse",
-      "enlace": "https://www.elmundo.es/espana/2026/12/16/6b22779321efa0942e8b4583.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-16T11:49:40Z",
-      "resumen": "Vencían el 10 de enero pero, tras pedir el Ejecutivo en funciones que no se tratasen durante el último Consejo de Asuntos Exteriores, existía el riesgo de que decayesen. El próximo CAE será el 25 de enero Leer"
     },
     {
       "titulo": "\"Los cubanos viven en un estado continuo de alerta y supervivencia\": la crisis de salud mental que está provocando el colapso económico de la isla",
@@ -77,13 +84,6 @@
       "fuente": "BBC Mundo",
       "fecha": "2026-12-16T03:08:45Z",
       "resumen": "El gobierno de Miguel Díaz-Canel no divulgó los nombres de los beneficiarios, pero dos medios reportaron la liberación de al menos cuatro presos políticos, entre ellos manifestantes del 11 de julio de 2021."
-    },
-    {
-      "titulo": "Llegué a tener tanto dolor por mi endometriosis que pedí la eutanasia en Colombia",
-      "enlace": "https://www.bbc.com/mundo/articles/cr1ewj62n0eeo?at_medium=RSS&at_campaign=rss",
-      "fuente": "BBC Mundo",
-      "fecha": "2026-12-16T12:22:28Z",
-      "resumen": "Durante 20 años, los médicos acusaron a la colombiana Melisa Gaona de exagerar o fingir su dolor."
     }
   ]
 }
