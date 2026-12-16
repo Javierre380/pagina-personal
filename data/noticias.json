@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-15T22:40:15Z",
+  "actualizado": "2026-12-16T00:11:44Z",
   "noticias": [
     {
       "titulo": "\"Los cubanos viven en un estado continuo de alerta y supervivencia\": la crisis de salud mental que está provocando el colapso económico de la isla",
@@ -14,13 +14,6 @@
       "fuente": "El Mundo",
       "fecha": "2026-12-15T18:48:18Z",
       "resumen": "Rusia intensifica su contienda en la sombra ante el creciente temor de que alguna de sus acciones pueda provocar un elevado número de víctimas Leer"
-    },
-    {
-      "titulo": "De la Espriella rompe relaciones con Cuba y Nicaragua, y pide a sus diplomáticos abandonar Colombia",
-      "enlace": "https://www.bbc.com/mundo/articles/cr62py335jvxo?at_medium=RSS&at_campaign=rss",
-      "fuente": "BBC Mundo",
-      "fecha": "2026-12-15T18:02:52Z",
-      "resumen": "De la Espriella acusó a los gobiernos de ambos países de violar los derechos humanos y refugiar a criminales."
     },
     {
       "titulo": "Ucrania - Rusia, última hora de la guerra | Zelenski anuncia nuevas sanciones contra Putin y sus principales aliados en el Kremlin",
@@ -51,7 +44,14 @@
       "resumen": "El Banco Central Europeo adapta su política monetaria por el incremento de la inflación y la guerra en Ucrania Rebaja sus previsiones de crecimiento del PIB de la eurozona al 2,8 % para este año Leer la noticia completa"
     },
     {
-      "titulo": "Por qué la deuda de México alcanzó su mayor nivel el décadas y cómo se compara con otros países de América Latina",
+      "titulo": "De la Espriella rompe relaciones con Cuba y Nicaragua, y pide a sus diplomáticos abandonar Colombia",
+      "enlace": "https://www.bbc.com/mundo/articles/cr62py335jvxo?at_medium=RSS&at_campaign=rss",
+      "fuente": "BBC Mundo",
+      "fecha": "2026-12-15T18:02:52Z",
+      "resumen": "De la Espriella acusó a los gobiernos de ambos países de violar los derechos humanos y refugiar a criminales."
+    },
+    {
+      "titulo": "Por qué la deuda de México alcanzó su mayor nivel en décadas y cómo se compara con otros países de América Latina",
       "enlace": "https://www.bbc.com/mundo/articles/cq0k6lx8nl1ro?at_medium=RSS&at_campaign=rss",
       "fuente": "BBC Mundo",
       "fecha": "2026-12-15T13:40:47Z",
@@ -65,11 +65,11 @@
       "resumen": "El magistrado permite fotografiar, medir y analizar con rayos X las piezas halladas en la caja fuerte del ex presidente del Gobierno, pero no revisar el análisis previo de Yanes Leer"
     },
     {
-      "titulo": "5 datos que revela el devastador informe de Unicef sobre la violencia que sufren niños y adolescentes en América Latina",
-      "enlace": "https://www.bbc.com/mundo/articles/cmlye0d48d78o?at_medium=RSS&at_campaign=rss",
+      "titulo": "El cofundador de Anthropic asegura que comenzó la \"singularidad\", la etapa en la que los seres humanos ya no pueden seguir el ritmo de la IA",
+      "enlace": "https://www.bbc.com/mundo/articles/ck7v2p8d02y0o?at_medium=RSS&at_campaign=rss",
       "fuente": "BBC Mundo",
-      "fecha": "2026-12-15T22:22:16Z",
-      "resumen": "Los homicidios, el reclutamiento, la violencia sexual, el desplazamiento y el miedo se han intensificado en Latinoamérica con devastadoras consecuencias para la infancia."
+      "fecha": "2026-12-15T23:15:48Z",
+      "resumen": "Los comentarios de Jack Clark fueron recibidos con escepticismo por otros expertos en inteligencia artificial."
     },
     {
       "titulo": "Gabriel Jesus fulmina los sueños del Zaragoza con un doblete de cabeza y mete al Barça en octavos",
