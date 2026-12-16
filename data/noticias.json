@@ -1,6 +1,27 @@
 {
-  "actualizado": "2026-12-16T09:48:41Z",
+  "actualizado": "2026-12-16T10:46:02Z",
   "noticias": [
+    {
+      "titulo": "Largas colas en Barcelona para despedir a Pasqual Maragall en el Palau de la Generalitat: \"El mejor alcalde y un gigante de la política\"",
+      "enlace": "https://www.elmundo.es/cataluna/2026/12/16/6b225d73fc6c836c608b459b.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-16T10:37:47Z",
+      "resumen": "El presidente del Gobierno en funciones, Pedro Sánchez, acude este mediodía a la capilla ardiente antes de viajar a Bruselas Leer"
+    },
+    {
+      "titulo": "Zelenski dice que está dispuesto a dimitir si Putin detiene la guerra",
+      "enlace": "https://www.elmundo.es/internacional/2026/12/16/6b21c9dbfc6c83e16f8b459a.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-16T09:50:14Z",
+      "resumen": "Rusia mata a siete personas en una parada de bus en Kiev horas después de la fiesta de Lavrov y Witkoff en Florida Leer"
+    },
+    {
+      "titulo": "La Fiscalía Europea pide levantar la inmunidad de Buxadé para ser investigado y Vox responde: \"El último coletazo de persecución del Gobierno de Sánchez\"",
+      "enlace": "https://www.elmundo.es/espana/2026/12/16/6b22517fe85ece38758b459e.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-16T09:00:28Z",
+      "resumen": "Metsola ha informado de que el Parlamento Europeo ha recibido la petición del organismo. La formación de Abascal señala que se investigan presuntas irregularidades en dos contrataciones, pero defienden que se hicieron de forma \"legal\" Leer"
+    },
     {
       "titulo": "\"Los cubanos viven en un estado continuo de alerta y supervivencia\": la crisis de salud mental que está provocando el colapso económico de la isla",
       "enlace": "https://www.bbc.com/mundo/articles/c64gnjx5yw25o?at_medium=RSS&at_campaign=rss",
@@ -56,27 +77,6 @@
       "fuente": "El Mundo",
       "fecha": "2026-12-16T01:00:34Z",
       "resumen": "Advierte de la falta de medios en las comunidades autónomas para atender a los menores inimputables Leer"
-    },
-    {
-      "titulo": "La subida de las pensiones aprobada por el Gobierno costará más de 17 millones de euros al día solo para elevar la nómina de los jubilados actuales",
-      "enlace": "https://www.elmundo.es/economia/2026/12/16/6b2149d9e4d4d887108b458b.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-16T00:52:29Z",
-      "resumen": "El gasto total en pensiones públicas alcanzará los 247.015 millones el año que viene, lo que supone un 7,2% más que este 2026 Leer"
-    },
-    {
-      "titulo": "Vox no decidirá si entra en el Gobierno hasta cerrar el pacto programático con Feijóo",
-      "enlace": "https://www.elmundo.es/espana/2026/12/15/6b2173d621efa073148b4587.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-15T21:49:00Z",
-      "resumen": "Las negociaciones con el PP van bien, pero Bambú supedita la coalición a que el acuerdo sobre las medidas contenga todos sus mínimos Leer"
-    },
-    {
-      "titulo": "El PP aísla a Rajoy del 'caso Kitchen': \"Nos habríamos enterado, y no es el caso\"",
-      "enlace": "https://www.elmundo.es/espana/2026/12/16/6b22550ee4d4d84d4b8b45b0.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-16T09:26:58Z",
-      "resumen": "Alma Ezcurra asegura que la sentencia despeja cualquier \"duda\" sobre la participación del ex presidente en la operación de las cloacas del Estado contra Bárcenas Leer"
     },
     {
       "titulo": "Por qué la deuda de México alcanzó su mayor nivel en décadas y cómo se compara con otros países de América Latina",
