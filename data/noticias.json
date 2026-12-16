@@ -1,11 +1,18 @@
 {
-  "actualizado": "2026-12-16T10:46:02Z",
+  "actualizado": "2026-12-16T11:41:33Z",
   "noticias": [
+    {
+      "titulo": "El PSOE pide la entrada en prisión de Fernández Díaz y todos los aliados del Gobierno ven \"gravísima\" la sentencia de Kitchen",
+      "enlace": "https://www.elmundo.es/espana/2026/12/16/6b226fe9fdddff89398b45b8.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-16T11:19:13Z",
+      "resumen": "Colau ve una extraña \"casualidad\" en el hecho de que la sentencia llegue después de las elecciones y Adelante Andalucía reprocha a Feijóo que \"en lugar de pedir perdón, se envalentone\" Leer"
+    },
     {
       "titulo": "Largas colas en Barcelona para despedir a Pasqual Maragall en el Palau de la Generalitat: \"El mejor alcalde y un gigante de la política\"",
       "enlace": "https://www.elmundo.es/cataluna/2026/12/16/6b225d73fc6c836c608b459b.html",
       "fuente": "El Mundo",
-      "fecha": "2026-12-16T10:37:47Z",
+      "fecha": "2026-12-16T11:26:42Z",
       "resumen": "El presidente del Gobierno en funciones, Pedro Sánchez, acude este mediodía a la capilla ardiente antes de viajar a Bruselas Leer"
     },
     {
@@ -72,18 +79,11 @@
       "resumen": "El gobierno de Miguel Díaz-Canel no divulgó los nombres de los beneficiarios, pero dos medios reportaron la liberación de al menos cuatro presos políticos, entre ellos manifestantes del 11 de julio de 2021."
     },
     {
-      "titulo": "La Fiscalía alerta del nuevo perfil de agresor sexual: \"niños\" de clase media que \"cometen abusos porque creen que es lo normal\"",
-      "enlace": "https://www.elmundo.es/espana/2026/12/16/6b218ef0fdddff9f258b45ad.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-16T01:00:34Z",
-      "resumen": "Advierte de la falta de medios en las comunidades autónomas para atender a los menores inimputables Leer"
-    },
-    {
-      "titulo": "Por qué la deuda de México alcanzó su mayor nivel en décadas y cómo se compara con otros países de América Latina",
-      "enlace": "https://www.bbc.com/mundo/articles/cq0k6lx8nl1ro?at_medium=RSS&at_campaign=rss",
+      "titulo": "\"Apología de la traición\": el psicoanalista que normaliza el deseo de ser infiel a nuestra pareja",
+      "enlace": "https://www.bbc.com/mundo/articles/c6jd74052jkgo?at_medium=RSS&at_campaign=rss",
       "fuente": "BBC Mundo",
-      "fecha": "2026-12-15T13:40:47Z",
-      "resumen": "La deuda pública alcanzó un máximo en 35 años que ha encendido alertas sobre qué puede pasar en el futuro si el endeudamiento continúa creciendo."
+      "fecha": "2026-12-16T10:54:25Z",
+      "resumen": "Lucas Bulamah, autor de \"Sobre el amor y su reverso: una apología de la traición\", propone otorgar un lugar destacado a la infidelidad no solo en el psicoanálisis, sino también en la construcción de nuestras relaciones."
     }
   ]
 }
