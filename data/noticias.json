@@ -1,19 +1,19 @@
 {
-  "actualizado": "2026-12-16T18:39:22Z",
+  "actualizado": "2026-12-16T19:23:56Z",
   "noticias": [
-    {
-      "titulo": "Los transportistas levantan la huelga de Navidad pero pactan un paro indefinido desde el 15 de enero y abren un conflicto al próximo Gobierno",
-      "enlace": "https://www.elmundo.es/economia/2026/12/16/6b2282a0e85ece78578b45c4.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-16T12:32:31Z",
-      "resumen": "Los sindicatos acuerdan redoblar la presión sobre la Seguridad Social por el bloqueo en la jubilación anticipada Leer"
-    },
     {
       "titulo": "Largas colas en Barcelona para despedir a Pasqual Maragall en el Palau de la Generalitat: \"El mejor alcalde y un gigante de la política\"",
       "enlace": "https://www.elmundo.es/cataluna/2026/12/16/6b225d73fc6c836c608b459b.html",
       "fuente": "El Mundo",
-      "fecha": "2026-12-16T18:24:38Z",
-      "resumen": "El presidente del Gobierno en funciones, Pedro Sánchez, ha visitado la capilla ardiente antes de viajar a Bruselas Leer"
+      "fecha": "2026-12-16T19:12:54Z",
+      "resumen": "El presidente del Gobierno en funciones, Pedro Sánchez, ha visitado la capilla ardiente antes de viajar a Bruselas / Francina Armengol y la Infanta Cristina, entre las personalidades que han asistido al homenaje Leer"
+    },
+    {
+      "titulo": "Por qué el gobierno de De la Espriella en Colombia corta ahora relaciones con Cuba y Nicaragua",
+      "enlace": "https://www.bbc.com/mundo/articles/cm3rg50pq8pno?at_medium=RSS&at_campaign=rss",
+      "fuente": "BBC Mundo",
+      "fecha": "2026-12-16T18:38:21Z",
+      "resumen": "De la Espriella adelantó que rompería relaciones con Nicaragua y Cuba, pero el momento en el que se concreta su promesa no ha pasado inadvertido en Colombia."
     },
     {
       "titulo": "\"Un chico de 14 años mató a mi hija y fue absuelto por problemas de salud mental. Ahora lucho por conseguir justicia\"",
@@ -72,18 +72,18 @@
       "resumen": "El Banco Central Europeo adapta su política monetaria por el incremento de la inflación y la guerra en Ucrania Rebaja sus previsiones de crecimiento del PIB de la eurozona al 2,8 % para este año Leer la noticia completa"
     },
     {
+      "titulo": "La Fiscalía Europea pide levantar la inmunidad de Buxadé para ser investigado y Vox responde: \"El último coletazo de persecución del Gobierno de Sánchez\"",
+      "enlace": "https://www.elmundo.es/espana/2026/12/16/6b22517fe85ece38758b459e.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-16T09:00:28Z",
+      "resumen": "Metsola ha informado de que el Parlamento Europeo ha recibido la petición del organismo. La formación de Abascal señala que se investigan presuntas irregularidades en dos contrataciones, pero defienden que se hicieron de forma \"legal\" Leer"
+    },
+    {
       "titulo": "De la Espriella rompe relaciones con Cuba y Nicaragua, y pide a sus diplomáticos abandonar Colombia",
       "enlace": "https://www.bbc.com/mundo/articles/cr62py335jvxo?at_medium=RSS&at_campaign=rss",
       "fuente": "BBC Mundo",
       "fecha": "2026-12-16T03:38:59Z",
       "resumen": "De la Espriella acusó a los gobiernos de ambos países de violar los derechos humanos y refugiar a criminales."
-    },
-    {
-      "titulo": "Cuba anuncia el indulto de 709 presos por Navidad en plena tensión con EE.UU.",
-      "enlace": "https://www.bbc.com/mundo/articles/c893rzn12x30o?at_medium=RSS&at_campaign=rss",
-      "fuente": "BBC Mundo",
-      "fecha": "2026-12-16T03:08:45Z",
-      "resumen": "El gobierno de Miguel Díaz-Canel no divulgó los nombres de los beneficiarios, pero dos medios reportaron la liberación de al menos cuatro presos políticos, entre ellos manifestantes del 11 de julio de 2021."
     }
   ]
 }
