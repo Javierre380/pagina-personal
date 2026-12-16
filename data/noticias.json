@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-16T17:52:31Z",
+  "actualizado": "2026-12-16T18:39:22Z",
   "noticias": [
     {
       "titulo": "Los transportistas levantan la huelga de Navidad pero pactan un paro indefinido desde el 15 de enero y abren un conflicto al próximo Gobierno",
@@ -9,7 +9,14 @@
       "resumen": "Los sindicatos acuerdan redoblar la presión sobre la Seguridad Social por el bloqueo en la jubilación anticipada Leer"
     },
     {
-      "titulo": "Mi hija fue asesinada por un joven de 14 años, pero la justicia lo absolvió",
+      "titulo": "Largas colas en Barcelona para despedir a Pasqual Maragall en el Palau de la Generalitat: \"El mejor alcalde y un gigante de la política\"",
+      "enlace": "https://www.elmundo.es/cataluna/2026/12/16/6b225d73fc6c836c608b459b.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-16T18:24:38Z",
+      "resumen": "El presidente del Gobierno en funciones, Pedro Sánchez, ha visitado la capilla ardiente antes de viajar a Bruselas Leer"
+    },
+    {
+      "titulo": "\"Un chico de 14 años mató a mi hija y fue absuelto por problemas de salud mental. Ahora lucho por conseguir justicia\"",
       "enlace": "https://www.bbc.com/mundo/articles/cqgm3020y14do?at_medium=RSS&at_campaign=rss",
       "fuente": "BBC Mundo",
       "fecha": "2026-12-16T17:32:16Z",
@@ -21,13 +28,6 @@
       "fuente": "El Mundo",
       "fecha": "2026-12-16T17:32:10Z",
       "resumen": "Con la información que guarda el dispositivo, el hacker suele pedir dinero a los contactos de la víctima haciéndose pasar por ella Leer"
-    },
-    {
-      "titulo": "Largas colas en Barcelona para despedir a Pasqual Maragall en el Palau de la Generalitat: \"El mejor alcalde y un gigante de la política\"",
-      "enlace": "https://www.elmundo.es/cataluna/2026/12/16/6b225d73fc6c836c608b459b.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-16T17:28:22Z",
-      "resumen": "El presidente del Gobierno en funciones, Pedro Sánchez, ha visitado la capilla ardiente antes de viajar a Bruselas Leer"
     },
     {
       "titulo": "Vox elige a Montserrat Lluis como interlocutora en el traspaso de poderes y le confía la primera vez del partido en La Moncloa",
