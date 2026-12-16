@@ -1,20 +1,6 @@
 {
-  "actualizado": "2026-12-16T08:52:29Z",
+  "actualizado": "2026-12-16T09:48:41Z",
   "noticias": [
-    {
-      "titulo": "De la Espriella rompe relaciones con Cuba y Nicaragua, y pide a sus diplomáticos abandonar Colombia",
-      "enlace": "https://www.bbc.com/mundo/articles/cr62py335jvxo?at_medium=RSS&at_campaign=rss",
-      "fuente": "BBC Mundo",
-      "fecha": "2026-12-16T03:38:59Z",
-      "resumen": "De la Espriella acusó a los gobiernos de ambos países de violar los derechos humanos y refugiar a criminales."
-    },
-    {
-      "titulo": "Cuba anuncia el indulto de 709 presos por Navidad en plena tensión con EE.UU.",
-      "enlace": "https://www.bbc.com/mundo/articles/c893rzn12x30o?at_medium=RSS&at_campaign=rss",
-      "fuente": "BBC Mundo",
-      "fecha": "2026-12-16T03:08:45Z",
-      "resumen": "El gobierno de Miguel Díaz-Canel no divulgó los nombres de los beneficiarios, pero dos medios reportaron la liberación de al menos cuatro presos políticos, entre ellos manifestantes del 11 de julio de 2021."
-    },
     {
       "titulo": "\"Los cubanos viven en un estado continuo de alerta y supervivencia\": la crisis de salud mental que está provocando el colapso económico de la isla",
       "enlace": "https://www.bbc.com/mundo/articles/c64gnjx5yw25o?at_medium=RSS&at_campaign=rss",
@@ -51,6 +37,20 @@
       "resumen": "El Banco Central Europeo adapta su política monetaria por el incremento de la inflación y la guerra en Ucrania Rebaja sus previsiones de crecimiento del PIB de la eurozona al 2,8 % para este año Leer la noticia completa"
     },
     {
+      "titulo": "De la Espriella rompe relaciones con Cuba y Nicaragua, y pide a sus diplomáticos abandonar Colombia",
+      "enlace": "https://www.bbc.com/mundo/articles/cr62py335jvxo?at_medium=RSS&at_campaign=rss",
+      "fuente": "BBC Mundo",
+      "fecha": "2026-12-16T03:38:59Z",
+      "resumen": "De la Espriella acusó a los gobiernos de ambos países de violar los derechos humanos y refugiar a criminales."
+    },
+    {
+      "titulo": "Cuba anuncia el indulto de 709 presos por Navidad en plena tensión con EE.UU.",
+      "enlace": "https://www.bbc.com/mundo/articles/c893rzn12x30o?at_medium=RSS&at_campaign=rss",
+      "fuente": "BBC Mundo",
+      "fecha": "2026-12-16T03:08:45Z",
+      "resumen": "El gobierno de Miguel Díaz-Canel no divulgó los nombres de los beneficiarios, pero dos medios reportaron la liberación de al menos cuatro presos políticos, entre ellos manifestantes del 11 de julio de 2021."
+    },
+    {
       "titulo": "La Fiscalía alerta del nuevo perfil de agresor sexual: \"niños\" de clase media que \"cometen abusos porque creen que es lo normal\"",
       "enlace": "https://www.elmundo.es/espana/2026/12/16/6b218ef0fdddff9f258b45ad.html",
       "fuente": "El Mundo",
@@ -72,11 +72,11 @@
       "resumen": "Las negociaciones con el PP van bien, pero Bambú supedita la coalición a que el acuerdo sobre las medidas contenga todos sus mínimos Leer"
     },
     {
-      "titulo": "Tailandia despide con un fastuoso funeral a la reina Sirikit, madre del rey Rama X",
-      "enlace": "https://www.elmundo.es/internacional/2026/12/16/6b21ae9f21efa0e42f8b4576.html",
+      "titulo": "El PP aísla a Rajoy del 'caso Kitchen': \"Nos habríamos enterado, y no es el caso\"",
+      "enlace": "https://www.elmundo.es/espana/2026/12/16/6b22550ee4d4d84d4b8b45b0.html",
       "fuente": "El Mundo",
-      "fecha": "2026-12-16T08:39:24Z",
-      "resumen": "Su cuerpo será incinerado este miércoles en un monumental crematorio de 40 metros de alto con los máximos honores Leer"
+      "fecha": "2026-12-16T09:26:58Z",
+      "resumen": "Alma Ezcurra asegura que la sentencia despeja cualquier \"duda\" sobre la participación del ex presidente en la operación de las cloacas del Estado contra Bárcenas Leer"
     },
     {
       "titulo": "Por qué la deuda de México alcanzó su mayor nivel en décadas y cómo se compara con otros países de América Latina",
