@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-17T04:23:22Z",
+  "actualizado": "2026-12-17T05:24:05Z",
   "noticias": [
     {
       "titulo": "Ayuso y los docentes se enrocan en la huelga más larga: amenazas de no corregir la Selectividad, fugas de alumnos a la concertada y reclamaciones 'imposibles'",
@@ -7,6 +7,13 @@
       "fuente": "El Mundo",
       "fecha": "2026-12-16T21:48:29Z",
       "resumen": "El Gobierno regional y los huelguistas no se han puesto de acuerdo ni en cómo sentarse a negociar. Los docentes endurecen la protesta y valoran no evaluar a los alumnos ni corregir la Selectividad Leer"
+    },
+    {
+      "titulo": "Los violentos enfrentamientos que sacuden a Líbano por el intento del gobierno de desarmar a la milicia de Hezbolá",
+      "enlace": "https://www.bbc.com/mundo/articles/crq5vn5qlpjvo?at_medium=RSS&at_campaign=rss",
+      "fuente": "BBC Mundo",
+      "fecha": "2026-12-17T04:20:45Z",
+      "resumen": "En el centro del conflicto se encuentra una cuestión que ha dividido al país durante mucho tiempo: el arsenal de Hezbolá y la cuestión de quién tiene derecho a poseer armas."
     },
     {
       "titulo": "Marruecos y Turquía presionan a la desesperada a gobiernos de la UE tras ser excluidos del 'Made in Europe' en la Eurocámara",
@@ -77,13 +84,6 @@
       "fuente": "BBC Mundo",
       "fecha": "2026-12-16T19:52:10Z",
       "resumen": "Argentina entró oficialmente en recesión técnica en el segundo trimestre de 2026, según los datos oficiales divulgados este miércoles. ¿Qué está pasando con la economía del país y cuál es la perspectiva para 2027?"
-    },
-    {
-      "titulo": "Por qué el gobierno de De la Espriella en Colombia corta ahora relaciones con Cuba y Nicaragua",
-      "enlace": "https://www.bbc.com/mundo/articles/cm3rg50pq8pno?at_medium=RSS&at_campaign=rss",
-      "fuente": "BBC Mundo",
-      "fecha": "2026-12-16T18:38:21Z",
-      "resumen": "De la Espriella adelantó que rompería relaciones con Nicaragua y Cuba, pero el momento en el que se concreta su promesa no ha pasado inadvertido en Colombia."
     }
   ]
 }
