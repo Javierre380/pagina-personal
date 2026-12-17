@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-17T15:22:40Z",
+  "actualizado": "2026-12-17T16:19:26Z",
   "noticias": [
     {
       "titulo": "El BCE sube el precio del dinero al 2,75%, el máximo de los últimos dos años, para frenar el avance de la inflación",
@@ -28,13 +28,6 @@
       "fuente": "El Mundo",
       "fecha": "2026-12-17T11:23:11Z",
       "resumen": "La Comisión denuncia que el scroll infinito y la reproducción automática \"fomenta un uso excesivo\" de la aplicación. \"Incluso los menores pueden acceder 24 horas del día, 7 días a la semana\", añade Leer"
-    },
-    {
-      "titulo": "La Guardia Civil libera a una joven de 21 años en Montroi (Valencia) que fue secuestrada, drogada y violada por dos hombres",
-      "enlace": "https://www.elmundo.es/comunidad-valenciana/2026/12/17/6b23a754e4d4d83b698b4588.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-17T09:30:24Z",
-      "resumen": "La víctima consiguió llamar al teléfono de emergencias y sus captores fueron detenidos en un control de carretera cuando era trasladada Leer"
     },
     {
       "titulo": "\"Los cubanos viven en un estado continuo de alerta y supervivencia\": la crisis de salud mental que está provocando el colapso económico de la isla",
@@ -70,6 +63,13 @@
       "fuente": "RTVE",
       "fecha": "2022-06-09T12:55:00Z",
       "resumen": "El Banco Central Europeo adapta su política monetaria por el incremento de la inflación y la guerra en Ucrania Rebaja sus previsiones de crecimiento del PIB de la eurozona al 2,8 % para este año Leer la noticia completa"
+    },
+    {
+      "titulo": "La Guardia Civil libera a una joven de 21 años en Montroi (Valencia) que fue secuestrada, drogada y violada por dos hombres",
+      "enlace": "https://www.elmundo.es/comunidad-valenciana/2026/12/17/6b23a754e4d4d83b698b4588.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-17T09:30:24Z",
+      "resumen": "La víctima consiguió llamar al teléfono de emergencias y sus captores fueron detenidos en un control de carretera cuando era trasladada Leer"
     },
     {
       "titulo": "Trump veta una ley que exigía divulgar más documentos sobre Epstein minutos antes de que venciera el plazo",
