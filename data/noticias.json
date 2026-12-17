@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-17T12:01:37Z",
+  "actualizado": "2026-12-17T13:22:24Z",
   "noticias": [
     {
       "titulo": "Vivienda, palabra del año 2026 para la FundéuRAE",
@@ -16,10 +16,17 @@
       "resumen": "El Gobierno regional y los huelguistas no se han puesto de acuerdo ni en cómo sentarse a negociar. Los docentes endurecen la protesta y valoran no evaluar a los alumnos ni corregir la Selectividad Leer"
     },
     {
+      "titulo": "La Corte Penal Internacional ordena arrestar a 2 altos mandos militares venezolanos por presuntos crímenes de lesa humanidad durante el gobierno de Maduro",
+      "enlace": "https://www.bbc.com/mundo/articles/c68088demgzxo?at_medium=RSS&at_campaign=rss",
+      "fuente": "BBC Mundo",
+      "fecha": "2026-12-17T12:57:07Z",
+      "resumen": "Los nombres del general Iván Rafael Hernández Dala y del coronel Alexander Enrique Granko Arteaga han aparecido en diversos informes internacionales en los últimos años."
+    },
+    {
       "titulo": "Todos los interrogantes que abre la investigación a Buxadé: ¿es otro 'caso Le Pen'? ¿afectará al futuro gobierno?",
       "enlace": "https://www.elmundo.es/espana/2026/12/17/6b23a15cfdddffb3068b4585.html",
       "fuente": "El Mundo",
-      "fecha": "2026-12-17T11:13:35Z",
+      "fecha": "2026-12-17T12:07:39Z",
       "resumen": "El caso analizado por la Fiscalía Europea irrumpe en plena negociación del futuro ejecutivo, en el que el dirigente investigado es candidato a tener peso Leer"
     },
     {
@@ -77,13 +84,6 @@
       "fuente": "BBC Mundo",
       "fecha": "2026-12-17T04:20:45Z",
       "resumen": "En el centro del conflicto se encuentra una cuestión que ha dividido al país durante mucho tiempo: el arsenal de Hezbolá y la cuestión de quién tiene derecho a poseer armas."
-    },
-    {
-      "titulo": "Cómo se financia la BBC y por qué es polémico el plan del gobierno para que todos los hogares paguen US$190 al año",
-      "enlace": "https://www.bbc.com/mundo/articles/c9j3k4klvy7jo?at_medium=RSS&at_campaign=rss",
-      "fuente": "BBC Mundo",
-      "fecha": "2026-12-16T21:10:32Z",
-      "resumen": "Actualmente, los hogares pagan una tarifa de £180 anuales si ven televisión en directo. Con el nuevo modelo, todos los hogares tendrían que pagar £150, consuman la BBC o no."
     }
   ]
 }
