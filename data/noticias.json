@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-17T07:42:34Z",
+  "actualizado": "2026-12-17T09:44:31Z",
   "noticias": [
     {
       "titulo": "Ayuso y los docentes se enrocan en la huelga más larga: amenazas de no corregir la Selectividad, fugas de alumnos a la concertada y reclamaciones 'imposibles'",
@@ -7,6 +7,27 @@
       "fuente": "El Mundo",
       "fecha": "2026-12-16T21:48:29Z",
       "resumen": "El Gobierno regional y los huelguistas no se han puesto de acuerdo ni en cómo sentarse a negociar. Los docentes endurecen la protesta y valoran no evaluar a los alumnos ni corregir la Selectividad Leer"
+    },
+    {
+      "titulo": "La Guardia Civil libera a una joven de 21 años en Montroi (Valencia) que fue secuestrada, drogada y violada por dos hombres",
+      "enlace": "https://www.elmundo.es/comunidad-valenciana/2026/12/17/6b23a754e4d4d83b698b4588.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-17T09:30:24Z",
+      "resumen": "La víctima consiguió llamar al teléfono de emergencias y sus captores fueron detenidos en un control de carretera cuando era trasladada Leer"
+    },
+    {
+      "titulo": "Trump veta una ley que exigía divulgar más documentos sobre Epstein minutos antes de que venciera el plazo",
+      "enlace": "https://www.bbc.com/mundo/articles/cmwy99n3lw49o?at_medium=RSS&at_campaign=rss",
+      "fuente": "BBC Mundo",
+      "fecha": "2026-12-17T09:21:36Z",
+      "resumen": "El proyecto de ley se habría convertido en legislación, obligando al gobierno de Trump a divulgar más archivos relacionados con el fallecido delincuente sexual."
+    },
+    {
+      "titulo": "La última cena de Sánchez en Bruselas: una foto firmada por Costa, una cumbre absurdamente corta y la excusa \"constitucional\" para no negociar los presupuestos",
+      "enlace": "https://www.elmundo.es/espana/2026/12/17/6b23963bfdddff61138b4582.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-17T08:29:05Z",
+      "resumen": "El presidente saliente del Gobierno dio un discurso ante el resto de líderes en el que pidió que mantengan la fe en las instituciones europeas y fue despedido entre \"aplausos y abrazos\" Leer"
     },
     {
       "titulo": "Los violentos enfrentamientos que sacuden a Líbano por el intento del gobierno de desarmar a la milicia de Hezbolá",
@@ -58,32 +79,11 @@
       "resumen": "La reunión supondrá el debut de Vox en Moncloa. Tellado: \"Hay mucho que hacer en poco tiempo\" Leer"
     },
     {
-      "titulo": "Marruecos y Turquía presionan a la desesperada a gobiernos de la UE tras ser excluidos del 'Made in Europe' en la Eurocámara",
-      "enlace": "https://www.elmundo.es/economia/2026/12/17/6b22d927fdddff9b4f8b45a4.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-17T00:17:31Z",
-      "resumen": "Mohammed VI y Erdogan cierran filas para intentar incluir su industria en la nueva política de ayudas públicas europea tras ratificar el Parlamento Europeo su rechazo Leer"
-    },
-    {
-      "titulo": "El presidente de la Audiencia Nacional: \"Niego tajantemente que haya habido interés en sacar la sentencia de Kitchen tras las elecciones\"",
-      "enlace": "https://www.elmundo.es/espana/2026/12/16/6b22dd35e85ece56598b4597.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-16T21:50:03Z",
-      "resumen": "\"La Justicia tiene unos tiempos que pueden no ser los de la política\", afirma el magistrado Juan Manuel Fernández Leer"
-    },
-    {
       "titulo": "Cómo se financia la BBC y por qué es polémico el plan del gobierno para que todos los hogares paguen US$190 al año",
       "enlace": "https://www.bbc.com/mundo/articles/c9j3k4klvy7jo?at_medium=RSS&at_campaign=rss",
       "fuente": "BBC Mundo",
       "fecha": "2026-12-16T21:10:32Z",
       "resumen": "Actualmente, los hogares pagan una tarifa de £180 anuales si ven televisión en directo. Con el nuevo modelo, todos los hogares tendrían que pagar £150, consuman la BBC o no."
-    },
-    {
-      "titulo": "Cómo la Argentina de Milei acabó entrando en recesión en medio de una economía \"a dos velocidades\"",
-      "enlace": "https://www.bbc.com/mundo/articles/cmy49x9py384o?at_medium=RSS&at_campaign=rss",
-      "fuente": "BBC Mundo",
-      "fecha": "2026-12-16T19:52:10Z",
-      "resumen": "Argentina entró oficialmente en recesión técnica en el segundo trimestre de 2026, según los datos oficiales divulgados este miércoles. ¿Qué está pasando con la economía del país y cuál es la perspectiva para 2027?"
     }
   ]
 }
