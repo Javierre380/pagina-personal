@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-17T02:21:43Z",
+  "actualizado": "2026-12-17T03:20:53Z",
   "noticias": [
     {
       "titulo": "Ayuso y los docentes se enrocan en la huelga más larga: amenazas de no corregir la Selectividad, fugas de alumnos a la concertada y reclamaciones 'imposibles'",
@@ -28,13 +28,6 @@
       "fuente": "El Mundo",
       "fecha": "2026-12-16T21:49:31Z",
       "resumen": "La sentencia de la Kitchen podría ser utilizada por el PP de Feijóo para empezar su proyecto en el Gobierno libre de herencias tóxicas del pasado Leer"
-    },
-    {
-      "titulo": "Cómo se financia la BBC y por qué es polémico el plan del gobierno para que todos los hogares paguen US$190 al año",
-      "enlace": "https://www.bbc.com/mundo/articles/c9j3k4klvy7jo?at_medium=RSS&at_campaign=rss",
-      "fuente": "BBC Mundo",
-      "fecha": "2026-12-16T21:10:32Z",
-      "resumen": "Actualmente, los hogares pagan una tarifa de £180 anuales si ven televisión en directo. Con el nuevo modelo, todos los hogares tendrían que pagar £150, consuman la BBC o no."
     },
     {
       "titulo": "\"Los cubanos viven en un estado continuo de alerta y supervivencia\": la crisis de salud mental que está provocando el colapso económico de la isla",
@@ -70,6 +63,13 @@
       "fuente": "RTVE",
       "fecha": "2022-06-09T12:55:00Z",
       "resumen": "El Banco Central Europeo adapta su política monetaria por el incremento de la inflación y la guerra en Ucrania Rebaja sus previsiones de crecimiento del PIB de la eurozona al 2,8 % para este año Leer la noticia completa"
+    },
+    {
+      "titulo": "Cómo se financia la BBC y por qué es polémico el plan del gobierno para que todos los hogares paguen US$190 al año",
+      "enlace": "https://www.bbc.com/mundo/articles/c9j3k4klvy7jo?at_medium=RSS&at_campaign=rss",
+      "fuente": "BBC Mundo",
+      "fecha": "2026-12-16T21:10:32Z",
+      "resumen": "Actualmente, los hogares pagan una tarifa de £180 anuales si ven televisión en directo. Con el nuevo modelo, todos los hogares tendrían que pagar £150, consuman la BBC o no."
     },
     {
       "titulo": "Cómo la Argentina de Milei acabó entrando en recesión en medio de una economía \"a dos velocidades\"",
