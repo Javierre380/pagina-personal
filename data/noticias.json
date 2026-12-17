@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-17T18:38:14Z",
+  "actualizado": "2026-12-17T19:26:37Z",
   "noticias": [
     {
       "titulo": "PP y Vox salen de La Moncloa con las manos vacías mientras acuerdan dividir el traspaso de poderes en reuniones técnicas sobre economía y política exterior",
@@ -14,13 +14,6 @@
       "fuente": "El Mundo",
       "fecha": "2026-12-17T13:40:33Z",
       "resumen": "El temor del BCE es que el encarecimiento de la energía termine trasladándose al conjunto de la economía Leer"
-    },
-    {
-      "titulo": "La Corte Penal Internacional ordena arrestar a 2 altos mandos militares venezolanos por presuntos crímenes de lesa humanidad durante el gobierno de Maduro",
-      "enlace": "https://www.bbc.com/mundo/articles/c68088demgzxo?at_medium=RSS&at_campaign=rss",
-      "fuente": "BBC Mundo",
-      "fecha": "2026-12-17T12:57:07Z",
-      "resumen": "Los nombres del general Iván Rafael Hernández Dala y del coronel Alexander Enrique Granko Arteaga han aparecido en diversos informes internacionales en los últimos años."
     },
     {
       "titulo": "\"Los cubanos viven en un estado continuo de alerta y supervivencia\": la crisis de salud mental que está provocando el colapso económico de la isla",
@@ -58,18 +51,18 @@
       "resumen": "El Banco Central Europeo adapta su política monetaria por el incremento de la inflación y la guerra en Ucrania Rebaja sus previsiones de crecimiento del PIB de la eurozona al 2,8 % para este año Leer la noticia completa"
     },
     {
+      "titulo": "La Corte Penal Internacional ordena arrestar a 2 altos mandos militares venezolanos por presuntos crímenes de lesa humanidad durante el gobierno de Maduro",
+      "enlace": "https://www.bbc.com/mundo/articles/c68088demgzxo?at_medium=RSS&at_campaign=rss",
+      "fuente": "BBC Mundo",
+      "fecha": "2026-12-17T12:57:07Z",
+      "resumen": "Los nombres del general Iván Rafael Hernández Dala y del coronel Alexander Enrique Granko Arteaga han aparecido en diversos informes internacionales en los últimos años."
+    },
+    {
       "titulo": "Todos los interrogantes que abre la investigación a Buxadé: ¿es otro 'caso Le Pen'? ¿afectará al futuro gobierno?",
       "enlace": "https://www.elmundo.es/espana/2026/12/17/6b23a15cfdddffb3068b4585.html",
       "fuente": "El Mundo",
       "fecha": "2026-12-17T12:07:39Z",
       "resumen": "El caso analizado por la Fiscalía Europea irrumpe en plena negociación del futuro ejecutivo, en el que el dirigente investigado es candidato a tener peso Leer"
-    },
-    {
-      "titulo": "Bruselas multa con 1.910 millones a TikTok por su diseño \"tragaperras\" y la compañía promete guerra judicial: \"No estamos de acuerdo en absoluto\"",
-      "enlace": "https://www.elmundo.es/economia/2026/12/17/6b23c3dee85ece437a8b457d.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-17T11:23:11Z",
-      "resumen": "La Comisión denuncia que el scroll infinito y la reproducción automática \"fomenta un uso excesivo\" de la aplicación. \"Incluso los menores pueden acceder 24 horas del día, 7 días a la semana\", añade Leer"
     },
     {
       "titulo": "Trump veta una ley que exigía divulgar más documentos sobre Epstein minutos antes de que venciera el plazo",
@@ -84,6 +77,13 @@
       "fuente": "BBC Mundo",
       "fecha": "2026-12-17T04:20:45Z",
       "resumen": "En el centro del conflicto se encuentra una cuestión que ha dividido al país durante mucho tiempo: el arsenal de Hezbolá y la cuestión de quién tiene derecho a poseer armas."
+    },
+    {
+      "titulo": "La Corte Penal Internacional empuja la transición al ordenar la captura de dos militares clave para el chavismo",
+      "enlace": "https://www.elmundo.es/internacional/2026/12/17/6b242fc0e9cf4a630d8b459b.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-17T19:15:41Z",
+      "resumen": "Alexander Granko e Iván Hernández Dala están señalados por crímenes de lesa humanidad en el marco de un plan de Estado para erradicar a la oposición venezolana Leer"
     }
   ]
 }
