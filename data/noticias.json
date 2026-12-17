@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-17T03:20:53Z",
+  "actualizado": "2026-12-17T04:23:22Z",
   "noticias": [
     {
       "titulo": "Ayuso y los docentes se enrocan en la huelga más larga: amenazas de no corregir la Selectividad, fugas de alumnos a la concertada y reclamaciones 'imposibles'",
@@ -14,20 +14,6 @@
       "fuente": "El Mundo",
       "fecha": "2026-12-17T00:17:31Z",
       "resumen": "Mohammed VI y Erdogan cierran filas para intentar incluir su industria en la nueva política de ayudas públicas europea tras ratificar el Parlamento Europeo su rechazo Leer"
-    },
-    {
-      "titulo": "El presidente de la Audiencia Nacional: \"Niego tajantemente que haya habido interés en sacar la sentencia de Kitchen tras las elecciones\"",
-      "enlace": "https://www.elmundo.es/espana/2026/12/16/6b22dd35e85ece56598b4597.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-16T21:50:03Z",
-      "resumen": "\"La Justicia tiene unos tiempos que pueden no ser los de la política\", afirma el magistrado Juan Manuel Fernández Leer"
-    },
-    {
-      "titulo": "Feijóo debe romper con el marianismo",
-      "enlace": "https://www.elmundo.es/espana/2026/12/16/6b22e07b21efa09c1e8b459a.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-16T21:49:31Z",
-      "resumen": "La sentencia de la Kitchen podría ser utilizada por el PP de Feijóo para empezar su proyecto en el Gobierno libre de herencias tóxicas del pasado Leer"
     },
     {
       "titulo": "\"Los cubanos viven en un estado continuo de alerta y supervivencia\": la crisis de salud mental que está provocando el colapso económico de la isla",
@@ -63,6 +49,20 @@
       "fuente": "RTVE",
       "fecha": "2022-06-09T12:55:00Z",
       "resumen": "El Banco Central Europeo adapta su política monetaria por el incremento de la inflación y la guerra en Ucrania Rebaja sus previsiones de crecimiento del PIB de la eurozona al 2,8 % para este año Leer la noticia completa"
+    },
+    {
+      "titulo": "El presidente de la Audiencia Nacional: \"Niego tajantemente que haya habido interés en sacar la sentencia de Kitchen tras las elecciones\"",
+      "enlace": "https://www.elmundo.es/espana/2026/12/16/6b22dd35e85ece56598b4597.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-16T21:50:03Z",
+      "resumen": "\"La Justicia tiene unos tiempos que pueden no ser los de la política\", afirma el magistrado Juan Manuel Fernández Leer"
+    },
+    {
+      "titulo": "Feijóo debe romper con el marianismo",
+      "enlace": "https://www.elmundo.es/espana/2026/12/16/6b22e07b21efa09c1e8b459a.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-16T21:49:31Z",
+      "resumen": "La sentencia de la Kitchen podría ser utilizada por el PP de Feijóo para empezar su proyecto en el Gobierno libre de herencias tóxicas del pasado Leer"
     },
     {
       "titulo": "Cómo se financia la BBC y por qué es polémico el plan del gobierno para que todos los hogares paguen US$190 al año",
