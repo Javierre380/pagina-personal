@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-17T20:12:44Z",
+  "actualizado": "2026-12-17T20:58:16Z",
   "noticias": [
     {
       "titulo": "PP y Vox salen de La Moncloa con las manos vacías mientras acuerdan dividir el traspaso de poderes en reuniones técnicas sobre economía y política exterior",
@@ -65,13 +65,6 @@
       "resumen": "Los nombres del general Iván Rafael Hernández Dala y del coronel Alexander Enrique Granko Arteaga han aparecido en diversos informes internacionales en los últimos años."
     },
     {
-      "titulo": "Todos los interrogantes que abre la investigación a Buxadé: ¿es otro 'caso Le Pen'? ¿afectará al futuro gobierno?",
-      "enlace": "https://www.elmundo.es/espana/2026/12/17/6b23a15cfdddffb3068b4585.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-17T12:07:39Z",
-      "resumen": "El caso analizado por la Fiscalía Europea irrumpe en plena negociación del futuro ejecutivo, en el que el dirigente investigado es candidato a tener peso Leer"
-    },
-    {
       "titulo": "Los violentos enfrentamientos que sacuden a Líbano por el intento del gobierno de desarmar a la milicia de Hezbolá",
       "enlace": "https://www.bbc.com/mundo/articles/crq5vn5qlpjvo?at_medium=RSS&at_campaign=rss",
       "fuente": "BBC Mundo",
@@ -79,11 +72,18 @@
       "resumen": "En el centro del conflicto se encuentra una cuestión que ha dividido al país durante mucho tiempo: el arsenal de Hezbolá y la cuestión de quién tiene derecho a poseer armas."
     },
     {
+      "titulo": "Buxadé responde a la investigación: \"Todos los trabajadores contratados como asistentes locales trabajan para Vox en Europa\"",
+      "enlace": "https://www.elmundo.es/espana/2026/12/17/6b24432de85ece18258b45bb.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-17T20:48:34Z",
+      "resumen": "Agita la tesis de la \"persecución\" que expone su partido: \"Hay poderes europeos que no les gusta lo que hemos hecho, lo que decimos, lo que hacemos y lo que proponemos\" Leer"
+    },
+    {
       "titulo": "El extraño reencuentro entre Andorra y Tenerife: una charla bajo el aguanieve, una pancarta retenida en la aduana y un \"tampoco vamos a hacer sangre\"",
       "enlace": "https://www.elmundo.es/deportes/futbol/copa-del-rey/2026/12/17/6b2435a6e85ecece3e8b4595.html",
       "fuente": "El Mundo",
-      "fecha": "2026-12-17T20:04:14Z",
-      "resumen": "44 días después de la muerte de Jesús de Miguel, ambas aficiones compartieron un homenaje deslucido por un gol local en el minuto nueve. Los seguidores del Andorra denuncian el hostigamiento sufrido en las redes sociales desde la tragedia. Leer"
+      "fecha": "2026-12-17T20:48:23Z",
+      "resumen": "44 días después de la muerte de Jesús de Miguel, ambas aficiones compartieron un homenaje deslucido por un gol local en el minuto nueve. Los seguidores del Andorra denuncian el hostigamiento sufrido en las redes sociales desde la tragedia. El Tenerife vence en los penaltis con tres paradas. Leer"
     }
   ]
 }
