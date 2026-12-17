@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-17T05:24:05Z",
+  "actualizado": "2026-12-17T06:22:56Z",
   "noticias": [
     {
       "titulo": "Ayuso y los docentes se enrocan en la huelga más larga: amenazas de no corregir la Selectividad, fugas de alumnos a la concertada y reclamaciones 'imposibles'",
@@ -14,13 +14,6 @@
       "fuente": "BBC Mundo",
       "fecha": "2026-12-17T04:20:45Z",
       "resumen": "En el centro del conflicto se encuentra una cuestión que ha dividido al país durante mucho tiempo: el arsenal de Hezbolá y la cuestión de quién tiene derecho a poseer armas."
-    },
-    {
-      "titulo": "Marruecos y Turquía presionan a la desesperada a gobiernos de la UE tras ser excluidos del 'Made in Europe' en la Eurocámara",
-      "enlace": "https://www.elmundo.es/economia/2026/12/17/6b22d927fdddff9b4f8b45a4.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-17T00:17:31Z",
-      "resumen": "Mohammed VI y Erdogan cierran filas para intentar incluir su industria en la nueva política de ayudas públicas europea tras ratificar el Parlamento Europeo su rechazo Leer"
     },
     {
       "titulo": "\"Los cubanos viven en un estado continuo de alerta y supervivencia\": la crisis de salud mental que está provocando el colapso económico de la isla",
@@ -56,6 +49,13 @@
       "fuente": "RTVE",
       "fecha": "2022-06-09T12:55:00Z",
       "resumen": "El Banco Central Europeo adapta su política monetaria por el incremento de la inflación y la guerra en Ucrania Rebaja sus previsiones de crecimiento del PIB de la eurozona al 2,8 % para este año Leer la noticia completa"
+    },
+    {
+      "titulo": "Marruecos y Turquía presionan a la desesperada a gobiernos de la UE tras ser excluidos del 'Made in Europe' en la Eurocámara",
+      "enlace": "https://www.elmundo.es/economia/2026/12/17/6b22d927fdddff9b4f8b45a4.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-17T00:17:31Z",
+      "resumen": "Mohammed VI y Erdogan cierran filas para intentar incluir su industria en la nueva política de ayudas públicas europea tras ratificar el Parlamento Europeo su rechazo Leer"
     },
     {
       "titulo": "El presidente de la Audiencia Nacional: \"Niego tajantemente que haya habido interés en sacar la sentencia de Kitchen tras las elecciones\"",
