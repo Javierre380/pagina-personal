@@ -1,6 +1,13 @@
 {
-  "actualizado": "2026-12-17T16:19:26Z",
+  "actualizado": "2026-12-17T17:54:32Z",
   "noticias": [
+    {
+      "titulo": "PP y Vox salen de La Moncloa con las manos vacías mientras acuerdan dividir el traspaso de poderes en reuniones técnicas sobre economía y política exterior",
+      "enlace": "https://www.elmundo.es/espana/2026/12/17/6b24175e21efa0c8088b457d.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-17T17:11:17Z",
+      "resumen": "Desde el Gobierno en funciones explican que están preparando \"unos dosieres con los principales expedientes abiertos y asuntos pendientes\" y un \"documento que responderá a las 93 peticiones\". Leer"
+    },
     {
       "titulo": "El BCE sube el precio del dinero al 2,75%, el máximo de los últimos dos años, para frenar el avance de la inflación",
       "enlace": "https://www.elmundo.es/economia/2026/12/17/6b23ddbf21efa0de548b457d.html",
@@ -21,13 +28,6 @@
       "fuente": "El Mundo",
       "fecha": "2026-12-17T12:07:39Z",
       "resumen": "El caso analizado por la Fiscalía Europea irrumpe en plena negociación del futuro ejecutivo, en el que el dirigente investigado es candidato a tener peso Leer"
-    },
-    {
-      "titulo": "Bruselas multa con 1.910 millones a TikTok por su diseño \"tragaperras\" y la compañía promete guerra judicial: \"No estamos de acuerdo en absoluto\"",
-      "enlace": "https://www.elmundo.es/economia/2026/12/17/6b23c3dee85ece437a8b457d.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-17T11:23:11Z",
-      "resumen": "La Comisión denuncia que el scroll infinito y la reproducción automática \"fomenta un uso excesivo\" de la aplicación. \"Incluso los menores pueden acceder 24 horas del día, 7 días a la semana\", añade Leer"
     },
     {
       "titulo": "\"Los cubanos viven en un estado continuo de alerta y supervivencia\": la crisis de salud mental que está provocando el colapso económico de la isla",
@@ -65,11 +65,11 @@
       "resumen": "El Banco Central Europeo adapta su política monetaria por el incremento de la inflación y la guerra en Ucrania Rebaja sus previsiones de crecimiento del PIB de la eurozona al 2,8 % para este año Leer la noticia completa"
     },
     {
-      "titulo": "La Guardia Civil libera a una joven de 21 años en Montroi (Valencia) que fue secuestrada, drogada y violada por dos hombres",
-      "enlace": "https://www.elmundo.es/comunidad-valenciana/2026/12/17/6b23a754e4d4d83b698b4588.html",
+      "titulo": "Bruselas multa con 1.910 millones a TikTok por su diseño \"tragaperras\" y la compañía promete guerra judicial: \"No estamos de acuerdo en absoluto\"",
+      "enlace": "https://www.elmundo.es/economia/2026/12/17/6b23c3dee85ece437a8b457d.html",
       "fuente": "El Mundo",
-      "fecha": "2026-12-17T09:30:24Z",
-      "resumen": "La víctima consiguió llamar al teléfono de emergencias y sus captores fueron detenidos en un control de carretera cuando era trasladada Leer"
+      "fecha": "2026-12-17T11:23:11Z",
+      "resumen": "La Comisión denuncia que el scroll infinito y la reproducción automática \"fomenta un uso excesivo\" de la aplicación. \"Incluso los menores pueden acceder 24 horas del día, 7 días a la semana\", añade Leer"
     },
     {
       "titulo": "Trump veta una ley que exigía divulgar más documentos sobre Epstein minutos antes de que venciera el plazo",
