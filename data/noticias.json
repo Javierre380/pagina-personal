@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-17T19:26:37Z",
+  "actualizado": "2026-12-17T20:12:44Z",
   "noticias": [
     {
       "titulo": "PP y Vox salen de La Moncloa con las manos vacías mientras acuerdan dividir el traspaso de poderes en reuniones técnicas sobre economía y política exterior",
@@ -14,6 +14,13 @@
       "fuente": "El Mundo",
       "fecha": "2026-12-17T13:40:33Z",
       "resumen": "El temor del BCE es que el encarecimiento de la energía termine trasladándose al conjunto de la economía Leer"
+    },
+    {
+      "titulo": "El Congreso de EE.UU. anula el veto de Trump y deja en firme una ley para que se publiquen nuevos documentos sobre el caso Epstein",
+      "enlace": "https://www.bbc.com/mundo/articles/cmwy99n3lw49o?at_medium=RSS&at_campaign=rss",
+      "fuente": "BBC Mundo",
+      "fecha": "2026-12-17T19:29:06Z",
+      "resumen": "El proyecto de ley se habría convertido en legislación, obligando al gobierno de Trump a divulgar más archivos relacionados con el fallecido delincuente sexual."
     },
     {
       "titulo": "\"Los cubanos viven en un estado continuo de alerta y supervivencia\": la crisis de salud mental que está provocando el colapso económico de la isla",
@@ -65,13 +72,6 @@
       "resumen": "El caso analizado por la Fiscalía Europea irrumpe en plena negociación del futuro ejecutivo, en el que el dirigente investigado es candidato a tener peso Leer"
     },
     {
-      "titulo": "Trump veta una ley que exigía divulgar más documentos sobre Epstein minutos antes de que venciera el plazo",
-      "enlace": "https://www.bbc.com/mundo/articles/cmwy99n3lw49o?at_medium=RSS&at_campaign=rss",
-      "fuente": "BBC Mundo",
-      "fecha": "2026-12-17T09:21:36Z",
-      "resumen": "El proyecto de ley se habría convertido en legislación, obligando al gobierno de Trump a divulgar más archivos relacionados con el fallecido delincuente sexual."
-    },
-    {
       "titulo": "Los violentos enfrentamientos que sacuden a Líbano por el intento del gobierno de desarmar a la milicia de Hezbolá",
       "enlace": "https://www.bbc.com/mundo/articles/crq5vn5qlpjvo?at_medium=RSS&at_campaign=rss",
       "fuente": "BBC Mundo",
@@ -79,11 +79,11 @@
       "resumen": "En el centro del conflicto se encuentra una cuestión que ha dividido al país durante mucho tiempo: el arsenal de Hezbolá y la cuestión de quién tiene derecho a poseer armas."
     },
     {
-      "titulo": "La Corte Penal Internacional empuja la transición al ordenar la captura de dos militares clave para el chavismo",
-      "enlace": "https://www.elmundo.es/internacional/2026/12/17/6b242fc0e9cf4a630d8b459b.html",
+      "titulo": "El extraño reencuentro entre Andorra y Tenerife: una charla bajo el aguanieve, una pancarta retenida en la aduana y un \"tampoco vamos a hacer sangre\"",
+      "enlace": "https://www.elmundo.es/deportes/futbol/copa-del-rey/2026/12/17/6b2435a6e85ecece3e8b4595.html",
       "fuente": "El Mundo",
-      "fecha": "2026-12-17T19:15:41Z",
-      "resumen": "Alexander Granko e Iván Hernández Dala están señalados por crímenes de lesa humanidad en el marco de un plan de Estado para erradicar a la oposición venezolana Leer"
+      "fecha": "2026-12-17T20:04:14Z",
+      "resumen": "44 días después de la muerte de Jesús de Miguel, ambas aficiones compartieron un homenaje deslucido por un gol local en el minuto nueve. Los seguidores del Andorra denuncian el hostigamiento sufrido en las redes sociales desde la tragedia. Leer"
     }
   ]
 }
