@@ -1,6 +1,13 @@
 {
-  "actualizado": "2026-12-18T01:25:40Z",
+  "actualizado": "2026-12-18T02:22:17Z",
   "noticias": [
+    {
+      "titulo": "El dilema de un teniente ucraniano: adentrarse en la 'zona de la muerte' o ver morir a dos de sus hombres",
+      "enlace": "https://www.elmundo.es/internacional/2026/12/17/6b23f89b21efa0d5278b45b3.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-18T01:00:51Z",
+      "resumen": "Los drones han revolucionado el papel de los mandos militares en primera línea. Pero, en una guerra de robots, a veces la única intervención posible es la humana Leer"
+    },
     {
       "titulo": "El Gobierno español intentó retirar las sanciones de los dos jerarcas chavistas perseguidos por la Corte Penal Internacional",
       "enlace": "https://www.elmundo.es/internacional/2026/12/18/6b2424f221efa0c7058b4592.html",
@@ -21,20 +28,6 @@
       "fuente": "El Mundo",
       "fecha": "2026-12-17T21:49:09Z",
       "resumen": "En La Moncloa siguen manteniendo la puerta abierta a conceder la medida de gracia al ex fiscal general del Estado Leer"
-    },
-    {
-      "titulo": "Así fueron los 80 minutos de Vox en Moncloa: \"Ni una palabra\" en medio de bromas sobre Martín Lutero",
-      "enlace": "https://www.elmundo.es/espana/2026/12/17/6b24517ee9cf4ade3b8b458c.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-17T21:49:00Z",
-      "resumen": "Ambas partes acuerdan celebrar reuniones técnicas sobre economía y política exterior Leer"
-    },
-    {
-      "titulo": "El Congreso de EE.UU. anula el veto de Trump y deja en firme una ley para que se publiquen nuevos documentos sobre el caso Epstein",
-      "enlace": "https://www.bbc.com/mundo/articles/cmwy99n3lw49o?at_medium=RSS&at_campaign=rss",
-      "fuente": "BBC Mundo",
-      "fecha": "2026-12-17T19:29:06Z",
-      "resumen": "El proyecto de ley se habría convertido en legislación, obligando al gobierno de Trump a divulgar más archivos relacionados con el fallecido delincuente sexual."
     },
     {
       "titulo": "\"Los cubanos viven en un estado continuo de alerta y supervivencia\": la crisis de salud mental que está provocando el colapso económico de la isla",
@@ -70,6 +63,13 @@
       "fuente": "RTVE",
       "fecha": "2022-06-09T12:55:00Z",
       "resumen": "El Banco Central Europeo adapta su política monetaria por el incremento de la inflación y la guerra en Ucrania Rebaja sus previsiones de crecimiento del PIB de la eurozona al 2,8 % para este año Leer la noticia completa"
+    },
+    {
+      "titulo": "El Congreso de EE.UU. anula el veto de Trump y deja en firme una ley para que se publiquen nuevos documentos sobre el caso Epstein",
+      "enlace": "https://www.bbc.com/mundo/articles/cmwy99n3lw49o?at_medium=RSS&at_campaign=rss",
+      "fuente": "BBC Mundo",
+      "fecha": "2026-12-17T19:29:06Z",
+      "resumen": "El proyecto de ley se habría convertido en legislación, obligando al gobierno de Trump a divulgar más archivos relacionados con el fallecido delincuente sexual."
     },
     {
       "titulo": "La Corte Penal Internacional ordena arrestar a 2 altos mandos militares venezolanos por presuntos crímenes de lesa humanidad durante el gobierno de Maduro",
