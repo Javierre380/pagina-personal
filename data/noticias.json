@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-18T17:35:46Z",
+  "actualizado": "2026-12-18T18:11:27Z",
   "noticias": [
     {
       "titulo": "Máxima alerta policial en Francia ante el temor a una \"insurrección\" popular mañana",
@@ -7,6 +7,13 @@
       "fuente": "El Mundo",
       "fecha": "2026-12-18T13:46:14Z",
       "resumen": "Ante las manifestaciones previstas para mañana, el Gobierno prepara un despliegue policial de 70.000 agentes Leer"
+    },
+    {
+      "titulo": "Quiénes son Alexander Granko Arteaga e Iván Hernández Dala, los militares venezolanos acusados de crímenes de lesa humanidad durante el gobierno de Maduro",
+      "enlace": "https://www.bbc.com/mundo/articles/c6y8084x4p7xo?at_medium=RSS&at_campaign=rss",
+      "fuente": "BBC Mundo",
+      "fecha": "2026-12-18T17:38:08Z",
+      "resumen": "Los uniformados formaron parte del círculo más cercano tanto del fallecido Hugo Chávez como de Nicolás Maduro."
     },
     {
       "titulo": "El Gobierno traslada a la Junta que la renovación total del sistema de seguridad del AVE Madrid-Sevilla podría demorarse hasta 2028",
@@ -77,13 +84,6 @@
       "fuente": "BBC Mundo",
       "fecha": "2026-12-17T19:29:06Z",
       "resumen": "El proyecto de ley se habría convertido en legislación, obligando al gobierno de Trump a divulgar más archivos relacionados con el fallecido delincuente sexual."
-    },
-    {
-      "titulo": "La trágica muerte de una moderadora de redes sociales en España y la lucha de su familia por justicia",
-      "enlace": "https://www.bbc.com/mundo/articles/ckjwjjje796eo?at_medium=RSS&at_campaign=rss",
-      "fuente": "BBC Mundo",
-      "fecha": "2026-12-18T13:24:07Z",
-      "resumen": "La familia de Inés Mendoza afirmó que falleció a causa del trauma sufrido debido a su trabajo como moderadora."
     }
   ]
 }
