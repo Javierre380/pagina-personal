@@ -1,6 +1,13 @@
 {
-  "actualizado": "2026-12-18T13:48:35Z",
+  "actualizado": "2026-12-18T14:42:10Z",
   "noticias": [
+    {
+      "titulo": "Máxima alerta policial en Francia ante el temor a una \"insurrección\" popular mañana",
+      "enlace": "https://www.elmundo.es/internacional/2026/12/18/6b2538dffc6c83912b8b4573.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-18T13:46:14Z",
+      "resumen": "Ante las manifestaciones previstas para mañana, el Gobierno prepara un despliegue policial de 70.000 agentes Leer"
+    },
     {
       "titulo": "La juez reclama al 'ex número dos' de María Chivite en el PSOE sus declaraciones de renta por una obra de 163.000 euros en su piso",
       "enlace": "https://www.elmundo.es/espana/2026/12/18/6b25121a21efa0422e8b4585.html",
@@ -44,18 +51,11 @@
       "resumen": "El Banco Central Europeo adapta su política monetaria por el incremento de la inflación y la guerra en Ucrania Rebaja sus previsiones de crecimiento del PIB de la eurozona al 2,8 % para este año Leer la noticia completa"
     },
     {
-      "titulo": "El dilema de un teniente ucraniano: adentrarse en la 'zona de la muerte' o ver morir a dos de sus hombres",
-      "enlace": "https://www.elmundo.es/internacional/2026/12/17/6b23f89b21efa0d5278b45b3.html",
+      "titulo": "Guerra por la clínica de injertos 'low cost' de los ex de Hawkers: \"Me denuncian porque soy como Cristiano: guapo y con dinero\"",
+      "enlace": "https://www.elmundo.es/cronica/2026/12/17/6b22e6fae4d4d86c548b45bf.html",
       "fuente": "El Mundo",
-      "fecha": "2026-12-18T01:00:51Z",
-      "resumen": "Los drones han revolucionado el papel de los mandos militares en primera línea. Pero, en una guerra de robots, a veces la única intervención posible es la humana Leer"
-    },
-    {
-      "titulo": "Intocable Buxadé a la espera de Abascal: cierre de filas de Vox y sus socios europeos frente a la investigación judicial",
-      "enlace": "https://www.elmundo.es/espana/2026/12/17/6b24586bfdddff26688b45b3.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-17T22:36:42Z",
-      "resumen": "Es uno de los perfiles llamados a tener voz en el rumbo del futuro gobierno Leer"
+      "fecha": "2026-12-18T00:57:01Z",
+      "resumen": "Un exmilitar que organiza partidos de exinternacionales dice que perdió 90.000 euros al adquirir el centro estético. Al empresario en el ojo del huracán le implican en una trama de cheques falsos, datáfonos en B... Leer"
     },
     {
       "titulo": "El Congreso de EE.UU. anula el veto de Trump y deja en firme una ley para que se publiquen nuevos documentos sobre el caso Epstein",
