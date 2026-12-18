@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-18T19:58:34Z",
+  "actualizado": "2026-12-18T20:36:15Z",
   "noticias": [
     {
       "titulo": "Máxima alerta policial en Francia ante el temor a una \"insurrección\" popular el sábado",
@@ -28,13 +28,6 @@
       "fuente": "BBC Mundo",
       "fecha": "2026-12-18T17:38:08Z",
       "resumen": "Los uniformados formaron parte del círculo más cercano tanto del fallecido Hugo Chávez como de Nicolás Maduro."
-    },
-    {
-      "titulo": "Anticorrupción solicita 43 años de cárcel para el cuñado de Rita Barberá en el 'caso Azud'",
-      "enlace": "https://www.elmundo.es/comunidad-valenciana/2026/12/18/6b255acffc6c83565b8b4582.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-18T16:18:26Z",
-      "resumen": "La Fiscalía pide otros 20 años para el ex vicealcalde de Valencia Alfonso Grau y 12 para el ex subdelegado del Gobierno Rafa Rubio Leer"
     },
     {
       "titulo": "Ucrania - Rusia, última hora de la guerra | Zelenski anuncia nuevas sanciones contra Putin y sus principales aliados en el Kremlin",
@@ -75,15 +68,22 @@
       "titulo": "Qué logró en su carrera la niña que se ha vuelto viral por una entrevista con la BBC en 1971 en la que cuestionaba la desigualdad femenina",
       "enlace": "https://www.bbc.com/mundo/articles/cm4gng91zd5po?at_medium=RSS&at_campaign=rss",
       "fuente": "BBC Mundo",
-      "fecha": "2026-12-18T18:51:59Z",
+      "fecha": "2026-12-18T20:30:30Z",
       "resumen": "Polly Weitzman apareció en un video de 1971 que hace unos días se volvió viral por las respuestas que ella y Vivienne Cole dieron sobre la igualdad de género."
     },
     {
-      "titulo": "Sicilia aprueba pagar a los jóvenes US$535 al mes para evitar que emigren de la isla",
-      "enlace": "https://www.bbc.com/mundo/articles/cq14333kkyxyo?at_medium=RSS&at_campaign=rss",
+      "titulo": "Queda en libertad un hombre que estuvo al borde de la ejecución 9 veces en EE.UU.",
+      "enlace": "https://www.bbc.com/mundo/articles/cqly4yjvr8p6o?at_medium=RSS&at_campaign=rss",
       "fuente": "BBC Mundo",
-      "fecha": "2026-12-18T16:58:12Z",
-      "resumen": "Esta medida es el incentivo más reciente destinado a frenar la emigración desde una de las regiones más pobres de Italia."
+      "fecha": "2026-12-18T20:01:24Z",
+      "resumen": "Richard Glossip fue declarado culpable de asesinato en 1997 y su lucha por demostrar su inocencia recibió el apoyo de varias celebridades."
+    },
+    {
+      "titulo": "Muere la actriz Geneviève Bujold, nominada al Oscar por Ana de los mil días, a los 84 años",
+      "enlace": "https://www.elmundo.es/cultura/cine/2026/12/18/6b258b4be4d4d885338b4594.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-18T19:40:54Z",
+      "resumen": "En una carrera de varias décadas compartió pantalla con Richard Burton, Charlton Heston, Jean Paul Belmondo, Jeremy Irons, Christopher Reeve o Clint Eastwood Leer"
     }
   ]
 }
