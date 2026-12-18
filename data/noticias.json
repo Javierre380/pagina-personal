@@ -1,12 +1,12 @@
 {
-  "actualizado": "2026-12-18T19:11:47Z",
+  "actualizado": "2026-12-18T19:58:34Z",
   "noticias": [
     {
-      "titulo": "Máxima alerta policial en Francia ante el temor a una \"insurrección\" popular mañana",
+      "titulo": "Máxima alerta policial en Francia ante el temor a una \"insurrección\" popular el sábado",
       "enlace": "https://www.elmundo.es/internacional/2026/12/18/6b2538dffc6c83912b8b4573.html",
       "fuente": "El Mundo",
       "fecha": "2026-12-18T13:46:14Z",
-      "resumen": "Ante las manifestaciones previstas para mañana, el Gobierno prepara un despliegue policial de 70.000 agentes Leer"
+      "resumen": "Ante las manifestaciones previstas, el Gobierno prepara un despliegue policial de 70.000 agentes Leer"
     },
     {
       "titulo": "Análisis de la BBC: la derrota de Trump por la publicación de más archivos de Epstein anticipa la guerra que le espera con el nuevo Congreso",
@@ -37,13 +37,6 @@
       "resumen": "La Fiscalía pide otros 20 años para el ex vicealcalde de Valencia Alfonso Grau y 12 para el ex subdelegado del Gobierno Rafa Rubio Leer"
     },
     {
-      "titulo": "Carrefour retira lotes de pollo a las 5 pimientas por sospecha de tener semillas tóxicas",
-      "enlace": "https://www.elmundo.es/economia/empresas/2026/12/18/6b253700fc6c83565b8b4576.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-18T13:37:57Z",
-      "resumen": "Se trata de las mismas semillas que han activado otra alerta al detectarse en patés de varias marcas vendidos en España, Andorra, Dinamarca, Alemania y Portugal Leer"
-    },
-    {
       "titulo": "Ucrania - Rusia, última hora de la guerra | Zelenski anuncia nuevas sanciones contra Putin y sus principales aliados en el Kremlin",
       "enlace": "http://www.rtve.es/noticias/20220610/ucrania-rusia-ultima-hora-guerra-zelenski-anuncia-nuevas-sanciones-contra-putin-principales-aliados-kremlin/2372402.shtml",
       "fuente": "RTVE",
@@ -70,6 +63,13 @@
       "fuente": "RTVE",
       "fecha": "2022-06-09T12:55:00Z",
       "resumen": "El Banco Central Europeo adapta su política monetaria por el incremento de la inflación y la guerra en Ucrania Rebaja sus previsiones de crecimiento del PIB de la eurozona al 2,8 % para este año Leer la noticia completa"
+    },
+    {
+      "titulo": "Carrefour retira lotes de pollo a las 5 pimientas por sospecha de tener semillas tóxicas",
+      "enlace": "https://www.elmundo.es/economia/empresas/2026/12/18/6b253700fc6c83565b8b4576.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-18T13:37:57Z",
+      "resumen": "Se trata de las mismas semillas que han activado otra alerta al detectarse en patés de varias marcas vendidos en España, Andorra, Dinamarca, Alemania y Portugal Leer"
     },
     {
       "titulo": "Qué logró en su carrera la niña que se ha vuelto viral por una entrevista con la BBC en 1971 en la que cuestionaba la desigualdad femenina",
