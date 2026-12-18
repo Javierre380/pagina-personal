@@ -1,20 +1,6 @@
 {
-  "actualizado": "2026-12-18T05:22:20Z",
+  "actualizado": "2026-12-18T07:32:14Z",
   "noticias": [
-    {
-      "titulo": "El dilema de un teniente ucraniano: adentrarse en la 'zona de la muerte' o ver morir a dos de sus hombres",
-      "enlace": "https://www.elmundo.es/internacional/2026/12/17/6b23f89b21efa0d5278b45b3.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-18T01:00:51Z",
-      "resumen": "Los drones han revolucionado el papel de los mandos militares en primera línea. Pero, en una guerra de robots, a veces la única intervención posible es la humana Leer"
-    },
-    {
-      "titulo": "El Gobierno español intentó retirar las sanciones de los dos jerarcas chavistas perseguidos por la Corte Penal Internacional",
-      "enlace": "https://www.elmundo.es/internacional/2026/12/18/6b2424f221efa0c7058b4592.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-18T00:50:01Z",
-      "resumen": "Bruselas evitó la jugada española y mantuvo el castigo, con la justificación de que no afectaban a la población en general Leer"
-    },
     {
       "titulo": "Ucrania - Rusia, última hora de la guerra | Zelenski anuncia nuevas sanciones contra Putin y sus principales aliados en el Kremlin",
       "enlace": "http://www.rtve.es/noticias/20220610/ucrania-rusia-ultima-hora-guerra-zelenski-anuncia-nuevas-sanciones-contra-putin-principales-aliados-kremlin/2372402.shtml",
@@ -42,6 +28,20 @@
       "fuente": "RTVE",
       "fecha": "2022-06-09T12:55:00Z",
       "resumen": "El Banco Central Europeo adapta su política monetaria por el incremento de la inflación y la guerra en Ucrania Rebaja sus previsiones de crecimiento del PIB de la eurozona al 2,8 % para este año Leer la noticia completa"
+    },
+    {
+      "titulo": "El dilema de un teniente ucraniano: adentrarse en la 'zona de la muerte' o ver morir a dos de sus hombres",
+      "enlace": "https://www.elmundo.es/internacional/2026/12/17/6b23f89b21efa0d5278b45b3.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-18T01:00:51Z",
+      "resumen": "Los drones han revolucionado el papel de los mandos militares en primera línea. Pero, en una guerra de robots, a veces la única intervención posible es la humana Leer"
+    },
+    {
+      "titulo": "El Gobierno español intentó retirar las sanciones de los dos jerarcas chavistas perseguidos por la Corte Penal Internacional",
+      "enlace": "https://www.elmundo.es/internacional/2026/12/18/6b2424f221efa0c7058b4592.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-18T00:50:01Z",
+      "resumen": "Bruselas evitó la jugada española y mantuvo el castigo, con la justificación de que no afectaban a la población en general Leer"
     },
     {
       "titulo": "Intocable Buxadé a la espera de Abascal: cierre de filas de Vox y sus socios europeos frente a la investigación judicial",
