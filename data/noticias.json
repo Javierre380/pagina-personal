@@ -1,6 +1,13 @@
 {
-  "actualizado": "2026-12-18T10:23:13Z",
+  "actualizado": "2026-12-18T11:17:30Z",
   "noticias": [
+    {
+      "titulo": "El Banco de España revisa al alza el déficit público de 2026 por las últimas medidas electorales del Gobierno",
+      "enlace": "https://www.elmundo.es/economia/2026/12/18/6b242370fc6c83b5578b45ab.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-18T11:00:29Z",
+      "resumen": "Prevé ahora que alcanzará el 2,7% del PIB, peor que el 2,5% de 2025 a pesar del crecimiento económico Leer"
+    },
     {
       "titulo": "\"Necesitamos información para el Consejo Europeo, España se juega mucho\": el PP no plantará al Gobierno aunque indulte a García Ortiz",
       "enlace": "https://www.elmundo.es/espana/2026/12/17/6b244fbbfdddff314f8b45a7.html",
@@ -51,18 +58,18 @@
       "resumen": "Es uno de los perfiles llamados a tener voz en el rumbo del futuro gobierno Leer"
     },
     {
-      "titulo": "Así fueron los 80 minutos de Vox en Moncloa: \"Ni una palabra\" en medio de bromas sobre Martín Lutero",
-      "enlace": "https://www.elmundo.es/espana/2026/12/17/6b24517ee9cf4ade3b8b458c.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-17T21:49:00Z",
-      "resumen": "Ambas partes acuerdan celebrar reuniones técnicas sobre economía y política exterior Leer"
-    },
-    {
       "titulo": "El Congreso de EE.UU. anula el veto de Trump y deja en firme una ley para que se publiquen nuevos documentos sobre el caso Epstein",
       "enlace": "https://www.bbc.com/mundo/articles/cmwy99n3lw49o?at_medium=RSS&at_campaign=rss",
       "fuente": "BBC Mundo",
       "fecha": "2026-12-17T19:29:06Z",
       "resumen": "El proyecto de ley se habría convertido en legislación, obligando al gobierno de Trump a divulgar más archivos relacionados con el fallecido delincuente sexual."
+    },
+    {
+      "titulo": "Las influencers adolescentes a las que les pagan para divulgar desinformación sobre anticonceptivos",
+      "enlace": "https://www.bbc.com/mundo/articles/cqpv9744nygdo?at_medium=RSS&at_campaign=rss",
+      "fuente": "BBC Mundo",
+      "fecha": "2026-12-18T10:38:52Z",
+      "resumen": "Empresas dedican amplios recursos para difundir información falsa sobre las pastillas anticonceptivas en EE.UU. y Reino Unido."
     },
     {
       "titulo": "Trump dice que no tiene \"nada que ocultar\" después de que el Congreso anulara su veto a los documentos sobre Epstein",
@@ -77,13 +84,6 @@
       "fuente": "BBC Mundo",
       "fecha": "2026-12-17T12:57:07Z",
       "resumen": "Los nombres del general Iván Rafael Hernández Dala y del coronel Alexander Enrique Granko Arteaga han aparecido en diversos informes internacionales en los últimos años."
-    },
-    {
-      "titulo": "Por qué hay empresas chinas que están pagando a jóvenes africanos para que jueguen a videojuegos",
-      "enlace": "https://www.bbc.com/mundo/articles/cmn0ddr3kr22o?at_medium=RSS&at_campaign=rss",
-      "fuente": "BBC Mundo",
-      "fecha": "2026-12-18T04:56:48Z",
-      "resumen": "En China, los fanáticos del videojuego Delta Force pagan a jóvenes africanos para que disputen las partes aburridas del juego."
     }
   ]
 }
