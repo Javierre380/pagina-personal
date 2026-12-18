@@ -1,19 +1,19 @@
 {
-  "actualizado": "2026-12-18T11:59:01Z",
+  "actualizado": "2026-12-18T12:52:19Z",
   "noticias": [
+    {
+      "titulo": "La juez reclama al 'ex número dos' de María Chivite en el PSOE sus declaraciones de renta por una obra de 163.000 euros en su piso",
+      "enlace": "https://www.elmundo.es/espana/2026/12/18/6b25121a21efa0422e8b4585.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-18T11:55:11Z",
+      "resumen": "Investiga si Ramón Alzórriz y su pareja desembolsaron el coste de la reforma a una constructora que recibió una adjudicación 'troceada' en cuatro contratos del parque Sendaviva controlado por el Gobierno foral de Navarra. Leer"
+    },
     {
       "titulo": "El Banco de España revisa al alza el déficit público de 2026 por las últimas medidas electorales del Gobierno",
       "enlace": "https://www.elmundo.es/economia/2026/12/18/6b242370fc6c83b5578b45ab.html",
       "fuente": "El Mundo",
       "fecha": "2026-12-18T11:00:29Z",
       "resumen": "Prevé ahora que alcanzará el 2,7% del PIB, peor que el 2,5% de 2025 a pesar del crecimiento económico Leer"
-    },
-    {
-      "titulo": "\"Necesitamos información para el Consejo Europeo, España se juega mucho\": el PP no plantará al Gobierno aunque indulte a García Ortiz",
-      "enlace": "https://www.elmundo.es/espana/2026/12/17/6b244fbbfdddff314f8b45a7.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-18T08:29:38Z",
-      "resumen": "En La Moncloa siguen manteniendo la puerta abierta a conceder la medida de gracia al ex fiscal general del Estado Leer"
     },
     {
       "titulo": "Ucrania - Rusia, última hora de la guerra | Zelenski anuncia nuevas sanciones contra Putin y sus principales aliados en el Kremlin",
@@ -65,7 +65,14 @@
       "resumen": "El proyecto de ley se habría convertido en legislación, obligando al gobierno de Trump a divulgar más archivos relacionados con el fallecido delincuente sexual."
     },
     {
-      "titulo": "\"Más allá de la Sociedad\" en Netflix: lo que los sobrevivientes de la tragedia de los Andes le contaron a la BBC sobre las decisiones que les salvaron la vida",
+      "titulo": "\"Estaba haciendo todo como se debe\": los partidarios de Trump que piden la liberación de un inmigrante nacido en El Salvador detenido por ICE",
+      "enlace": "https://www.bbc.com/mundo/articles/cve87rkp2yg6o?at_medium=RSS&at_campaign=rss",
+      "fuente": "BBC Mundo",
+      "fecha": "2026-12-18T12:41:00Z",
+      "resumen": "Los republicanos de una zona rural de Arkansas que votó abrumadoramente por Donald Trump en 2024 se han sumado a los vecinos para pedir la liberación de Gerardo Hernández."
+    },
+    {
+      "titulo": "Lo que los sobrevivientes de la tragedia de los Andes le contaron a la BBC sobre las decisiones que les salvaron la vida",
       "enlace": "https://www.bbc.com/mundo/articles/cv8e0zz583xlo?at_medium=RSS&at_campaign=rss",
       "fuente": "BBC Mundo",
       "fecha": "2026-12-18T11:54:24Z",
@@ -77,13 +84,6 @@
       "fuente": "BBC Mundo",
       "fecha": "2026-12-18T11:26:10Z",
       "resumen": "Esta medida es el incentivo más reciente destinado a frenar la emigración desde una de las regiones más pobres de Italia."
-    },
-    {
-      "titulo": "Las influencers adolescentes a las que les pagan para divulgar desinformación sobre anticonceptivos",
-      "enlace": "https://www.bbc.com/mundo/articles/cqpv9744nygdo?at_medium=RSS&at_campaign=rss",
-      "fuente": "BBC Mundo",
-      "fecha": "2026-12-18T10:38:52Z",
-      "resumen": "Empresas dedican amplios recursos para difundir información falsa sobre las pastillas anticonceptivas en EE.UU. y Reino Unido."
     }
   ]
 }
