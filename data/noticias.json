@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-18T09:26:42Z",
+  "actualizado": "2026-12-18T10:23:13Z",
   "noticias": [
     {
       "titulo": "\"Necesitamos información para el Consejo Europeo, España se juega mucho\": el PP no plantará al Gobierno aunque indulte a García Ortiz",
@@ -44,13 +44,6 @@
       "resumen": "Los drones han revolucionado el papel de los mandos militares en primera línea. Pero, en una guerra de robots, a veces la única intervención posible es la humana Leer"
     },
     {
-      "titulo": "El Gobierno español intentó retirar las sanciones de los dos jerarcas chavistas perseguidos por la Corte Penal Internacional",
-      "enlace": "https://www.elmundo.es/internacional/2026/12/18/6b2424f221efa0c7058b4592.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-18T00:50:01Z",
-      "resumen": "Bruselas evitó la jugada española y mantuvo el castigo, con la justificación de que no afectaban a la población en general Leer"
-    },
-    {
       "titulo": "Intocable Buxadé a la espera de Abascal: cierre de filas de Vox y sus socios europeos frente a la investigación judicial",
       "enlace": "https://www.elmundo.es/espana/2026/12/17/6b24586bfdddff26688b45b3.html",
       "fuente": "El Mundo",
@@ -58,11 +51,25 @@
       "resumen": "Es uno de los perfiles llamados a tener voz en el rumbo del futuro gobierno Leer"
     },
     {
+      "titulo": "Así fueron los 80 minutos de Vox en Moncloa: \"Ni una palabra\" en medio de bromas sobre Martín Lutero",
+      "enlace": "https://www.elmundo.es/espana/2026/12/17/6b24517ee9cf4ade3b8b458c.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-17T21:49:00Z",
+      "resumen": "Ambas partes acuerdan celebrar reuniones técnicas sobre economía y política exterior Leer"
+    },
+    {
       "titulo": "El Congreso de EE.UU. anula el veto de Trump y deja en firme una ley para que se publiquen nuevos documentos sobre el caso Epstein",
       "enlace": "https://www.bbc.com/mundo/articles/cmwy99n3lw49o?at_medium=RSS&at_campaign=rss",
       "fuente": "BBC Mundo",
       "fecha": "2026-12-17T19:29:06Z",
       "resumen": "El proyecto de ley se habría convertido en legislación, obligando al gobierno de Trump a divulgar más archivos relacionados con el fallecido delincuente sexual."
+    },
+    {
+      "titulo": "Trump dice que no tiene \"nada que ocultar\" después de que el Congreso anulara su veto a los documentos sobre Epstein",
+      "enlace": "https://www.bbc.com/mundo/articles/ck0533rq9zdyo?at_medium=RSS&at_campaign=rss",
+      "fuente": "BBC Mundo",
+      "fecha": "2026-12-18T09:25:04Z",
+      "resumen": "El masivo rechazo a Trump se produjo horas después de que vetara el proyecto de ley, argumentando que ponía en riesgo la privacidad de las víctimas y exponía a los funcionarios a \"ataques\" legales."
     },
     {
       "titulo": "La Corte Penal Internacional ordena arrestar a 2 altos mandos militares venezolanos por presuntos crímenes de lesa humanidad durante el gobierno de Maduro",
@@ -77,13 +84,6 @@
       "fuente": "BBC Mundo",
       "fecha": "2026-12-18T04:56:48Z",
       "resumen": "En China, los fanáticos del videojuego Delta Force pagan a jóvenes africanos para que disputen las partes aburridas del juego."
-    },
-    {
-      "titulo": "Cómo la Argentina de Milei acabó entrando en recesión en medio de una economía \"a dos velocidades\"",
-      "enlace": "https://www.bbc.com/mundo/articles/cmy49x9py384o?at_medium=RSS&at_campaign=rss",
-      "fuente": "BBC Mundo",
-      "fecha": "2026-12-16T19:52:10Z",
-      "resumen": "Argentina entró oficialmente en recesión técnica en el segundo trimestre de 2026, según los datos oficiales divulgados este miércoles. ¿Qué está pasando con la economía del país y cuál es la perspectiva para 2027?"
     }
   ]
 }
