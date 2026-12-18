@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-18T18:11:27Z",
+  "actualizado": "2026-12-18T19:11:47Z",
   "noticias": [
     {
       "titulo": "Máxima alerta policial en Francia ante el temor a una \"insurrección\" popular mañana",
@@ -9,18 +9,25 @@
       "resumen": "Ante las manifestaciones previstas para mañana, el Gobierno prepara un despliegue policial de 70.000 agentes Leer"
     },
     {
-      "titulo": "Quiénes son Alexander Granko Arteaga e Iván Hernández Dala, los militares venezolanos acusados de crímenes de lesa humanidad durante el gobierno de Maduro",
+      "titulo": "Análisis de la BBC: la derrota de Trump por la publicación de más archivos de Epstein anticipa la guerra que le espera con el nuevo Congreso",
+      "enlace": "https://www.bbc.com/mundo/articles/cmq5vvyx304lo?at_medium=RSS&at_campaign=rss",
+      "fuente": "BBC Mundo",
+      "fecha": "2026-12-18T18:38:29Z",
+      "resumen": "Puede que el presidente quiera dar por terminado el asunto de los archivos de Epstein, pero los archivos de Epstein no han terminado con él, escribe Anthony Zurcher de la BBC."
+    },
+    {
+      "titulo": "El Gobierno envía 2.200 páginas de información al PP pero no les desvela si indulta o no este lunes al ex fiscal general",
+      "enlace": "https://www.elmundo.es/espana/2026/12/18/6b25726fe9cf4a52798b4587.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-18T18:06:58Z",
+      "resumen": "La portavoz del Ejecutivo, Elma Saiz, sigue avalando la tesis de la medida de gracia, al insistir en que siguen considerando inocente a García Ortiz Leer"
+    },
+    {
+      "titulo": "Quiénes son Alexander Granko e Iván Hernández, los militares venezolanos acusados de crímenes de lesa humanidad durante el gobierno de Maduro",
       "enlace": "https://www.bbc.com/mundo/articles/c6y8084x4p7xo?at_medium=RSS&at_campaign=rss",
       "fuente": "BBC Mundo",
       "fecha": "2026-12-18T17:38:08Z",
       "resumen": "Los uniformados formaron parte del círculo más cercano tanto del fallecido Hugo Chávez como de Nicolás Maduro."
-    },
-    {
-      "titulo": "El Gobierno traslada a la Junta que la renovación total del sistema de seguridad del AVE Madrid-Sevilla podría demorarse hasta 2028",
-      "enlace": "https://www.elmundo.es/andalucia/2026/12/18/6b255641e85ecea4118b4584.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-18T17:27:53Z",
-      "resumen": "El presidente Moreno le pide al Ministerio más transparencia en la reapertura para que la ciudadanía pueda volver a confiar en la red ferroviaria: \"Que fluya la información\" Leer"
     },
     {
       "titulo": "Anticorrupción solicita 43 años de cárcel para el cuñado de Rita Barberá en el 'caso Azud'",
@@ -65,25 +72,18 @@
       "resumen": "El Banco Central Europeo adapta su política monetaria por el incremento de la inflación y la guerra en Ucrania Rebaja sus previsiones de crecimiento del PIB de la eurozona al 2,8 % para este año Leer la noticia completa"
     },
     {
+      "titulo": "Qué logró en su carrera la niña que se ha vuelto viral por una entrevista con la BBC en 1971 en la que cuestionaba la desigualdad femenina",
+      "enlace": "https://www.bbc.com/mundo/articles/cm4gng91zd5po?at_medium=RSS&at_campaign=rss",
+      "fuente": "BBC Mundo",
+      "fecha": "2026-12-18T18:51:59Z",
+      "resumen": "Polly Weitzman apareció en un video de 1971 que hace unos días se volvió viral por las respuestas que ella y Vivienne Cole dieron sobre la igualdad de género."
+    },
+    {
       "titulo": "Sicilia aprueba pagar a los jóvenes US$535 al mes para evitar que emigren de la isla",
       "enlace": "https://www.bbc.com/mundo/articles/cq14333kkyxyo?at_medium=RSS&at_campaign=rss",
       "fuente": "BBC Mundo",
       "fecha": "2026-12-18T16:58:12Z",
       "resumen": "Esta medida es el incentivo más reciente destinado a frenar la emigración desde una de las regiones más pobres de Italia."
-    },
-    {
-      "titulo": "Justin Timberlake revela en un documental que sufrió abusos cuando era niño",
-      "enlace": "https://www.bbc.com/mundo/articles/cjn505rkd7gvo?at_medium=RSS&at_campaign=rss",
-      "fuente": "BBC Mundo",
-      "fecha": "2026-12-18T15:11:23Z",
-      "resumen": "En una nueva serie de televisión titulada \"Timberlake\", el actor y estrella del pop afirma que los abusos tuvieron lugar en una guardería bautista."
-    },
-    {
-      "titulo": "El Congreso de EE.UU. anula el veto de Trump y deja en firme una ley para que se publiquen nuevos documentos sobre el caso Epstein",
-      "enlace": "https://www.bbc.com/mundo/articles/cmwy99n3lw49o?at_medium=RSS&at_campaign=rss",
-      "fuente": "BBC Mundo",
-      "fecha": "2026-12-17T19:29:06Z",
-      "resumen": "El proyecto de ley se habría convertido en legislación, obligando al gobierno de Trump a divulgar más archivos relacionados con el fallecido delincuente sexual."
     }
   ]
 }
