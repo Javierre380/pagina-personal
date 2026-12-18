@@ -1,6 +1,13 @@
 {
-  "actualizado": "2026-12-18T07:32:14Z",
+  "actualizado": "2026-12-18T09:26:42Z",
   "noticias": [
+    {
+      "titulo": "\"Necesitamos información para el Consejo Europeo, España se juega mucho\": el PP no plantará al Gobierno aunque indulte a García Ortiz",
+      "enlace": "https://www.elmundo.es/espana/2026/12/17/6b244fbbfdddff314f8b45a7.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-18T08:29:38Z",
+      "resumen": "En La Moncloa siguen manteniendo la puerta abierta a conceder la medida de gracia al ex fiscal general del Estado Leer"
+    },
     {
       "titulo": "Ucrania - Rusia, última hora de la guerra | Zelenski anuncia nuevas sanciones contra Putin y sus principales aliados en el Kremlin",
       "enlace": "http://www.rtve.es/noticias/20220610/ucrania-rusia-ultima-hora-guerra-zelenski-anuncia-nuevas-sanciones-contra-putin-principales-aliados-kremlin/2372402.shtml",
@@ -51,13 +58,6 @@
       "resumen": "Es uno de los perfiles llamados a tener voz en el rumbo del futuro gobierno Leer"
     },
     {
-      "titulo": "El PP no plantará al Gobierno aunque indulte a García Ortiz: \"No renunciaremos a la información aunque el sanchismo dé sus últimos coletazos\"",
-      "enlace": "https://www.elmundo.es/espana/2026/12/17/6b244fbbfdddff314f8b45a7.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-17T21:49:09Z",
-      "resumen": "En La Moncloa siguen manteniendo la puerta abierta a conceder la medida de gracia al ex fiscal general del Estado Leer"
-    },
-    {
       "titulo": "El Congreso de EE.UU. anula el veto de Trump y deja en firme una ley para que se publiquen nuevos documentos sobre el caso Epstein",
       "enlace": "https://www.bbc.com/mundo/articles/cmwy99n3lw49o?at_medium=RSS&at_campaign=rss",
       "fuente": "BBC Mundo",
@@ -79,11 +79,11 @@
       "resumen": "En China, los fanáticos del videojuego Delta Force pagan a jóvenes africanos para que disputen las partes aburridas del juego."
     },
     {
-      "titulo": "¿Qué dice la nueva ley Epstein aprobada por el Congreso de EE.UU. y por qué Trump intentó bloquearla?",
-      "enlace": "https://www.bbc.com/mundo/articles/c6jd770yndrmo?at_medium=RSS&at_campaign=rss",
+      "titulo": "Cómo la Argentina de Milei acabó entrando en recesión en medio de una economía \"a dos velocidades\"",
+      "enlace": "https://www.bbc.com/mundo/articles/cmy49x9py384o?at_medium=RSS&at_campaign=rss",
       "fuente": "BBC Mundo",
-      "fecha": "2026-12-18T03:02:34Z",
-      "resumen": "Los legisladores estadounidenses buscan ordenar la publicación de más archivos relacionados con Epstein, el fallecido delincuente sexual convicto."
+      "fecha": "2026-12-16T19:52:10Z",
+      "resumen": "Argentina entró oficialmente en recesión técnica en el segundo trimestre de 2026, según los datos oficiales divulgados este miércoles. ¿Qué está pasando con la economía del país y cuál es la perspectiva para 2027?"
     }
   ]
 }
