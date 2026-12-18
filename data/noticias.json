@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-18T16:56:58Z",
+  "actualizado": "2026-12-18T17:35:46Z",
   "noticias": [
     {
       "titulo": "Máxima alerta policial en Francia ante el temor a una \"insurrección\" popular mañana",
@@ -12,7 +12,7 @@
       "titulo": "El Gobierno traslada a la Junta que la renovación total del sistema de seguridad del AVE Madrid-Sevilla podría demorarse hasta 2028",
       "enlace": "https://www.elmundo.es/andalucia/2026/12/18/6b255641e85ecea4118b4584.html",
       "fuente": "El Mundo",
-      "fecha": "2026-12-18T16:42:28Z",
+      "fecha": "2026-12-18T17:27:53Z",
       "resumen": "El presidente Moreno le pide al Ministerio más transparencia en la reapertura para que la ciudadanía pueda volver a confiar en la red ferroviaria: \"Que fluya la información\" Leer"
     },
     {
@@ -58,6 +58,13 @@
       "resumen": "El Banco Central Europeo adapta su política monetaria por el incremento de la inflación y la guerra en Ucrania Rebaja sus previsiones de crecimiento del PIB de la eurozona al 2,8 % para este año Leer la noticia completa"
     },
     {
+      "titulo": "Sicilia aprueba pagar a los jóvenes US$535 al mes para evitar que emigren de la isla",
+      "enlace": "https://www.bbc.com/mundo/articles/cq14333kkyxyo?at_medium=RSS&at_campaign=rss",
+      "fuente": "BBC Mundo",
+      "fecha": "2026-12-18T16:58:12Z",
+      "resumen": "Esta medida es el incentivo más reciente destinado a frenar la emigración desde una de las regiones más pobres de Italia."
+    },
+    {
       "titulo": "Justin Timberlake revela en un documental que sufrió abusos cuando era niño",
       "enlace": "https://www.bbc.com/mundo/articles/cjn505rkd7gvo?at_medium=RSS&at_campaign=rss",
       "fuente": "BBC Mundo",
@@ -77,13 +84,6 @@
       "fuente": "BBC Mundo",
       "fecha": "2026-12-18T13:24:07Z",
       "resumen": "La familia de Inés Mendoza afirmó que falleció a causa del trauma sufrido debido a su trabajo como moderadora."
-    },
-    {
-      "titulo": "\"Estaba haciendo todo como se debe\": los partidarios de Trump que piden la liberación de un inmigrante nacido en El Salvador detenido por ICE",
-      "enlace": "https://www.bbc.com/mundo/articles/cve87rkp2yg6o?at_medium=RSS&at_campaign=rss",
-      "fuente": "BBC Mundo",
-      "fecha": "2026-12-18T12:41:00Z",
-      "resumen": "Los republicanos de una zona rural de Arkansas que votó abrumadoramente por Donald Trump en 2024 se han sumado a los vecinos para pedir la liberación de Gerardo Hernández."
     }
   ]
 }
