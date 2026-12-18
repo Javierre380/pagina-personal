@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-18T03:23:09Z",
+  "actualizado": "2026-12-18T04:26:12Z",
   "noticias": [
     {
       "titulo": "El dilema de un teniente ucraniano: adentrarse en la 'zona de la muerte' o ver morir a dos de sus hombres",
@@ -21,13 +21,6 @@
       "fuente": "El Mundo",
       "fecha": "2026-12-17T22:36:42Z",
       "resumen": "Es uno de los perfiles llamados a tener voz en el rumbo del futuro gobierno Leer"
-    },
-    {
-      "titulo": "El PP no plantará al Gobierno aunque indulte a García Ortiz: \"No renunciaremos a la información aunque el sanchismo dé sus últimos coletazos\"",
-      "enlace": "https://www.elmundo.es/espana/2026/12/17/6b244fbbfdddff314f8b45a7.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-17T21:49:09Z",
-      "resumen": "En La Moncloa siguen manteniendo la puerta abierta a conceder la medida de gracia al ex fiscal general del Estado Leer"
     },
     {
       "titulo": "\"Los cubanos viven en un estado continuo de alerta y supervivencia\": la crisis de salud mental que está provocando el colapso económico de la isla",
@@ -63,6 +56,13 @@
       "fuente": "RTVE",
       "fecha": "2022-06-09T12:55:00Z",
       "resumen": "El Banco Central Europeo adapta su política monetaria por el incremento de la inflación y la guerra en Ucrania Rebaja sus previsiones de crecimiento del PIB de la eurozona al 2,8 % para este año Leer la noticia completa"
+    },
+    {
+      "titulo": "El PP no plantará al Gobierno aunque indulte a García Ortiz: \"No renunciaremos a la información aunque el sanchismo dé sus últimos coletazos\"",
+      "enlace": "https://www.elmundo.es/espana/2026/12/17/6b244fbbfdddff314f8b45a7.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-17T21:49:09Z",
+      "resumen": "En La Moncloa siguen manteniendo la puerta abierta a conceder la medida de gracia al ex fiscal general del Estado Leer"
     },
     {
       "titulo": "El Congreso de EE.UU. anula el veto de Trump y deja en firme una ley para que se publiquen nuevos documentos sobre el caso Epstein",
