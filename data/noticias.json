@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-18T14:42:10Z",
+  "actualizado": "2026-12-18T15:35:19Z",
   "noticias": [
     {
       "titulo": "Máxima alerta policial en Francia ante el temor a una \"insurrección\" popular mañana",
@@ -7,6 +7,13 @@
       "fuente": "El Mundo",
       "fecha": "2026-12-18T13:46:14Z",
       "resumen": "Ante las manifestaciones previstas para mañana, el Gobierno prepara un despliegue policial de 70.000 agentes Leer"
+    },
+    {
+      "titulo": "Carrefour retira lotes de pollo a las 5 pimientas por sospecha de tener semillas tóxicas",
+      "enlace": "https://www.elmundo.es/economia/empresas/2026/12/18/6b253700fc6c83565b8b4576.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-18T13:37:57Z",
+      "resumen": "Se trata de las mismas semillas que han activado otra alerta al detectarse en patés de varias marcas vendidos en España, Andorra, Dinamarca, Alemania y Portugal Leer"
     },
     {
       "titulo": "La juez reclama al 'ex número dos' de María Chivite en el PSOE sus declaraciones de renta por una obra de 163.000 euros en su piso",
@@ -51,11 +58,11 @@
       "resumen": "El Banco Central Europeo adapta su política monetaria por el incremento de la inflación y la guerra en Ucrania Rebaja sus previsiones de crecimiento del PIB de la eurozona al 2,8 % para este año Leer la noticia completa"
     },
     {
-      "titulo": "Guerra por la clínica de injertos 'low cost' de los ex de Hawkers: \"Me denuncian porque soy como Cristiano: guapo y con dinero\"",
-      "enlace": "https://www.elmundo.es/cronica/2026/12/17/6b22e6fae4d4d86c548b45bf.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-18T00:57:01Z",
-      "resumen": "Un exmilitar que organiza partidos de exinternacionales dice que perdió 90.000 euros al adquirir el centro estético. Al empresario en el ojo del huracán le implican en una trama de cheques falsos, datáfonos en B... Leer"
+      "titulo": "Justin Timberlake revela en un documental que sufrió abusos cuando era niño",
+      "enlace": "https://www.bbc.com/mundo/articles/cjn505rkd7gvo?at_medium=RSS&at_campaign=rss",
+      "fuente": "BBC Mundo",
+      "fecha": "2026-12-18T15:11:23Z",
+      "resumen": "En una nueva serie de televisión titulada \"Timberlake\", el actor y estrella del pop afirma que los abusos tuvieron lugar en una guardería bautista."
     },
     {
       "titulo": "El Congreso de EE.UU. anula el veto de Trump y deja en firme una ley para que se publiquen nuevos documentos sobre el caso Epstein",
@@ -77,13 +84,6 @@
       "fuente": "BBC Mundo",
       "fecha": "2026-12-18T12:41:00Z",
       "resumen": "Los republicanos de una zona rural de Arkansas que votó abrumadoramente por Donald Trump en 2024 se han sumado a los vecinos para pedir la liberación de Gerardo Hernández."
-    },
-    {
-      "titulo": "Lo que los sobrevivientes de la tragedia de los Andes le contaron a la BBC sobre las decisiones que les salvaron la vida",
-      "enlace": "https://www.bbc.com/mundo/articles/cv8e0zz583xlo?at_medium=RSS&at_campaign=rss",
-      "fuente": "BBC Mundo",
-      "fecha": "2026-12-18T11:54:24Z",
-      "resumen": "Los miembros de un equipo de rugby de Uruguay quedó atrapado en la cordillera de los Andes en octubre de 1972. Los sobrevivientes le contaron a la BBC cómo soportaron un frío intenso y una situación cercana a la inanición antes de emprender una travesía en busca de ayuda."
     }
   ]
 }
