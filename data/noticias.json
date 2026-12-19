@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-19T10:13:07Z",
+  "actualizado": "2026-12-19T10:51:54Z",
   "noticias": [
     {
       "titulo": "Ucrania - Rusia, última hora de la guerra | Zelenski anuncia nuevas sanciones contra Putin y sus principales aliados en el Kremlin",
@@ -51,13 +51,6 @@
       "resumen": "El Banco de España revisa al alza tres veces un año su estimación de déficit público y la AIReF proyecta un incumplimiento amplio de la regla de gasto Leer"
     },
     {
-      "titulo": "La ola de ciberataques pilla al Gobierno con una Ley de Ciberseguridad que lleva dos años en un cajón y un expediente abierto por la Comisión Europea",
-      "enlace": "https://www.elmundo.es/economia/empresas/2026/12/18/6b256e4afdddff6d608b4585.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-18T21:52:53Z",
-      "resumen": "Los ciberatacantes entraron en el Ministerio de Interior con el objetivo de atacar la sede del Centro Nacional de Protección de Infraestructuras Críticas Leer"
-    },
-    {
       "titulo": "Análisis de la BBC: la derrota de Trump por la publicación de más archivos de Epstein anticipa la guerra que le espera con el nuevo Congreso",
       "enlace": "https://www.bbc.com/mundo/articles/cmq5vvyx304lo?at_medium=RSS&at_campaign=rss",
       "fuente": "BBC Mundo",
@@ -77,6 +70,13 @@
       "fuente": "BBC Mundo",
       "fecha": "2026-12-19T10:04:50Z",
       "resumen": "Solo tres personas conocen su receta secreta, pero casi toda la nación la consume. ¿Qué hace del julmust un elemento indispensable de la Navidad sueca?"
+    },
+    {
+      "titulo": "Vecinos y ecologistas protestan este domingo contra el plan para reducir la protección de la Casa de Campo: \"Se podría edificar alrededor\"",
+      "enlace": "https://www.elmundo.es/madrid/2026/12/19/6b252237e9cf4a511f8b45ab.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-19T09:24:07Z",
+      "resumen": "La Comunidad de Madrid, sin embargo, ha anunciado la ampliación de su entorno de protección y subraya que la decisión supone no solo mantener el perímetro original, sino también extenderlo Leer"
     },
     {
       "titulo": "Qué es la singularidad de la IA, el momento en el que las máquinas serán más inteligentes que los humanos (y cómo sabremos si hemos llegado a ella)",
