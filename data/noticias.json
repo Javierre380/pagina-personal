@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-19T17:10:50Z",
+  "actualizado": "2026-12-19T17:47:56Z",
   "noticias": [
     {
       "titulo": "Illa ya amenaza a Feijóo: \"Si no respeta a Cataluña, actuaremos con firmeza para defender el autogobierno\"",
@@ -7,13 +7,6 @@
       "fuente": "El Mundo",
       "fecha": "2026-12-19T13:10:17Z",
       "resumen": "El 'president' amaga con lanzar a la \"sociedad civil catalana\" contra el eventual Gobierno de PP y Vox Leer"
-    },
-    {
-      "titulo": "La Operación Navidad de la DGT arranca con nuevas normas y... sin helicópteros en el aire",
-      "enlace": "https://www.elmundo.es/motor/2026/12/19/6b26751ae85ece92388b4596.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-19T12:46:41Z",
-      "resumen": "En carretera, los principales cambios se refieren al uso de los carriles en autovía y autopista cuando viene un vehículo de emergencia o cuando la nieve dificulta la circulación. Leer"
     },
     {
       "titulo": "Ucrania - Rusia, última hora de la guerra | Zelenski anuncia nuevas sanciones contra Putin y sus principales aliados en el Kremlin",
@@ -44,18 +37,25 @@
       "resumen": "El Banco Central Europeo adapta su política monetaria por el incremento de la inflación y la guerra en Ucrania Rebaja sus previsiones de crecimiento del PIB de la eurozona al 2,8 % para este año Leer la noticia completa"
     },
     {
+      "titulo": "Pañolada, siete derrotas seguidas y otro entrenador en el alambre: la enésima crisis del Barça",
+      "enlace": "https://www.elmundo.es/deportes/baloncesto/2026/12/19/6b26beabe4d4d803738b45ad.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-19T17:34:26Z",
+      "resumen": "Los azulgrana, que esta temporada se renovaron con 13 fichajes y Sekulic en el banquillo, andan en caída libre en Europa. Este domingo visitan en ACB a un Bilbao al alza. \"Lograremos salir adelante\" Leer"
+    },
+    {
+      "titulo": "La policía británica busca a ocho adolescentes tunecinos desaparecidos durante un viaje escolar",
+      "enlace": "https://www.elmundo.es/internacional/2026/12/19/6b26be77e4d4d8b4448b45ab.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-19T17:28:52Z",
+      "resumen": "Según el Daily Mail cuatro de los niños acudieron a un centro de inmigración para solicitar asilo, aunque las autoridades no lo han confirmado. Leer"
+    },
+    {
       "titulo": "Enrique Ruiz Escudero: \"El programa del PP propone un capítulo de financiación exclusiva para Sanidad dentro del presupuesto que se transfiere a las CCAA\"",
       "enlace": "https://www.elmundo.es/salud/2026/12/19/6b25200f21efa0be0b8b45b1.html",
       "fuente": "El Mundo",
       "fecha": "2026-12-19T17:03:08Z",
       "resumen": "El exconsejero de Sanidad de Madrid está en las quinielas para asumir la cartera sanitaria. El senador se descarta y resume lo que busca Feijoó: \"Experiencia, conocimiento del terreno y capacidad de trabajo\" Leer"
-    },
-    {
-      "titulo": "Interrumpida la circulación de trenes entre Madrid y Andalucía debido a una falta de tensión provocada por los fuertes vientos de la borrasca Diane",
-      "enlace": "https://www.elmundo.es/economia/2026/12/19/6b26af43e85ece725b8b45ab.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-19T16:28:59Z",
-      "resumen": "Están afectados los trenes de Larga Distancia Alta Velocidad y Media Distancia Alta Velocidad que conectan Madrid con Puertollano y Andalucía Leer"
     },
     {
       "titulo": "\"A los 12 años atrapé con mis manos una boa y ahora gente de todo Puerto Rico me pide ayuda para cazar serpientes\"",
