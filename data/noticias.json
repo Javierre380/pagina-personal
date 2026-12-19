@@ -1,13 +1,6 @@
 {
-  "actualizado": "2026-12-19T07:15:50Z",
+  "actualizado": "2026-12-19T08:00:12Z",
   "noticias": [
-    {
-      "titulo": "Guerra entre Buckingham y Downing Street por la abolición de la Cámara de los Lores",
-      "enlace": "https://www.elmundo.es/internacional/2026/12/19/6b257fa521efa0e90c8b45e1.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-19T01:30:45Z",
-      "resumen": "El rey Carlos III pide explicaciones al primer ministro acerca de una serie de cuestiones concretas que afectan a una reforma de la Constitución no escrita que tiene el Reino Unido Leer"
-    },
     {
       "titulo": "Ucrania - Rusia, última hora de la guerra | Zelenski anuncia nuevas sanciones contra Putin y sus principales aliados en el Kremlin",
       "enlace": "http://www.rtve.es/noticias/20220610/ucrania-rusia-ultima-hora-guerra-zelenski-anuncia-nuevas-sanciones-contra-putin-principales-aliados-kremlin/2372402.shtml",
@@ -35,6 +28,13 @@
       "fuente": "RTVE",
       "fecha": "2022-06-09T12:55:00Z",
       "resumen": "El Banco Central Europeo adapta su política monetaria por el incremento de la inflación y la guerra en Ucrania Rebaja sus previsiones de crecimiento del PIB de la eurozona al 2,8 % para este año Leer la noticia completa"
+    },
+    {
+      "titulo": "Guerra entre Buckingham y Downing Street por la abolición de la Cámara de los Lores",
+      "enlace": "https://www.elmundo.es/internacional/2026/12/19/6b257fa521efa0e90c8b45e1.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-19T01:30:45Z",
+      "resumen": "El rey Carlos III pide explicaciones al primer ministro acerca de una serie de cuestiones concretas que afectan a una reforma de la Constitución no escrita que tiene el Reino Unido Leer"
     },
     {
       "titulo": "Puigdemont deja el Parlament para volcarse en rearmar el movimiento independentista",
