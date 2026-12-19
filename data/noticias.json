@@ -1,6 +1,13 @@
 {
-  "actualizado": "2026-12-19T13:10:00Z",
+  "actualizado": "2026-12-19T13:54:44Z",
   "noticias": [
+    {
+      "titulo": "Illa ya amenaza a Feijóo: \"Si no respeta a Cataluña, actuaremos con firmeza para defender el autogobierno\"",
+      "enlace": "https://www.elmundo.es/cataluna/2026/12/19/6b2681f2fc6c8387208b4573.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-19T13:10:17Z",
+      "resumen": "El 'president' amaga con lanzar a la \"sociedad civil catalana\" contra el eventual Gobierno de PP y Vox Leer"
+    },
     {
       "titulo": "La Operación Navidad de la DGT arranca con nuevas normas y... sin helicópteros en el aire",
       "enlace": "https://www.elmundo.es/motor/2026/12/19/6b26751ae85ece92388b4596.html",
@@ -37,11 +44,11 @@
       "resumen": "El Banco Central Europeo adapta su política monetaria por el incremento de la inflación y la guerra en Ucrania Rebaja sus previsiones de crecimiento del PIB de la eurozona al 2,8 % para este año Leer la noticia completa"
     },
     {
-      "titulo": "Guerra entre Buckingham y Downing Street por la abolición de la Cámara de los Lores",
-      "enlace": "https://www.elmundo.es/internacional/2026/12/19/6b257fa521efa0e90c8b45e1.html",
+      "titulo": "El asterisco que destapó el grave trastorno de Claudia: \"Puede abrir la puerta a diagnósticos más certeros de la enfermedad de los niños burbuja\"",
+      "enlace": "https://www.elmundo.es/salud/2026/12/19/6b1fdb1efdddfff0148b45a6.html",
       "fuente": "El Mundo",
-      "fecha": "2026-12-19T01:30:45Z",
-      "resumen": "El rey Carlos III pide explicaciones al primer ministro acerca de una serie de cuestiones concretas que afectan a una reforma de la Constitución no escrita que tiene el Reino Unido Leer"
+      "fecha": "2026-12-19T13:50:02Z",
+      "resumen": "Un estudio del Hospital 12 de Octubre de Madrid y el caso de una niña nacida prematura abren la puerta a diagnósticos más precisos sobre distintos tipos de inmunodeficiencias graves a través de la llamada prueba del talón, que permite detectar enfermedades como la de los niños burbuja en recién…"
     },
     {
       "titulo": "El ciberataque masivo al sector público español continúa con una intrusión en Red.es",
@@ -77,13 +84,6 @@
       "fuente": "BBC Mundo",
       "fecha": "2026-12-19T10:59:08Z",
       "resumen": "En Suecia, la recuerdan con cariño como la abuela de la nación. En su tierra natal, pocos han oído hablar de ella. ¿Cómo pasó de ser vivir en la pobreza a un palacio real?"
-    },
-    {
-      "titulo": "Las hijas de Zapatero cobraron facturas de 15.000 euros mensuales de una empresa fantasma hasta días antes de la imputación del ex presidente",
-      "enlace": "https://www.elmundo.es/espana/2026/12/18/6b257ee7e85eceaf4d8b45d2.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-19T10:55:19Z",
-      "resumen": "Envían al juez facturas por 1.081.740€ entre 2020 y 2026 de las firmas que habrían pagado comisiones por el rescate de Plus Ultra Leer"
     }
   ]
 }
