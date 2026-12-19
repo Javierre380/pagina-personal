@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-19T00:48:53Z",
+  "actualizado": "2026-12-19T01:49:39Z",
   "noticias": [
     {
       "titulo": "Máxima alerta policial en Francia ante el temor a una \"insurrección\" popular el sábado",
@@ -65,6 +65,13 @@
       "resumen": "Se trata de las mismas semillas que han activado otra alerta al detectarse en patés de varias marcas vendidos en España, Andorra, Dinamarca, Alemania y Portugal Leer"
     },
     {
+      "titulo": "Condenan a prisión a 7 bomberos y funcionarios forestales por los incendios que dejaron más de 130 muertos en Chile en 2024",
+      "enlace": "https://www.bbc.com/mundo/articles/cxp808y98y8vo?at_medium=RSS&at_campaign=rss",
+      "fuente": "BBC Mundo",
+      "fecha": "2026-12-19T00:46:18Z",
+      "resumen": "Las penas determinadas por la justicia chilena son de entre 20 y 38 años de prisión para cada uno de los condenados."
+    },
+    {
       "titulo": "\"Un joven mimado y narcisista\": condenan a Luigi Mangione a más de 35 años de prisión por el asesinato del director de UnitedHealthcare",
       "enlace": "https://www.bbc.com/mundo/articles/cwyvdv4m885po?at_medium=RSS&at_campaign=rss",
       "fuente": "BBC Mundo",
@@ -77,13 +84,6 @@
       "fuente": "El Mundo",
       "fecha": "2026-12-18T21:30:42Z",
       "resumen": "El joven de 28 años que disparó hace dos al ejecutivo sanitario ya había reconocido su culpabilidad por acoso, pero el juicio estatal por el crimen, con acusaciones de asesinato y riesgo de perpetua, se celebrará en febrero Leer"
-    },
-    {
-      "titulo": "Trump dice que no tiene \"nada que ocultar\" después de que el Congreso anulara su veto a la nueva ley sobre los archivos Epstein",
-      "enlace": "https://www.bbc.com/mundo/articles/ck0533rq9zdyo?at_medium=RSS&at_campaign=rss",
-      "fuente": "BBC Mundo",
-      "fecha": "2026-12-18T20:57:40Z",
-      "resumen": "El masivo rechazo a Trump se produjo horas después de que vetara el proyecto de ley, argumentando que ponía en riesgo la privacidad de las víctimas y exponía a los funcionarios a \"ataques\" legales."
     }
   ]
 }
