@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-18T23:50:02Z",
+  "actualizado": "2026-12-19T00:48:53Z",
   "noticias": [
     {
       "titulo": "Máxima alerta policial en Francia ante el temor a una \"insurrección\" popular el sábado",
@@ -7,20 +7,6 @@
       "fuente": "El Mundo",
       "fecha": "2026-12-18T13:46:14Z",
       "resumen": "Ante las manifestaciones previstas, el Gobierno prepara un despliegue policial de 70.000 agentes Leer"
-    },
-    {
-      "titulo": "Análisis de la BBC: la derrota de Trump por la publicación de más archivos de Epstein anticipa la guerra que le espera con el nuevo Congreso",
-      "enlace": "https://www.bbc.com/mundo/articles/cmq5vvyx304lo?at_medium=RSS&at_campaign=rss",
-      "fuente": "BBC Mundo",
-      "fecha": "2026-12-18T18:38:29Z",
-      "resumen": "Puede que el presidente quiera dar por terminado el asunto de los archivos de Epstein, pero los archivos de Epstein no han terminado con él, escribe Anthony Zurcher de la BBC."
-    },
-    {
-      "titulo": "El Gobierno envía 2.200 páginas de información al PP pero no les desvela si indulta o no este lunes al ex fiscal general",
-      "enlace": "https://www.elmundo.es/espana/2026/12/18/6b25726fe9cf4a52798b4587.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-18T18:06:58Z",
-      "resumen": "La portavoz del Ejecutivo, Elma Saiz, sigue avalando la tesis de la medida de gracia, al insistir en que siguen considerando inocente a García Ortiz Leer"
     },
     {
       "titulo": "Ucrania - Rusia, última hora de la guerra | Zelenski anuncia nuevas sanciones contra Putin y sus principales aliados en el Kremlin",
@@ -49,6 +35,20 @@
       "fuente": "RTVE",
       "fecha": "2022-06-09T12:55:00Z",
       "resumen": "El Banco Central Europeo adapta su política monetaria por el incremento de la inflación y la guerra en Ucrania Rebaja sus previsiones de crecimiento del PIB de la eurozona al 2,8 % para este año Leer la noticia completa"
+    },
+    {
+      "titulo": "Análisis de la BBC: la derrota de Trump por la publicación de más archivos de Epstein anticipa la guerra que le espera con el nuevo Congreso",
+      "enlace": "https://www.bbc.com/mundo/articles/cmq5vvyx304lo?at_medium=RSS&at_campaign=rss",
+      "fuente": "BBC Mundo",
+      "fecha": "2026-12-18T18:38:29Z",
+      "resumen": "Puede que el presidente quiera dar por terminado el asunto de los archivos de Epstein, pero los archivos de Epstein no han terminado con él, escribe Anthony Zurcher de la BBC."
+    },
+    {
+      "titulo": "El Gobierno envía 2.200 páginas de información al PP pero no les desvela si indulta o no este lunes al ex fiscal general",
+      "enlace": "https://www.elmundo.es/espana/2026/12/18/6b25726fe9cf4a52798b4587.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-18T18:06:58Z",
+      "resumen": "La portavoz del Ejecutivo, Elma Saiz, sigue avalando la tesis de la medida de gracia, al insistir en que siguen considerando inocente a García Ortiz Leer"
     },
     {
       "titulo": "Quiénes son Alexander Granko e Iván Hernández, los militares venezolanos acusados de crímenes de lesa humanidad durante el gobierno de Maduro",
