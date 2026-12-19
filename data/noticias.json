@@ -1,6 +1,13 @@
 {
-  "actualizado": "2026-12-19T10:51:54Z",
+  "actualizado": "2026-12-19T11:28:17Z",
   "noticias": [
+    {
+      "titulo": "Dimite uno de los investigadores principales de Google DeepMind y advierte del riesgo de \"un Chernóbil de la IA\"",
+      "enlace": "https://www.elmundo.es/tecnologia/2026/12/19/6b265e5ce9cf4a2c2b8b4572.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-19T10:48:24Z",
+      "resumen": "Neel Nanda alerta de la extrema competencia en la que han entrado las compañías de IA, que desarrollan la tecnología sin terminar de entenderla Leer"
+    },
     {
       "titulo": "Ucrania - Rusia, última hora de la guerra | Zelenski anuncia nuevas sanciones contra Putin y sus principales aliados en el Kremlin",
       "enlace": "http://www.rtve.es/noticias/20220610/ucrania-rusia-ultima-hora-guerra-zelenski-anuncia-nuevas-sanciones-contra-putin-principales-aliados-kremlin/2372402.shtml",
@@ -37,13 +44,6 @@
       "resumen": "El rey Carlos III pide explicaciones al primer ministro acerca de una serie de cuestiones concretas que afectan a una reforma de la Constitución no escrita que tiene el Reino Unido Leer"
     },
     {
-      "titulo": "Puigdemont deja el Parlament para volcarse en rearmar el movimiento independentista",
-      "enlace": "https://www.elmundo.es/cataluna/2026/12/19/6b257b7421efa04b4f8b45ee.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-19T01:07:33Z",
-      "resumen": "Se propone reivindicar su figura de ex president, confrontar al Gobierno de PP y Vox, y desgastar a Illa y Orriols para recuperar protagonismo Leer"
-    },
-    {
       "titulo": "El descontrol final del gasto del Gobierno de Sánchez aboca a España a un expediente de Bruselas en 2027",
       "enlace": "https://www.elmundo.es/economia/2026/12/18/6b256544e85ece44748b4592.html",
       "fuente": "El Mundo",
@@ -65,25 +65,25 @@
       "resumen": "Los uniformados formaron parte del círculo más cercano tanto del fallecido Hugo Chávez como de Nicolás Maduro."
     },
     {
+      "titulo": "Una \"Cenicienta de la vida real\": la chica pobre de Gales que se convirtió en una princesa nórdica",
+      "enlace": "https://www.bbc.com/mundo/articles/c6wy9053g2wyo?at_medium=RSS&at_campaign=rss",
+      "fuente": "BBC Mundo",
+      "fecha": "2026-12-19T10:59:08Z",
+      "resumen": "En Suecia, la recuerdan con cariño como la abuela de la nación. En su tierra natal, pocos han oído hablar de ella. ¿Cómo pasó de ser vivir en la pobreza a un palacio real?"
+    },
+    {
+      "titulo": "Las hijas de Zapatero cobraron facturas de 15.000 euros mensuales de una empresa fantasma hasta días antes de la imputación del ex presidente",
+      "enlace": "https://www.elmundo.es/espana/2026/12/18/6b257ee7e85eceaf4d8b45d2.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-19T10:55:19Z",
+      "resumen": "Envían al juez facturas por 1.081.740€ entre 2020 y 2026 de las firmas que habrían pagado comisiones por el rescate de Plus Ultra Leer"
+    },
+    {
       "titulo": "\"Es casi como una obsesión\": julmust, el refresco navideño sueco que rivaliza con Coca-Cola",
       "enlace": "https://www.bbc.com/mundo/articles/c6lyw041y30zo?at_medium=RSS&at_campaign=rss",
       "fuente": "BBC Mundo",
       "fecha": "2026-12-19T10:04:50Z",
       "resumen": "Solo tres personas conocen su receta secreta, pero casi toda la nación la consume. ¿Qué hace del julmust un elemento indispensable de la Navidad sueca?"
-    },
-    {
-      "titulo": "Vecinos y ecologistas protestan este domingo contra el plan para reducir la protección de la Casa de Campo: \"Se podría edificar alrededor\"",
-      "enlace": "https://www.elmundo.es/madrid/2026/12/19/6b252237e9cf4a511f8b45ab.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-19T09:24:07Z",
-      "resumen": "La Comunidad de Madrid, sin embargo, ha anunciado la ampliación de su entorno de protección y subraya que la decisión supone no solo mantener el perímetro original, sino también extenderlo Leer"
-    },
-    {
-      "titulo": "Qué es la singularidad de la IA, el momento en el que las máquinas serán más inteligentes que los humanos (y cómo sabremos si hemos llegado a ella)",
-      "enlace": "https://www.bbc.com/mundo/articles/cmd911z8ye2vo?at_medium=RSS&at_campaign=rss",
-      "fuente": "BBC Mundo",
-      "fecha": "2026-12-19T05:00:42Z",
-      "resumen": "La posibilidad de que las máquinas desarrollen por sí solas otras cada vez más inteligentes plantea grandes oportunidades y riesgos para el futuro de la humanidad."
     }
   ]
 }
