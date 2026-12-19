@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-19T19:52:01Z",
+  "actualizado": "2026-12-19T20:28:56Z",
   "noticias": [
     {
       "titulo": "Ucrania - Rusia, última hora de la guerra | Zelenski anuncia nuevas sanciones contra Putin y sus principales aliados en el Kremlin",
@@ -40,8 +40,15 @@
       "titulo": "Restablecida la alta velocidad Madrid-Andalucía tras un corte por la caída de un árbol sobre una catenaria debido al temporal Diane",
       "enlace": "https://www.elmundo.es/economia/2026/12/19/6b26af43e85ece725b8b45ab.html",
       "fuente": "El Mundo",
-      "fecha": "2026-12-19T19:34:37Z",
+      "fecha": "2026-12-19T19:55:29Z",
       "resumen": "Están afectados los trenes de Larga Distancia Alta Velocidad y Media Distancia Alta Velocidad que conectan Madrid con Puertollano y Andalucía Leer"
+    },
+    {
+      "titulo": "Estados Unidos concluye que la Inteligencia rusa fue responsable de las explosiones en Serbia, según 'The New York Times'",
+      "enlace": "https://www.elmundo.es/internacional/2026/12/19/6b26dc6a21efa0e1678b457a.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-19T19:50:58Z",
+      "resumen": "Las detonaciones del pasado 12 de diciembre arrasaron una fábrica de explosivos militares y causaron más de 1.700 heridos, lo que llevó a Belgrado a solicitar asistencia a la Unión Europea Leer"
     },
     {
       "titulo": "Pañolada, siete derrotas seguidas y otro entrenador en el alambre: la enésima crisis del Barça",
@@ -49,20 +56,6 @@
       "fuente": "El Mundo",
       "fecha": "2026-12-19T17:34:26Z",
       "resumen": "Los azulgrana, que esta temporada se renovaron con 13 fichajes y Sekulic en el banquillo, andan en caída libre en Europa. Este domingo visitan en ACB a un Bilbao al alza. \"Lograremos salir adelante\" Leer"
-    },
-    {
-      "titulo": "La policía británica busca a ocho adolescentes tunecinos desaparecidos durante un viaje escolar",
-      "enlace": "https://www.elmundo.es/internacional/2026/12/19/6b26be77e4d4d8b4448b45ab.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-19T17:28:52Z",
-      "resumen": "Según el Daily Mail cuatro de los niños acudieron a un centro de inmigración para solicitar asilo, aunque las autoridades no lo han confirmado. Leer"
-    },
-    {
-      "titulo": "\"A los 12 años atrapé con mis manos una boa y ahora gente de todo Puerto Rico me pide ayuda para cazar serpientes\"",
-      "enlace": "https://www.bbc.com/mundo/articles/cr742w1zjyw8o?at_medium=RSS&at_campaign=rss",
-      "fuente": "BBC Mundo",
-      "fecha": "2026-12-19T14:01:56Z",
-      "resumen": "De niño solitario y apasionado por la naturaleza a fenómeno en las redes, Gongo convirtió su pasión más insólita en una misión."
     },
     {
       "titulo": "Quiénes son Alexander Granko e Iván Hernández, los militares venezolanos acusados de crímenes de lesa humanidad durante el gobierno de Maduro",
@@ -84,6 +77,13 @@
       "fuente": "BBC Mundo",
       "fecha": "2026-12-15T13:40:47Z",
       "resumen": "La deuda pública alcanzó un máximo en 35 años que ha encendido alertas sobre qué puede pasar en el futuro si el endeudamiento continúa creciendo."
+    },
+    {
+      "titulo": "Análisis de la BBC: la derrota de Trump por la publicación de más archivos de Epstein anticipa la guerra que le espera con el nuevo Congreso",
+      "enlace": "https://www.bbc.com/mundo/articles/cmq5vvyx304lo?at_medium=RSS&at_campaign=rss",
+      "fuente": "BBC Mundo",
+      "fecha": "2026-12-18T18:38:29Z",
+      "resumen": "Puede que el presidente quiera dar por terminado el asunto de los archivos de Epstein, pero los archivos de Epstein no han terminado con él, escribe Anthony Zurcher de la BBC."
     }
   ]
 }
