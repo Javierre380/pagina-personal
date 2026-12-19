@@ -1,13 +1,6 @@
 {
-  "actualizado": "2026-12-19T11:28:17Z",
+  "actualizado": "2026-12-19T12:09:30Z",
   "noticias": [
-    {
-      "titulo": "Dimite uno de los investigadores principales de Google DeepMind y advierte del riesgo de \"un Chernóbil de la IA\"",
-      "enlace": "https://www.elmundo.es/tecnologia/2026/12/19/6b265e5ce9cf4a2c2b8b4572.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-19T10:48:24Z",
-      "resumen": "Neel Nanda alerta de la extrema competencia en la que han entrado las compañías de IA, que desarrollan la tecnología sin terminar de entenderla Leer"
-    },
     {
       "titulo": "Ucrania - Rusia, última hora de la guerra | Zelenski anuncia nuevas sanciones contra Putin y sus principales aliados en el Kremlin",
       "enlace": "http://www.rtve.es/noticias/20220610/ucrania-rusia-ultima-hora-guerra-zelenski-anuncia-nuevas-sanciones-contra-putin-principales-aliados-kremlin/2372402.shtml",
@@ -77,6 +70,13 @@
       "fuente": "El Mundo",
       "fecha": "2026-12-19T10:55:19Z",
       "resumen": "Envían al juez facturas por 1.081.740€ entre 2020 y 2026 de las firmas que habrían pagado comisiones por el rescate de Plus Ultra Leer"
+    },
+    {
+      "titulo": "Uno de los investigadores principales de la inteligencia artificial de Google dimite y revela su temor a \"un Chernóbil de IA\"",
+      "enlace": "https://www.elmundo.es/tecnologia/2026/12/19/6b265e5ce9cf4a2c2b8b4572.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-19T10:48:24Z",
+      "resumen": "Neel Nanda deja DeepMind y advierte de la extrema competencia en la que han entrado las compañías del sector, que desarrollan la tecnología sin terminar de entenderla Leer"
     },
     {
       "titulo": "\"Es casi como una obsesión\": julmust, el refresco navideño sueco que rivaliza con Coca-Cola",
