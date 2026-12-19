@@ -1,12 +1,33 @@
 {
-  "actualizado": "2026-12-19T01:49:39Z",
+  "actualizado": "2026-12-19T02:39:49Z",
   "noticias": [
     {
-      "titulo": "Máxima alerta policial en Francia ante el temor a una \"insurrección\" popular el sábado",
-      "enlace": "https://www.elmundo.es/internacional/2026/12/18/6b2538dffc6c83912b8b4573.html",
+      "titulo": "Guerra entre Buckingham y Downing Street por la abolición de la Cámara de los Lores",
+      "enlace": "https://www.elmundo.es/internacional/2026/12/19/6b257fa521efa0e90c8b45e1.html",
       "fuente": "El Mundo",
-      "fecha": "2026-12-18T13:46:14Z",
-      "resumen": "Ante las manifestaciones previstas, el Gobierno prepara un despliegue policial de 70.000 agentes Leer"
+      "fecha": "2026-12-19T01:30:45Z",
+      "resumen": "El rey Carlos III pide explicaciones al primer ministro acerca de una serie de cuestiones concretas que afectan a una reforma de la Constitución no escrita que tiene el Reino Unido Leer"
+    },
+    {
+      "titulo": "Puigdemont deja el Parlament para volcarse en rearmar el movimiento independentista",
+      "enlace": "https://www.elmundo.es/cataluna/2026/12/19/6b257b7421efa04b4f8b45ee.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-19T01:07:33Z",
+      "resumen": "Se propone reivindicar su figura de ex president, confrontar al Gobierno de PP y Vox, y desgastar a Illa y Orriols para recuperar protagonismo Leer"
+    },
+    {
+      "titulo": "El descontrol final del gasto del Gobierno de Sánchez aboca a España a un expediente de Bruselas en 2027",
+      "enlace": "https://www.elmundo.es/economia/2026/12/18/6b256544e85ece44748b4592.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-18T21:53:14Z",
+      "resumen": "El Banco de España revisa al alza tres veces un año su estimación de déficit público y la AIReF proyecta un incumplimiento amplio de la regla de gasto Leer"
+    },
+    {
+      "titulo": "La ola de ciberataques pilla al Gobierno con una Ley de Ciberseguridad que lleva dos años en un cajón y un expediente abierto por la Comisión Europea",
+      "enlace": "https://www.elmundo.es/economia/empresas/2026/12/18/6b256e4afdddff6d608b4585.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-18T21:52:53Z",
+      "resumen": "Los ciberatacantes entraron en el Ministerio de Interior con el objetivo de atacar la sede del Centro Nacional de Protección de Infraestructuras Críticas Leer"
     },
     {
       "titulo": "Ucrania - Rusia, última hora de la guerra | Zelenski anuncia nuevas sanciones contra Putin y sus principales aliados en el Kremlin",
@@ -44,25 +65,11 @@
       "resumen": "Puede que el presidente quiera dar por terminado el asunto de los archivos de Epstein, pero los archivos de Epstein no han terminado con él, escribe Anthony Zurcher de la BBC."
     },
     {
-      "titulo": "El Gobierno envía 2.200 páginas de información al PP pero no les desvela si indulta o no este lunes al ex fiscal general",
-      "enlace": "https://www.elmundo.es/espana/2026/12/18/6b25726fe9cf4a52798b4587.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-18T18:06:58Z",
-      "resumen": "La portavoz del Ejecutivo, Elma Saiz, sigue avalando la tesis de la medida de gracia, al insistir en que siguen considerando inocente a García Ortiz Leer"
-    },
-    {
       "titulo": "Quiénes son Alexander Granko e Iván Hernández, los militares venezolanos acusados de crímenes de lesa humanidad durante el gobierno de Maduro",
       "enlace": "https://www.bbc.com/mundo/articles/c6y8084x4p7xo?at_medium=RSS&at_campaign=rss",
       "fuente": "BBC Mundo",
       "fecha": "2026-12-18T17:38:08Z",
       "resumen": "Los uniformados formaron parte del círculo más cercano tanto del fallecido Hugo Chávez como de Nicolás Maduro."
-    },
-    {
-      "titulo": "Carrefour retira lotes de pollo a las 5 pimientas por sospecha de tener semillas tóxicas",
-      "enlace": "https://www.elmundo.es/economia/empresas/2026/12/18/6b253700fc6c83565b8b4576.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-18T13:37:57Z",
-      "resumen": "Se trata de las mismas semillas que han activado otra alerta al detectarse en patés de varias marcas vendidos en España, Andorra, Dinamarca, Alemania y Portugal Leer"
     },
     {
       "titulo": "Condenan a prisión a 7 bomberos y funcionarios forestales por los incendios que dejaron más de 130 muertos en Chile en 2024",
@@ -77,13 +84,6 @@
       "fuente": "BBC Mundo",
       "fecha": "2026-12-18T22:39:19Z",
       "resumen": "Mangione fue condenado este viernes a más de 35 años de prisión por asesinar a tiros a Brian Thompson, director ejecutivo de UnitedHealthcare, la mayor aseguradora de salud de EE.UU."
-    },
-    {
-      "titulo": "Luigi Mangione, condenado a 35 años por los cargos federales por el asesinato del consejero delegado de UnitedHealthcare",
-      "enlace": "https://www.elmundo.es/internacional/2026/12/18/6b256ba8fc6c8300448b456d.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-18T21:30:42Z",
-      "resumen": "El joven de 28 años que disparó hace dos al ejecutivo sanitario ya había reconocido su culpabilidad por acoso, pero el juicio estatal por el crimen, con acusaciones de asesinato y riesgo de perpetua, se celebrará en febrero Leer"
     }
   ]
 }
