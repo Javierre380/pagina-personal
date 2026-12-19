@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-19T22:27:12Z",
+  "actualizado": "2026-12-19T23:06:52Z",
   "noticias": [
     {
       "titulo": "Netanyahu promete ante miles de seguidores luchar \"en las calles y en todas partes\" hasta derribar a Eisenkot y sus seguidores asedian al presidente del Parlamento",
@@ -44,6 +44,13 @@
       "resumen": "El 'president' amaga con lanzar a la \"sociedad civil catalana\" contra el eventual Gobierno de PP y Vox Leer"
     },
     {
+      "titulo": "Rumania acusa a Rusia de atacar tres buques de carga en aguas territoriales de ese país miembro de la OTAN",
+      "enlace": "https://www.bbc.com/mundo/articles/c6pw4wezp1zjo?at_medium=RSS&at_campaign=rss",
+      "fuente": "BBC Mundo",
+      "fecha": "2026-12-19T22:57:37Z",
+      "resumen": "En Europa ha crecido la preocupación por las medidas rusas contra los países que apoyan a Ucrania."
+    },
+    {
       "titulo": "El Barça, contra viento y marea",
       "enlace": "https://www.elmundo.es/deportes/futbol/primera-division/2026/12/19/6b26f3fafc6c83010f8b4575.html",
       "fuente": "El Mundo",
@@ -77,13 +84,6 @@
       "fuente": "BBC Mundo",
       "fecha": "2026-12-15T13:40:47Z",
       "resumen": "La deuda pública alcanzó un máximo en 35 años que ha encendido alertas sobre qué puede pasar en el futuro si el endeudamiento continúa creciendo."
-    },
-    {
-      "titulo": "Análisis de la BBC: la derrota de Trump por la publicación de más archivos de Epstein anticipa la guerra que le espera con el nuevo Congreso",
-      "enlace": "https://www.bbc.com/mundo/articles/cmq5vvyx304lo?at_medium=RSS&at_campaign=rss",
-      "fuente": "BBC Mundo",
-      "fecha": "2026-12-18T18:38:29Z",
-      "resumen": "Puede que el presidente quiera dar por terminado el asunto de los archivos de Epstein, pero los archivos de Epstein no han terminado con él, escribe Anthony Zurcher de la BBC."
     }
   ]
 }
