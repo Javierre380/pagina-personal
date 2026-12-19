@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-19T05:38:38Z",
+  "actualizado": "2026-12-19T07:15:50Z",
   "noticias": [
     {
       "titulo": "Guerra entre Buckingham y Downing Street por la abolición de la Cámara de los Lores",
@@ -7,13 +7,6 @@
       "fuente": "El Mundo",
       "fecha": "2026-12-19T01:30:45Z",
       "resumen": "El rey Carlos III pide explicaciones al primer ministro acerca de una serie de cuestiones concretas que afectan a una reforma de la Constitución no escrita que tiene el Reino Unido Leer"
-    },
-    {
-      "titulo": "Puigdemont deja el Parlament para volcarse en rearmar el movimiento independentista",
-      "enlace": "https://www.elmundo.es/cataluna/2026/12/19/6b257b7421efa04b4f8b45ee.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-19T01:07:33Z",
-      "resumen": "Se propone reivindicar su figura de ex president, confrontar al Gobierno de PP y Vox, y desgastar a Illa y Orriols para recuperar protagonismo Leer"
     },
     {
       "titulo": "Ucrania - Rusia, última hora de la guerra | Zelenski anuncia nuevas sanciones contra Putin y sus principales aliados en el Kremlin",
@@ -42,6 +35,13 @@
       "fuente": "RTVE",
       "fecha": "2022-06-09T12:55:00Z",
       "resumen": "El Banco Central Europeo adapta su política monetaria por el incremento de la inflación y la guerra en Ucrania Rebaja sus previsiones de crecimiento del PIB de la eurozona al 2,8 % para este año Leer la noticia completa"
+    },
+    {
+      "titulo": "Puigdemont deja el Parlament para volcarse en rearmar el movimiento independentista",
+      "enlace": "https://www.elmundo.es/cataluna/2026/12/19/6b257b7421efa04b4f8b45ee.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-19T01:07:33Z",
+      "resumen": "Se propone reivindicar su figura de ex president, confrontar al Gobierno de PP y Vox, y desgastar a Illa y Orriols para recuperar protagonismo Leer"
     },
     {
       "titulo": "El descontrol final del gasto del Gobierno de Sánchez aboca a España a un expediente de Bruselas en 2027",
@@ -79,11 +79,11 @@
       "resumen": "La posibilidad de que las máquinas desarrollen por sí solas otras cada vez más inteligentes plantea grandes oportunidades y riesgos para el futuro de la humanidad."
     },
     {
-      "titulo": "Condenan a prisión a 7 bomberos y funcionarios forestales por los incendios que dejaron más de 130 muertos en Chile en 2024",
-      "enlace": "https://www.bbc.com/mundo/articles/cxp808y98y8vo?at_medium=RSS&at_campaign=rss",
+      "titulo": "\"Un chico de 14 años mató a mi hija en su escuela y fue absuelto. Ahora lucho por conseguir justicia\"",
+      "enlace": "https://www.bbc.com/mundo/articles/cqgm3020y14do?at_medium=RSS&at_campaign=rss",
       "fuente": "BBC Mundo",
-      "fecha": "2026-12-19T00:46:18Z",
-      "resumen": "Las penas determinadas por la justicia chilena son de entre 20 y 38 años de prisión para cada uno de los condenados."
+      "fecha": "2026-12-16T17:32:16Z",
+      "resumen": "Aapple Wong, la madre de la adolescente asesinada, ha demandado al niño, a sus padres, a los funcionarios escolares y al gobierno malasio."
     }
   ]
 }
