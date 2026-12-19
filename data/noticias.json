@@ -1,6 +1,13 @@
 {
-  "actualizado": "2026-12-19T12:09:30Z",
+  "actualizado": "2026-12-19T13:10:00Z",
   "noticias": [
+    {
+      "titulo": "La Operación Navidad de la DGT arranca con nuevas normas y... sin helicópteros en el aire",
+      "enlace": "https://www.elmundo.es/motor/2026/12/19/6b26751ae85ece92388b4596.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-19T12:46:41Z",
+      "resumen": "En carretera, los principales cambios se refieren al uso de los carriles en autovía y autopista cuando viene un vehículo de emergencia o cuando la nieve dificulta la circulación. Leer"
+    },
     {
       "titulo": "Ucrania - Rusia, última hora de la guerra | Zelenski anuncia nuevas sanciones contra Putin y sus principales aliados en el Kremlin",
       "enlace": "http://www.rtve.es/noticias/20220610/ucrania-rusia-ultima-hora-guerra-zelenski-anuncia-nuevas-sanciones-contra-putin-principales-aliados-kremlin/2372402.shtml",
@@ -37,11 +44,11 @@
       "resumen": "El rey Carlos III pide explicaciones al primer ministro acerca de una serie de cuestiones concretas que afectan a una reforma de la Constitución no escrita que tiene el Reino Unido Leer"
     },
     {
-      "titulo": "El descontrol final del gasto del Gobierno de Sánchez aboca a España a un expediente de Bruselas en 2027",
-      "enlace": "https://www.elmundo.es/economia/2026/12/18/6b256544e85ece44748b4592.html",
+      "titulo": "El ciberataque masivo al sector público español continúa con una intrusión en Red.es",
+      "enlace": "https://www.elmundo.es/economia/empresas/2026/12/19/6b267a83fdddff30518b45a9.html",
       "fuente": "El Mundo",
-      "fecha": "2026-12-18T21:53:14Z",
-      "resumen": "El Banco de España revisa al alza tres veces un año su estimación de déficit público y la AIReF proyecta un incumplimiento amplio de la regla de gasto Leer"
+      "fecha": "2026-12-19T13:01:58Z",
+      "resumen": "Es otro ataque al Ministerio de Óscar López, donde comenzó la infiltración de los últimos días Leer"
     },
     {
       "titulo": "Análisis de la BBC: la derrota de Trump por la publicación de más archivos de Epstein anticipa la guerra que le espera con el nuevo Congreso",
@@ -49,6 +56,13 @@
       "fuente": "BBC Mundo",
       "fecha": "2026-12-18T18:38:29Z",
       "resumen": "Puede que el presidente quiera dar por terminado el asunto de los archivos de Epstein, pero los archivos de Epstein no han terminado con él, escribe Anthony Zurcher de la BBC."
+    },
+    {
+      "titulo": "Cómo fueron aniquilados los selk'nam de Tierra del Fuego (y la lucha de sus descendientes para que Chile reconociera que todavía existen)",
+      "enlace": "https://www.bbc.com/mundo/articles/c6d0199jpnldo?at_medium=RSS&at_campaign=rss",
+      "fuente": "BBC Mundo",
+      "fecha": "2026-12-19T12:08:00Z",
+      "resumen": "Hema'ny Molina descubrió que el abuelo que hablaba con los árboles era un niño shelknam arrancado de su tierra, y dedicó décadas a demostrarle a Chile que su pueblo seguía vivo."
     },
     {
       "titulo": "Quiénes son Alexander Granko e Iván Hernández, los militares venezolanos acusados de crímenes de lesa humanidad durante el gobierno de Maduro",
@@ -70,20 +84,6 @@
       "fuente": "El Mundo",
       "fecha": "2026-12-19T10:55:19Z",
       "resumen": "Envían al juez facturas por 1.081.740€ entre 2020 y 2026 de las firmas que habrían pagado comisiones por el rescate de Plus Ultra Leer"
-    },
-    {
-      "titulo": "Uno de los investigadores principales de la inteligencia artificial de Google dimite y revela su temor a \"un Chernóbil de IA\"",
-      "enlace": "https://www.elmundo.es/tecnologia/2026/12/19/6b265e5ce9cf4a2c2b8b4572.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-19T10:48:24Z",
-      "resumen": "Neel Nanda deja DeepMind y advierte de la extrema competencia en la que han entrado las compañías del sector, que desarrollan la tecnología sin terminar de entenderla Leer"
-    },
-    {
-      "titulo": "\"Es casi como una obsesión\": julmust, el refresco navideño sueco que rivaliza con Coca-Cola",
-      "enlace": "https://www.bbc.com/mundo/articles/c6lyw041y30zo?at_medium=RSS&at_campaign=rss",
-      "fuente": "BBC Mundo",
-      "fecha": "2026-12-19T10:04:50Z",
-      "resumen": "Solo tres personas conocen su receta secreta, pero casi toda la nación la consume. ¿Qué hace del julmust un elemento indispensable de la Navidad sueca?"
     }
   ]
 }
