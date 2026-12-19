@@ -1,6 +1,13 @@
 {
-  "actualizado": "2026-12-19T21:08:23Z",
+  "actualizado": "2026-12-19T22:27:12Z",
   "noticias": [
+    {
+      "titulo": "Netanyahu promete ante miles de seguidores luchar \"en las calles y en todas partes\" hasta derribar a Eisenkot y sus seguidores asedian al presidente del Parlamento",
+      "enlace": "https://www.elmundo.es/internacional/2026/12/19/6b270074e85ece64068b458b.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-19T22:10:13Z",
+      "resumen": "Seis policías resultan heridos en Tel Aviv durante el segundo sábado seguido de disturbios contra nuevo el Gobierno. El ex primer ministro dice que el Ejecutivo se apoya en \"partidarios del terrorismo\" Leer"
+    },
     {
       "titulo": "Ucrania - Rusia, última hora de la guerra | Zelenski anuncia nuevas sanciones contra Putin y sus principales aliados en el Kremlin",
       "enlace": "http://www.rtve.es/noticias/20220610/ucrania-rusia-ultima-hora-guerra-zelenski-anuncia-nuevas-sanciones-contra-putin-principales-aliados-kremlin/2372402.shtml",
@@ -37,25 +44,18 @@
       "resumen": "El 'president' amaga con lanzar a la \"sociedad civil catalana\" contra el eventual Gobierno de PP y Vox Leer"
     },
     {
+      "titulo": "El Barça, contra viento y marea",
+      "enlace": "https://www.elmundo.es/deportes/futbol/primera-division/2026/12/19/6b26f3fafc6c83010f8b4575.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-19T22:02:50Z",
+      "resumen": "El líder se impone a la Real con dos goles más de Raphinha y otro de Cancelo pese a jugar muchos minutos con 10 por la expulsión de Gerard Martín. Lesión de Joan García Leer"
+    },
+    {
       "titulo": "Estados Unidos atribuye al espionaje ruso las explosiones que arrasaron la fábrica de TNT en Serbia",
       "enlace": "https://www.elmundo.es/internacional/2026/12/19/6b26dc6a21efa0e1678b457a.html",
       "fuente": "El Mundo",
       "fecha": "2026-12-19T20:52:49Z",
       "resumen": "El GRU habría destruido una de las mayores fábricas de explosivos de Europa, atacando en un país que suministra munición a Ucrania a través de intermediarios Leer"
-    },
-    {
-      "titulo": "El Spotify Camp Nou recibe a Carles Puigdemont al son de 'El Cant de la Senyera'",
-      "enlace": "https://www.elmundo.es/deportes/futbol/primera-division/2026/12/19/6b26e920e4d4d886498b45a1.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-19T20:31:50Z",
-      "resumen": "El estadio guardó un minuto de silencio en memoria de Pasqual Maragall Leer"
-    },
-    {
-      "titulo": "Restablecida la alta velocidad Madrid-Andalucía tras un corte por la caída de un árbol sobre una catenaria debido al temporal Diane",
-      "enlace": "https://www.elmundo.es/economia/2026/12/19/6b26af43e85ece725b8b45ab.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-19T19:55:29Z",
-      "resumen": "Están afectados los trenes de Larga Distancia Alta Velocidad y Media Distancia Alta Velocidad que conectan Madrid con Puertollano y Andalucía Leer"
     },
     {
       "titulo": "Quiénes son Alexander Granko e Iván Hernández, los militares venezolanos acusados de crímenes de lesa humanidad durante el gobierno de Maduro",
