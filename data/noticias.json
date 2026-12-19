@@ -1,13 +1,6 @@
 {
-  "actualizado": "2026-12-19T18:32:47Z",
+  "actualizado": "2026-12-19T19:18:27Z",
   "noticias": [
-    {
-      "titulo": "Illa ya amenaza a Feijóo: \"Si no respeta a Cataluña, actuaremos con firmeza para defender el autogobierno\"",
-      "enlace": "https://www.elmundo.es/cataluna/2026/12/19/6b2681f2fc6c8387208b4573.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-19T13:10:17Z",
-      "resumen": "El 'president' amaga con lanzar a la \"sociedad civil catalana\" contra el eventual Gobierno de PP y Vox Leer"
-    },
     {
       "titulo": "Ucrania - Rusia, última hora de la guerra | Zelenski anuncia nuevas sanciones contra Putin y sus principales aliados en el Kremlin",
       "enlace": "http://www.rtve.es/noticias/20220610/ucrania-rusia-ultima-hora-guerra-zelenski-anuncia-nuevas-sanciones-contra-putin-principales-aliados-kremlin/2372402.shtml",
@@ -35,6 +28,13 @@
       "fuente": "RTVE",
       "fecha": "2022-06-09T12:55:00Z",
       "resumen": "El Banco Central Europeo adapta su política monetaria por el incremento de la inflación y la guerra en Ucrania Rebaja sus previsiones de crecimiento del PIB de la eurozona al 2,8 % para este año Leer la noticia completa"
+    },
+    {
+      "titulo": "Illa ya amenaza a Feijóo: \"Si no respeta a Cataluña, actuaremos con firmeza para defender el autogobierno\"",
+      "enlace": "https://www.elmundo.es/cataluna/2026/12/19/6b2681f2fc6c8387208b4573.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-19T13:10:17Z",
+      "resumen": "El 'president' amaga con lanzar a la \"sociedad civil catalana\" contra el eventual Gobierno de PP y Vox Leer"
     },
     {
       "titulo": "Pañolada, siete derrotas seguidas y otro entrenador en el alambre: la enésima crisis del Barça",
@@ -65,13 +65,6 @@
       "resumen": "De niño solitario y apasionado por la naturaleza a fenómeno en las redes, Gongo convirtió su pasión más insólita en una misión."
     },
     {
-      "titulo": "Análisis de la BBC: la derrota de Trump por la publicación de más archivos de Epstein anticipa la guerra que le espera con el nuevo Congreso",
-      "enlace": "https://www.bbc.com/mundo/articles/cmq5vvyx304lo?at_medium=RSS&at_campaign=rss",
-      "fuente": "BBC Mundo",
-      "fecha": "2026-12-18T18:38:29Z",
-      "resumen": "Puede que el presidente quiera dar por terminado el asunto de los archivos de Epstein, pero los archivos de Epstein no han terminado con él, escribe Anthony Zurcher de la BBC."
-    },
-    {
       "titulo": "Quiénes son Alexander Granko e Iván Hernández, los militares venezolanos acusados de crímenes de lesa humanidad durante el gobierno de Maduro",
       "enlace": "https://www.bbc.com/mundo/articles/c6y8084x4p7xo?at_medium=RSS&at_campaign=rss",
       "fuente": "BBC Mundo",
@@ -84,6 +77,13 @@
       "fuente": "BBC Mundo",
       "fecha": "2026-12-16T19:52:10Z",
       "resumen": "Argentina entró oficialmente en recesión técnica en el segundo trimestre de 2026, según los datos oficiales divulgados este miércoles. ¿Qué está pasando con la economía del país y cuál es la perspectiva para 2027?"
+    },
+    {
+      "titulo": "Por qué la deuda de México alcanzó su mayor nivel en décadas y cómo se compara con otros países de América Latina",
+      "enlace": "https://www.bbc.com/mundo/articles/cq0k6lx8nl1ro?at_medium=RSS&at_campaign=rss",
+      "fuente": "BBC Mundo",
+      "fecha": "2026-12-15T13:40:47Z",
+      "resumen": "La deuda pública alcanzó un máximo en 35 años que ha encendido alertas sobre qué puede pasar en el futuro si el endeudamiento continúa creciendo."
     }
   ]
 }
