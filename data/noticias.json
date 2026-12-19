@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-19T02:39:49Z",
+  "actualizado": "2026-12-19T04:19:02Z",
   "noticias": [
     {
       "titulo": "Guerra entre Buckingham y Downing Street por la abolición de la Cámara de los Lores",
@@ -14,20 +14,6 @@
       "fuente": "El Mundo",
       "fecha": "2026-12-19T01:07:33Z",
       "resumen": "Se propone reivindicar su figura de ex president, confrontar al Gobierno de PP y Vox, y desgastar a Illa y Orriols para recuperar protagonismo Leer"
-    },
-    {
-      "titulo": "El descontrol final del gasto del Gobierno de Sánchez aboca a España a un expediente de Bruselas en 2027",
-      "enlace": "https://www.elmundo.es/economia/2026/12/18/6b256544e85ece44748b4592.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-18T21:53:14Z",
-      "resumen": "El Banco de España revisa al alza tres veces un año su estimación de déficit público y la AIReF proyecta un incumplimiento amplio de la regla de gasto Leer"
-    },
-    {
-      "titulo": "La ola de ciberataques pilla al Gobierno con una Ley de Ciberseguridad que lleva dos años en un cajón y un expediente abierto por la Comisión Europea",
-      "enlace": "https://www.elmundo.es/economia/empresas/2026/12/18/6b256e4afdddff6d608b4585.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-18T21:52:53Z",
-      "resumen": "Los ciberatacantes entraron en el Ministerio de Interior con el objetivo de atacar la sede del Centro Nacional de Protección de Infraestructuras Críticas Leer"
     },
     {
       "titulo": "Ucrania - Rusia, última hora de la guerra | Zelenski anuncia nuevas sanciones contra Putin y sus principales aliados en el Kremlin",
@@ -56,6 +42,20 @@
       "fuente": "RTVE",
       "fecha": "2022-06-09T12:55:00Z",
       "resumen": "El Banco Central Europeo adapta su política monetaria por el incremento de la inflación y la guerra en Ucrania Rebaja sus previsiones de crecimiento del PIB de la eurozona al 2,8 % para este año Leer la noticia completa"
+    },
+    {
+      "titulo": "El descontrol final del gasto del Gobierno de Sánchez aboca a España a un expediente de Bruselas en 2027",
+      "enlace": "https://www.elmundo.es/economia/2026/12/18/6b256544e85ece44748b4592.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-18T21:53:14Z",
+      "resumen": "El Banco de España revisa al alza tres veces un año su estimación de déficit público y la AIReF proyecta un incumplimiento amplio de la regla de gasto Leer"
+    },
+    {
+      "titulo": "La ola de ciberataques pilla al Gobierno con una Ley de Ciberseguridad que lleva dos años en un cajón y un expediente abierto por la Comisión Europea",
+      "enlace": "https://www.elmundo.es/economia/empresas/2026/12/18/6b256e4afdddff6d608b4585.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-18T21:52:53Z",
+      "resumen": "Los ciberatacantes entraron en el Ministerio de Interior con el objetivo de atacar la sede del Centro Nacional de Protección de Infraestructuras Críticas Leer"
     },
     {
       "titulo": "Análisis de la BBC: la derrota de Trump por la publicación de más archivos de Epstein anticipa la guerra que le espera con el nuevo Congreso",
