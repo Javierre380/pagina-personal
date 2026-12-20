@@ -1,19 +1,19 @@
 {
-  "actualizado": "2026-12-20T21:14:21Z",
+  "actualizado": "2026-12-20T23:00:56Z",
   "noticias": [
+    {
+      "titulo": "El PP afirma que el PSOE se marcha del Gobierno \"indultando delincuentes\"",
+      "enlace": "https://www.elmundo.es/espana/2026/12/20/6b28544e21efa08d6f8b4578.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-20T22:31:12Z",
+      "resumen": "\"PSOE que se queda está tan corrompido como el PSOE que se va\", señalan desde Génova Leer"
+    },
     {
       "titulo": "El Gobierno indultará este lunes a su fiscal general del Estado como último acto de la 'era Sánchez'",
       "enlace": "https://www.elmundo.es/espana/2026/12/20/6b27c266e4d4d810708b456f.html",
       "fuente": "El Mundo",
       "fecha": "2026-12-20T20:49:26Z",
       "resumen": "Se trata de una \"decisión política\" con la que restaurar la honorabilidad de Álvaro García Ortiz pero sin ninguna consecuencia práctica Leer"
-    },
-    {
-      "titulo": "El PP reduce a \"24 páginas y un Excel\" el \"conocimiento\" aportado en el traspaso de poderes y el Gobierno responde: \"Es exactamente lo que solicitaron\"",
-      "enlace": "https://www.elmundo.es/espana/2026/12/20/6b27ff38e85ece6a588b4595.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-20T16:37:53Z",
-      "resumen": "Vox lo califica de \"tomadura de pelo\" / En Génova y Bambú protestan por la ausencia de información sobre la posible concesión del indulto al ex fiscal general Leer"
     },
     {
       "titulo": "Ucrania - Rusia, última hora de la guerra | Zelenski anuncia nuevas sanciones contra Putin y sus principales aliados en el Kremlin",
@@ -44,6 +44,13 @@
       "resumen": "El Banco Central Europeo adapta su política monetaria por el incremento de la inflación y la guerra en Ucrania Rebaja sus previsiones de crecimiento del PIB de la eurozona al 2,8 % para este año Leer la noticia completa"
     },
     {
+      "titulo": "El PP reduce a \"24 páginas y un Excel\" el \"conocimiento\" aportado en el traspaso de poderes y el Gobierno responde: \"Es exactamente lo que solicitaron\"",
+      "enlace": "https://www.elmundo.es/espana/2026/12/20/6b27ff38e85ece6a588b4595.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-20T16:37:53Z",
+      "resumen": "Vox lo califica de \"tomadura de pelo\" / En Génova y Bambú protestan por la ausencia de información sobre la posible concesión del indulto al ex fiscal general Leer"
+    },
+    {
       "titulo": "Violencia y decenas de heridos en protestas contra el nuevo gobierno en Israel convocadas por Netanyahu",
       "enlace": "https://www.bbc.com/mundo/articles/ck1ll542jv61o?at_medium=RSS&at_campaign=rss",
       "fuente": "BBC Mundo",
@@ -51,18 +58,11 @@
       "resumen": "Las protestas han sido lideradas por el ex primer ministro Benjamin Netanyahu, quien pide el fin de la actual coalición."
     },
     {
-      "titulo": "Un montañero de 27 años, periodista en prácticas, muere en La Pedriza al caer varios metros por el fuerte viento",
-      "enlace": "https://www.elmundo.es/madrid/2026/12/20/6b282804fc6c83be538b4570.html",
+      "titulo": "Mbappé gobierna Riazor y el Madrid, con Vinicius suplente, despide 2026 a ocho puntos del Barça",
+      "enlace": "https://www.elmundo.es/deportes/futbol/primera-division/2026/12/20/6b28525a21efa0e1678b459f.html",
       "fuente": "El Mundo",
-      "fecha": "2026-12-20T20:05:08Z",
-      "resumen": "El fallecido es Juan Molina Sebastián, periodista en prácticas de 'El País' e ingeniero medioambiental Leer"
-    },
-    {
-      "titulo": "El Manchester United toca fondo: colista en Navidad por primera vez en 90 años",
-      "enlace": "https://www.elmundo.es/deportes/futbol/premier-league/2026/12/20/6b2823d221efa031258b458e.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-20T18:55:59Z",
-      "resumen": "El equipo de Mauricio Pochettino cae ante el Arsenal (3-2), líder de la Premier, y acaba la decimosexta jornada en una dramática situación. No desciende desde 1974. Leer"
+      "fecha": "2026-12-20T22:10:40Z",
+      "resumen": "El galo marcó dos goles, el primero de ellos de penalti, en el triunfo madridista ante el Deportivo. Bellingham sentenció el duelo. Los locales, de más a menos. El brasileño entró con el encuentro resuelto. Leer"
     },
     {
       "titulo": "JP Morgan, el magnate que encerró toda una noche a los banqueros más poderosos de Nueva York para salvar a Wall Street",
