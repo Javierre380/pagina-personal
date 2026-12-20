@@ -1,12 +1,26 @@
 {
-  "actualizado": "2026-12-20T23:00:56Z",
+  "actualizado": "2026-12-20T23:57:47Z",
   "noticias": [
+    {
+      "titulo": "El doble reto de Eisenkot: pulso en las calles de Israel y cita con Trump",
+      "enlace": "https://www.elmundo.es/internacional/2026/12/21/6b281b9de85ece341d8b458b.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-20T23:50:41Z",
+      "resumen": "El nuevo 'premier' israelí condena la violencia protagonizada por jóvenes tras la manifestación en Tel Aviv contra su Gobierno y prepara su encuentro con el presidente estadounidense Leer"
+    },
     {
       "titulo": "El PP afirma que el PSOE se marcha del Gobierno \"indultando delincuentes\"",
       "enlace": "https://www.elmundo.es/espana/2026/12/20/6b28544e21efa08d6f8b4578.html",
       "fuente": "El Mundo",
       "fecha": "2026-12-20T22:31:12Z",
       "resumen": "\"PSOE que se queda está tan corrompido como el PSOE que se va\", señalan desde Génova Leer"
+    },
+    {
+      "titulo": "Artex, el agente de IA con el que han atacado a la UE y que podría estar detrás de los últimos hackeos a España",
+      "enlace": "https://www.elmundo.es/economia/empresas/2026/12/20/6b27ace321efa09c318b4577.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-20T22:09:06Z",
+      "resumen": "La UE, el FBI, Google o Microsoft han alertado en las últimas semanas de su uso por parte de criminales Leer"
     },
     {
       "titulo": "El Gobierno indultará este lunes a su fiscal general del Estado como último acto de la 'era Sánchez'",
@@ -44,25 +58,11 @@
       "resumen": "El Banco Central Europeo adapta su política monetaria por el incremento de la inflación y la guerra en Ucrania Rebaja sus previsiones de crecimiento del PIB de la eurozona al 2,8 % para este año Leer la noticia completa"
     },
     {
-      "titulo": "El PP reduce a \"24 páginas y un Excel\" el \"conocimiento\" aportado en el traspaso de poderes y el Gobierno responde: \"Es exactamente lo que solicitaron\"",
-      "enlace": "https://www.elmundo.es/espana/2026/12/20/6b27ff38e85ece6a588b4595.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-20T16:37:53Z",
-      "resumen": "Vox lo califica de \"tomadura de pelo\" / En Génova y Bambú protestan por la ausencia de información sobre la posible concesión del indulto al ex fiscal general Leer"
-    },
-    {
       "titulo": "Violencia y decenas de heridos en protestas contra el nuevo gobierno en Israel convocadas por Netanyahu",
       "enlace": "https://www.bbc.com/mundo/articles/ck1ll542jv61o?at_medium=RSS&at_campaign=rss",
       "fuente": "BBC Mundo",
       "fecha": "2026-12-20T09:51:40Z",
       "resumen": "Las protestas han sido lideradas por el ex primer ministro Benjamin Netanyahu, quien pide el fin de la actual coalición."
-    },
-    {
-      "titulo": "Mbappé gobierna Riazor y el Madrid, con Vinicius suplente, despide 2026 a ocho puntos del Barça",
-      "enlace": "https://www.elmundo.es/deportes/futbol/primera-division/2026/12/20/6b28525a21efa0e1678b459f.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-20T22:10:40Z",
-      "resumen": "El galo marcó dos goles, el primero de ellos de penalti, en el triunfo madridista ante el Deportivo. Bellingham sentenció el duelo. Los locales, de más a menos. El brasileño entró con el encuentro resuelto. Leer"
     },
     {
       "titulo": "JP Morgan, el magnate que encerró toda una noche a los banqueros más poderosos de Nueva York para salvar a Wall Street",
