@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-20T11:08:05Z",
+  "actualizado": "2026-12-20T11:51:17Z",
   "noticias": [
     {
       "titulo": "Violencia y decenas de heridos en protestas contra el nuevo gobierno en Israel convocadas por Netanyahu",
@@ -58,11 +58,18 @@
       "resumen": "Por primera vez, algunos enfermos de alzhéimer pueden ralentizar el avance de una enfermedad que hasta ahora parecía imparable. Dos medicamentos, donanemab y lecanemab, consiguen eliminar las placas tóxicas que se acumulan en el cerebro y retrasar el deterioro cognitivo... Leer"
     },
     {
-      "titulo": "La borrasca Diane mantiene suspendida la búsqueda del hombre caído al río Urumea de San Sebastián",
-      "enlace": "https://www.elmundo.es/pais-vasco/2026/12/20/6b27afadfdddff95678b45a2.html",
+      "titulo": "El juego de intrigas y filtraciones que da por muerto al castrismo",
+      "enlace": "https://www.elmundo.es/internacional/2026/12/19/6b23f8fbfc6c830a7d8b458d.html",
       "fuente": "El Mundo",
-      "fecha": "2026-12-20T10:47:12Z",
-      "resumen": "El varón fue visto ayer por última vez a las 11:20 horas Leer"
+      "fecha": "2026-12-19T21:13:34Z",
+      "resumen": "EEUU combina la guerra psicológica con la oferta de exilio a los jerarcas para precipitar el ocaso del régimen / Busca una rendición sin tropas sobre el terreno Leer"
+    },
+    {
+      "titulo": "\"Nunca había visto nada igual en mis 25 años informando sobre ciberseguridad\": qué es Artex, la herramienta de IA que está potenciando hackeos masivos",
+      "enlace": "https://www.bbc.com/mundo/articles/cm0rkkr7wvvwo?at_medium=RSS&at_campaign=rss",
+      "fuente": "BBC Mundo",
+      "fecha": "2026-12-20T11:00:13Z",
+      "resumen": "En los últimos dos meses se ha producido una explosión de ciberataques que ha afectado tanto a servicios como a grandes marcas."
     },
     {
       "titulo": "\"El secreto de los sobrevivientes\": el periodista que investigó el accidente de avión del Chapecoense en el que 6 personas se salvaron y 71 murieron",
@@ -77,13 +84,6 @@
       "fuente": "BBC Mundo",
       "fecha": "2026-12-18T17:38:08Z",
       "resumen": "Los uniformados formaron parte del círculo más cercano tanto del fallecido Hugo Chávez como de Nicolás Maduro."
-    },
-    {
-      "titulo": "Análisis de la BBC: la derrota de Trump por la publicación de más archivos de Epstein anticipa la guerra que le espera con el nuevo Congreso",
-      "enlace": "https://www.bbc.com/mundo/articles/cmq5vvyx304lo?at_medium=RSS&at_campaign=rss",
-      "fuente": "BBC Mundo",
-      "fecha": "2026-12-18T18:38:29Z",
-      "resumen": "Puede que el presidente quiera dar por terminado el asunto de los archivos de Epstein, pero los archivos de Epstein no han terminado con él, escribe Anthony Zurcher de la BBC."
     }
   ]
 }
