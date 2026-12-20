@@ -1,13 +1,6 @@
 {
-  "actualizado": "2026-12-20T05:35:26Z",
+  "actualizado": "2026-12-20T06:12:48Z",
   "noticias": [
-    {
-      "titulo": "¿Por qué se vuelve a hablar de la Tercera Guerra Mundial?",
-      "enlace": "https://www.elmundo.es/internacional/2026/12/20/6b265648e9cf4a3f108b45a8.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-19T23:58:11Z",
-      "resumen": "Leer"
-    },
     {
       "titulo": "Ucrania - Rusia, última hora de la guerra | Zelenski anuncia nuevas sanciones contra Putin y sus principales aliados en el Kremlin",
       "enlace": "http://www.rtve.es/noticias/20220610/ucrania-rusia-ultima-hora-guerra-zelenski-anuncia-nuevas-sanciones-contra-putin-principales-aliados-kremlin/2372402.shtml",
@@ -35,6 +28,13 @@
       "fuente": "RTVE",
       "fecha": "2022-06-09T12:55:00Z",
       "resumen": "El Banco Central Europeo adapta su política monetaria por el incremento de la inflación y la guerra en Ucrania Rebaja sus previsiones de crecimiento del PIB de la eurozona al 2,8 % para este año Leer la noticia completa"
+    },
+    {
+      "titulo": "¿Por qué se vuelve a hablar de la Tercera Guerra Mundial?",
+      "enlace": "https://www.elmundo.es/internacional/2026/12/20/6b265648e9cf4a3f108b45a8.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-19T23:58:11Z",
+      "resumen": "Leer"
     },
     {
       "titulo": "Netanyahu promete luchar \"en las calles\" hasta derribar a Eisenkot",
@@ -65,13 +65,6 @@
       "resumen": "Mira a tu alrededor. ¿Alguien lleva puesto un Apple Watch? Podrían estar grabándote. Los dispositivos con inteligencia artificial que siempre están escuchando se están extendiendo, y no estamos preparados para las consecuencias."
     },
     {
-      "titulo": "La Constitución y las leyes europeas frenan la \"remigración\" y la \"prioridad nacional\" de Vox: \"Discrimina entre españoles y extranjeros, y entre españoles\"",
-      "enlace": "https://www.elmundo.es/espana/2026/12/20/6b26c33efdddff55528b459c.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-20T00:08:35Z",
-      "resumen": "La capacidad de influencia de Abascal en el rumbo de La Moncloa diluye algunas barreras a sus planes en materia de extranjeros, pero no todas Leer"
-    },
-    {
       "titulo": "Quiénes son Alexander Granko e Iván Hernández, los militares venezolanos acusados de crímenes de lesa humanidad durante el gobierno de Maduro",
       "enlace": "https://www.bbc.com/mundo/articles/c6y8084x4p7xo?at_medium=RSS&at_campaign=rss",
       "fuente": "BBC Mundo",
@@ -84,6 +77,13 @@
       "fuente": "BBC Mundo",
       "fecha": "2026-12-16T19:52:10Z",
       "resumen": "Argentina entró oficialmente en recesión técnica en el segundo trimestre de 2026, según los datos oficiales divulgados este miércoles. ¿Qué está pasando con la economía del país y cuál es la perspectiva para 2027?"
+    },
+    {
+      "titulo": "La Constitución y las leyes europeas frenan la \"remigración\" y la \"prioridad nacional\" de Vox: \"Discrimina entre españoles y extranjeros, y entre españoles\"",
+      "enlace": "https://www.elmundo.es/espana/2026/12/20/6b26c33efdddff55528b459c.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-20T00:08:35Z",
+      "resumen": "La capacidad de influencia de Abascal en el rumbo de La Moncloa diluye algunas barreras a sus planes en materia de extranjeros, pero no todas Leer"
     }
   ]
 }
