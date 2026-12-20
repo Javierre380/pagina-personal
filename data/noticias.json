@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-20T00:43:21Z",
+  "actualizado": "2026-12-20T01:43:35Z",
   "noticias": [
     {
       "titulo": "¿Por qué se vuelve a hablar de la Tercera Guerra Mundial?",
@@ -51,6 +51,13 @@
       "resumen": "El Banco Central Europeo adapta su política monetaria por el incremento de la inflación y la guerra en Ucrania Rebaja sus previsiones de crecimiento del PIB de la eurozona al 2,8 % para este año Leer la noticia completa"
     },
     {
+      "titulo": "\"Un enjambre de horrores cotidianos\": esta pulsera con IA escuchó mis conversaciones privadas durante semanas",
+      "enlace": "https://www.bbc.com/mundo/articles/cwg7l7k9x73mo?at_medium=RSS&at_campaign=rss",
+      "fuente": "BBC Mundo",
+      "fecha": "2026-12-20T00:42:12Z",
+      "resumen": "Mira a tu alrededor. ¿Alguien lleva puesto un Apple Watch? Podrían estar grabándote. Los dispositivos con inteligencia artificial que siempre están escuchando se están extendiendo, y no estamos preparados para las consecuencias."
+    },
+    {
       "titulo": "La Constitución y las leyes europeas frenan la \"remigración\" y la \"prioridad nacional\" de Vox: \"Discrimina entre españoles y extranjeros, y entre españoles\"",
       "enlace": "https://www.elmundo.es/espana/2026/12/20/6b26c33efdddff55528b459c.html",
       "fuente": "El Mundo",
@@ -77,13 +84,6 @@
       "fuente": "BBC Mundo",
       "fecha": "2026-12-16T19:52:10Z",
       "resumen": "Argentina entró oficialmente en recesión técnica en el segundo trimestre de 2026, según los datos oficiales divulgados este miércoles. ¿Qué está pasando con la economía del país y cuál es la perspectiva para 2027?"
-    },
-    {
-      "titulo": "Por qué la deuda de México alcanzó su mayor nivel en décadas y cómo se compara con otros países de América Latina",
-      "enlace": "https://www.bbc.com/mundo/articles/cq0k6lx8nl1ro?at_medium=RSS&at_campaign=rss",
-      "fuente": "BBC Mundo",
-      "fecha": "2026-12-15T13:40:47Z",
-      "resumen": "La deuda pública alcanzó un máximo en 35 años que ha encendido alertas sobre qué puede pasar en el futuro si el endeudamiento continúa creciendo."
     }
   ]
 }
