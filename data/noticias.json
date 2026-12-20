@@ -1,12 +1,12 @@
 {
-  "actualizado": "2026-12-20T14:44:33Z",
+  "actualizado": "2026-12-20T16:27:50Z",
   "noticias": [
     {
-      "titulo": "Violencia y decenas de heridos en protestas contra el nuevo gobierno en Israel convocadas por Netanyahu",
-      "enlace": "https://www.bbc.com/mundo/articles/ck1ll542jv61o?at_medium=RSS&at_campaign=rss",
-      "fuente": "BBC Mundo",
-      "fecha": "2026-12-20T09:51:40Z",
-      "resumen": "Las protestas han sido lideradas por el ex primer ministro Benjamin Netanyahu, quien pide el fin de la actual coalición."
+      "titulo": "La borrasca Diane deja árboles caídos, salidas de vía, cortes de carreteras o desprendimiento de fachadas en el norte y el sur y mantiene en alerta el litoral este domingo",
+      "enlace": "https://www.elmundo.es/espana/2026/12/20/6b27769f21efa09c318b456d.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-20T16:09:32Z",
+      "resumen": "El temporal derriba parte de la pasarela de La Maruca en Santander y provoca incidencias en las urbes de Andalucía Leer"
     },
     {
       "titulo": "Ucrania - Rusia, última hora de la guerra | Zelenski anuncia nuevas sanciones contra Putin y sus principales aliados en el Kremlin",
@@ -37,6 +37,13 @@
       "resumen": "El Banco Central Europeo adapta su política monetaria por el incremento de la inflación y la guerra en Ucrania Rebaja sus previsiones de crecimiento del PIB de la eurozona al 2,8 % para este año Leer la noticia completa"
     },
     {
+      "titulo": "Violencia y decenas de heridos en protestas contra el nuevo gobierno en Israel convocadas por Netanyahu",
+      "enlace": "https://www.bbc.com/mundo/articles/ck1ll542jv61o?at_medium=RSS&at_campaign=rss",
+      "fuente": "BBC Mundo",
+      "fecha": "2026-12-20T09:51:40Z",
+      "resumen": "Las protestas han sido lideradas por el ex primer ministro Benjamin Netanyahu, quien pide el fin de la actual coalición."
+    },
+    {
       "titulo": "La sombra del 'Caso Forestalia' lleva al Gobierno a mandar al limbo el futuro del mayor parque eólico de España",
       "enlace": "https://www.elmundo.es/aragon/2026/12/20/6b2573aae85eceef238b4574.html",
       "fuente": "El Mundo",
@@ -44,25 +51,18 @@
       "resumen": "Después de las 11 detenciones ejecutadas por la Guardia Civil, el Ministerio para la Transición Ecológica ha ordenado interrumpir las obras del Clúster del Maestrazgo Leer"
     },
     {
+      "titulo": "Una mujer de 82 años muere y su hijo resulta herido grave por un incendio en un piso de Pamplona",
+      "enlace": "https://www.elmundo.es/espana/2026/12/20/6b27cb40fc6c832f3e8b457b.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-20T16:10:50Z",
+      "resumen": "Otras nueve personas trasladadas al hospital ya han sido dados de alta horas después del suceso. Leer"
+    },
+    {
       "titulo": "El PP blinda el diálogo con Vox tras los sobresaltos de 'Kitchen', el 'caso Buxadé' y el choque europeo: \"Ningún obstáculo va a desestabilizar la negociación\"",
       "enlace": "https://www.elmundo.es/espana/2026/12/19/6b26cd45fdddff29138b456e.html",
       "fuente": "El Mundo",
       "fecha": "2026-12-19T21:37:59Z",
       "resumen": "Las conversaciones para un pacto de Gobierno están resultando más accidentadas de lo previsto Leer"
-    },
-    {
-      "titulo": "Viaje al cerebro de los primeros españoles que consiguen ralentizar el alzhéimer con tratamientos que no financia el Gobierno",
-      "enlace": "https://www.elmundo.es/cronica/2026/12/19/6b25435621efa07a528b45ba.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-19T21:37:29Z",
-      "resumen": "Por primera vez, algunos enfermos de alzhéimer pueden ralentizar el avance de una enfermedad que hasta ahora parecía imparable. Dos medicamentos, donanemab y lecanemab, consiguen eliminar las placas tóxicas que se acumulan en el cerebro y retrasar el deterioro cognitivo... Leer"
-    },
-    {
-      "titulo": "El juego de intrigas y filtraciones que da por muerto al castrismo",
-      "enlace": "https://www.elmundo.es/internacional/2026/12/19/6b23f8fbfc6c830a7d8b458d.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-19T21:13:34Z",
-      "resumen": "EEUU combina la guerra psicológica con la oferta de exilio a los jerarcas para precipitar el ocaso del régimen / Busca una rendición sin tropas sobre el terreno Leer"
     },
     {
       "titulo": "JP Morgan, el magnate que encerró toda una noche a los banqueros más poderosos de Nueva York para salvar a Wall Street",
