@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-20T04:57:51Z",
+  "actualizado": "2026-12-20T05:35:26Z",
   "noticias": [
     {
       "titulo": "¿Por qué se vuelve a hablar de la Tercera Guerra Mundial?",
@@ -7,13 +7,6 @@
       "fuente": "El Mundo",
       "fecha": "2026-12-19T23:58:11Z",
       "resumen": "Leer"
-    },
-    {
-      "titulo": "Netanyahu promete luchar \"en las calles\" hasta derribar a Eisenkot",
-      "enlace": "https://www.elmundo.es/internacional/2026/12/19/6b270074e85ece64068b458b.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-19T23:27:30Z",
-      "resumen": "La manifestación contra el nuevo Gobierno israelí acabó en enfrentamientos. Al menos 29 agentes resultaron heridos, mientras más de 20 alborotadores fueron detenidos Leer"
     },
     {
       "titulo": "Ucrania - Rusia, última hora de la guerra | Zelenski anuncia nuevas sanciones contra Putin y sus principales aliados en el Kremlin",
@@ -42,6 +35,13 @@
       "fuente": "RTVE",
       "fecha": "2022-06-09T12:55:00Z",
       "resumen": "El Banco Central Europeo adapta su política monetaria por el incremento de la inflación y la guerra en Ucrania Rebaja sus previsiones de crecimiento del PIB de la eurozona al 2,8 % para este año Leer la noticia completa"
+    },
+    {
+      "titulo": "Netanyahu promete luchar \"en las calles\" hasta derribar a Eisenkot",
+      "enlace": "https://www.elmundo.es/internacional/2026/12/19/6b270074e85ece64068b458b.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-19T23:27:30Z",
+      "resumen": "La manifestación contra el nuevo Gobierno israelí acabó en enfrentamientos. Al menos 29 agentes resultaron heridos, mientras más de 20 alborotadores fueron detenidos Leer"
     },
     {
       "titulo": "Viaje al cerebro de los primeros españoles que consiguen ralentizar el alzhéimer con tratamientos que no financia el Gobierno",
