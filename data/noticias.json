@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-21T18:18:04Z",
+  "actualizado": "2026-12-21T19:14:11Z",
   "noticias": [
     {
       "titulo": "El Gobierno de Sánchez deja a Feijóo la necesidad de colocar una deuda total récord por valor de 307.000 millones en 2027",
@@ -9,18 +9,11 @@
       "resumen": "El Ministerio de Economía eleva tanto la emisión bruta como la neta en un 7% y afirma que no ha informado al PP de la estrategia del Tesoro para el año próximo por ser un trabajo \"muy técnico\" Leer"
     },
     {
-      "titulo": "El Gobierno rectifica tras el \"no\" del Consejo de Estado y deja en manos del Congreso los 1.000 millones del IVA de RTVE",
-      "enlace": "https://www.elmundo.es/economia/empresas/2026/12/21/6b292a6ffdddff88608b458d.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-21T13:48:53Z",
-      "resumen": "El Ejecutivo renuncia a la vía reglamentaria con la que pretendía evitar una nueva votación parlamentaria después de que el máximo órgano consultivo del Gobierno advirtiera de su insuficiencia jurídica. La medida deberá ser convalidada por las nuevas Cortes en 30 días Leer"
-    },
-    {
-      "titulo": "El Gobierno comienza a trasladar a la Península a los primeros inmigrantes adultos llegados a Ceuta hace cinco meses",
-      "enlace": "https://www.elmundo.es/espana/2026/12/21/6b290b9de4d4d828608b4588.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-21T12:33:42Z",
-      "resumen": "El Ministerio de Migraciones dice que se trata de perfiles muy vulnerables de personas que ya tienen reconocido el estatuto del refugiado Leer"
+      "titulo": "Por qué la Argentina de Milei cayó en recesión en medio de una economía \"a dos velocidades\"",
+      "enlace": "https://www.bbc.com/mundo/watch/cwz007v3zej8o?at_medium=RSS&at_campaign=rss",
+      "fuente": "BBC Mundo",
+      "fecha": "2026-12-21T18:50:09Z",
+      "resumen": "La economía argentina atraviesa una nueva contracción, mientras sectores como la minería, la energía y la agroindustria registran crecimiento, y otros, como la industria, el comercio y la construcción, enfrentan dificultades."
     },
     {
       "titulo": "Ucrania - Rusia, última hora de la guerra | Zelenski anuncia nuevas sanciones contra Putin y sus principales aliados en el Kremlin",
@@ -51,11 +44,25 @@
       "resumen": "El Banco Central Europeo adapta su política monetaria por el incremento de la inflación y la guerra en Ucrania Rebaja sus previsiones de crecimiento del PIB de la eurozona al 2,8 % para este año Leer la noticia completa"
     },
     {
-      "titulo": "García Ortiz, tras ser indultado: \"Quiero expresar mi sincero agradecimiento de manera especial al presidente Pedro Sánchez\"",
-      "enlace": "https://www.elmundo.es/espana/2026/12/21/6b291308fdddffb5208b4591.html",
+      "titulo": "El Gobierno comienza a trasladar a la Península a los primeros inmigrantes adultos llegados a Ceuta hace cinco meses",
+      "enlace": "https://www.elmundo.es/espana/2026/12/21/6b290b9de4d4d828608b4588.html",
       "fuente": "El Mundo",
-      "fecha": "2026-12-21T12:03:22Z",
-      "resumen": "El Gobierno en funciones ha concedido hoy la medida de gracia a su fiscal general. Leer"
+      "fecha": "2026-12-21T12:33:42Z",
+      "resumen": "El Ministerio de Migraciones dice que se trata de perfiles muy vulnerables de personas que ya tienen reconocido el estatuto del refugiado Leer"
+    },
+    {
+      "titulo": "El PSOE decide que Armengol sea quien replique a Feijóo en la investidura y aplaza el debate sobre la fecha para el sustituto de Sánchez a después de la",
+      "enlace": "https://www.elmundo.es/espana/2026/12/21/6b296100e4d4d8fa0a8b45a1.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-21T19:09:35Z",
+      "resumen": "La presidenta de la Gestora lo acuerda con los barones. Los cargos serán ratificados este martes por la Gestora encargada de pilotar el relevo de Sánchez Leer"
+    },
+    {
+      "titulo": "Un piloto de Vueling se niega a embarcar a nueve migrantes y la compañía le abre una investigación interna",
+      "enlace": "https://www.elmundo.es/economia/empresas/2026/12/21/6b296fcffc6c83485d8b459f.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-21T18:56:50Z",
+      "resumen": "La compañía sostiene que la decisión fue tomada unilateralmente por el comandante y que el viaje se realizó al día siguiente Leer"
     },
     {
       "titulo": "Condenan a cadena perpetua al hombre que drogó a su esposa para que él y otros hombres abusaran sexualmente de ella en Reino Unido",
@@ -77,13 +84,6 @@
       "fuente": "BBC Mundo",
       "fecha": "2026-12-21T16:47:03Z",
       "resumen": "La IA estaba diseñada para optimizar chips informáticos, pero se desvió de su propósito y comenzó a perseguir sus propios objetivos, como organizar una boda o componer canciones y poemas."
-    },
-    {
-      "titulo": "La carrera que libran Amazon y Walmart en EE.UU. por ser los más rápidos en enviar productos a casa",
-      "enlace": "https://www.bbc.com/mundo/articles/c3y00r85n49lo?at_medium=RSS&at_campaign=rss",
-      "fuente": "BBC Mundo",
-      "fecha": "2026-12-21T16:12:56Z",
-      "resumen": "En un momento del año donde la inmediatez es requerida, dos empresas ofrecen la rápidez de envíos como uno de sus principales valores."
     }
   ]
 }
