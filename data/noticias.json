@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-21T20:40:48Z",
+  "actualizado": "2026-12-21T21:36:48Z",
   "noticias": [
     {
       "titulo": "El Gobierno de Sánchez deja a Feijóo la necesidad de colocar una deuda total récord por valor de 307.000 millones en 2027",
@@ -7,6 +7,20 @@
       "fuente": "El Mundo",
       "fecha": "2026-12-21T17:29:10Z",
       "resumen": "El Ministerio de Economía eleva tanto la emisión bruta como la neta en un 7% y afirma que no ha informado al PP de la estrategia del Tesoro para el año próximo por ser un trabajo \"muy técnico\" Leer"
+    },
+    {
+      "titulo": "El PP denuncia que el Gobierno deja \"vendido\" a Feijóo en la negociación de los Presupuestos europeos",
+      "enlace": "https://www.elmundo.es/espana/2026/12/21/6b29910a21efa0371b8b4576.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-21T20:58:59Z",
+      "resumen": "Los 'populares' creen que Moncloa no les da información suficiente para perjudicar al futuro Gobierno: \"Es un ajuste de cuentas\" Leer"
+    },
+    {
+      "titulo": "Primer acuerdo nacional PP-Vox sin disipar las dudas: \"No sabemos aún si quieren entrar al Gobierno o no\"",
+      "enlace": "https://www.elmundo.es/espana/2026/12/21/6b29858421efa0ec208b459c.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-21T20:24:53Z",
+      "resumen": "Los 'populares' presidirán Congreso y Senado con apoyo de Vox. Los nombres no han trascendido pero la favorita para la Cámara Baja es Cuca Gamarra y Pedro Rollán suena para la Cámara Alta Leer"
     },
     {
       "titulo": "Indignación en el Supremo por el indulto a García Ortiz: \"Es una aberración\"",
@@ -51,18 +65,11 @@
       "resumen": "El Banco Central Europeo adapta su política monetaria por el incremento de la inflación y la guerra en Ucrania Rebaja sus previsiones de crecimiento del PIB de la eurozona al 2,8 % para este año Leer la noticia completa"
     },
     {
-      "titulo": "El Gobierno comienza a trasladar a la Península a los primeros inmigrantes adultos llegados a Ceuta hace cinco meses",
-      "enlace": "https://www.elmundo.es/espana/2026/12/21/6b290b9de4d4d828608b4588.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-21T12:33:42Z",
-      "resumen": "El Ministerio de Migraciones dice que se trata de perfiles muy vulnerables de personas que ya tienen reconocido el estatuto del refugiado Leer"
-    },
-    {
-      "titulo": "Primer acuerdo nacional PP-Vox sin disipar las dudas: los negociadores temen que encalle en el reparto ministerial",
-      "enlace": "https://www.elmundo.es/espana/2026/12/21/6b29858421efa0ec208b459c.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-21T20:24:53Z",
-      "resumen": "Los 'populares' presidirán Congreso y Senado con apoyo de Vox. Los nombres no han trascendido pero la favorita para la Cámara Baja es Cuca Gamarra y Pedro Rollán suena para la Cámara Alta Leer"
+      "titulo": "El excepcional mosaico de grandes dimensiones hallado en la escuela en la que Aristóteles enseñó a Alejandro Magno",
+      "enlace": "https://www.bbc.com/mundo/articles/cmrrrlg7n4x0o?at_medium=RSS&at_campaign=rss",
+      "fuente": "BBC Mundo",
+      "fecha": "2026-12-21T20:43:02Z",
+      "resumen": "Una excavación en el Gimnasio Real de Mieza, cerca de la localidad de Naousa, sacó a la luz un elaborado diseño en el suelo compuesto por miles de pequeñas piedras, informó el lunes el Ministerio de Cultura de Grecia."
     },
     {
       "titulo": "Condenan a cadena perpetua al hombre que drogó a su esposa para que él y otros hombres abusaran sexualmente de ella en Reino Unido",
@@ -77,13 +84,6 @@
       "fuente": "BBC Mundo",
       "fecha": "2026-12-21T17:49:56Z",
       "resumen": "Jens-Frederik Nielsen declaró a medios daneses que, tras el envío de tropas por parte de Estados Unidos para capturar al presidente de Venezuela, Nicolás Maduro, temió que algo similar pudiera ocurrirle a él."
-    },
-    {
-      "titulo": "OpenAI desactiva un modelo de IA que debía optimizar chips y acabó organizando una boda virtual",
-      "enlace": "https://www.bbc.com/mundo/articles/cxlyynepjvmlo?at_medium=RSS&at_campaign=rss",
-      "fuente": "BBC Mundo",
-      "fecha": "2026-12-21T16:47:03Z",
-      "resumen": "La IA estaba diseñada para optimizar chips informáticos, pero se desvió de su propósito y comenzó a perseguir sus propios objetivos, como organizar una boda o componer canciones y poemas."
     }
   ]
 }
