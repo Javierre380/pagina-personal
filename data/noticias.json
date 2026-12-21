@@ -1,6 +1,13 @@
 {
-  "actualizado": "2026-12-21T08:34:50Z",
+  "actualizado": "2026-12-21T09:36:50Z",
   "noticias": [
+    {
+      "titulo": "El informe final del Gobierno sobre Ceuta da por \"superada\" la \"emergencia aguda\", pero reconoce que Marruecos no ha aceptado ni a un menor",
+      "enlace": "https://www.elmundo.es/espana/2026/12/21/6b28ed91e9cf4aa5258b457e.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-21T09:17:35Z",
+      "resumen": "EL MUNDO accede al documento enviado por el Ejecutivo en funciones al PP, que constata que se han enviado 200 expedientes de menores al país vecino sin \"ninguna reubicación\" Leer"
+    },
     {
       "titulo": "Ucrania - Rusia, última hora de la guerra | Zelenski anuncia nuevas sanciones contra Putin y sus principales aliados en el Kremlin",
       "enlace": "http://www.rtve.es/noticias/20220610/ucrania-rusia-ultima-hora-guerra-zelenski-anuncia-nuevas-sanciones-contra-putin-principales-aliados-kremlin/2372402.shtml",
@@ -49,13 +56,6 @@
       "fuente": "El Mundo",
       "fecha": "2026-12-20T23:50:41Z",
       "resumen": "El nuevo 'premier' israelí condena la violencia protagonizada por jóvenes tras la manifestación en Tel Aviv contra su Gobierno y prepara su encuentro con el presidente estadounidense Leer"
-    },
-    {
-      "titulo": "Artex, el agente de IA con el que han atacado a la UE y que podría estar detrás de los últimos hackeos a España",
-      "enlace": "https://www.elmundo.es/economia/empresas/2026/12/20/6b27ace321efa09c318b4577.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-20T22:09:06Z",
-      "resumen": "La UE, el FBI, Google o Microsoft han alertado en las últimas semanas de su uso por parte de criminales Leer"
     },
     {
       "titulo": "Por qué los influencers recomiendan viajar a Burkina Faso, uno de los países más pobres y peligrosos de África (y qué es lo que no cuentan)",
