@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-21T19:58:35Z",
+  "actualizado": "2026-12-21T20:40:48Z",
   "noticias": [
     {
       "titulo": "El Gobierno de Sánchez deja a Feijóo la necesidad de colocar una deuda total récord por valor de 307.000 millones en 2027",
@@ -7,6 +7,13 @@
       "fuente": "El Mundo",
       "fecha": "2026-12-21T17:29:10Z",
       "resumen": "El Ministerio de Economía eleva tanto la emisión bruta como la neta en un 7% y afirma que no ha informado al PP de la estrategia del Tesoro para el año próximo por ser un trabajo \"muy técnico\" Leer"
+    },
+    {
+      "titulo": "Indignación en el Supremo por el indulto a García Ortiz: \"Es una aberración\"",
+      "enlace": "https://www.elmundo.es/espana/2026/12/21/6b297b8fe9cf4a27238b459d.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-21T20:24:00Z",
+      "resumen": "Aunque la medida de gracia es una prerrogativa del Gobierno, en el Alto Tribunal se ha entendido como una decisión política con la que enmendar una sentencia firme Leer"
     },
     {
       "titulo": "Por qué la Argentina de Milei cayó en recesión en medio de una economía \"a dos velocidades\"",
@@ -51,18 +58,11 @@
       "resumen": "El Ministerio de Migraciones dice que se trata de perfiles muy vulnerables de personas que ya tienen reconocido el estatuto del refugiado Leer"
     },
     {
-      "titulo": "El bloqueo de las grandes potencias deja a la ONU sin jefe y refuerza el discurso de Trump",
-      "enlace": "https://www.elmundo.es/internacional/2026/12/21/6b2979c5e4d4d8dc738b459b.html",
+      "titulo": "Primer acuerdo nacional PP-Vox sin disipar las dudas: los negociadores temen que encalle en el reparto ministerial",
+      "enlace": "https://www.elmundo.es/espana/2026/12/21/6b29858421efa0ec208b459c.html",
       "fuente": "El Mundo",
-      "fecha": "2026-12-21T19:27:31Z",
-      "resumen": "El Consejo de Seguridad fracasa en11 votaciones para elegir al sucesor de Guterres y podría dejar la organización en manos de una secretaria general interina, Catherine Pollard Leer"
-    },
-    {
-      "titulo": "El PSOE decide que Armengol sea quien replique a Feijóo y aplaza el debate sobre la fecha para el sustituto de Sánchez a después de la investidura",
-      "enlace": "https://www.elmundo.es/espana/2026/12/21/6b296100e4d4d8fa0a8b45a1.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-21T19:14:30Z",
-      "resumen": "La presidenta de la Gestora lo acuerda con los barones. Patxi López y Juan Espadas serán los portavoces en el Congreso y el Senado, respectivamente Leer"
+      "fecha": "2026-12-21T20:24:53Z",
+      "resumen": "Los 'populares' presidirán Congreso y Senado con apoyo de Vox. Los nombres no han trascendido pero la favorita para la Cámara Baja es Cuca Gamarra y Pedro Rollán suena para la Cámara Alta Leer"
     },
     {
       "titulo": "Condenan a cadena perpetua al hombre que drogó a su esposa para que él y otros hombres abusaran sexualmente de ella en Reino Unido",
