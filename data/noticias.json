@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-21T15:45:08Z",
+  "actualizado": "2026-12-21T16:43:21Z",
   "noticias": [
     {
       "titulo": "El Gobierno rectifica tras el \"no\" del Consejo de Estado y deja en manos del Congreso los 1.000 millones del IVA de RTVE",
@@ -21,13 +21,6 @@
       "fuente": "El Mundo",
       "fecha": "2026-12-21T12:03:22Z",
       "resumen": "El Gobierno en funciones ha concedido hoy la medida de gracia a su fiscal general. Leer"
-    },
-    {
-      "titulo": "Los otros indultos con Sánchez en retirada: Álvaro García Ortiz, el maquinista del Alvia, un ex alcalde socialista y un ciudadano particular",
-      "enlace": "https://www.elmundo.es/espana/2026/12/21/6b290364fdddff13378b457c.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-21T10:46:09Z",
-      "resumen": "Un lunes marcado por cuatro indultos que han sido concedidos por el Gobierno en funciones Leer"
     },
     {
       "titulo": "Ucrania - Rusia, última hora de la guerra | Zelenski anuncia nuevas sanciones contra Putin y sus principales aliados en el Kremlin",
@@ -58,6 +51,20 @@
       "resumen": "El Banco Central Europeo adapta su política monetaria por el incremento de la inflación y la guerra en Ucrania Rebaja sus previsiones de crecimiento del PIB de la eurozona al 2,8 % para este año Leer la noticia completa"
     },
     {
+      "titulo": "El Gobierno indulta a su fiscal general del Estado como último acto de la 'era Sánchez'",
+      "enlace": "https://www.elmundo.es/espana/2026/12/20/6b27c266e4d4d810708b456f.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-21T00:01:31Z",
+      "resumen": "Se trata de una \"decisión política\" con la que restaurar la honorabilidad de Álvaro García Ortiz pero sin ninguna consecuencia práctica Leer"
+    },
+    {
+      "titulo": "La carrera que libran Amazon y Walmart en EE.UU. por ser los más rápidos en enviar productos a casa",
+      "enlace": "https://www.bbc.com/mundo/articles/c3y00r85n49lo?at_medium=RSS&at_campaign=rss",
+      "fuente": "BBC Mundo",
+      "fecha": "2026-12-21T16:12:56Z",
+      "resumen": "En un momento del año donde la inmediatez es requerida, dos empresas ofrecen la rápidez de envíos como uno de sus principales valores."
+    },
+    {
       "titulo": "Construyeron un imperio de fianzas para migrantes valorado en US$200 millones y ahora enfrentan graves acusaciones de abuso sexual",
       "enlace": "https://www.bbc.com/mundo/articles/cmkgkeg37v9eo?at_medium=RSS&at_campaign=rss",
       "fuente": "BBC Mundo",
@@ -72,18 +79,11 @@
       "resumen": "Desde Gaza hasta la Luna, este 2026 ha sido un año intenso que también nos ha dejado imagenes inovidables."
     },
     {
-      "titulo": "La familia que lleva usando el mismo árbol Navidad por 116 años",
+      "titulo": "La familia que usa el mismo árbol Navidad desde hace 116 años",
       "enlace": "https://www.bbc.com/mundo/articles/ckge3ex970dpo?at_medium=RSS&at_campaign=rss",
       "fuente": "BBC Mundo",
       "fecha": "2026-12-21T11:15:53Z",
       "resumen": "Un árbol, que con pequeñas reparaciones, ha sobrevivido más de un siglo en la misma familia."
-    },
-    {
-      "titulo": "Cómo una funcionaria de servicios sociales consiguió revelar el asesinato de una mujer y encontrar al culpable",
-      "enlace": "https://www.bbc.com/mundo/articles/c84gnndy6v5qo?at_medium=RSS&at_campaign=rss",
-      "fuente": "BBC Mundo",
-      "fecha": "2026-12-21T10:26:30Z",
-      "resumen": "El asesino George Gordon fue descubierto haciéndose pasar por un asistente social de Delia McInerney, su víctima"
     }
   ]
 }
