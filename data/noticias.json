@@ -1,12 +1,12 @@
 {
-  "actualizado": "2026-12-21T12:24:58Z",
+  "actualizado": "2026-12-21T13:42:47Z",
   "noticias": [
     {
-      "titulo": "El informe final del Gobierno sobre Ceuta da por \"superada\" la \"emergencia aguda\", pero reconoce que Marruecos no ha aceptado ni a un menor",
-      "enlace": "https://www.elmundo.es/espana/2026/12/21/6b28ed91e9cf4aa5258b457e.html",
+      "titulo": "El Gobierno comienza a trasladar a la Península a los primeros inmigrantes adultos llegados a Ceuta hace cinco meses",
+      "enlace": "https://www.elmundo.es/espana/2026/12/21/6b290b9de4d4d828608b4588.html",
       "fuente": "El Mundo",
-      "fecha": "2026-12-21T09:23:13Z",
-      "resumen": "EL MUNDO accede al documento enviado por el Ejecutivo en funciones al PP, que constata que se han enviado 200 expedientes de menores al país vecino sin \"ninguna reubicación\" Leer"
+      "fecha": "2026-12-21T12:33:42Z",
+      "resumen": "El Ministerio de Migraciones dice que se trata de perfiles muy vulnerables de personas que ya tienen reconocido el estatuto del refugiado Leer"
     },
     {
       "titulo": "El Gobierno prorroga un año más el 'escudo antiopas' ante el actual contexto internacional",
@@ -23,11 +23,11 @@
       "resumen": "El Gobierno en funciones ha concedido hoy la medida de gracia a su fiscal general. Leer"
     },
     {
-      "titulo": "El Gobierno concederá hoy el indulto parcial al maquinista del accidente ferroviario de Angrois",
+      "titulo": "Los otros indultos con Sánchez en retirada: Álvaro García Ortiz, el maquinista del Alvia, un ex alcalde socialista y un ciudadano particular",
       "enlace": "https://www.elmundo.es/espana/2026/12/21/6b290364fdddff13378b457c.html",
       "fuente": "El Mundo",
       "fecha": "2026-12-21T10:46:09Z",
-      "resumen": "El Ejecutivo aprecia \"razones de justicia y equidad\" para conceder la medida de gracia a Franciso José Garzón Amo Leer"
+      "resumen": "Un lunes marcado por cuatro indultos que han sido concedidos por el Gobierno en funciones Leer"
     },
     {
       "titulo": "Ucrania - Rusia, última hora de la guerra | Zelenski anuncia nuevas sanciones contra Putin y sus principales aliados en el Kremlin",
@@ -58,6 +58,20 @@
       "resumen": "El Banco Central Europeo adapta su política monetaria por el incremento de la inflación y la guerra en Ucrania Rebaja sus previsiones de crecimiento del PIB de la eurozona al 2,8 % para este año Leer la noticia completa"
     },
     {
+      "titulo": "Construyeron un imperio de fianzas para migrantes valorado en US$200 millones y ahora enfrentan graves acusaciones de abuso sexual",
+      "enlace": "https://www.bbc.com/mundo/articles/cmkgkeg37v9eo?at_medium=RSS&at_campaign=rss",
+      "fuente": "BBC Mundo",
+      "fecha": "2026-12-21T12:59:37Z",
+      "resumen": "Cinco jóvenes han denunciado haber sufrido agresiones sexuales por parte de los antiguos propietarios de una importante empresa de servicios migratorios de EE.UU."
+    },
+    {
+      "titulo": "14 de las mejores imágenes de 2026",
+      "enlace": "https://www.bbc.com/mundo/articles/cw8dvdj3vld1o?at_medium=RSS&at_campaign=rss",
+      "fuente": "BBC Mundo",
+      "fecha": "2026-12-21T12:23:37Z",
+      "resumen": "Desde Gaza hasta la Luna, este 2026 ha sido un año intenso que también nos ha dejado imagenes inovidables."
+    },
+    {
       "titulo": "La familia que lleva usando el mismo árbol Navidad por 116 años",
       "enlace": "https://www.bbc.com/mundo/articles/ckge3ex970dpo?at_medium=RSS&at_campaign=rss",
       "fuente": "BBC Mundo",
@@ -70,20 +84,6 @@
       "fuente": "BBC Mundo",
       "fecha": "2026-12-21T10:26:30Z",
       "resumen": "El asesino George Gordon fue descubierto haciéndose pasar por un asistente social de Delia McInerney, su víctima"
-    },
-    {
-      "titulo": "Violencia y decenas de heridos en protestas contra el nuevo gobierno en Israel convocadas por Netanyahu",
-      "enlace": "https://www.bbc.com/mundo/articles/ck1ll542jv61o?at_medium=RSS&at_campaign=rss",
-      "fuente": "BBC Mundo",
-      "fecha": "2026-12-20T09:51:40Z",
-      "resumen": "Las protestas han sido lideradas por el ex primer ministro Benjamin Netanyahu, quien pide el fin de la actual coalición."
-    },
-    {
-      "titulo": "Por qué los influencers recomiendan viajar a Burkina Faso, uno de los países más pobres y peligrosos de África (y qué es lo que no cuentan)",
-      "enlace": "https://www.bbc.com/mundo/articles/cwzr5remp11ko?at_medium=RSS&at_campaign=rss",
-      "fuente": "BBC Mundo",
-      "fecha": "2026-12-21T04:47:53Z",
-      "resumen": "A pesar de las advertencias sobre los riesgos de viajar a Burkina Faso, el país ha despertado el interés de creadores de contenido de todo el mundo."
     }
   ]
 }
