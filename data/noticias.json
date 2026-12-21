@@ -1,27 +1,6 @@
 {
-  "actualizado": "2026-12-21T05:56:41Z",
+  "actualizado": "2026-12-21T07:18:37Z",
   "noticias": [
-    {
-      "titulo": "Del banquero Alfredo Sáenz a los militares del Yak-42: 494 indultos de otros presidentes en funciones pero ninguno a un fiscal general del Estado",
-      "enlace": "https://www.elmundo.es/espana/2026/12/21/6b27d386e4d4d8a7188b4570.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-21T00:07:32Z",
-      "resumen": "Es la primera vez que el Gobierno saliente perdona a un condenado que haya desempeñado una alta magistratura del Estado, como es Álvaro García Ortiz Leer"
-    },
-    {
-      "titulo": "El Gobierno acusa al PP de \"generar polémicas vacías\" con el traspaso de poderes para desviar el foco de su negociación con Vox",
-      "enlace": "https://www.elmundo.es/espana/2026/12/21/6b283ca8fdddffbb438b4593.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-21T00:07:26Z",
-      "resumen": "\"Que ambos partidos pidan papeles que son de dominio público no es culpa del Gobierno\", apuntan desde el Complejo Presidencial Leer"
-    },
-    {
-      "titulo": "El Gobierno indultará este lunes a su fiscal general del Estado como último acto de la 'era Sánchez'",
-      "enlace": "https://www.elmundo.es/espana/2026/12/20/6b27c266e4d4d810708b456f.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-21T00:01:31Z",
-      "resumen": "Se trata de una \"decisión política\" con la que restaurar la honorabilidad de Álvaro García Ortiz pero sin ninguna consecuencia práctica Leer"
-    },
     {
       "titulo": "Ucrania - Rusia, última hora de la guerra | Zelenski anuncia nuevas sanciones contra Putin y sus principales aliados en el Kremlin",
       "enlace": "http://www.rtve.es/noticias/20220610/ucrania-rusia-ultima-hora-guerra-zelenski-anuncia-nuevas-sanciones-contra-putin-principales-aliados-kremlin/2372402.shtml",
@@ -49,6 +28,27 @@
       "fuente": "RTVE",
       "fecha": "2022-06-09T12:55:00Z",
       "resumen": "El Banco Central Europeo adapta su política monetaria por el incremento de la inflación y la guerra en Ucrania Rebaja sus previsiones de crecimiento del PIB de la eurozona al 2,8 % para este año Leer la noticia completa"
+    },
+    {
+      "titulo": "Del banquero Alfredo Sáenz a los militares del Yak-42: 494 indultos de otros presidentes en funciones pero ninguno a un fiscal general del Estado",
+      "enlace": "https://www.elmundo.es/espana/2026/12/21/6b27d386e4d4d8a7188b4570.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-21T00:07:32Z",
+      "resumen": "Es la primera vez que el Gobierno saliente perdona a un condenado que haya desempeñado una alta magistratura del Estado, como es Álvaro García Ortiz Leer"
+    },
+    {
+      "titulo": "El Gobierno acusa al PP de \"generar polémicas vacías\" con el traspaso de poderes para desviar el foco de su negociación con Vox",
+      "enlace": "https://www.elmundo.es/espana/2026/12/21/6b283ca8fdddffbb438b4593.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-21T00:07:26Z",
+      "resumen": "\"Que ambos partidos pidan papeles que son de dominio público no es culpa del Gobierno\", apuntan desde el Complejo Presidencial Leer"
+    },
+    {
+      "titulo": "El Gobierno indulta hoy a su fiscal general del Estado como último acto de la 'era Sánchez'",
+      "enlace": "https://www.elmundo.es/espana/2026/12/20/6b27c266e4d4d810708b456f.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-21T00:01:31Z",
+      "resumen": "Se trata de una \"decisión política\" con la que restaurar la honorabilidad de Álvaro García Ortiz pero sin ninguna consecuencia práctica Leer"
     },
     {
       "titulo": "El doble reto de Eisenkot: pulso en las calles de Israel y cita con Trump",
