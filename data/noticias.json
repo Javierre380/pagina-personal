@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-21T10:32:09Z",
+  "actualizado": "2026-12-21T11:27:27Z",
   "noticias": [
     {
       "titulo": "El informe final del Gobierno sobre Ceuta da por \"superada\" la \"emergencia aguda\", pero reconoce que Marruecos no ha aceptado ni a un menor",
@@ -7,6 +7,20 @@
       "fuente": "El Mundo",
       "fecha": "2026-12-21T09:23:13Z",
       "resumen": "EL MUNDO accede al documento enviado por el Ejecutivo en funciones al PP, que constata que se han enviado 200 expedientes de menores al país vecino sin \"ninguna reubicación\" Leer"
+    },
+    {
+      "titulo": "El Gobierno de Groenlandia preparó un plan por si EEUU secuestraba a su presidente tras la captura de Maduro",
+      "enlace": "https://www.elmundo.es/internacional/2026/12/21/6b290a06e9cf4aad7c8b458f.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-21T11:14:19Z",
+      "resumen": "El deseo de Donald Trump de anexionarse Groenlandia a toda costa alegando motivos de seguridad nacional causó una crisis geopolítica en la isla autónoma danesa y elevó las tensiones con el Reino de Dinamarca y sus socios europeos Leer"
+    },
+    {
+      "titulo": "El Gobierno concederá hoy el indulto parcial al maquinista del accidente ferroviario de Angrois",
+      "enlace": "https://www.elmundo.es/espana/2026/12/21/6b290364fdddff13378b457c.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-21T10:46:09Z",
+      "resumen": "El Ejecutivo aprecia \"razones de justicia y equidad\" para conceder la medida de gracia a Franciso José Garzón Amo Leer"
     },
     {
       "titulo": "Ucrania - Rusia, última hora de la guerra | Zelenski anuncia nuevas sanciones contra Putin y sus principales aliados en el Kremlin",
@@ -44,18 +58,11 @@
       "resumen": "\"Que ambos partidos pidan papeles que son de dominio público no es culpa del Gobierno\", apuntan desde el Complejo Presidencial Leer"
     },
     {
-      "titulo": "El Gobierno indulta hoy a su fiscal general del Estado como último acto de la 'era Sánchez'",
-      "enlace": "https://www.elmundo.es/espana/2026/12/20/6b27c266e4d4d810708b456f.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-21T00:01:31Z",
-      "resumen": "Se trata de una \"decisión política\" con la que restaurar la honorabilidad de Álvaro García Ortiz pero sin ninguna consecuencia práctica Leer"
-    },
-    {
-      "titulo": "Artex, el agente de IA con el que han atacado a la UE y que podría estar detrás de los últimos hackeos a España",
-      "enlace": "https://www.elmundo.es/economia/empresas/2026/12/20/6b27ace321efa09c318b4577.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-20T22:09:06Z",
-      "resumen": "La UE, el FBI, Google o Microsoft han alertado en las últimas semanas de su uso por parte de criminales Leer"
+      "titulo": "La familia que lleva usando el mismo árbol Navidad por 116 años",
+      "enlace": "https://www.bbc.com/mundo/articles/ckge3ex970dpo?at_medium=RSS&at_campaign=rss",
+      "fuente": "BBC Mundo",
+      "fecha": "2026-12-21T11:15:53Z",
+      "resumen": "Un árbol, que con pequeñas reparaciones, ha sobrevivido más de un siglo en la misma familia."
     },
     {
       "titulo": "Cómo una funcionaria de servicios sociales consiguió revelar el asesinato de una mujer y encontrar al culpable",
@@ -65,13 +72,6 @@
       "resumen": "El asesino George Gordon fue descubierto haciéndose pasar por un asistente social de Delia McInerney, su víctima"
     },
     {
-      "titulo": "Por qué los influencers recomiendan viajar a Burkina Faso, uno de los países más pobres y peligrosos de África (y qué es lo que no cuentan)",
-      "enlace": "https://www.bbc.com/mundo/articles/cwzr5remp11ko?at_medium=RSS&at_campaign=rss",
-      "fuente": "BBC Mundo",
-      "fecha": "2026-12-21T04:47:53Z",
-      "resumen": "A pesar de las advertencias sobre los riesgos de viajar a Burkina Faso, el país ha despertado el interés de creadores de contenido de todo el mundo."
-    },
-    {
       "titulo": "Violencia y decenas de heridos en protestas contra el nuevo gobierno en Israel convocadas por Netanyahu",
       "enlace": "https://www.bbc.com/mundo/articles/ck1ll542jv61o?at_medium=RSS&at_campaign=rss",
       "fuente": "BBC Mundo",
@@ -79,11 +79,11 @@
       "resumen": "Las protestas han sido lideradas por el ex primer ministro Benjamin Netanyahu, quien pide el fin de la actual coalición."
     },
     {
-      "titulo": "JP Morgan, el magnate que encerró toda una noche a los banqueros más poderosos de Nueva York para salvar a Wall Street",
-      "enlace": "https://www.bbc.com/mundo/articles/c99d475nmvko?at_medium=RSS&at_campaign=rss",
+      "titulo": "Por qué los influencers recomiendan viajar a Burkina Faso, uno de los países más pobres y peligrosos de África (y qué es lo que no cuentan)",
+      "enlace": "https://www.bbc.com/mundo/articles/cwzr5remp11ko?at_medium=RSS&at_campaign=rss",
       "fuente": "BBC Mundo",
-      "fecha": "2026-12-20T14:04:08Z",
-      "resumen": "La crisis financiera de 1907, principal antecedente de lo que ocurriría luego en 1929, cambió para siempre el mundo de las finanzas de EE.UU."
+      "fecha": "2026-12-21T04:47:53Z",
+      "resumen": "A pesar de las advertencias sobre los riesgos de viajar a Burkina Faso, el país ha despertado el interés de creadores de contenido de todo el mundo."
     }
   ]
 }
