@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-22T04:29:34Z",
+  "actualizado": "2026-12-22T05:29:11Z",
   "noticias": [
     {
       "titulo": "Mapocho verde: una empresa británica contamina con manganeso el principal río de Santiago y genera una crisis ambiental (y política)",
@@ -7,13 +7,6 @@
       "fuente": "BBC Mundo",
       "fecha": "2026-12-22T01:10:40Z",
       "resumen": "Altas concentraciones de sustancias tóxicas de una mina fueron vertidas al cauce del principal río de Santiago y sus alrededores. La zona está bajo alerta sanitaria y emergencia agrícola."
-    },
-    {
-      "titulo": "Qué quedará de la nueva 'guerra cultural'",
-      "enlace": "https://www.elmundo.es/espana/2026/12/22/6b2971c9fdddffe1218b45ba.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-21T23:04:45Z",
-      "resumen": "\"Si el debate de ideas siempre es sano, parece especialmente necesario en unas derechas que a menudo lo han visto como una cuestión secundaria\" Leer"
     },
     {
       "titulo": "Ucrania - Rusia, última hora de la guerra | Zelenski anuncia nuevas sanciones contra Putin y sus principales aliados en el Kremlin",
@@ -44,6 +37,13 @@
       "resumen": "El Banco Central Europeo adapta su política monetaria por el incremento de la inflación y la guerra en Ucrania Rebaja sus previsiones de crecimiento del PIB de la eurozona al 2,8 % para este año Leer la noticia completa"
     },
     {
+      "titulo": "Qué quedará de la nueva 'guerra cultural'",
+      "enlace": "https://www.elmundo.es/espana/2026/12/22/6b2971c9fdddffe1218b45ba.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-21T23:04:45Z",
+      "resumen": "\"Si el debate de ideas siempre es sano, parece especialmente necesario en unas derechas que a menudo lo han visto como una cuestión secundaria\" Leer"
+    },
+    {
       "titulo": "Indignación en el Supremo por el indulto a García Ortiz: \"Es una aberración\"",
       "enlace": "https://www.elmundo.es/espana/2026/12/21/6b297b8fe9cf4a27238b459d.html",
       "fuente": "El Mundo",
@@ -72,18 +72,18 @@
       "resumen": "La economía argentina atraviesa una nueva contracción, mientras sectores como la minería, la energía y la agroindustria registran crecimiento, y otros, como la industria, el comercio y la construcción, enfrentan dificultades."
     },
     {
+      "titulo": "Lo que la reciente (e inusual) renovación de las residencias oficiales de Kim Jong-un nos dice sobre el régimen de Corea del Norte",
+      "enlace": "https://www.bbc.com/mundo/articles/cq200lrl675lo?at_medium=RSS&at_campaign=rss",
+      "fuente": "BBC Mundo",
+      "fecha": "2026-12-22T04:50:36Z",
+      "resumen": "Según expertos consultados por la BBC, el momento y la forma en que se están llevando a cabo las reformas son \"inusuales\"."
+    },
+    {
       "titulo": "Violencia y decenas de heridos en protestas contra el nuevo gobierno en Israel convocadas por Netanyahu",
       "enlace": "https://www.bbc.com/mundo/articles/ck1ll542jv61o?at_medium=RSS&at_campaign=rss",
       "fuente": "BBC Mundo",
       "fecha": "2026-12-20T09:51:40Z",
       "resumen": "Las protestas han sido lideradas por el ex primer ministro Benjamin Netanyahu, quien pide el fin de la actual coalición."
-    },
-    {
-      "titulo": "El excepcional mosaico milenario hallado en la escuela en la que Aristóteles enseñó a Alejandro Magno",
-      "enlace": "https://www.bbc.com/mundo/articles/cmrrrlg7n4x0o?at_medium=RSS&at_campaign=rss",
-      "fuente": "BBC Mundo",
-      "fecha": "2026-12-21T20:43:02Z",
-      "resumen": "Una excavación en el Gimnasio Real de Mieza, cerca de la localidad de Naousa, sacó a la luz un elaborado diseño en el suelo compuesto por miles de pequeñas piedras, informó el lunes el Ministerio de Cultura de Grecia."
     }
   ]
 }
