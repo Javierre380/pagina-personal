@@ -1,12 +1,19 @@
 {
-  "actualizado": "2026-12-22T16:44:44Z",
+  "actualizado": "2026-12-22T17:40:19Z",
   "noticias": [
     {
-      "titulo": "Mapocho verde: una empresa británica contamina con manganeso el principal río de Santiago y genera una crisis ambiental (y política) en Chile",
+      "titulo": "Mapocho verde: la grave crisis ambiental y política en Chile por el derrame de metales tóxicos en el principal río de Santiago",
       "enlace": "https://www.bbc.com/mundo/articles/cm0ll8lgpnjpo?at_medium=RSS&at_campaign=rss",
       "fuente": "BBC Mundo",
       "fecha": "2026-12-22T15:55:09Z",
       "resumen": "Altas concentraciones de sustancias tóxicas de una mina fueron vertidas al cauce del principal río de Santiago y sus alrededores. La zona está bajo alerta sanitaria y emergencia agrícola."
+    },
+    {
+      "titulo": "Registrado un terremoto de magnitud 4,8 con epicentro en Alhama de Granada",
+      "enlace": "https://www.elmundo.es/andalucia/2026/12/22/6b2aab8be9cf4aeb3a8b457c.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-22T17:31:40Z",
+      "resumen": "Además de en la provincia de Granada, el seísmo se ha sentido en las de Málaga y Jaén Leer"
     },
     {
       "titulo": "La Diputación Permanente convalida la subida de las pensiones con apoyo del PP en una sesión de ajuste de cuentas entre vencedores y vencidos",
@@ -51,18 +58,18 @@
       "resumen": "El Banco Central Europeo adapta su política monetaria por el incremento de la inflación y la guerra en Ucrania Rebaja sus previsiones de crecimiento del PIB de la eurozona al 2,8 % para este año Leer la noticia completa"
     },
     {
-      "titulo": "El calvo de la suerte de Michelin: \"Yo no he hecho nada, el destino ha querido que tocara aquí\"",
-      "enlace": "https://www.elmundo.es/loterias/loteria-de-navidad/2026/12/22/6b2a9f46fc6c83a11b8b458a.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-22T16:42:40Z",
-      "resumen": "Alberto Lobo, operario de la factoría del fabricante de neumáticos en Aranda de Duero, ha repartido 580 millones de euros en la ciudad burgalesa. Había cambiado este año el número al que jugaba su sindicato por el del Gordo Leer"
+      "titulo": "Anglo American: qué hace y dónde opera en América Latina la minera que contaminó el principal río de Santiago de Chile",
+      "enlace": "https://www.bbc.com/mundo/articles/cm7556r1p36qo?at_medium=RSS&at_campaign=rss",
+      "fuente": "BBC Mundo",
+      "fecha": "2026-12-22T17:17:00Z",
+      "resumen": "De los 20 yacimientos que explota en todo el mundo, en los que trabajan unas 35.500 personas, nueve están ubicados en América Latina."
     },
     {
-      "titulo": "Condenado a diez años de prisión el médico de cabecera de Maradona por la muerte del astro encerrado en una vivienda sin atención suficiente",
-      "enlace": "https://www.elmundo.es/deportes/2026/12/22/6b2a9bb9e85eced07a8b4581.html",
+      "titulo": "Tetyana Berezhna, sobre la lucha de Ucrania por preservar su patrimonio",
+      "enlace": "https://www.elmundo.es/la-lectura/2026/12/22/6b1acd7ffc6c8377778b456d.html",
       "fuente": "El Mundo",
-      "fecha": "2026-12-22T16:22:54Z",
-      "resumen": "Tanto el médico Lepoldo Luque como la psiquiatra Agustina Cosachov y la coordinadora de cuidados docimiliarios Nancy Forlini han sido considerados culpables de homicidio simple con dolo eventual Leer"
+      "fecha": "2026-12-21T23:04:54Z",
+      "resumen": "La ministra de Cultura analiza sus esfuerzos por celebrar el arte y el patrimonio ucranianos frente a la destrucción rusa en plena guerra Leer"
     },
     {
       "titulo": "Condenan a largas penas de prisión a 6 miembros del equipo médico de Maradona por la muerte del astro argentino en 2020",
@@ -72,18 +79,11 @@
       "resumen": "El excapitán de la selección argentina falleció a causa de un infarto y un edema pulmonar mientras se recuperaba de una intervención quirúrgica para extraerle un coágulo sanguíneo del cerebro."
     },
     {
-      "titulo": "Una invasión estadounidense de Cuba sería una \"invitación al desastre\", le dice a la BBC uno de los senadores demócratas más destacados",
+      "titulo": "Una invasión estadounidense de Cuba sería una \"invitación al desastre\", le dice a la BBC un destacado senador demócrata",
       "enlace": "https://www.bbc.com/mundo/articles/c6e99jx7ynv1o?at_medium=RSS&at_campaign=rss",
       "fuente": "BBC Mundo",
       "fecha": "2026-12-22T15:34:55Z",
       "resumen": "El próximo presidente de una poderosa comisión del Senado de EE.UU. advirtió que cualquier intento del presidente Donald Trump de emprender una acción militar en Cuba podría derivar en una ocupación prolongada."
-    },
-    {
-      "titulo": "Lo que los panaderos extranjeros aprendieron del pan en México, el país del maíz",
-      "enlace": "https://www.bbc.com/mundo/articles/cmdx1xv8v7dyo?at_medium=RSS&at_campaign=rss",
-      "fuente": "BBC Mundo",
-      "fecha": "2026-12-22T15:01:59Z",
-      "resumen": "En el país del maíz, el pan es cosa seria: es un ritual colectivo y un símbolo nacional. Tres panaderos extranjeros lo aprendieron, uno de ellos por las malas. Hablamos con ellos, mientras masaban sus recetas navideñas."
     }
   ]
 }
