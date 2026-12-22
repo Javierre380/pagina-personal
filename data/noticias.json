@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-22T18:43:44Z",
+  "actualizado": "2026-12-22T19:46:11Z",
   "noticias": [
     {
       "titulo": "Mapocho verde: la grave crisis ambiental y política en Chile por el derrame de metales tóxicos en el principal río de Santiago",
@@ -9,11 +9,25 @@
       "resumen": "Altas concentraciones de sustancias tóxicas de una mina fueron vertidas al cauce del principal río de Santiago y sus alrededores. La zona está bajo alerta sanitaria y emergencia agrícola."
     },
     {
+      "titulo": "Tetyana Berezhna, sobre la lucha de Ucrania por preservar su patrimonio",
+      "enlace": "https://www.elmundo.es/la-lectura/2026/12/22/6b1acd7ffc6c8377778b456d.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-22T18:58:03Z",
+      "resumen": "La ministra de Cultura analiza sus esfuerzos por celebrar el arte y el patrimonio ucranianos frente a la destrucción rusa en plena guerra Leer"
+    },
+    {
       "titulo": "Armengol instruye al PSOE para construir un \"muro de contención\" frente al PP y Vox ganando las elecciones del 23-M",
       "enlace": "https://www.elmundo.es/espana/2026/12/22/6b2a857bfdddff100b8b458f.html",
       "fuente": "El Mundo",
       "fecha": "2026-12-22T18:30:12Z",
       "resumen": "El partido celebrará una conferencia política municipal y otra autonómica para preparar los comicios Leer"
+    },
+    {
+      "titulo": "Guerra de versiones en Israel sobre un ataque contra Irán que finalmente no sucedió",
+      "enlace": "https://www.elmundo.es/internacional/2026/12/22/6b2ab616e85ece55538b458d.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-22T17:58:41Z",
+      "resumen": "Netanyahu acusa a Eisenkot de anular un ataque contra el régimen iraní que él había pedido un día antes de la investidura Leer"
     },
     {
       "titulo": "Registrado un terremoto de magnitud 4,8 con epicentro en Alhama de Granada",
@@ -49,20 +63,6 @@
       "fuente": "RTVE",
       "fecha": "2022-06-09T12:55:00Z",
       "resumen": "El Banco Central Europeo adapta su política monetaria por el incremento de la inflación y la guerra en Ucrania Rebaja sus previsiones de crecimiento del PIB de la eurozona al 2,8 % para este año Leer la noticia completa"
-    },
-    {
-      "titulo": "El Constitucional suspende la \"prioridad nacional\" en vivienda y ayudas públicas que pactó el PP valenciano con Vox",
-      "enlace": "https://www.elmundo.es/comunidad-valenciana/2026/12/22/6b2a6af1fdddff1f278b457c.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-22T12:39:24Z",
-      "resumen": "Admite a trámite el recurso de inconstitucionalidad del Gobierno central contra la primera ley autonómica que recogió la exigencia de los de Abascal Leer"
-    },
-    {
-      "titulo": "Voluntad en guante de terciopelo",
-      "enlace": "https://www.elmundo.es/espana/2026/12/22/6b2abde2e4d4d8ab0d8b4589.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-22T18:23:07Z",
-      "resumen": "\"Cayetana es una de esas personas a las que Lázaro Carreter definía como cultas; esto es, que saben cambiar de registro idiomático\" Leer"
     },
     {
       "titulo": "Anglo American: qué hace y dónde opera en América Latina la minera que contaminó el principal río de Santiago de Chile",
