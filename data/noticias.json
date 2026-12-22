@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-22T03:28:11Z",
+  "actualizado": "2026-12-22T04:29:34Z",
   "noticias": [
     {
       "titulo": "Mapocho verde: una empresa británica contamina con manganeso el principal río de Santiago y genera una crisis ambiental (y política)",
@@ -14,27 +14,6 @@
       "fuente": "El Mundo",
       "fecha": "2026-12-21T23:04:45Z",
       "resumen": "\"Si el debate de ideas siempre es sano, parece especialmente necesario en unas derechas que a menudo lo han visto como una cuestión secundaria\" Leer"
-    },
-    {
-      "titulo": "Indignación en el Supremo por el indulto a García Ortiz: \"Es una aberración\"",
-      "enlace": "https://www.elmundo.es/espana/2026/12/21/6b297b8fe9cf4a27238b459d.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-21T21:41:49Z",
-      "resumen": "Aunque la medida de gracia es una prerrogativa del Gobierno, en el Alto Tribunal se ha entendido como una decisión política con la que enmendar una sentencia firme Leer"
-    },
-    {
-      "titulo": "El PP denuncia que el Gobierno deja \"vendido\" a Feijóo en la negociación de los Presupuestos europeos",
-      "enlace": "https://www.elmundo.es/espana/2026/12/21/6b29910a21efa0371b8b4576.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-21T21:41:22Z",
-      "resumen": "Los 'populares' creen que Moncloa no les da información suficiente para perjudicar al futuro Gobierno: \"Es un ajuste de cuentas\" Leer"
-    },
-    {
-      "titulo": "Primer acuerdo nacional PP-Vox sin disipar las dudas: \"No sabemos aún si quieren entrar al Gobierno o no\"",
-      "enlace": "https://www.elmundo.es/espana/2026/12/21/6b29858421efa0ec208b459c.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-21T21:41:16Z",
-      "resumen": "Los 'populares' presidirán Congreso y Senado con apoyo de Vox. Los nombres no han trascendido pero la favorita para la Cámara Baja es Cuca Gamarra y Pedro Rollán suena para la Cámara Alta Leer"
     },
     {
       "titulo": "Ucrania - Rusia, última hora de la guerra | Zelenski anuncia nuevas sanciones contra Putin y sus principales aliados en el Kremlin",
@@ -63,6 +42,27 @@
       "fuente": "RTVE",
       "fecha": "2022-06-09T12:55:00Z",
       "resumen": "El Banco Central Europeo adapta su política monetaria por el incremento de la inflación y la guerra en Ucrania Rebaja sus previsiones de crecimiento del PIB de la eurozona al 2,8 % para este año Leer la noticia completa"
+    },
+    {
+      "titulo": "Indignación en el Supremo por el indulto a García Ortiz: \"Es una aberración\"",
+      "enlace": "https://www.elmundo.es/espana/2026/12/21/6b297b8fe9cf4a27238b459d.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-21T21:41:49Z",
+      "resumen": "Aunque la medida de gracia es una prerrogativa del Gobierno, en el Alto Tribunal se ha entendido como una decisión política con la que enmendar una sentencia firme Leer"
+    },
+    {
+      "titulo": "El PP denuncia que el Gobierno deja \"vendido\" a Feijóo en la negociación de los Presupuestos europeos",
+      "enlace": "https://www.elmundo.es/espana/2026/12/21/6b29910a21efa0371b8b4576.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-21T21:41:22Z",
+      "resumen": "Los 'populares' creen que Moncloa no les da información suficiente para perjudicar al futuro Gobierno: \"Es un ajuste de cuentas\" Leer"
+    },
+    {
+      "titulo": "Primer acuerdo nacional PP-Vox sin disipar las dudas: \"No sabemos aún si quieren entrar al Gobierno o no\"",
+      "enlace": "https://www.elmundo.es/espana/2026/12/21/6b29858421efa0ec208b459c.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-21T21:41:16Z",
+      "resumen": "Los 'populares' presidirán Congreso y Senado con apoyo de Vox. Los nombres no han trascendido pero la favorita para la Cámara Baja es Cuca Gamarra y Pedro Rollán suena para la Cámara Alta Leer"
     },
     {
       "titulo": "Por qué la Argentina de Milei cayó en recesión en medio de una economía \"a dos velocidades\"",
