@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-22T19:46:11Z",
+  "actualizado": "2026-12-22T21:58:51Z",
   "noticias": [
     {
       "titulo": "Mapocho verde: la grave crisis ambiental y política en Chile por el derrame de metales tóxicos en el principal río de Santiago",
@@ -7,6 +7,13 @@
       "fuente": "BBC Mundo",
       "fecha": "2026-12-22T15:55:09Z",
       "resumen": "Altas concentraciones de sustancias tóxicas de una mina fueron vertidas al cauce del principal río de Santiago y sus alrededores. La zona está bajo alerta sanitaria y emergencia agrícola."
+    },
+    {
+      "titulo": "Al menos 48 muertos por dos deslizamientos de tierra en menos de una semana tras fuertes lluvias en Perú",
+      "enlace": "https://www.bbc.com/mundo/articles/c9e88vzlk72go?at_medium=RSS&at_campaign=rss",
+      "fuente": "BBC Mundo",
+      "fecha": "2026-12-22T21:29:49Z",
+      "resumen": "Solo hubo cinco días de diferencia entre los dos desplazamientos y el país se encuentra en estado de emergencia."
     },
     {
       "titulo": "Tetyana Berezhna, sobre la lucha de Ucrania por preservar su patrimonio",
@@ -77,13 +84,6 @@
       "fuente": "BBC Mundo",
       "fecha": "2026-12-22T16:01:01Z",
       "resumen": "El excapitán de la selección argentina falleció a causa de un infarto y un edema pulmonar mientras se recuperaba de una intervención quirúrgica para extraerle un coágulo sanguíneo del cerebro."
-    },
-    {
-      "titulo": "Una invasión estadounidense de Cuba sería una \"invitación al desastre\", le dice a la BBC un destacado senador demócrata",
-      "enlace": "https://www.bbc.com/mundo/articles/c6e99jx7ynv1o?at_medium=RSS&at_campaign=rss",
-      "fuente": "BBC Mundo",
-      "fecha": "2026-12-22T15:34:55Z",
-      "resumen": "El próximo presidente de una poderosa comisión del Senado de EE.UU. advirtió que cualquier intento del presidente Donald Trump de emprender una acción militar en Cuba podría derivar en una ocupación prolongada."
     }
   ]
 }
