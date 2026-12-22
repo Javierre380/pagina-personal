@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-22T10:44:05Z",
+  "actualizado": "2026-12-22T11:39:17Z",
   "noticias": [
     {
       "titulo": "Mapocho verde: una empresa británica contamina con manganeso el principal río de Santiago y genera una crisis ambiental (y política)",
@@ -7,6 +7,13 @@
       "fuente": "BBC Mundo",
       "fecha": "2026-12-22T01:10:40Z",
       "resumen": "Altas concentraciones de sustancias tóxicas de una mina fueron vertidas al cauce del principal río de Santiago y sus alrededores. La zona está bajo alerta sanitaria y emergencia agrícola."
+    },
+    {
+      "titulo": "El Gobierno concede la máxima distinción jurídica a Marlaska... por sus años en el CGPJ, donde entró a propuesta del PP",
+      "enlace": "https://www.elmundo.es/espana/2026/12/22/6b2a5179e9cf4a78298b4571.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-22T10:54:40Z",
+      "resumen": "Leer"
     },
     {
       "titulo": "PNV y Junts salvan la prórroga del impuesto a la banca y el alivio a los autónomos aprobado por el Gobierno antes del 29-N",
@@ -58,13 +65,6 @@
       "resumen": "Aunque la medida de gracia es una prerrogativa del Gobierno, en el Alto Tribunal se ha entendido como una decisión política con la que enmendar una sentencia firme Leer"
     },
     {
-      "titulo": "El PP denuncia que el Gobierno deja \"vendido\" a Feijóo en la negociación de los Presupuestos europeos",
-      "enlace": "https://www.elmundo.es/espana/2026/12/21/6b29910a21efa0371b8b4576.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-21T21:41:22Z",
-      "resumen": "Los 'populares' creen que Moncloa no les da información suficiente para perjudicar al futuro Gobierno: \"Es un ajuste de cuentas\" Leer"
-    },
-    {
       "titulo": "Por qué la Argentina de Milei cayó en recesión en medio de una economía \"a dos velocidades\"",
       "enlace": "https://www.bbc.com/mundo/watch/cwz007v3zej8o?at_medium=RSS&at_campaign=rss",
       "fuente": "BBC Mundo",
@@ -72,11 +72,11 @@
       "resumen": "La economía argentina atraviesa una nueva contracción, mientras sectores como la minería, la energía y la agroindustria registran crecimiento, y otros, como la industria, el comercio y la construcción, enfrentan dificultades."
     },
     {
-      "titulo": "Lo que la reciente (e inusual) renovación de las residencias oficiales de Kim Jong-un nos dice sobre el régimen de Corea del Norte",
-      "enlace": "https://www.bbc.com/mundo/articles/cq200lrl675lo?at_medium=RSS&at_campaign=rss",
+      "titulo": "Cómo es la Navidad en Japón, donde la Nochebuena se parece a San Valentín",
+      "enlace": "https://www.bbc.com/mundo/articles/cqy4j2zpmzxyo?at_medium=RSS&at_campaign=rss",
       "fuente": "BBC Mundo",
-      "fecha": "2026-12-22T04:50:36Z",
-      "resumen": "Según expertos consultados por la BBC, el momento y la forma en que se están llevando a cabo las reformas son \"inusuales\"."
+      "fecha": "2026-12-22T10:40:39Z",
+      "resumen": "En Japón solo alrededor del 1% de la población es cristiana y, aunque se pueden ver arbolitos iluminados rodeados de regalos con envoltorios rojos y verdes, las tradiciones navideñas en este país son muy distintas."
     },
     {
       "titulo": "Violencia y decenas de heridos en protestas contra el nuevo gobierno en Israel convocadas por Netanyahu",
