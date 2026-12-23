@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-23T19:43:04Z",
+  "actualizado": "2026-12-23T20:35:52Z",
   "noticias": [
     {
       "titulo": "Mapocho verde: cuáles son los posibles efectos para la salud de los metales tóxicos vertidos en el principal río de Santiago de Chile",
@@ -14,13 +14,6 @@
       "fuente": "BBC Mundo",
       "fecha": "2026-12-23T15:08:05Z",
       "resumen": "Solo hubo cinco días de diferencia entre los dos desplazamientos y el país se encuentra en estado de emergencia."
-    },
-    {
-      "titulo": "\"La guerra de todo el pueblo\": cómo Cuba lleva décadas preparándose para una operación militar de EE.UU.",
-      "enlace": "https://www.bbc.com/mundo/articles/c6n449nkvln7o?at_medium=RSS&at_campaign=rss",
-      "fuente": "BBC Mundo",
-      "fecha": "2026-12-23T14:05:24Z",
-      "resumen": "Los reportes sobre una posible operación militar de EE.UU. en Cuba se suceden en las últimas semanas. Es un escenario para el que los cubanos llevan mentalizándose por generaciones."
     },
     {
       "titulo": "Mapocho verde: la grave crisis ambiental y política en Chile por el derrame de metales tóxicos en el principal río de Santiago",
@@ -58,11 +51,25 @@
       "resumen": "El Banco Central Europeo adapta su política monetaria por el incremento de la inflación y la guerra en Ucrania Rebaja sus previsiones de crecimiento del PIB de la eurozona al 2,8 % para este año Leer la noticia completa"
     },
     {
+      "titulo": "\"La guerra de todo el pueblo\": cómo Cuba lleva décadas preparándose para una operación militar de EE.UU.",
+      "enlace": "https://www.bbc.com/mundo/articles/c6n449nkvln7o?at_medium=RSS&at_campaign=rss",
+      "fuente": "BBC Mundo",
+      "fecha": "2026-12-23T14:05:24Z",
+      "resumen": "Los reportes sobre una posible operación militar de EE.UU. en Cuba se suceden en las últimas semanas. Es un escenario para el que los cubanos llevan mentalizándose por generaciones."
+    },
+    {
       "titulo": "Guerra abierta entre la Fiscalía Anticorrupción y el juez Calama: el Ministerio Público solicita que éste deje de instruir el 'caso Zapatero'",
       "enlace": "https://www.elmundo.es/espana/2026/12/23/6b2bb4f8e9cf4a507c8b4575.html",
       "fuente": "El Mundo",
       "fecha": "2026-12-23T12:24:29Z",
       "resumen": "EL MUNDO ha venido informando de los continuos choques mantenidos entre el fiscal y el instructor. Leer"
+    },
+    {
+      "titulo": "Felipe VI convoca su undécima ronda de consultas el 28 y 29 de diciembre para la investidura de Feijóo: iguala en 12 años la marca de Juan Carlos I en 38",
+      "enlace": "https://www.elmundo.es/espana/2026/12/23/6b2ba266fdddff171d8b45a1.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-23T20:32:11Z",
+      "resumen": "El Monarca recibirá a delegados de los partidos políticos por orden de representación en la cámara Leer"
     },
     {
       "titulo": "Francia adelanta una semana las dos jornadas de las presidenciales para evitar que el 1 de mayo sea jornada de reflexión",
@@ -77,13 +84,6 @@
       "fuente": "El Mundo",
       "fecha": "2026-12-23T19:08:01Z",
       "resumen": "El primero de los tres altos el fuego pactados con Rusia debe comenzar esta noche a las 22.01 horas de Madrid Leer"
-    },
-    {
-      "titulo": "Felipe VI convoca su undécima ronda de consultas el 28 y 29 de diciembre para la investidura de Feijóo: iguala en 12 años la marca de Juan Carlos I en 38",
-      "enlace": "https://www.elmundo.es/espana/2026/12/23/6b2ba266fdddff171d8b45a1.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-23T19:07:56Z",
-      "resumen": "El Monarca recibirá a delegados de los partidos políticos por orden de representación en la cámara Leer"
     }
   ]
 }
