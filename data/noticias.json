@@ -1,12 +1,19 @@
 {
-  "actualizado": "2026-12-23T10:45:28Z",
+  "actualizado": "2026-12-23T11:39:26Z",
   "noticias": [
     {
-      "titulo": "El alcalde Xavier García Albiol avisa a los piquetes de la huelga de limpieza en Badalona: \"Si tengo que apartar las barricadas con mis manos, lo haré\"",
-      "enlace": "https://www.elmundo.es/cataluna/2026/12/23/6b2b8b0ee9cf4a94088b459c.html",
+      "titulo": "Abascal aleja la idea de que su partido entre en el Gobierno sin él si hay coalición: \"Donde esté Vox, estaré yo\"",
+      "enlace": "https://www.elmundo.es/espana/2026/12/23/6b2b9c0be85ece8b1a8b456e.html",
       "fuente": "El Mundo",
-      "fecha": "2026-12-23T10:05:30Z",
-      "resumen": "CCOO ha convocado un paro de una semana por el conflicto laboral entre los trabajadores y la empresa concesionaria FCC Medio Ambiente Leer"
+      "fecha": "2026-12-23T11:03:40Z",
+      "resumen": "Los dos partidos de la derecha llegan a la primera fecha clave de la legislatura sin el pacto sellado y con Vox sin despejar la incógnita de si gobernará Leer"
+    },
+    {
+      "titulo": "Cacín (Granada) sigue temblando durante la madrugada y suma 15 réplicas tras el terremoto de magnitud 4.6",
+      "enlace": "https://www.elmundo.es/andalucia/2026/12/23/6b2ba971e85ece8b398b45aa.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-23T10:58:59Z",
+      "resumen": "Estos terremotos no están vinculados a la serie sísmica que se desató este pasado verano en la Vega de Granada y que continúa activa Leer"
     },
     {
       "titulo": "Mapocho verde: la grave crisis ambiental y política en Chile por el derrame de metales tóxicos en el principal río de Santiago",
@@ -65,13 +72,6 @@
       "resumen": "Las reiteradas amenazas de Trump hacia el gobierno de Díaz-Canel en la isla vuelven a captar la atención mundial. ¿Cómo se explica la escalada de tensión entre los países vecinos?"
     },
     {
-      "titulo": "El dilema de Vox: sus dirigentes ven más incentivos para no entrar en el Gobierno",
-      "enlace": "https://www.elmundo.es/espana/2026/12/22/6b2ac963e85ece63208b456f.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-22T21:40:39Z",
-      "resumen": "Feijóo y Abascal no prevén cerrar el acuerdo programático de legislatura hasta enero Leer"
-    },
-    {
       "titulo": "Al menos 48 muertos en Perú por dos deslizamientos de tierra en 5 días tras fuertes lluvias vinculadas con El Niño",
       "enlace": "https://www.bbc.com/mundo/articles/c9e88vzlk72go?at_medium=RSS&at_campaign=rss",
       "fuente": "BBC Mundo",
@@ -79,11 +79,11 @@
       "resumen": "Solo hubo cinco días de diferencia entre los dos desplazamientos y el país se encuentra en estado de emergencia."
     },
     {
-      "titulo": "Imágenes de la extraordinaria vida de Clint Eastwood dentro y fuera de la pantalla",
-      "enlace": "https://www.bbc.com/mundo/articles/ckyvvylyzn4lo?at_medium=RSS&at_campaign=rss",
+      "titulo": "Una Navidad sin apetito: cómo las inyecciones para adelgazar están cambiando los banquetes de las fiestas",
+      "enlace": "https://www.bbc.com/mundo/articles/cw3dd9ggemrzo?at_medium=RSS&at_campaign=rss",
       "fuente": "BBC Mundo",
-      "fecha": "2026-12-23T09:21:51Z",
-      "resumen": "A través de fotografías, te ofrecemos un recorrido por las películas más emblemáticas del fallecido actor y por una vida que lo llevó de Hollywood a la Casa Blanca."
+      "fecha": "2026-12-23T11:30:18Z",
+      "resumen": "Sin antojos de comida, muchas de las personas que toman medicamentos para bajar de peso dicen que centran su atención en la familia, pero otras admiten que una Navidad sin excesos puede resultar extraña."
     }
   ]
 }
