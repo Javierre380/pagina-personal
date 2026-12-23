@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-23T08:50:49Z",
+  "actualizado": "2026-12-23T09:47:52Z",
   "noticias": [
     {
       "titulo": "Mapocho verde: la grave crisis ambiental y política en Chile por el derrame de metales tóxicos en el principal río de Santiago",
@@ -7,6 +7,13 @@
       "fuente": "BBC Mundo",
       "fecha": "2026-12-22T15:55:09Z",
       "resumen": "Altas concentraciones de sustancias tóxicas de una mina fueron vertidas al cauce del principal río de Santiago y sus alrededores. La zona está bajo alerta sanitaria y emergencia agrícola."
+    },
+    {
+      "titulo": "Feijóo confirma a sus diputados que la investidura será la semana del 11 de enero",
+      "enlace": "https://www.elmundo.es/espana/2026/12/23/6b2b8f9ae85ece756c8b459f.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-23T09:36:07Z",
+      "resumen": "Dice que el Gobierno tomará posesión la semana anterior al Consejo Europeo y critica la falta de información del traspaso de poderes Leer"
     },
     {
       "titulo": "Ucrania - Rusia, última hora de la guerra | Zelenski anuncia nuevas sanciones contra Putin y sus principales aliados en el Kremlin",
@@ -58,13 +65,6 @@
       "resumen": "Feijóo y Abascal no prevén cerrar el acuerdo programático de legislatura hasta enero Leer"
     },
     {
-      "titulo": "Bruselas recorta en 4.000 millones el saldo final de los fondos europeos sobre la cifra que ya había rebajado el Gobierno",
-      "enlace": "https://www.elmundo.es/economia/2026/12/22/6b2ab0d0fc6c830b6e8b459b.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-22T21:40:16Z",
-      "resumen": "La Comisión Europea deja en 98.923 millones los pagos por el Plan de Recuperación frente a los 103.000 millones anunciados hace un año por el Ministerio y que ya eran un recorte sobre lo previsto Leer"
-    },
-    {
       "titulo": "La última oportunidad de la izquierda en la Italia de Meloni",
       "enlace": "https://www.elmundo.es/internacional/2026/12/22/6b2ac1d9e85ece897a8b4570.html",
       "fuente": "El Mundo",
@@ -79,11 +79,11 @@
       "resumen": "Solo hubo cinco días de diferencia entre los dos desplazamientos y el país se encuentra en estado de emergencia."
     },
     {
-      "titulo": "Muere a los 96 años el icónico actor y director Clint Eastwood, legendario \"hombre duro\" de Hollywood",
-      "enlace": "https://www.bbc.com/mundo/articles/cmvggd29wee7o?at_medium=RSS&at_campaign=rss",
+      "titulo": "Imágenes de la extraordinaria vida de Clint Eastwood dentro y fuera de la pantalla",
+      "enlace": "https://www.bbc.com/mundo/articles/ckyvvylyzn4lo?at_medium=RSS&at_campaign=rss",
       "fuente": "BBC Mundo",
-      "fecha": "2026-12-23T01:51:56Z",
-      "resumen": "La trayectoria de Eastwood abarcó siete décadas, desde su primer papel acreditado en 1955 hasta su labor como director e intérprete en películas realizadas ya pasados ​​los 90 años."
+      "fecha": "2026-12-23T09:21:51Z",
+      "resumen": "A través de fotografías, te ofrecemos un recorrido por las películas más emblemáticas del fallecido actor y por una vida que lo llevó de Hollywood a la Casa Blanca."
     }
   ]
 }
