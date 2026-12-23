@@ -1,19 +1,19 @@
 {
-  "actualizado": "2026-12-23T14:48:46Z",
+  "actualizado": "2026-12-23T15:44:39Z",
   "noticias": [
-    {
-      "titulo": "Guardiola saca adelante con Vox en un plazo de cinco meses sus segundos presupuestos de esta legislatura",
-      "enlace": "https://www.elmundo.es/espana/2026/12/23/6b2bb999e9cf4a803c8b459b.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-23T12:10:06Z",
-      "resumen": "Ambas formaciones confirman su excelente relación en el gobierno de coalición tras las elecciones de hace ahora un año Leer"
-    },
     {
       "titulo": "Mapocho verde: cuáles son los posibles efectos para la salud de los metales tóxicos vertidos en el principal río de Santiago de Chile",
       "enlace": "https://www.bbc.com/mundo/articles/c6lyyvjey57wo?at_medium=RSS&at_campaign=rss",
       "fuente": "BBC Mundo",
       "fecha": "2026-12-23T12:07:31Z",
       "resumen": "Altas concentraciones de sustancias tóxicas de una mina fueron vertidas al cauce del principal río de Santiago y sus alrededores. La zona está bajo alerta sanitaria y emergencia agrícola."
+    },
+    {
+      "titulo": "Cerca de 60 muertos en Perú por dos deslizamientos de tierra en 5 días tras fuertes lluvias vinculadas con El Niño",
+      "enlace": "https://www.bbc.com/mundo/articles/c9e88vzlk72go?at_medium=RSS&at_campaign=rss",
+      "fuente": "BBC Mundo",
+      "fecha": "2026-12-23T15:08:05Z",
+      "resumen": "Solo hubo cinco días de diferencia entre los dos desplazamientos y el país se encuentra en estado de emergencia."
     },
     {
       "titulo": "\"La guerra de todo el pueblo\": cómo Cuba se ha preparado durante décadas para una operación militar de EE.UU.",
@@ -79,11 +79,11 @@
       "resumen": "El Banco Central Europeo adapta su política monetaria por el incremento de la inflación y la guerra en Ucrania Rebaja sus previsiones de crecimiento del PIB de la eurozona al 2,8 % para este año Leer la noticia completa"
     },
     {
-      "titulo": "4 claves para entender la creciente tensión entre EE.UU. y Cuba mientras Washington realiza ejercicios militares cerca de la isla",
-      "enlace": "https://www.bbc.com/mundo/articles/cm0llw9yl1zyo?at_medium=RSS&at_campaign=rss",
-      "fuente": "BBC Mundo",
-      "fecha": "2026-12-22T23:49:28Z",
-      "resumen": "Las reiteradas amenazas de Trump hacia el gobierno de Díaz-Canel en la isla vuelven a captar la atención mundial. ¿Cómo se explica la escalada de tensión entre los países vecinos?"
+      "titulo": "La rivalidad entre las grandes potencias llega al Polo Sur",
+      "enlace": "https://www.elmundo.es/internacional/2026/12/22/6b2ab80921efa035018b4593.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-22T21:39:59Z",
+      "resumen": "China amplía su red de estaciones de investigación en la Antártida, lo que suscita alarma entre los gobiernos occidentales Leer"
     }
   ]
 }
