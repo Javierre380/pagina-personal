@@ -1,12 +1,26 @@
 {
-  "actualizado": "2026-12-23T09:47:52Z",
+  "actualizado": "2026-12-23T10:45:28Z",
   "noticias": [
+    {
+      "titulo": "El alcalde Xavier García Albiol avisa a los piquetes de la huelga de limpieza en Badalona: \"Si tengo que apartar las barricadas con mis manos, lo haré\"",
+      "enlace": "https://www.elmundo.es/cataluna/2026/12/23/6b2b8b0ee9cf4a94088b459c.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-23T10:05:30Z",
+      "resumen": "CCOO ha convocado un paro de una semana por el conflicto laboral entre los trabajadores y la empresa concesionaria FCC Medio Ambiente Leer"
+    },
     {
       "titulo": "Mapocho verde: la grave crisis ambiental y política en Chile por el derrame de metales tóxicos en el principal río de Santiago",
       "enlace": "https://www.bbc.com/mundo/articles/cm0ll8lgpnjpo?at_medium=RSS&at_campaign=rss",
       "fuente": "BBC Mundo",
       "fecha": "2026-12-22T15:55:09Z",
       "resumen": "Altas concentraciones de sustancias tóxicas de una mina fueron vertidas al cauce del principal río de Santiago y sus alrededores. La zona está bajo alerta sanitaria y emergencia agrícola."
+    },
+    {
+      "titulo": "Alertan de que la mayoría de roscones de supermercado son ultraprocesados pese a que su precio ha subido un 6,4% de media",
+      "enlace": "https://www.elmundo.es/economia/2026/12/23/6b2b9a38fc6c83d3668b4598.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-23T09:54:22Z",
+      "resumen": "En concreto, OCU ha analizado 22 referencias de supermercado --19 rellenos de nata y 3 de trufa-- evaluando su composición nutricional, ingredientes, aditivos, nivel de procesado, etiquetado y una cata de expertos pasteleros Leer"
     },
     {
       "titulo": "Feijóo confirma a sus diputados que la investidura será la semana del 11 de enero",
@@ -44,13 +58,6 @@
       "resumen": "El Banco Central Europeo adapta su política monetaria por el incremento de la inflación y la guerra en Ucrania Rebaja sus previsiones de crecimiento del PIB de la eurozona al 2,8 % para este año Leer la noticia completa"
     },
     {
-      "titulo": "\"Política perdonavidas de laboratorio\": la guerra abierta de Vox contra Cayetana Álvarez de Toledo antes de los 52 'síes'",
-      "enlace": "https://www.elmundo.es/espana/2026/12/23/6b2ae02ee4d4d8c2738b459d.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-23T00:45:41Z",
-      "resumen": "\"Se escucha más a sí misma que a los demás\", dijo Abascal en campaña electoral sobre quien hoy será elegida presidenta del Congreso gracias a sus votos Leer"
-    },
-    {
       "titulo": "4 claves para entender la creciente tensión entre EE.UU. y Cuba mientras Washington realiza ejercicios militares cerca de la isla",
       "enlace": "https://www.bbc.com/mundo/articles/cm0llw9yl1zyo?at_medium=RSS&at_campaign=rss",
       "fuente": "BBC Mundo",
@@ -63,13 +70,6 @@
       "fuente": "El Mundo",
       "fecha": "2026-12-22T21:40:39Z",
       "resumen": "Feijóo y Abascal no prevén cerrar el acuerdo programático de legislatura hasta enero Leer"
-    },
-    {
-      "titulo": "La última oportunidad de la izquierda en la Italia de Meloni",
-      "enlace": "https://www.elmundo.es/internacional/2026/12/22/6b2ac1d9e85ece897a8b4570.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-22T21:40:08Z",
-      "resumen": "Tras años de divisiones, los partidos del espectro se unen en una coalición que pueda vencer a la primera ministra en las elecciones del próximo año Leer"
     },
     {
       "titulo": "Al menos 48 muertos en Perú por dos deslizamientos de tierra en 5 días tras fuertes lluvias vinculadas con El Niño",
