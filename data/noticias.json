@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-23T13:41:05Z",
+  "actualizado": "2026-12-23T14:48:46Z",
   "noticias": [
     {
       "titulo": "Guardiola saca adelante con Vox en un plazo de cinco meses sus segundos presupuestos de esta legislatura",
@@ -16,6 +16,13 @@
       "resumen": "Altas concentraciones de sustancias tóxicas de una mina fueron vertidas al cauce del principal río de Santiago y sus alrededores. La zona está bajo alerta sanitaria y emergencia agrícola."
     },
     {
+      "titulo": "\"La guerra de todo el pueblo\": cómo Cuba se ha preparado durante décadas para una operación militar de EE.UU.",
+      "enlace": "https://www.bbc.com/mundo/articles/c6n449nkvln7o?at_medium=RSS&at_campaign=rss",
+      "fuente": "BBC Mundo",
+      "fecha": "2026-12-23T14:05:24Z",
+      "resumen": "Los reportes sobre una posible operación militar de EE.UU. en Cuba se suceden en las últimas semanas. Es un escenario para el que los cubanos llevan mentalizándose por generaciones."
+    },
+    {
       "titulo": "Guerra abierta entre la Fiscalía Anticorrupción y el juez Calama: el Ministerio Público solicita que éste deje de instruir el 'caso Zapatero'",
       "enlace": "https://www.elmundo.es/espana/2026/12/23/6b2bb4f8e9cf4a507c8b4575.html",
       "fuente": "El Mundo",
@@ -23,18 +30,18 @@
       "resumen": "EL MUNDO ha venido informando de los continuos choques mantenidos entre el fiscal y el instructor. Leer"
     },
     {
-      "titulo": "La Generalitat dispara las facturas en los cajones y supera la barrera de los 2.000 millones de euros",
-      "enlace": "https://www.elmundo.es/comunidad-valenciana/2026/12/23/6b2b8d17fdddff41548b45a8.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-23T12:04:22Z",
-      "resumen": "La Sindicatura de Cuentas plantea al Gobierno valenciano recurrir a los tribunales para lograr la reforma del sistema de financiación autonómica Leer"
-    },
-    {
       "titulo": "Abascal aleja la idea de que su partido entre en el Gobierno sin él si hay coalición: \"Donde esté Vox, estaré yo\"",
       "enlace": "https://www.elmundo.es/espana/2026/12/23/6b2b9c0be85ece8b1a8b456e.html",
       "fuente": "El Mundo",
       "fecha": "2026-12-23T11:03:40Z",
       "resumen": "Los dos partidos de la derecha llegan a la primera fecha clave de la legislatura sin el pacto sellado y con Vox sin despejar la incógnita de si gobernará Leer"
+    },
+    {
+      "titulo": "Cacín (Granada) sigue temblando durante la madrugada y suma 15 réplicas tras el terremoto de magnitud 4.6",
+      "enlace": "https://www.elmundo.es/andalucia/2026/12/23/6b2ba971e85ece8b398b45aa.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-23T10:58:59Z",
+      "resumen": "Estos terremotos no están vinculados a la serie sísmica que se desató este pasado verano en la Vega de Granada y que continúa activa Leer"
     },
     {
       "titulo": "Mapocho verde: la grave crisis ambiental y política en Chile por el derrame de metales tóxicos en el principal río de Santiago",
@@ -77,13 +84,6 @@
       "fuente": "BBC Mundo",
       "fecha": "2026-12-22T23:49:28Z",
       "resumen": "Las reiteradas amenazas de Trump hacia el gobierno de Díaz-Canel en la isla vuelven a captar la atención mundial. ¿Cómo se explica la escalada de tensión entre los países vecinos?"
-    },
-    {
-      "titulo": "Al menos 48 muertos en Perú por dos deslizamientos de tierra en 5 días tras fuertes lluvias vinculadas con El Niño",
-      "enlace": "https://www.bbc.com/mundo/articles/c9e88vzlk72go?at_medium=RSS&at_campaign=rss",
-      "fuente": "BBC Mundo",
-      "fecha": "2026-12-22T21:29:49Z",
-      "resumen": "Solo hubo cinco días de diferencia entre los dos desplazamientos y el país se encuentra en estado de emergencia."
     }
   ]
 }
