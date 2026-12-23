@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-23T20:35:52Z",
+  "actualizado": "2026-12-23T21:16:25Z",
   "noticias": [
     {
       "titulo": "Mapocho verde: cuáles son los posibles efectos para la salud de los metales tóxicos vertidos en el principal río de Santiago de Chile",
@@ -7,13 +7,6 @@
       "fuente": "BBC Mundo",
       "fecha": "2026-12-23T12:07:31Z",
       "resumen": "Altas concentraciones de sustancias tóxicas de una mina fueron vertidas al cauce del principal río de Santiago y sus alrededores. La zona está bajo alerta sanitaria y emergencia agrícola."
-    },
-    {
-      "titulo": "Cerca de 60 muertos en Perú por dos deslizamientos de tierra en 5 días tras fuertes lluvias vinculadas con El Niño",
-      "enlace": "https://www.bbc.com/mundo/articles/c9e88vzlk72go?at_medium=RSS&at_campaign=rss",
-      "fuente": "BBC Mundo",
-      "fecha": "2026-12-23T15:08:05Z",
-      "resumen": "Solo hubo cinco días de diferencia entre los dos desplazamientos y el país se encuentra en estado de emergencia."
     },
     {
       "titulo": "Mapocho verde: la grave crisis ambiental y política en Chile por el derrame de metales tóxicos en el principal río de Santiago",
@@ -49,6 +42,13 @@
       "fuente": "RTVE",
       "fecha": "2022-06-09T12:55:00Z",
       "resumen": "El Banco Central Europeo adapta su política monetaria por el incremento de la inflación y la guerra en Ucrania Rebaja sus previsiones de crecimiento del PIB de la eurozona al 2,8 % para este año Leer la noticia completa"
+    },
+    {
+      "titulo": "Cerca de 60 muertos en Perú por dos deslizamientos de tierra en 5 días tras fuertes lluvias vinculadas con El Niño",
+      "enlace": "https://www.bbc.com/mundo/articles/c9e88vzlk72go?at_medium=RSS&at_campaign=rss",
+      "fuente": "BBC Mundo",
+      "fecha": "2026-12-23T15:08:05Z",
+      "resumen": "Solo hubo cinco días de diferencia entre los dos desplazamientos y el país se encuentra en estado de emergencia."
     },
     {
       "titulo": "\"La guerra de todo el pueblo\": cómo Cuba lleva décadas preparándose para una operación militar de EE.UU.",
