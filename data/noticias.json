@@ -1,6 +1,13 @@
 {
-  "actualizado": "2026-12-24T12:50:24Z",
+  "actualizado": "2026-12-24T13:55:47Z",
   "noticias": [
+    {
+      "titulo": "\"Quizá celebremos que estamos vivos\": la Navidad en La Guaira, la zona devastada por dos terremotos en Venezuela",
+      "enlace": "https://www.bbc.com/mundo/articles/cqp833lknnkmo?at_medium=RSS&at_campaign=rss",
+      "fuente": "BBC Mundo",
+      "fecha": "2026-12-24T13:06:52Z",
+      "resumen": "BBC Mundo visita La Guaira seis meses después de los devastadores terremotos que dejaron miles de muertos. En algunas zonas, todavía se recuperan cuerpos de los escombros."
+    },
     {
       "titulo": "Otras tres activistas pro democracia condenadas en Tailandia en virtud de la draconiana ley de lesa majestad que convierte la Monarquía en intocable",
       "enlace": "https://www.elmundo.es/internacional/2026/12/24/6b2cd95ee4d4d841598b45af.html",
@@ -77,13 +84,6 @@
       "fuente": "BBC Mundo",
       "fecha": "2026-12-24T12:28:58Z",
       "resumen": "El fallo pone fin a la batalla legal de nueve años que el presidente del Grupo SK mantenía con su exesposa."
-    },
-    {
-      "titulo": "Francisco de Asís, el santo que quiso recrear la primera Navidad y terminó inventando el pesebre",
-      "enlace": "https://www.bbc.com/mundo/articles/crgqq2d7k7edo?at_medium=RSS&at_campaign=rss",
-      "fuente": "BBC Mundo",
-      "fecha": "2026-12-24T11:08:33Z",
-      "resumen": "Según los expertos, la intención del santo no era crear un adorno, sino celebrar la misa de Nochebuena de una forma distinta."
     }
   ]
 }
