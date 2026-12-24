@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-24T01:29:38Z",
+  "actualizado": "2026-12-24T04:31:51Z",
   "noticias": [
     {
       "titulo": "Mapocho verde: cuáles son los posibles efectos para la salud de los metales tóxicos vertidos en el principal río de Santiago de Chile",
@@ -21,20 +21,6 @@
       "fuente": "El Mundo",
       "fecha": "2026-12-23T22:59:51Z",
       "resumen": "La relación entre PP y Vox no será ajena a la guerra filosófica entre la derecha ilustrada y la derecha identitaria que se da en Occidente Leer"
-    },
-    {
-      "titulo": "La Casa Real se reserva ya el 12 y el 13 de enero para la toma de posesión de Feijóo",
-      "enlace": "https://www.elmundo.es/espana/2026/12/23/6b2c0d2521efa0756e8b4599.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-23T21:35:18Z",
-      "resumen": "El jefe de Protocolo de Zarzuela llama al Constitucional, al Supremo y al CGPJ para bloquear esas dos fechas para el presidente del Gobierno, y el día 14 para los ministros Leer"
-    },
-    {
-      "titulo": "Vox coloca a todos sus alfiles en posiciones destacadas y crece la incertidumbre sobre su futuro en el Gobierno",
-      "enlace": "https://www.elmundo.es/espana/2026/12/23/6b2c1e56e85ecebe1e8b4575.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-23T21:35:13Z",
-      "resumen": "Sitúa a Millán, Quero y Figaredo en puestos clave del Congreso, un movimiento que agita las dudas sobre su hipotética irrupción en La Moncloa junto al PP Leer"
     },
     {
       "titulo": "Mapocho verde: la grave crisis ambiental y política en Chile por el derrame de metales tóxicos en el principal río de Santiago",
@@ -70,6 +56,20 @@
       "fuente": "RTVE",
       "fecha": "2022-06-09T12:55:00Z",
       "resumen": "El Banco Central Europeo adapta su política monetaria por el incremento de la inflación y la guerra en Ucrania Rebaja sus previsiones de crecimiento del PIB de la eurozona al 2,8 % para este año Leer la noticia completa"
+    },
+    {
+      "titulo": "La Casa Real se reserva ya el 12 y el 13 de enero para la toma de posesión de Feijóo",
+      "enlace": "https://www.elmundo.es/espana/2026/12/23/6b2c0d2521efa0756e8b4599.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-23T21:35:18Z",
+      "resumen": "El jefe de Protocolo de Zarzuela llama al Constitucional, al Supremo y al CGPJ para bloquear esas dos fechas para el presidente del Gobierno, y el día 14 para los ministros Leer"
+    },
+    {
+      "titulo": "Vox coloca a todos sus alfiles en posiciones destacadas y crece la incertidumbre sobre su futuro en el Gobierno",
+      "enlace": "https://www.elmundo.es/espana/2026/12/23/6b2c1e56e85ecebe1e8b4575.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-23T21:35:13Z",
+      "resumen": "Sitúa a Millán, Quero y Figaredo en puestos clave del Congreso, un movimiento que agita las dudas sobre su hipotética irrupción en La Moncloa junto al PP Leer"
     },
     {
       "titulo": "Cerca de 60 muertos en Perú por dos deslizamientos de tierra en 5 días tras fuertes lluvias vinculadas con El Niño",
