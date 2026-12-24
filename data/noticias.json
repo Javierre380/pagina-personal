@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-24T04:31:51Z",
+  "actualizado": "2026-12-24T05:29:56Z",
   "noticias": [
     {
       "titulo": "Mapocho verde: cuáles son los posibles efectos para la salud de los metales tóxicos vertidos en el principal río de Santiago de Chile",
@@ -9,18 +9,18 @@
       "resumen": "Altas concentraciones de sustancias tóxicas de una mina fueron vertidas al cauce del principal río de Santiago y sus alrededores. La zona está bajo alerta sanitaria y emergencia agrícola."
     },
     {
+      "titulo": "Qué es la Cámara de los Lores y por qué el gobierno de Reino Unido quiere abolirla tras casi 7 siglos de historia",
+      "enlace": "https://www.bbc.com/mundo/articles/cm4ggd4wll0go?at_medium=RSS&at_campaign=rss",
+      "fuente": "BBC Mundo",
+      "fecha": "2026-12-24T04:43:24Z",
+      "resumen": "Sobrevivió a una revolución y vio salir a sus aristócratas hereditarios. Ahora, la pregunta de quién debe hacer las leyes en una democracia la pone otra vez contra las cuerdas"
+    },
+    {
       "titulo": "Los estragos del 'Superniño': operación rescate en Bolivia tras quedar atrapados 27 trabajadores en una mina inundada",
       "enlace": "https://www.elmundo.es/internacional/2026/12/24/6b2c5cf1fdddff64228b457d.html",
       "fuente": "El Mundo",
       "fecha": "2026-12-23T23:48:13Z",
       "resumen": "El Gobierno de Rodrigo Paz confirma que todos los mineros están con vida Leer"
-    },
-    {
-      "titulo": "Feijóo ante el reto de gestionar las dos derechas",
-      "enlace": "https://www.elmundo.es/espana/2026/12/23/6b2c1bf0e9cf4a4e218b4574.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-23T22:59:51Z",
-      "resumen": "La relación entre PP y Vox no será ajena a la guerra filosófica entre la derecha ilustrada y la derecha identitaria que se da en Occidente Leer"
     },
     {
       "titulo": "Mapocho verde: la grave crisis ambiental y política en Chile por el derrame de metales tóxicos en el principal río de Santiago",
@@ -58,6 +58,13 @@
       "resumen": "El Banco Central Europeo adapta su política monetaria por el incremento de la inflación y la guerra en Ucrania Rebaja sus previsiones de crecimiento del PIB de la eurozona al 2,8 % para este año Leer la noticia completa"
     },
     {
+      "titulo": "Feijóo ante el reto de gestionar las dos derechas",
+      "enlace": "https://www.elmundo.es/espana/2026/12/23/6b2c1bf0e9cf4a4e218b4574.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-23T22:59:51Z",
+      "resumen": "La relación entre PP y Vox no será ajena a la guerra filosófica entre la derecha ilustrada y la derecha identitaria que se da en Occidente Leer"
+    },
+    {
       "titulo": "La Casa Real se reserva ya el 12 y el 13 de enero para la toma de posesión de Feijóo",
       "enlace": "https://www.elmundo.es/espana/2026/12/23/6b2c0d2521efa0756e8b4599.html",
       "fuente": "El Mundo",
@@ -77,13 +84,6 @@
       "fuente": "BBC Mundo",
       "fecha": "2026-12-23T15:08:05Z",
       "resumen": "Solo hubo cinco días de diferencia entre los dos desplazamientos y el país se encuentra en estado de emergencia."
-    },
-    {
-      "titulo": "\"La guerra de todo el pueblo\": cómo Cuba lleva décadas preparándose para una operación militar de EE.UU.",
-      "enlace": "https://www.bbc.com/mundo/articles/c6n449nkvln7o?at_medium=RSS&at_campaign=rss",
-      "fuente": "BBC Mundo",
-      "fecha": "2026-12-23T14:05:24Z",
-      "resumen": "Los reportes sobre una posible operación militar de EE.UU. en Cuba se suceden en las últimas semanas. Es un escenario para el que los cubanos llevan mentalizándose por generaciones."
     }
   ]
 }
