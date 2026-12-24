@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-23T21:57:52Z",
+  "actualizado": "2026-12-24T01:29:38Z",
   "noticias": [
     {
       "titulo": "Mapocho verde: cuáles son los posibles efectos para la salud de los metales tóxicos vertidos en el principal río de Santiago de Chile",
@@ -7,6 +7,34 @@
       "fuente": "BBC Mundo",
       "fecha": "2026-12-23T12:07:31Z",
       "resumen": "Altas concentraciones de sustancias tóxicas de una mina fueron vertidas al cauce del principal río de Santiago y sus alrededores. La zona está bajo alerta sanitaria y emergencia agrícola."
+    },
+    {
+      "titulo": "Los estragos del 'Superniño': operación rescate en Bolivia tras quedar atrapados 27 trabajadores en una mina inundada",
+      "enlace": "https://www.elmundo.es/internacional/2026/12/24/6b2c5cf1fdddff64228b457d.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-23T23:48:13Z",
+      "resumen": "El Gobierno de Rodrigo Paz confirma que todos los mineros están con vida Leer"
+    },
+    {
+      "titulo": "Feijóo ante el reto de gestionar las dos derechas",
+      "enlace": "https://www.elmundo.es/espana/2026/12/23/6b2c1bf0e9cf4a4e218b4574.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-23T22:59:51Z",
+      "resumen": "La relación entre PP y Vox no será ajena a la guerra filosófica entre la derecha ilustrada y la derecha identitaria que se da en Occidente Leer"
+    },
+    {
+      "titulo": "La Casa Real se reserva ya el 12 y el 13 de enero para la toma de posesión de Feijóo",
+      "enlace": "https://www.elmundo.es/espana/2026/12/23/6b2c0d2521efa0756e8b4599.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-23T21:35:18Z",
+      "resumen": "El jefe de Protocolo de Zarzuela llama al Constitucional, al Supremo y al CGPJ para bloquear esas dos fechas para el presidente del Gobierno, y el día 14 para los ministros Leer"
+    },
+    {
+      "titulo": "Vox coloca a todos sus alfiles en posiciones destacadas y crece la incertidumbre sobre su futuro en el Gobierno",
+      "enlace": "https://www.elmundo.es/espana/2026/12/23/6b2c1e56e85ecebe1e8b4575.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-23T21:35:13Z",
+      "resumen": "Sitúa a Millán, Quero y Figaredo en puestos clave del Congreso, un movimiento que agita las dudas sobre su hipotética irrupción en La Moncloa junto al PP Leer"
     },
     {
       "titulo": "Mapocho verde: la grave crisis ambiental y política en Chile por el derrame de metales tóxicos en el principal río de Santiago",
@@ -56,34 +84,6 @@
       "fuente": "BBC Mundo",
       "fecha": "2026-12-23T14:05:24Z",
       "resumen": "Los reportes sobre una posible operación militar de EE.UU. en Cuba se suceden en las últimas semanas. Es un escenario para el que los cubanos llevan mentalizándose por generaciones."
-    },
-    {
-      "titulo": "Guerra abierta entre la Fiscalía Anticorrupción y el juez Calama: el Ministerio Público solicita que éste deje de instruir el 'caso Zapatero'",
-      "enlace": "https://www.elmundo.es/espana/2026/12/23/6b2bb4f8e9cf4a507c8b4575.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-23T12:24:29Z",
-      "resumen": "EL MUNDO ha venido informando de los continuos choques mantenidos entre el fiscal y el instructor. Leer"
-    },
-    {
-      "titulo": "Ucrania llega a Nochebuena con una tregua que expira la noche de Navidad tras otra sangrienta jornada con al menos 15 muertos en ataques rusos contra Zaporiyia y Kiev",
-      "enlace": "https://www.elmundo.es/internacional/2026/12/23/6b2be3eefdddff9f458b45b2.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-23T21:07:33Z",
-      "resumen": "El primero de los tres altos el fuego pactados con Rusia ha comenzado a las 22.01 horas de Madrid Leer"
-    },
-    {
-      "titulo": "Un vocal del CGPJ denuncia injerencias políticas en el sector progresista para bloquear los nombramientos del Supremo: \"Ningún ministro puede dirigir la actuación de los vocales\"",
-      "enlace": "https://www.elmundo.es/espana/2026/12/23/6b2ba5cee4d4d8403b8b456d.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-23T20:41:03Z",
-      "resumen": "José Antonio Montero, miembro del sector conservador, envía una dura carta a los miembros de la Asociación Profesional de la Magistratura. Leer"
-    },
-    {
-      "titulo": "Felipe VI convoca su undécima ronda de consultas el 28 y 29 de diciembre para la investidura de Feijóo: iguala en 12 años la marca de Juan Carlos I en 38",
-      "enlace": "https://www.elmundo.es/espana/2026/12/23/6b2ba266fdddff171d8b45a1.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-23T20:32:11Z",
-      "resumen": "El Monarca recibirá a delegados de los partidos políticos por orden de representación en la cámara Leer"
     }
   ]
 }
