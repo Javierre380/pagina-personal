@@ -1,13 +1,6 @@
 {
-  "actualizado": "2026-12-24T18:18:04Z",
+  "actualizado": "2026-12-24T19:13:45Z",
   "noticias": [
-    {
-      "titulo": "\"Quizá celebremos que estamos vivos\": la Navidad en La Guaira, la zona devastada por dos terremotos en Venezuela",
-      "enlace": "https://www.bbc.com/mundo/articles/cqp833lknnkmo?at_medium=RSS&at_campaign=rss",
-      "fuente": "BBC Mundo",
-      "fecha": "2026-12-24T13:06:52Z",
-      "resumen": "BBC Mundo visita La Guaira seis meses después de los devastadores terremotos que dejaron miles de muertos. En algunas zonas, todavía se recuperan cuerpos de los escombros."
-    },
     {
       "titulo": "Mapocho verde: cuáles son los posibles efectos para la salud de los metales tóxicos vertidos en el principal río de Santiago de Chile",
       "enlace": "https://www.bbc.com/mundo/articles/c6lyyvjey57wo?at_medium=RSS&at_campaign=rss",
@@ -44,11 +37,32 @@
       "resumen": "El Banco Central Europeo adapta su política monetaria por el incremento de la inflación y la guerra en Ucrania Rebaja sus previsiones de crecimiento del PIB de la eurozona al 2,8 % para este año Leer la noticia completa"
     },
     {
+      "titulo": "\"Quizá celebremos que estamos vivos\": la Navidad en La Guaira, la zona devastada por dos terremotos en Venezuela",
+      "enlace": "https://www.bbc.com/mundo/articles/cqp833lknnkmo?at_medium=RSS&at_campaign=rss",
+      "fuente": "BBC Mundo",
+      "fecha": "2026-12-24T13:06:52Z",
+      "resumen": "BBC Mundo visita La Guaira seis meses después de los devastadores terremotos que dejaron miles de muertos. En algunas zonas, todavía se recuperan cuerpos de los escombros."
+    },
+    {
       "titulo": "Qué es la Cámara de los Lores y por qué el gobierno de Reino Unido quiere abolirla tras casi 7 siglos de historia",
       "enlace": "https://www.bbc.com/mundo/articles/cm4ggd4wll0go?at_medium=RSS&at_campaign=rss",
       "fuente": "BBC Mundo",
       "fecha": "2026-12-24T04:43:24Z",
       "resumen": "Sobrevivió a una revolución y vio salir a sus aristócratas hereditarios. Ahora, la pregunta de quién debe hacer las leyes en una democracia la pone otra vez contra las cuerdas"
+    },
+    {
+      "titulo": "Conmoción en Francia después de que un hombre lanzara desde un tercer piso a las dos bebés de tres meses hijas de su ex pareja: una de ellas ha muerto y la otra está en estado crítico",
+      "enlace": "https://www.elmundo.es/internacional/2026/12/24/6b2d6ce3e9cf4a320a8b458b.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-24T19:08:43Z",
+      "resumen": "El hombre fue agredido en el lugar de los hechos por varios testigos y tuvo que ser hospitalizado Leer"
+    },
+    {
+      "titulo": "Trump asegura que promulgará la ley de chips a pesar de la oposición de China",
+      "enlace": "https://www.elmundo.es/economia/2026/12/24/6b2d66a7e9cf4a4e218b4594.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-24T18:41:38Z",
+      "resumen": "\"Creo que es un proyecto de ley que puede causar muchos problemas, pero lo voy a firmar. No voy a vetarlo\", declaró el mandatario. Leer"
     },
     {
       "titulo": "Las espectaculares imágenes de la última superluna de 2026 que iluminó el cielo nocturno en todo el mundo",
@@ -70,20 +84,6 @@
       "fuente": "El Mundo",
       "fecha": "2026-12-23T22:59:50Z",
       "resumen": "Pretende potenciar el papel del Legislativo marcando distancia con el Gobierno, del que pretende ser \"contrapeso\" Leer"
-    },
-    {
-      "titulo": "Al menos tres muertos y siete heridos en la explosión de un taxi en Damasco",
-      "enlace": "https://www.elmundo.es/internacional/2026/12/24/6b2d463121efa071208b4592.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-24T16:20:14Z",
-      "resumen": "Las autoridades no han precisado las causas de la explosión ni han ofrecido detalles sobre la identidad o el estado de los heridos. Leer"
-    },
-    {
-      "titulo": "La Casa Real se reserva ya el 12 y el 13 de enero para la toma de posesión de Feijóo",
-      "enlace": "https://www.elmundo.es/espana/2026/12/23/6b2c0d2521efa0756e8b4599.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-23T21:35:18Z",
-      "resumen": "El jefe de Protocolo de Zarzuela llama al Constitucional, al Supremo y al CGPJ para bloquear esas dos fechas para el presidente del Gobierno, y el día 14 para los ministros Leer"
     }
   ]
 }
