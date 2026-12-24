@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-24T16:43:24Z",
+  "actualizado": "2026-12-24T18:18:04Z",
   "noticias": [
     {
       "titulo": "\"Quizá celebremos que estamos vivos\": la Navidad en La Guaira, la zona devastada por dos terremotos en Venezuela",
@@ -51,6 +51,20 @@
       "resumen": "Sobrevivió a una revolución y vio salir a sus aristócratas hereditarios. Ahora, la pregunta de quién debe hacer las leyes en una democracia la pone otra vez contra las cuerdas"
     },
     {
+      "titulo": "Las espectaculares imágenes de la última superluna de 2026 que iluminó el cielo nocturno en todo el mundo",
+      "enlace": "https://www.bbc.com/mundo/articles/cke88yg2ld7yo?at_medium=RSS&at_campaign=rss",
+      "fuente": "BBC Mundo",
+      "fecha": "2026-12-24T17:52:38Z",
+      "resumen": "La superluna de diciembre, conocida como la Luna Fría, fue la más grande del año y la mayor desde 2018."
+    },
+    {
+      "titulo": "Recuperan un cadáver en una cala de Cangas de Foz (Lugo) e investigan su relación con las planeadoras de A Mariña",
+      "enlace": "https://www.elmundo.es/galicia/2026/12/24/6b2d5722fc6c83a36b8b4585.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-24T17:32:45Z",
+      "resumen": "El hallazgo se produce en el quinto día de búsqueda del segundo ocupante de la lancha que volcó en Burela tras huir de la Guardia Civil Leer"
+    },
+    {
       "titulo": "Álvarez de Toledo promete un giro radical frente a la etapa de Armengol en la Presidencia del Congreso",
       "enlace": "https://www.elmundo.es/espana/2026/12/23/6b2c0d4721efa05c4b8b459a.html",
       "fuente": "El Mundo",
@@ -65,25 +79,11 @@
       "resumen": "Las autoridades no han precisado las causas de la explosión ni han ofrecido detalles sobre la identidad o el estado de los heridos. Leer"
     },
     {
-      "titulo": "El \"detective\" Dumbledore y lugares nunca antes vistos de Hogwarts: qué sorpresas trae la nueva serie de Harry Potter",
-      "enlace": "https://www.bbc.com/mundo/articles/c615ejvw1x05o?at_medium=RSS&at_campaign=rss",
-      "fuente": "BBC Mundo",
-      "fecha": "2026-12-24T15:43:56Z",
-      "resumen": "Los dos primeros capítulos de la nueva versión de la saga se estrenarán el día de Navidad."
-    },
-    {
       "titulo": "La Casa Real se reserva ya el 12 y el 13 de enero para la toma de posesión de Feijóo",
       "enlace": "https://www.elmundo.es/espana/2026/12/23/6b2c0d2521efa0756e8b4599.html",
       "fuente": "El Mundo",
       "fecha": "2026-12-23T21:35:18Z",
       "resumen": "El jefe de Protocolo de Zarzuela llama al Constitucional, al Supremo y al CGPJ para bloquear esas dos fechas para el presidente del Gobierno, y el día 14 para los ministros Leer"
-    },
-    {
-      "titulo": "Vox coloca a todos sus alfiles en posiciones destacadas y crece la incertidumbre sobre su futuro en el Gobierno",
-      "enlace": "https://www.elmundo.es/espana/2026/12/23/6b2c1e56e85ecebe1e8b4575.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-23T21:35:13Z",
-      "resumen": "Sitúa a Millán, Quero y Figaredo en puestos clave del Congreso, un movimiento que agita las dudas sobre su hipotética irrupción en La Moncloa junto al PP Leer"
     }
   ]
 }
