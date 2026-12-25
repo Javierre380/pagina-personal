@@ -1,13 +1,6 @@
 {
-  "actualizado": "2026-12-25T12:49:24Z",
+  "actualizado": "2026-12-25T13:50:20Z",
   "noticias": [
-    {
-      "titulo": "Finlandia apunta a que el objeto derribado el miércoles tras irrumpir en su espacio aéreo era un misil ruso con explosivos",
-      "enlace": "https://www.elmundo.es/internacional/2026/12/25/6b2e5d69fc6c83bf7d8b457c.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-25T12:11:24Z",
-      "resumen": "\"La guerra de agresión rusa en Ucrania ha alcanzado nuestro vecindario y está llevando a situaciones temerarias y peligrosas como ésta\", afirma el primer ministro finlandés Leer"
-    },
     {
       "titulo": "El Mensaje de Navidad del otro rey Felipe, el de los Belgas, que no deja títere con cabeza contra la irresponsable clase política",
       "enlace": "https://www.elmundo.es/internacional/2026/12/25/6b2e2adafdddffc74a8b458f.html",
@@ -58,18 +51,25 @@
       "resumen": "Una ley impedía al jefe de Gobierno, por su fe, asesorar al monarca en cuestiones como el nombramiento de obispos anglicanos. La norma acaba de ser derogada Leer"
     },
     {
+      "titulo": "Detenido por herir de bala a un joven de 18 años tras una discusión por ruido de petardos en Sevilla",
+      "enlace": "https://www.elmundo.es/andalucia/2026/12/25/6b2e71f2e4d4d8d0148b458a.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-25T13:39:00Z",
+      "resumen": "El presunto autor del disparo fue detenido en el mismo lugar de los hechos, y permanece custodiado a la espera de pasar a disposición judicial Leer"
+    },
+    {
+      "titulo": "Finlandia convoca al embajador ruso tras la \"grave violación de su espacio aéreo\" y apunta a que el objeto derribado el miércoles era un misil con explosivos",
+      "enlace": "https://www.elmundo.es/internacional/2026/12/25/6b2e5d69fc6c83bf7d8b457c.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-25T13:14:44Z",
+      "resumen": "El presidente Stubb considera \"muy probable\" el origen ruso del proyectil, que llevaba explosivos, aunque descarta por ahora indicios de un ataque deliberado Leer"
+    },
+    {
       "titulo": "La verdadera historia de Nicolas Flamel y la piedra filosofal, una de las mayores leyendas de la química",
       "enlace": "https://www.bbc.com/mundo/articles/c39wzq97grnjo?at_medium=RSS&at_campaign=rss",
       "fuente": "BBC Mundo",
       "fecha": "2026-12-25T12:31:34Z",
       "resumen": "El mito de Nicolás y Pernelle Flamel, parisinos medievales que supuestamente fabricaron oro con una «piedra filosofal», desató una obsesión que duró siglos."
-    },
-    {
-      "titulo": "El sospechoso de arrojar a dos bebés por la ventana en Francia, bajo custodia policial tras recibir el alta hospitalaria",
-      "enlace": "https://www.elmundo.es/internacional/2026/12/25/6b2e5f5ae9cf4a3f148b4589.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-25T12:26:33Z",
-      "resumen": "El sospechoso, de 48 años y residente en Italia, habría intentado primero arrojar a su ex pareja por la ventana antes de lanzar a las dos bebés, nacidas a finales de septiembre. Una de ellas murió al día siguiente y la otra permanece en cuidados intensivos Leer"
     },
     {
       "titulo": "La niña de 8 años que hace más de un siglo logró que un diario de EE.UU. afirmara que Papá Noel existe",
