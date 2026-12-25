@@ -1,6 +1,13 @@
 {
-  "actualizado": "2026-12-25T15:38:41Z",
+  "actualizado": "2026-12-25T17:19:56Z",
   "noticias": [
+    {
+      "titulo": "Primer día de huelga nacional de 'riders' en plena Navidad: \"Estoy de acuerdo con todo, pero necesito trabajar para poder tener mi sueldo asegurado a fin de mes\"",
+      "enlace": "https://www.elmundo.es/economia/2026/12/25/6b2e83fbe85ece53778b458a.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-25T17:08:12Z",
+      "resumen": "Según CCOO, afecta a más de 45.000 trabajadores en toda España y se dirige contra las principales plataformas del mercado digital, como Glovo, Just Eat y Uber Eats Leer"
+    },
     {
       "titulo": "Mapocho verde: cuáles son los posibles efectos para la salud de los metales tóxicos vertidos en el principal río de Santiago de Chile",
       "enlace": "https://www.bbc.com/mundo/articles/c6lyyvjey57wo?at_medium=RSS&at_campaign=rss",
@@ -44,25 +51,25 @@
       "resumen": "El monarca lamenta el fracaso colectivo que ha llevado a la dimisión del Gobierno y sostiene que \"podría haberse evitado si el sentido de la responsabilidad hubiera prevalecido\" Leer"
     },
     {
-      "titulo": "El día que en que los asesores del rey Carlos III pidieron al primer ministro Burnham que dejara de ser católico",
-      "enlace": "https://www.elmundo.es/internacional/2026/12/25/6b23f2dfe4d4d83b698b45a2.html",
+      "titulo": "Iberia sufre un ciberataque al sistema de gestión de equipaje extraviado",
+      "enlace": "https://www.elmundo.es/economia/empresas/2026/12/25/6b2ea2ede85ecebe1e8b4594.html",
       "fuente": "El Mundo",
-      "fecha": "2026-12-25T06:27:58Z",
-      "resumen": "Una ley impedía al jefe de Gobierno, por su fe, asesorar al monarca en cuestiones como el nombramiento de obispos anglicanos. La norma acaba de ser derogada Leer"
+      "fecha": "2026-12-25T17:10:52Z",
+      "resumen": "Fuentes de la compañía han confirmado este viernes de que el incidente de seguridad \"no ha sido masivo\" y que el número de clientes afectados ha sido \"muy limitado\". Leer"
     },
     {
-      "titulo": "Las casas a las que no llega Papá Noel y ya esperan a los Reyes Magos: \"Hemos decidido no participar de la mentira\"",
-      "enlace": "https://www.elmundo.es/papel/historias/2026/12/25/6b2e46befdddff771e8b4584.html",
+      "titulo": "Una gripe impide a la reina Camilla asistir a la tradicional Misa de Navidad a la que acude la familia real británica antes del novedoso Mensaje del Rey",
+      "enlace": "https://www.elmundo.es/internacional/2026/12/25/6b2e564621efa0931c8b4572.html",
       "fuente": "El Mundo",
-      "fecha": "2026-12-25T15:29:52Z",
-      "resumen": "Aunque la decisión de regalar en Navidad crece, aún hay familias españolas que se niegan a celebrar Papa Noel y mantienen la tradición del 6 de enero Leer"
+      "fecha": "2026-12-25T16:47:29Z",
+      "resumen": "El discurso de este año se grabó por primera vez en Highgrove, la mansión rural de tres plantas en Gloucestershire del monarca Leer"
     },
     {
-      "titulo": "Finlandia convoca al embajador ruso tras la \"grave violación de su espacio aéreo\" y apunta a que el objeto derribado el miércoles era un misil con explosivos",
-      "enlace": "https://www.elmundo.es/internacional/2026/12/25/6b2e5d69fc6c83bf7d8b457c.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-25T14:02:59Z",
-      "resumen": "El presidente Stubb considera \"muy probable\" el origen ruso del proyectil, que llevaba explosivos, aunque descarta por ahora indicios de un ataque deliberado Leer"
+      "titulo": "Por qué el fenómeno de El Niño se llama así (incluso en inglés) y cuál es su vínculo con la Navidad",
+      "enlace": "https://www.bbc.com/mundo/articles/c6d00gelp2myo?at_medium=RSS&at_campaign=rss",
+      "fuente": "BBC Mundo",
+      "fecha": "2026-12-25T16:30:43Z",
+      "resumen": "Los cambios observados a finales de año por los pescadores peruanos los llevaron a relacionar dichas alteraciones con el nacimiento del niño Jesús."
     },
     {
       "titulo": "Chester, el superpollo cuyo origen está rodeado de misterio y que conquistó la Navidad en Brasil",
@@ -77,13 +84,6 @@
       "fuente": "BBC Mundo",
       "fecha": "2026-12-25T12:31:34Z",
       "resumen": "El mito de Nicolás y Pernelle Flamel, parisinos medievales que supuestamente fabricaron oro con una «piedra filosofal», desató una obsesión que duró siglos."
-    },
-    {
-      "titulo": "La niña de 8 años que hace más de un siglo logró que un diario de EE.UU. afirmara que Papá Noel existe",
-      "enlace": "https://www.bbc.com/mundo/articles/ck987z0m3ejeo?at_medium=RSS&at_campaign=rss",
-      "fuente": "BBC Mundo",
-      "fecha": "2026-12-25T12:03:36Z",
-      "resumen": "En 1897 un periódico de Nueva York recibió una carta con una pregunta comprometedora. La respuesta que publicó fue mucho más allá de alimentar un mito: ofreció razones para seguir creyendo."
     }
   ]
 }
