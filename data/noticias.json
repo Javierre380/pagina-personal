@@ -1,6 +1,13 @@
 {
-  "actualizado": "2026-12-25T06:57:52Z",
+  "actualizado": "2026-12-25T09:06:49Z",
   "noticias": [
+    {
+      "titulo": "El Mensaje de Navidad del otro rey Felipe, el de los Belgas, que no deja títere con cabeza contra la irresponsable clase política",
+      "enlace": "https://www.elmundo.es/internacional/2026/12/25/6b2e2adafdddffc74a8b458f.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-25T08:42:58Z",
+      "resumen": "El monarca lamenta el fracaso colectivo que ha llevado a la dimisión del Gobierno y sostiene que \"podría haberse evitado si el sentido de la responsabilidad hubiera prevalecido\" Leer"
+    },
     {
       "titulo": "El día que en que los asesores del rey Carlos III pidieron al primer ministro Burnham que dejara de ser católico",
       "enlace": "https://www.elmundo.es/internacional/2026/12/25/6b23f2dfe4d4d83b698b45a2.html",
@@ -77,13 +84,6 @@
       "fuente": "BBC Mundo",
       "fecha": "2026-12-24T04:43:24Z",
       "resumen": "Sobrevivió a una revolución y vio salir a sus aristócratas hereditarios. Ahora, la pregunta de quién debe hacer las leyes en una democracia la pone otra vez contra las cuerdas"
-    },
-    {
-      "titulo": "El Rey, un Pepito Grillo cargado de sensatez",
-      "enlace": "https://www.elmundo.es/espana/2026/12/24/6b2d389b21efa05c4b8b45b2.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-24T20:17:30Z",
-      "resumen": "Ni sobra la invitación del Rey al \"abrazo\" entre españoles y a bajar el diapasón entre tanta crispación en la nueva legislatura, ni podía no mojarse ante espantajos como la remigración Leer"
     }
   ]
 }
