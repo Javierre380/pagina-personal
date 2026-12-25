@@ -1,13 +1,6 @@
 {
-  "actualizado": "2026-12-25T13:50:20Z",
+  "actualizado": "2026-12-25T14:43:06Z",
   "noticias": [
-    {
-      "titulo": "El Mensaje de Navidad del otro rey Felipe, el de los Belgas, que no deja títere con cabeza contra la irresponsable clase política",
-      "enlace": "https://www.elmundo.es/internacional/2026/12/25/6b2e2adafdddffc74a8b458f.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-25T08:42:58Z",
-      "resumen": "El monarca lamenta el fracaso colectivo que ha llevado a la dimisión del Gobierno y sostiene que \"podría haberse evitado si el sentido de la responsabilidad hubiera prevalecido\" Leer"
-    },
     {
       "titulo": "Mapocho verde: cuáles son los posibles efectos para la salud de los metales tóxicos vertidos en el principal río de Santiago de Chile",
       "enlace": "https://www.bbc.com/mundo/articles/c6lyyvjey57wo?at_medium=RSS&at_campaign=rss",
@@ -44,11 +37,25 @@
       "resumen": "El Banco Central Europeo adapta su política monetaria por el incremento de la inflación y la guerra en Ucrania Rebaja sus previsiones de crecimiento del PIB de la eurozona al 2,8 % para este año Leer la noticia completa"
     },
     {
+      "titulo": "El Mensaje de Navidad del otro rey Felipe, el de los Belgas, que no deja títere con cabeza contra la irresponsable clase política",
+      "enlace": "https://www.elmundo.es/internacional/2026/12/25/6b2e2adafdddffc74a8b458f.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-25T08:42:58Z",
+      "resumen": "El monarca lamenta el fracaso colectivo que ha llevado a la dimisión del Gobierno y sostiene que \"podría haberse evitado si el sentido de la responsabilidad hubiera prevalecido\" Leer"
+    },
+    {
       "titulo": "El día que en que los asesores del rey Carlos III pidieron al primer ministro Burnham que dejara de ser católico",
       "enlace": "https://www.elmundo.es/internacional/2026/12/25/6b23f2dfe4d4d83b698b45a2.html",
       "fuente": "El Mundo",
       "fecha": "2026-12-25T06:27:58Z",
       "resumen": "Una ley impedía al jefe de Gobierno, por su fe, asesorar al monarca en cuestiones como el nombramiento de obispos anglicanos. La norma acaba de ser derogada Leer"
+    },
+    {
+      "titulo": "Chester, el superpollo cuyo origen está rodeado de misterio y que conquistó la Navidad en Brasil",
+      "enlace": "https://www.bbc.com/mundo/articles/cqlymprzz1e9o?at_medium=RSS&at_campaign=rss",
+      "fuente": "BBC Mundo",
+      "fecha": "2026-12-25T13:59:15Z",
+      "resumen": "Una empresa quiso competir con el pavo en Navidad y terminó creando un ave muy particular, rodeada de secretos que lleva décadas dando de qué hablar."
     },
     {
       "titulo": "Detenido por herir de bala a un joven de 18 años tras una discusión por ruido de petardos en Sevilla",
@@ -77,13 +84,6 @@
       "fuente": "BBC Mundo",
       "fecha": "2026-12-25T12:03:36Z",
       "resumen": "En 1897 un periódico de Nueva York recibió una carta con una pregunta comprometedora. La respuesta que publicó fue mucho más allá de alimentar un mito: ofreció razones para seguir creyendo."
-    },
-    {
-      "titulo": "El abusador detenido después de que la víctima hiciera señales a un extraño mientras hacía compras",
-      "enlace": "https://www.bbc.com/mundo/articles/cmz99xdq2dewo?at_medium=RSS&at_campaign=rss",
-      "fuente": "BBC Mundo",
-      "fecha": "2026-12-25T10:10:32Z",
-      "resumen": "Georgiev controlaba la vida de la mujer hasta tal punto que le decía la cantidad de champú que podía usar."
     }
   ]
 }
