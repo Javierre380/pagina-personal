@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-26T17:11:30Z",
+  "actualizado": "2026-12-26T17:50:46Z",
   "noticias": [
     {
       "titulo": "Investigan la muerte de un matrimonio de octogenarios hallado en un portal de Salamanca",
@@ -58,6 +58,13 @@
       "resumen": "Trump ha reconocido que la legislación \"probablemente provocaría una guerra comercial a gran escala, y algo peor\"."
     },
     {
+      "titulo": "Un detenido tras apuñalar a tres ancianos de 81, 86 y 91 años en el Parque Etxebarria de Bilbao",
+      "enlace": "https://www.elmundo.es/pais-vasco/2026/12/26/6b2fb56d21efa0931c8b4589.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-26T17:24:20Z",
+      "resumen": "De los tres atacados, el hombre de 86 años presenta las heridas más graves. Varias patrullas de la Ertzaintza se han trasladado al lugar del suceso y han iniciado la búsqueda del sospechoso, que ha sido detenido poco después Leer"
+    },
+    {
       "titulo": "La rareza evolutiva del hoacín, el \"pájaro apestoso\" amazónico que come como una vaca",
       "enlace": "https://www.bbc.com/mundo/articles/cv988dnlr1ywo?at_medium=RSS&at_campaign=rss",
       "fuente": "BBC Mundo",
@@ -65,18 +72,11 @@
       "resumen": "El hoatzin nace con garras en las alas, trepa a los árboles, nada antes de poder volar y digiere la comida como una vaca. Su evolución sigue siendo un enigma para los científicos."
     },
     {
-      "titulo": "Estados Unidos estrecha el cerco sobre Cuba con un despliegue militar intimidante",
-      "enlace": "https://www.elmundo.es/internacional/2026/12/26/6b2fe89e21efa0dc578b458f.html",
+      "titulo": "Luca Hoek, la esperanza española de la natación: \"Estuve bastante cerca de competir por Francia\"",
+      "enlace": "https://www.elmundo.es/deportes/juegos-olimpicos/2026/12/25/6b2930d8e4d4d852158b4591.html",
       "fuente": "El Mundo",
-      "fecha": "2026-12-26T16:35:53Z",
-      "resumen": "Los ejercicios militares son muy parecidos a los llevados a cabo por los marines antes de la captura de Maduro en Venezuela Leer"
-    },
-    {
-      "titulo": "Rusia se niega a prolongar la tregua navideña y ataca Kiev con misiles balísticos",
-      "enlace": "https://www.elmundo.es/internacional/2026/12/26/6b2f5e4be85ecef6258b458f.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-26T16:23:45Z",
-      "resumen": "Las dos siguientes treguas tendrán lugar del 31 de diciembre al 2 de enero por Año Nuevo y del 6 al 8 de enero por la Navidad ortodoxa Leer"
+      "fecha": "2026-12-26T16:49:42Z",
+      "resumen": "Hijo de un holandés y una francesa, explica por qué eligió representar a España. A sus 18 años, plusmarquista mundial júnior de los 50 libre, es la gran esperanza de la natación para los Juegos de Los Ángeles 2028. Leer"
     },
     {
       "titulo": "Peggy Guggenheim, la heredera que escandalizó a la alta sociedad y transformó el arte moderno",
