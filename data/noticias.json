@@ -1,6 +1,13 @@
 {
-  "actualizado": "2026-12-26T02:23:21Z",
+  "actualizado": "2026-12-26T03:21:41Z",
   "noticias": [
+    {
+      "titulo": "China advierte de un caos económico mundial por la ley estadounidense sobre chips",
+      "enlace": "https://www.bbc.com/mundo/articles/cqd00edzlkgdo?at_medium=RSS&at_campaign=rss",
+      "fuente": "BBC Mundo",
+      "fecha": "2026-12-26T02:22:33Z",
+      "resumen": "Trump ha reconocido que la legislación \"probablemente provocaría una guerra comercial a gran escala, y algo peor\"."
+    },
     {
       "titulo": "El año de todas las tormentas, entre Rumasa, ETA, los GAL, Alcalá 20...: \"En 1983, Madrid y toda España era como un tren que va a toda hostia y los rieles están a medio apuntalar\"",
       "enlace": "https://www.elmundo.es/madrid/2026/12/25/6b2aee28e85ecedc558b45a1.html",
@@ -77,13 +84,6 @@
       "fuente": "BBC Mundo",
       "fecha": "2026-12-25T22:28:14Z",
       "resumen": "Rob y Dianne Parsons invitaron a un hombre a su casa y vivió con ellos durante 45 años."
-    },
-    {
-      "titulo": "Qué es la Cámara de los Lores y por qué el gobierno de Reino Unido quiere abolirla tras casi 7 siglos de historia",
-      "enlace": "https://www.bbc.com/mundo/articles/cm4ggd4wll0go?at_medium=RSS&at_campaign=rss",
-      "fuente": "BBC Mundo",
-      "fecha": "2026-12-24T04:43:24Z",
-      "resumen": "Sobrevivió a una revolución y vio salir a sus aristócratas hereditarios. Ahora, la pregunta de quién debe hacer las leyes en una democracia la pone otra vez contra las cuerdas"
     }
   ]
 }
