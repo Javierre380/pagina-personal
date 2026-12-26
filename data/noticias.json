@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-26T16:30:56Z",
+  "actualizado": "2026-12-26T17:11:30Z",
   "noticias": [
     {
       "titulo": "Investigan la muerte de un matrimonio de octogenarios hallado en un portal de Salamanca",
@@ -51,18 +51,25 @@
       "resumen": "El Banco Central Europeo adapta su política monetaria por el incremento de la inflación y la guerra en Ucrania Rebaja sus previsiones de crecimiento del PIB de la eurozona al 2,8 % para este año Leer la noticia completa"
     },
     {
-      "titulo": "Un buque de guerra de EEUU es avistado frente a Cuba mientras aumentan los temores a un ataque militar",
-      "enlace": "https://www.elmundo.es/internacional/2026/12/26/6b2f9053e85ece6e528b458d.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-26T10:00:53Z",
-      "resumen": "El avistamiento se produce en medio de las crecientes tensiones entre Washington y La Habana, mientras los rumores sobre posibles ataques estadounidenses inquietan a los cubanos en vísperas de Navidad Leer"
-    },
-    {
       "titulo": "China advierte de un caos económico mundial por la ley estadounidense sobre chips",
       "enlace": "https://www.bbc.com/mundo/articles/cqd00edzlkgdo?at_medium=RSS&at_campaign=rss",
       "fuente": "BBC Mundo",
       "fecha": "2026-12-26T02:22:33Z",
       "resumen": "Trump ha reconocido que la legislación \"probablemente provocaría una guerra comercial a gran escala, y algo peor\"."
+    },
+    {
+      "titulo": "La rareza evolutiva del hoacín, el \"pájaro apestoso\" amazónico que come como una vaca",
+      "enlace": "https://www.bbc.com/mundo/articles/cv988dnlr1ywo?at_medium=RSS&at_campaign=rss",
+      "fuente": "BBC Mundo",
+      "fecha": "2026-12-26T17:01:53Z",
+      "resumen": "El hoatzin nace con garras en las alas, trepa a los árboles, nada antes de poder volar y digiere la comida como una vaca. Su evolución sigue siendo un enigma para los científicos."
+    },
+    {
+      "titulo": "Estados Unidos estrecha el cerco sobre Cuba con un despliegue militar intimidante",
+      "enlace": "https://www.elmundo.es/internacional/2026/12/26/6b2fe89e21efa0dc578b458f.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-26T16:35:53Z",
+      "resumen": "Los ejercicios militares son muy parecidos a los llevados a cabo por los marines antes de la captura de Maduro en Venezuela Leer"
     },
     {
       "titulo": "Rusia se niega a prolongar la tregua navideña y ataca Kiev con misiles balísticos",
@@ -77,13 +84,6 @@
       "fuente": "BBC Mundo",
       "fecha": "2026-12-26T12:37:23Z",
       "resumen": "Rescató valientemente obras maestras del modernismo de la confiscación nazi y apoyó a los artistas más brillantes del siglo XX al comienzo de sus carreras. Entonces, ¿por qué fue objeto de burla?"
-    },
-    {
-      "titulo": "Al menos 17 muertos en Esmeraldas, Ecuador, tras lluvias intensas vinculadas a El Niño",
-      "enlace": "https://www.bbc.com/mundo/articles/c9622zv2yyd0o?at_medium=RSS&at_campaign=rss",
-      "fuente": "BBC Mundo",
-      "fecha": "2026-12-26T12:06:51Z",
-      "resumen": "Las lluvias torrenciales se han relacionado al fenómeno climático El Niño que, de acuerdo con los expertos, es el más fuerte desde que comenzaron los registros modernos."
     }
   ]
 }
