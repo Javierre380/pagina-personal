@@ -1,6 +1,13 @@
 {
-  "actualizado": "2026-12-26T21:11:20Z",
+  "actualizado": "2026-12-26T22:29:33Z",
   "noticias": [
+    {
+      "titulo": "Un buque de guerra de EE.UU. es visto frente a las costas de Cuba en medio de tensiones con el gobierno comunista de la isla",
+      "enlace": "https://www.bbc.com/mundo/articles/cke88e7l3572o?at_medium=RSS&at_campaign=rss",
+      "fuente": "BBC Mundo",
+      "fecha": "2026-12-26T22:17:57Z",
+      "resumen": "El USS Hershel \"Woody\" Williams llevaba en su cubierta cuatro helicópteros de la unidad que participó en la captura de Nicolás Maduro en Venezuela hace casi un año."
+    },
     {
       "titulo": "Investigan la muerte de un matrimonio de octogenarios hallado en un portal de Salamanca",
       "enlace": "https://www.elmundo.es/espana/2026/12/26/6b2fad43fc6c83376a8b4570.html",
@@ -77,13 +84,6 @@
       "fuente": "BBC Mundo",
       "fecha": "2026-12-26T18:41:51Z",
       "resumen": "Lo que hoy es un clásico navideño tuvo una recepción decepcionante en la taquilla y hasta estuvo en la mira de las autoridades por su supuesto mensaje \"antiamericano\" y \"comunista\"."
-    },
-    {
-      "titulo": "La rareza evolutiva del hoacín, el \"pájaro apestoso\" amazónico que come como una vaca",
-      "enlace": "https://www.bbc.com/mundo/articles/cv988dnlr1ywo?at_medium=RSS&at_campaign=rss",
-      "fuente": "BBC Mundo",
-      "fecha": "2026-12-26T17:01:53Z",
-      "resumen": "El hoatzin nace con garras en las alas, trepa a los árboles, nada antes de poder volar y digiere la comida como una vaca. Su evolución sigue siendo un enigma para los científicos."
     }
   ]
 }
