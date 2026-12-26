@@ -1,6 +1,13 @@
 {
-  "actualizado": "2026-12-25T23:32:55Z",
+  "actualizado": "2026-12-26T00:10:39Z",
   "noticias": [
+    {
+      "titulo": "\"Túmbate en el suelo y protege tu cabeza\": Dinamarca prepara a su población contra los ataques aéreos",
+      "enlace": "https://www.elmundo.es/internacional/2026/12/26/6b16ca05e9cf4a2d7a8b459b.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-25T23:40:04Z",
+      "resumen": "Copenhague adquiere misiles y drones ofensivos de largo alcance mientras envía a todos los ciudadanos un nuevo documento en el que actualiza sus recomendaciones para las crisis por el peligro de guerra con Rusia Leer"
+    },
     {
       "titulo": "El año de todas las tormentas, entre Rumasa, ETA, los GAL, Alcalá 20...: \"En 1983, Madrid y toda España era como un tren que va a toda hostia y los rieles están a medio apuntalar\"",
       "enlace": "https://www.elmundo.es/madrid/2026/12/25/6b2aee28e85ecedc558b45a1.html",
@@ -44,25 +51,25 @@
       "resumen": "El Banco Central Europeo adapta su política monetaria por el incremento de la inflación y la guerra en Ucrania Rebaja sus previsiones de crecimiento del PIB de la eurozona al 2,8 % para este año Leer la noticia completa"
     },
     {
-      "titulo": "Primer día de huelga nacional de 'riders' en Navidad: \"Estoy de acuerdo con todo, pero necesito trabajar para poder tener mi sueldo asegurado a fin de mes\"",
-      "enlace": "https://www.elmundo.es/economia/2026/12/25/6b2e83fbe85ece53778b458a.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-25T17:08:12Z",
-      "resumen": "Según CCOO, afecta a más de 45.000 trabajadores en toda España y se dirige contra las principales plataformas del mercado digital, como Glovo, Just Eat y Uber Eats Leer"
+      "titulo": "Cómo el Imperio romano logró convertir una fiesta pagana en la Navidad",
+      "enlace": "https://www.bbc.com/mundo/watch/cm1dd3evvpx4o?at_medium=RSS&at_campaign=rss",
+      "fuente": "BBC Mundo",
+      "fecha": "2026-12-26T00:01:10Z",
+      "resumen": "Cada 25 de diciembre, millones de personas en todo el mundo celebran el nacimiento de Jesús, pero esta fecha ya tenía un significado religioso en la antigua Roma."
     },
     {
-      "titulo": "El Mensaje de Navidad del otro rey Felipe, el de los Belgas, que no deja títere con cabeza contra la irresponsable clase política",
-      "enlace": "https://www.elmundo.es/internacional/2026/12/25/6b2e2adafdddffc74a8b458f.html",
+      "titulo": "2026, el año en el que el Felipe VI se convirtió en la figura clave que siempre está cuando fallan el resto de instituciones",
+      "enlace": "https://www.elmundo.es/espana/2026/12/26/6b2e975fe4d4d8f5718b4591.html",
       "fuente": "El Mundo",
-      "fecha": "2026-12-25T08:42:58Z",
-      "resumen": "El monarca lamenta el fracaso colectivo que ha llevado a la dimisión del Gobierno y sostiene que \"podría haberse evitado si el sentido de la responsabilidad hubiera prevalecido\" Leer"
+      "fecha": "2026-12-25T23:40:13Z",
+      "resumen": "El Monarca confirma con su presencia en Ceuta y Melilla y al lado de las víctimas el cumplimiento del mandato constitucional Leer"
     },
     {
-      "titulo": "Hay (mucha) vida más allá de los callos y el cocidito madrileño",
-      "enlace": "https://www.elmundo.es/metropoli/gastronomia/2026/12/26/6b2025d0e85eceb2038b45a6.html",
+      "titulo": "Cada vez más empresas españolas obtienen financiación sin pasar por un banco: el crédito privado se dispara un 7,5%",
+      "enlace": "https://www.elmundo.es/economia/empresas/2026/12/26/6b19523de4d4d8f3348b458e.html",
       "fuente": "El Mundo",
-      "fecha": "2026-12-25T23:18:05Z",
-      "resumen": "La Academia Madrileña de Gastronomía presenta un libro sobre los emblemas de la cocina capitalina Leer"
+      "fecha": "2026-12-25T23:40:12Z",
+      "resumen": "El crédito privado está considerado uno de los mayores riesgos del sistema financiero europeo y global. A raíz de varios episodios en EEUU, el Banco de España ha puesto su lupa sobre él Leer"
     },
     {
       "titulo": "La historia sobre un acto de bondad que se hizo viral la Navidad pasada (y cómo siguieron sus vidas)",
@@ -77,13 +84,6 @@
       "fuente": "BBC Mundo",
       "fecha": "2026-12-24T04:43:24Z",
       "resumen": "Sobrevivió a una revolución y vio salir a sus aristócratas hereditarios. Ahora, la pregunta de quién debe hacer las leyes en una democracia la pone otra vez contra las cuerdas"
-    },
-    {
-      "titulo": "\"La guerra de todo el pueblo\": cómo Cuba lleva décadas preparándose para una operación militar de EE.UU.",
-      "enlace": "https://www.bbc.com/mundo/articles/c6n449nkvln7o?at_medium=RSS&at_campaign=rss",
-      "fuente": "BBC Mundo",
-      "fecha": "2026-12-23T14:05:24Z",
-      "resumen": "Los reportes sobre una posible operación militar de EE.UU. en Cuba se suceden en las últimas semanas. Es un escenario para el que los cubanos llevan mentalizándose por generaciones."
     }
   ]
 }
