@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-27T11:18:55Z",
+  "actualizado": "2026-12-27T11:56:22Z",
   "noticias": [
     {
       "titulo": "Un buque de guerra de EE.UU. es visto frente a las costas de Cuba en medio de tensiones con el gobierno de la isla",
@@ -51,11 +51,18 @@
       "resumen": "Un nuevo Gobierno supone afrontar la política exterior con nuevos embajadores Leer"
     },
     {
-      "titulo": "Feijóo pide a los partidos que no asistirán a la ronda de contactos con el Rey que reconsideren su decisión: \"No hay épica en la desconsideración\"",
-      "enlace": "https://www.elmundo.es/espana/2026/12/27/6b30e8a321efa0e1068b458f.html",
+      "titulo": "Israel vuelve a atacar el Líbano tras haber eliminado al jefe del Estado mayor de Hizbulá",
+      "enlace": "https://www.elmundo.es/internacional/2026/12/27/6b30c1bcfc6c83ea748b4570.html",
       "fuente": "El Mundo",
-      "fecha": "2026-12-27T11:06:39Z",
-      "resumen": "Emplaza su petición en la \"reconstrucción de la España sin muros\" y defiende la compatibilidad del \"respeto\" con la \"discrepancia ideológica\" Leer"
+      "fecha": "2026-12-27T11:45:55Z",
+      "resumen": "El presidente libanés subraya que \"se mantendrá firme en la defensa de su soberanía y sus derechos nacionales\" Leer"
+    },
+    {
+      "titulo": "Sanidad retira unos cigarrillos electrónicos tras cinco posibles intoxicaciones en Logroño",
+      "enlace": "https://www.elmundo.es/salud/2026/12/27/6b30f91ce9cf4afe6b8b456d.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-27T11:40:14Z",
+      "resumen": "Los jóvenes presentaban síntomas de malestar como vómitos, palidez, y aparente inmovilidad y tuvo que intervenir una ambulancia Leer"
     },
     {
       "titulo": "La curiosa prisión en Alemania sin rejas ni muros donde una familia convive con jóvenes delincuentes",
@@ -63,13 +70,6 @@
       "fuente": "BBC Mundo",
       "fecha": "2026-12-27T10:47:53Z",
       "resumen": "Un proyecto familiar que apuesta por dar una segunda oportunidad y creer en el prójimo. Pero que también tiene sus desafíos."
-    },
-    {
-      "titulo": "Israel vuelve a atacar el Líbano tras haber eliminado al jefe del Estado mayor de Hizbulá",
-      "enlace": "https://www.elmundo.es/internacional/2026/12/27/6b30c1bcfc6c83ea748b4570.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-27T09:31:46Z",
-      "resumen": "El presidente libanés subraya que \"se mantendrá firme en la defensa de su soberanía y sus derechos nacionales\", y que seguirá \"actuando a través de los canales diplomáticos e internacionales, en coordinación con las partes pertinentes, para proteger al Líbano y a su pueblo, así como para…"
     },
     {
       "titulo": "China advierte de un caos económico mundial por la ley estadounidense sobre chips",
