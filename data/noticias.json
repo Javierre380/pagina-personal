@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-27T11:56:22Z",
+  "actualizado": "2026-12-27T12:46:20Z",
   "noticias": [
     {
       "titulo": "Un buque de guerra de EE.UU. es visto frente a las costas de Cuba en medio de tensiones con el gobierno de la isla",
@@ -7,6 +7,13 @@
       "fuente": "BBC Mundo",
       "fecha": "2026-12-27T09:21:42Z",
       "resumen": "El USS Hershel \"Woody\" Williams llevaba en su cubierta cuatro helicópteros de la unidad que participó en la captura de Nicolás Maduro en Venezuela hace casi un año."
+    },
+    {
+      "titulo": "El PSOE denuncia el \"paripé\" de la negociación de PP y Vox con una \"agenda ultra\" ya pactada: \"¿A qué juegan? ¿A ver si Abascal quiere o no quiere?\"",
+      "enlace": "https://www.elmundo.es/comunidad-valenciana/2026/12/27/6b30f6d9fdddffd6628b4580.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-27T12:12:38Z",
+      "resumen": "Pilar Bernabé critica que Feijóo y Abascal estén jugando a \"repartirse los asientos\" ante las dudas de Vox sobre su entrada en el futuro gobierno Leer"
     },
     {
       "titulo": "Ucrania - Rusia, última hora de la guerra | Zelenski anuncia nuevas sanciones contra Putin y sus principales aliados en el Kremlin",
@@ -51,18 +58,11 @@
       "resumen": "Un nuevo Gobierno supone afrontar la política exterior con nuevos embajadores Leer"
     },
     {
-      "titulo": "Israel vuelve a atacar el Líbano tras haber eliminado al jefe del Estado mayor de Hizbulá",
-      "enlace": "https://www.elmundo.es/internacional/2026/12/27/6b30c1bcfc6c83ea748b4570.html",
+      "titulo": "ERC, EH Bildu y BNG constituyen un grupo conjunto en el Senado: Naciones por la Soberanía",
+      "enlace": "https://www.elmundo.es/espana/2026/12/27/6b30fa3ae85eceba308b4577.html",
       "fuente": "El Mundo",
-      "fecha": "2026-12-27T11:45:55Z",
-      "resumen": "El presidente libanés subraya que \"se mantendrá firme en la defensa de su soberanía y sus derechos nacionales\" Leer"
-    },
-    {
-      "titulo": "Sanidad retira unos cigarrillos electrónicos tras cinco posibles intoxicaciones en Logroño",
-      "enlace": "https://www.elmundo.es/salud/2026/12/27/6b30f91ce9cf4afe6b8b456d.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-27T11:40:14Z",
-      "resumen": "Los jóvenes presentaban síntomas de malestar como vómitos, palidez, y aparente inmovilidad y tuvo que intervenir una ambulancia Leer"
+      "fecha": "2026-12-27T11:47:13Z",
+      "resumen": "El grupo estará integrado por 12 senadores y será el tercero con mayor representación de la Cámara Alta Leer"
     },
     {
       "titulo": "La curiosa prisión en Alemania sin rejas ni muros donde una familia convive con jóvenes delincuentes",
