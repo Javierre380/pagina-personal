@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-27T22:12:33Z",
+  "actualizado": "2026-12-27T22:54:38Z",
   "noticias": [
     {
       "titulo": "Un buque de guerra de EE.UU. es visto frente a las costas de Cuba en medio de tensiones con el gobierno de la isla",
@@ -9,6 +9,20 @@
       "resumen": "El USS Hershel \"Woody\" Williams llevaba en su cubierta cuatro helicópteros de la unidad que participó en la captura de Nicolás Maduro en Venezuela hace casi un año."
     },
     {
+      "titulo": "\"No queremos la guerra, pero no la tememos\": Díaz-Canel responde a la posible operación militar de EE.UU. en Cuba",
+      "enlace": "https://www.bbc.com/mundo/articles/cwvggp9e5gq0o?at_medium=RSS&at_campaign=rss",
+      "fuente": "BBC Mundo",
+      "fecha": "2026-12-27T22:47:14Z",
+      "resumen": "Díaz-Canel dice que Cuba no teme a la guerra y defenderá su soberanía \"hasta las últimas consecuencias\"."
+    },
+    {
+      "titulo": "Trump acusa a La Habana de \"fabricar misiles y drones\" y afirma que EEUU tiene \"la oportunidad de liberar Cuba\"",
+      "enlace": "https://www.elmundo.es/internacional/2026/12/27/6b315cc1e4d4d85a7f8b4571.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-27T22:29:34Z",
+      "resumen": "Republicanos y demócratas cierran filas contra una ofensiva en Cuba: \"No más muertes en otra guerra para cambiar un régimen\" Leer"
+    },
+    {
       "titulo": "El 'profesor' de los estudiantes gana la Presidencia de Serbia y entierra 14 años de Vucic, según datos preliminares",
       "enlace": "https://www.elmundo.es/internacional/2026/12/27/6b3168e3e9cf4a590e8b4572.html",
       "fuente": "El Mundo",
@@ -16,25 +30,11 @@
       "resumen": "El país está a la espera también de la formación del nuevo Gobierno Leer"
     },
     {
-      "titulo": "Republicanos y demócratas cierran filas contra una ofensiva de Trump en Cuba: \"No más muertes en otra guerra para cambiar un régimen\"",
-      "enlace": "https://www.elmundo.es/internacional/2026/12/27/6b315cc1e4d4d85a7f8b4571.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-27T18:56:10Z",
-      "resumen": "Legisladores de ambos partidos cuestionan la legalidad, el coste y las consecuencias de una operación militar, mientras los congresistas cubanoestadounidenses de Florida respaldan la presión de Trump sobre La Habana Leer"
-    },
-    {
       "titulo": "Las autoras que desenmascaran el machismo recalcitrante que Putin ha impuesto también a la guerra en Ucrania",
       "enlace": "https://www.elmundo.es/yodona/actualidad/2026/12/27/6b2a5880fdddff13378b45bc.html",
       "fuente": "El Mundo",
       "fecha": "2026-12-27T17:49:41Z",
       "resumen": "Voces femeninas rusas plantean otra visión de la guerra: en la lógica del presidente ruso, Vladimir Putin, Moscú restablece el orden en casa que Kiev rompió al independizarse. Leer"
-    },
-    {
-      "titulo": "Muere en la guerra a los 29 años el atleta ucraniano Víktor Solianov, uno de los mejores especialistas del país en vallas",
-      "enlace": "https://www.elmundo.es/deportes/2026/12/27/6b313af1e9cf4a2d438b458a.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-27T16:21:25Z",
-      "resumen": "El deportista había representado a Ucrania en los campeonatos de Europa sub-23 y absoluto en pista cubierta Leer"
     },
     {
       "titulo": "Ucrania - Rusia, última hora de la guerra | Zelenski anuncia nuevas sanciones contra Putin y sus principales aliados en el Kremlin",
@@ -65,18 +65,18 @@
       "resumen": "El Banco Central Europeo adapta su política monetaria por el incremento de la inflación y la guerra en Ucrania Rebaja sus previsiones de crecimiento del PIB de la eurozona al 2,8 % para este año Leer la noticia completa"
     },
     {
+      "titulo": "Muere en la guerra a los 29 años el atleta ucraniano Víktor Solianov, uno de los mejores especialistas del país en vallas",
+      "enlace": "https://www.elmundo.es/deportes/2026/12/27/6b313af1e9cf4a2d438b458a.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-27T16:21:25Z",
+      "resumen": "El deportista había representado a Ucrania en los campeonatos de Europa sub-23 y absoluto en pista cubierta Leer"
+    },
+    {
       "titulo": "\"Desaté una oleada de furia en internet por el simple hecho de admitir que disfruto aplaudiendo cuando aterriza el avión\"",
       "enlace": "https://www.bbc.com/mundo/articles/cw8dv1yqq029o?at_medium=RSS&at_campaign=rss",
       "fuente": "BBC Mundo",
       "fecha": "2026-12-27T17:17:13Z",
       "resumen": "¿Por qué unos pocos segundos de aplausos cuando aterriza un avión pueden provocar reacciones sorprendentemente fuertes? ¿Qué dicen los psicólogos?"
-    },
-    {
-      "titulo": "China advierte de un caos económico mundial por la ley estadounidense sobre chips",
-      "enlace": "https://www.bbc.com/mundo/articles/cqd00edzlkgdo?at_medium=RSS&at_campaign=rss",
-      "fuente": "BBC Mundo",
-      "fecha": "2026-12-26T02:22:33Z",
-      "resumen": "Trump ha reconocido que la legislación \"probablemente provocaría una guerra comercial a gran escala, y algo peor\"."
     },
     {
       "titulo": "Qué es la Cámara de los Lores y por qué el gobierno de Reino Unido quiere abolirla tras casi 7 siglos de historia",
