@@ -1,12 +1,19 @@
 {
-  "actualizado": "2026-12-28T13:59:36Z",
+  "actualizado": "2026-12-28T14:54:59Z",
   "noticias": [
     {
-      "titulo": "UPN confirma al Rey su voto a favor de Feijóo, a quien pedirá \"reconsiderar\" el recorte de subvenciones a los grupos de la Cámara",
+      "titulo": "Feijóo sólo amarra por ahora el voto de UPN: el PNV rechaza apoyar un Gobierno que dependa de Vox y CC pone condiciones",
       "enlace": "https://www.elmundo.es/espana/2026/12/28/6b324dfae85eceb02a8b458e.html",
       "fuente": "El Mundo",
-      "fecha": "2026-12-28T12:26:34Z",
-      "resumen": "Cristina Ibarrola telefoneará al futuro presidente del Gobierno para reclamarle que dé marcha atrás en una medida que asfixiará a las formaciones más pequeñas del Hemiciclo Leer"
+      "fecha": "2026-12-28T14:23:56Z",
+      "resumen": "Los primeros partidos minoritarios reclaman al PP \"reconsiderar\" el recorte de subvenciones a los grupos del Congreso Leer"
+    },
+    {
+      "titulo": "Cómo responden América Latina y el mundo al ataque de EE.UU. contra Cuba",
+      "enlace": "https://www.bbc.com/mundo/articles/c32ll0y2rqg9o?at_medium=RSS&at_campaign=rss",
+      "fuente": "BBC Mundo",
+      "fecha": "2026-12-28T13:52:53Z",
+      "resumen": "La mayoría de los líderes de la región cuestionaron el accionar estadounidense, pero también hubo críticas contra el gobierno cubano."
     },
     {
       "titulo": "Análisis de la BBC: \"El ataque de EE.UU. contra Cuba no tiene precedentes desde el momento más álgido de la Guerra Fría\"",
@@ -44,13 +51,6 @@
       "resumen": "El Banco Central Europeo adapta su política monetaria por el incremento de la inflación y la guerra en Ucrania Rebaja sus previsiones de crecimiento del PIB de la eurozona al 2,8 % para este año Leer la noticia completa"
     },
     {
-      "titulo": "El peligro de perder miles de millones en la negociación europea tensa el traspaso de poderes entre Carlos Cuerpo y Alberto Nadal",
-      "enlace": "https://www.elmundo.es/economia/2026/12/28/6b314d20fc6c8322348b4579.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-28T00:45:16Z",
-      "resumen": "El PP critica el hermetismo del vicepresidente primero en funciones con el Marco Financiero Plurianual de la UE y en el Gobierno, la agresividad del responsable económico 'popular' Leer"
-    },
-    {
       "titulo": "\"No queremos la guerra, pero no la tememos\": Díaz-Canel responde a la posible operación militar de EE.UU. en Cuba",
       "enlace": "https://www.bbc.com/mundo/articles/cwvggp9e5gq0o?at_medium=RSS&at_campaign=rss",
       "fuente": "BBC Mundo",
@@ -58,10 +58,24 @@
       "resumen": "Díaz-Canel dice que Cuba no teme a la guerra y defenderá su soberanía \"hasta las últimas consecuencias\"."
     },
     {
+      "titulo": "El Supremo ordena a Telefónica y Yoigo remitir facturas en papel a los clientes si no hay consentimiento expreso",
+      "enlace": "https://www.elmundo.es/economia/empresas/2026/12/28/6b326d6fe85ece703f8b4581.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-28T14:09:16Z",
+      "resumen": "Considera abusivo establecer por defecto la facturación electrónica Leer"
+    },
+    {
+      "titulo": "Miguel Díaz-Canel condena el ataque de EE.UU. a Cuba y lo califica como \"golpe limitado\" que deja un herido",
+      "enlace": "https://www.bbc.com/mundo/articles/ck622q1qq5p5o?at_medium=RSS&at_campaign=rss",
+      "fuente": "BBC Mundo",
+      "fecha": "2026-12-28T14:04:28Z",
+      "resumen": "El presidente de Estados Unidos, Donald Trump, afirmó que el \"ataque de precisión\" destruyó \"la instalación militar y el astillero naval en el puerto de La Habana\"."
+    },
+    {
       "titulo": "El Constitucional mantiene la suspensión parcial de la Ley de Concordia de Extremadura aprobada por PP y Vox",
       "enlace": "https://www.elmundo.es/espana/extremadura/2026/12/28/6b326719fdddff5e4a8b457b.html",
       "fuente": "El Mundo",
-      "fecha": "2026-12-28T13:45:52Z",
+      "fecha": "2026-12-28T13:56:46Z",
       "resumen": "Para el tribunal, la nueva normativa \"podría ocasionar perjuicios de difícil o imposible reparación para los derechos de las víctimas\" Leer"
     },
     {
@@ -70,20 +84,6 @@
       "fuente": "El Mundo",
       "fecha": "2026-12-28T13:37:44Z",
       "resumen": "Abascal apoya el ataque de EEUU a la isla como vía para \"poner fin a esa dictadura criminal\" y el PSOE exige a Feijóo defender la legalidad internacional: \"¿Dónde se van a situar el PP y Vox?\" Leer"
-    },
-    {
-      "titulo": "\"Se veía el humo y la parte naranja oscura, como la candela\": los testimonios de los cubanos que presenciaron el ataque de EE.UU.",
-      "enlace": "https://www.bbc.com/mundo/articles/c84ggpw9z1epo?at_medium=RSS&at_campaign=rss",
-      "fuente": "BBC Mundo",
-      "fecha": "2026-12-28T12:21:32Z",
-      "resumen": "Varios testigos relataron el momento en que descubrieron que la isla estaba bajo ataque al escuchar el sonido de las explosiones."
-    },
-    {
-      "titulo": "Miguel Díaz-Canel dice que el ataque de EE.UU. a Cuba ha sido un \"golpe limitado\" que dejó un herido",
-      "enlace": "https://www.bbc.com/mundo/articles/ck622q1qq5p5o?at_medium=RSS&at_campaign=rss",
-      "fuente": "BBC Mundo",
-      "fecha": "2026-12-28T11:49:11Z",
-      "resumen": "El presidente de Estados Unidos, Donald Trump, afirmó que el \"ataque de precisión\" destruyó \"la instalación militar y el astillero naval en el puerto de La Habana\"."
     }
   ]
 }
