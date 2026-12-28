@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-28T02:31:26Z",
+  "actualizado": "2026-12-28T05:57:09Z",
   "noticias": [
     {
       "titulo": "Un buque de guerra de EE.UU. es visto frente a las costas de Cuba en medio de tensiones con el gobierno de la isla",
@@ -14,20 +14,6 @@
       "fuente": "El Mundo",
       "fecha": "2026-12-28T00:45:16Z",
       "resumen": "El PP critica el hermetismo del vicepresidente primero en funciones con el Marco Financiero Plurianual de la UE y en el Gobierno, la agresividad del responsable económico 'popular' Leer"
-    },
-    {
-      "titulo": "La Habana responde a las acusaciones de Trump sobre que fabrican armas y drones: \"Esgrimir pretextos forma parte de la sucia política de Estados Unidos\"",
-      "enlace": "https://www.elmundo.es/internacional/2026/12/28/6b31983ce4d4d823238b4578.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-27T23:06:49Z",
-      "resumen": "El portavoz del gobierno de Miguel Díaz-Canel ha asegurado que Cuba es una nación de paz Leer"
-    },
-    {
-      "titulo": "\"No queremos la guerra, pero no la tememos\": Díaz-Canel responde a la posible operación militar de EE.UU. en Cuba",
-      "enlace": "https://www.bbc.com/mundo/articles/cwvggp9e5gq0o?at_medium=RSS&at_campaign=rss",
-      "fuente": "BBC Mundo",
-      "fecha": "2026-12-27T22:47:14Z",
-      "resumen": "Díaz-Canel dice que Cuba no teme a la guerra y defenderá su soberanía \"hasta las últimas consecuencias\"."
     },
     {
       "titulo": "Ucrania - Rusia, última hora de la guerra | Zelenski anuncia nuevas sanciones contra Putin y sus principales aliados en el Kremlin",
@@ -58,11 +44,32 @@
       "resumen": "El Banco Central Europeo adapta su política monetaria por el incremento de la inflación y la guerra en Ucrania Rebaja sus previsiones de crecimiento del PIB de la eurozona al 2,8 % para este año Leer la noticia completa"
     },
     {
+      "titulo": "La Habana responde a las acusaciones de Trump sobre que fabrican armas y drones: \"Esgrimir pretextos forma parte de la sucia política de Estados Unidos\"",
+      "enlace": "https://www.elmundo.es/internacional/2026/12/28/6b31983ce4d4d823238b4578.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-27T23:06:49Z",
+      "resumen": "El portavoz del gobierno de Miguel Díaz-Canel ha asegurado que Cuba es una nación de paz Leer"
+    },
+    {
+      "titulo": "\"No queremos la guerra, pero no la tememos\": Díaz-Canel responde a la posible operación militar de EE.UU. en Cuba",
+      "enlace": "https://www.bbc.com/mundo/articles/cwvggp9e5gq0o?at_medium=RSS&at_campaign=rss",
+      "fuente": "BBC Mundo",
+      "fecha": "2026-12-27T22:47:14Z",
+      "resumen": "Díaz-Canel dice que Cuba no teme a la guerra y defenderá su soberanía \"hasta las últimas consecuencias\"."
+    },
+    {
       "titulo": "El 'profesor' de los estudiantes gana la Presidencia de Serbia y entierra 14 años de Vucic, según datos preliminares",
       "enlace": "https://www.elmundo.es/internacional/2026/12/27/6b3168e3e9cf4a590e8b4572.html",
       "fuente": "El Mundo",
       "fecha": "2026-12-27T20:18:52Z",
       "resumen": "El país está a la espera también de la formación del nuevo Gobierno Leer"
+    },
+    {
+      "titulo": "\"Quieren traumatizar a una generación\": los iraníes denuncian la escalada de torturas y ejecuciones",
+      "enlace": "https://www.bbc.com/mundo/articles/c6vggd2gydndo?at_medium=RSS&at_campaign=rss",
+      "fuente": "BBC Mundo",
+      "fecha": "2026-12-28T04:56:02Z",
+      "resumen": "Organizaciones de derechos humanos afirman que Irán ha intensificado el uso de la tortura contra los detenidos desde la represión de enero."
     },
     {
       "titulo": "Feijóo, Meloni y el reto de acercar a dos \"países hermanos\"",
@@ -77,13 +84,6 @@
       "fuente": "BBC Mundo",
       "fecha": "2026-12-24T04:43:24Z",
       "resumen": "Sobrevivió a una revolución y vio salir a sus aristócratas hereditarios. Ahora, la pregunta de quién debe hacer las leyes en una democracia la pone otra vez contra las cuerdas"
-    },
-    {
-      "titulo": "\"La guerra de todo el pueblo\": cómo Cuba lleva décadas preparándose para una operación militar de EE.UU.",
-      "enlace": "https://www.bbc.com/mundo/articles/c6n449nkvln7o?at_medium=RSS&at_campaign=rss",
-      "fuente": "BBC Mundo",
-      "fecha": "2026-12-23T14:05:24Z",
-      "resumen": "Los reportes sobre una posible operación militar de EE.UU. en Cuba se suceden en las últimas semanas. Es un escenario para el que los cubanos llevan mentalizándose por generaciones."
     }
   ]
 }
