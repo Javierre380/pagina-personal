@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-28T01:36:41Z",
+  "actualizado": "2026-12-28T02:31:26Z",
   "noticias": [
     {
       "titulo": "Un buque de guerra de EE.UU. es visto frente a las costas de Cuba en medio de tensiones con el gobierno de la isla",
@@ -30,13 +30,6 @@
       "resumen": "Díaz-Canel dice que Cuba no teme a la guerra y defenderá su soberanía \"hasta las últimas consecuencias\"."
     },
     {
-      "titulo": "El 'profesor' de los estudiantes gana la Presidencia de Serbia y entierra 14 años de Vucic, según datos preliminares",
-      "enlace": "https://www.elmundo.es/internacional/2026/12/27/6b3168e3e9cf4a590e8b4572.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-27T20:18:52Z",
-      "resumen": "El país está a la espera también de la formación del nuevo Gobierno Leer"
-    },
-    {
       "titulo": "Ucrania - Rusia, última hora de la guerra | Zelenski anuncia nuevas sanciones contra Putin y sus principales aliados en el Kremlin",
       "enlace": "http://www.rtve.es/noticias/20220610/ucrania-rusia-ultima-hora-guerra-zelenski-anuncia-nuevas-sanciones-contra-putin-principales-aliados-kremlin/2372402.shtml",
       "fuente": "RTVE",
@@ -63,6 +56,13 @@
       "fuente": "RTVE",
       "fecha": "2022-06-09T12:55:00Z",
       "resumen": "El Banco Central Europeo adapta su política monetaria por el incremento de la inflación y la guerra en Ucrania Rebaja sus previsiones de crecimiento del PIB de la eurozona al 2,8 % para este año Leer la noticia completa"
+    },
+    {
+      "titulo": "El 'profesor' de los estudiantes gana la Presidencia de Serbia y entierra 14 años de Vucic, según datos preliminares",
+      "enlace": "https://www.elmundo.es/internacional/2026/12/27/6b3168e3e9cf4a590e8b4572.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-27T20:18:52Z",
+      "resumen": "El país está a la espera también de la formación del nuevo Gobierno Leer"
     },
     {
       "titulo": "Feijóo, Meloni y el reto de acercar a dos \"países hermanos\"",
