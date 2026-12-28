@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-28T12:52:24Z",
+  "actualizado": "2026-12-28T13:59:36Z",
   "noticias": [
     {
       "titulo": "UPN confirma al Rey su voto a favor de Feijóo, a quien pedirá \"reconsiderar\" el recorte de subvenciones a los grupos de la Cámara",
@@ -58,11 +58,18 @@
       "resumen": "Díaz-Canel dice que Cuba no teme a la guerra y defenderá su soberanía \"hasta las últimas consecuencias\"."
     },
     {
-      "titulo": "Abascal apoya el ataque de EEUU a Cuba como vía para \"poner fin a esa dictadura criminal\"",
+      "titulo": "El Constitucional mantiene la suspensión parcial de la Ley de Concordia de Extremadura aprobada por PP y Vox",
+      "enlace": "https://www.elmundo.es/espana/extremadura/2026/12/28/6b326719fdddff5e4a8b457b.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-28T13:45:52Z",
+      "resumen": "Para el tribunal, la nueva normativa \"podría ocasionar perjuicios de difícil o imposible reparación para los derechos de las víctimas\" Leer"
+    },
+    {
+      "titulo": "Feijóo pide \"contención y respeto al Derecho Internacional\" para que haya una \"transición pacífica\" hacia una \"democracia plena\" en Cuba",
       "enlace": "https://www.elmundo.es/espana/2026/12/28/6b3226ce21efa0ae098b4587.html",
       "fuente": "El Mundo",
-      "fecha": "2026-12-28T12:33:02Z",
-      "resumen": "El PSOE exige a Feijóo defender el derecho internacional: \"¿Dónde se van a situar el PP y Vox?\" Leer"
+      "fecha": "2026-12-28T13:37:44Z",
+      "resumen": "Abascal apoya el ataque de EEUU a la isla como vía para \"poner fin a esa dictadura criminal\" y el PSOE exige a Feijóo defender la legalidad internacional: \"¿Dónde se van a situar el PP y Vox?\" Leer"
     },
     {
       "titulo": "\"Se veía el humo y la parte naranja oscura, como la candela\": los testimonios de los cubanos que presenciaron el ataque de EE.UU.",
@@ -77,13 +84,6 @@
       "fuente": "BBC Mundo",
       "fecha": "2026-12-28T11:49:11Z",
       "resumen": "El presidente de Estados Unidos, Donald Trump, afirmó que el \"ataque de precisión\" destruyó \"la instalación militar y el astillero naval en el puerto de La Habana\"."
-    },
-    {
-      "titulo": "Las dos pruebas de fuego de Europa: el veredicto de las urnas y el reto de la seguridad",
-      "enlace": "https://www.elmundo.es/internacional/2026/12/28/6b2c1b68e85ece03628b457b.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-28T11:48:11Z",
-      "resumen": "El superciclo electoral que tendrá lugar este 2027 marcará el rumbo del proyecto comunitario, así como la forma de afrontar la amenaza rusa. El próximo año no será sólo decisivo, sino que además augura un escenario especialmente inquietante Leer"
     }
   ]
 }
