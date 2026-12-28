@@ -1,6 +1,13 @@
 {
-  "actualizado": "2026-12-28T14:54:59Z",
+  "actualizado": "2026-12-28T15:46:14Z",
   "noticias": [
+    {
+      "titulo": "Las imágenes de la destrucción causada por el bombardeo de EE.UU. en Cuba",
+      "enlace": "https://www.bbc.com/mundo/articles/cwx22k9xy1nro?at_medium=RSS&at_campaign=rss",
+      "fuente": "BBC Mundo",
+      "fecha": "2026-12-28T15:40:58Z",
+      "resumen": "Trump alega que su gobierno buscaba destruir un arsenal de drones y misiles cubanos que podía ser usado en su contra, algo que la isla niega."
+    },
     {
       "titulo": "Feijóo sólo amarra por ahora el voto de UPN: el PNV rechaza apoyar un Gobierno que dependa de Vox y CC pone condiciones",
       "enlace": "https://www.elmundo.es/espana/2026/12/28/6b324dfae85eceb02a8b458e.html",
@@ -14,13 +21,6 @@
       "fuente": "BBC Mundo",
       "fecha": "2026-12-28T13:52:53Z",
       "resumen": "La mayoría de los líderes de la región cuestionaron el accionar estadounidense, pero también hubo críticas contra el gobierno cubano."
-    },
-    {
-      "titulo": "Análisis de la BBC: \"El ataque de EE.UU. contra Cuba no tiene precedentes desde el momento más álgido de la Guerra Fría\"",
-      "enlace": "https://www.bbc.com/mundo/articles/cqvggez55kj3o?at_medium=RSS&at_campaign=rss",
-      "fuente": "BBC Mundo",
-      "fecha": "2026-12-28T09:18:12Z",
-      "resumen": "\"Ha habido momentos de tensión y escaramuzas entre ambos viejos enemigos desde que la Revolución cubana llegó al poder en 1959. Pero nada de esta magnitud desde la invasión de Bahía de Cochinos en 1961\", comenta el corresponsal de la BBC en La Habana Will Grant."
     },
     {
       "titulo": "Ucrania - Rusia, última hora de la guerra | Zelenski anuncia nuevas sanciones contra Putin y sus principales aliados en el Kremlin",
@@ -51,6 +51,13 @@
       "resumen": "El Banco Central Europeo adapta su política monetaria por el incremento de la inflación y la guerra en Ucrania Rebaja sus previsiones de crecimiento del PIB de la eurozona al 2,8 % para este año Leer la noticia completa"
     },
     {
+      "titulo": "Análisis de la BBC: \"El ataque de EE.UU. contra Cuba no tiene precedentes desde el momento más álgido de la Guerra Fría\"",
+      "enlace": "https://www.bbc.com/mundo/articles/cqvggez55kj3o?at_medium=RSS&at_campaign=rss",
+      "fuente": "BBC Mundo",
+      "fecha": "2026-12-28T09:18:12Z",
+      "resumen": "\"Ha habido momentos de tensión y escaramuzas entre ambos viejos enemigos desde que la Revolución cubana llegó al poder en 1959. Pero nada de esta magnitud desde la invasión de Bahía de Cochinos en 1961\", comenta el corresponsal de la BBC en La Habana Will Grant."
+    },
+    {
       "titulo": "\"No queremos la guerra, pero no la tememos\": Díaz-Canel responde a la posible operación militar de EE.UU. en Cuba",
       "enlace": "https://www.bbc.com/mundo/articles/cwvggp9e5gq0o?at_medium=RSS&at_campaign=rss",
       "fuente": "BBC Mundo",
@@ -58,32 +65,25 @@
       "resumen": "Díaz-Canel dice que Cuba no teme a la guerra y defenderá su soberanía \"hasta las últimas consecuencias\"."
     },
     {
-      "titulo": "El Supremo ordena a Telefónica y Yoigo remitir facturas en papel a los clientes si no hay consentimiento expreso",
-      "enlace": "https://www.elmundo.es/economia/empresas/2026/12/28/6b326d6fe85ece703f8b4581.html",
+      "titulo": "Trump, sobre los ataques a Cuba: \"Objetivo cumplido; no podíamos permitir que un régimen hostil tuviera drones y misiles\"",
+      "enlace": "https://www.elmundo.es/internacional/2026/12/28/6b3272c2e9cf4aa0018b4581.html",
       "fuente": "El Mundo",
-      "fecha": "2026-12-28T14:09:16Z",
-      "resumen": "Considera abusivo establecer por defecto la facturación electrónica Leer"
+      "fecha": "2026-12-28T15:35:23Z",
+      "resumen": "Leer"
     },
     {
-      "titulo": "Miguel Díaz-Canel condena el ataque de EE.UU. a Cuba y lo califica como \"golpe limitado\" que deja un herido",
-      "enlace": "https://www.bbc.com/mundo/articles/ck622q1qq5p5o?at_medium=RSS&at_campaign=rss",
-      "fuente": "BBC Mundo",
-      "fecha": "2026-12-28T14:04:28Z",
-      "resumen": "El presidente de Estados Unidos, Donald Trump, afirmó que el \"ataque de precisión\" destruyó \"la instalación militar y el astillero naval en el puerto de La Habana\"."
+      "titulo": "La Audiencia Nacional tumba el recurso de Zarrías contra el examen de sus cuentas bancarias por presuntos pagos a la 'fontanera' del PSOE",
+      "enlace": "https://www.elmundo.es/espana/2026/12/28/6b32751421efa01f028b457e.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-28T15:26:56Z",
+      "resumen": "Sitúa al histórico dirigente del socialismo andaluz en el centro de la trama de las 'cloacas': \"Estaba al tanto de todas las 'investigaciones' que llevaba a cabo Leire\" Leer"
     },
     {
-      "titulo": "El Constitucional mantiene la suspensión parcial de la Ley de Concordia de Extremadura aprobada por PP y Vox",
-      "enlace": "https://www.elmundo.es/espana/extremadura/2026/12/28/6b326719fdddff5e4a8b457b.html",
+      "titulo": "La zona alta de la Alhambra desvela la existencia de nuevos palacios reales nazaríes",
+      "enlace": "https://www.elmundo.es/andalucia/2026/12/28/6b3276dce85ece593d8b4575.html",
       "fuente": "El Mundo",
-      "fecha": "2026-12-28T13:56:46Z",
-      "resumen": "Para el tribunal, la nueva normativa \"podría ocasionar perjuicios de difícil o imposible reparación para los derechos de las víctimas\" Leer"
-    },
-    {
-      "titulo": "Feijóo pide \"contención y respeto al Derecho Internacional\" para que haya una \"transición pacífica\" hacia una \"democracia plena\" en Cuba",
-      "enlace": "https://www.elmundo.es/espana/2026/12/28/6b3226ce21efa0ae098b4587.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-28T13:37:44Z",
-      "resumen": "Abascal apoya el ataque de EEUU a la isla como vía para \"poner fin a esa dictadura criminal\" y el PSOE exige a Feijóo defender la legalidad internacional: \"¿Dónde se van a situar el PP y Vox?\" Leer"
+      "fecha": "2026-12-28T15:17:48Z",
+      "resumen": "Salen a la luz instalaciones nazaríes que podrían estar vinculadas al descanso de los sultanes Leer"
     }
   ]
 }
