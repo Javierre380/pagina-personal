@@ -1,6 +1,13 @@
 {
-  "actualizado": "2026-12-28T16:47:21Z",
+  "actualizado": "2026-12-28T17:43:06Z",
   "noticias": [
+    {
+      "titulo": "Cuba y Washington: la batalla final",
+      "enlace": "https://www.elmundo.es/internacional/2026/12/28/6b3233c121efa0bb498b4570.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-28T10:09:09Z",
+      "resumen": "No es, ni por asomo, Venezuela, donde el chavismo no eliminó la propiedad privada, la economía de mercado pervivió por maltrecha que fuera y la oposición nunca desapareció, llegando a ganar unas elecciones presidenciales en 2024 Leer"
+    },
     {
       "titulo": "Las imágenes de la destrucción causada por el bombardeo de EE.UU. en Cuba",
       "enlace": "https://www.bbc.com/mundo/articles/cwx22k9xy1nro?at_medium=RSS&at_campaign=rss",
@@ -58,32 +65,25 @@
       "resumen": "\"Ha habido momentos de tensión y escaramuzas entre ambos viejos enemigos desde que la Revolución cubana llegó al poder en 1959. Pero nada de esta magnitud desde la invasión de Bahía de Cochinos en 1961\", comenta el corresponsal de la BBC en La Habana Will Grant."
     },
     {
+      "titulo": "Trump, sobre los ataques a Cuba: \"No podíamos permitir que un régimen hostil tuviera drones y misiles\"",
+      "enlace": "https://www.elmundo.es/internacional/2026/12/28/6b3272c2e9cf4aa0018b4581.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-28T17:35:02Z",
+      "resumen": "En rueda de prensa junto a Hegseth y Rubio, el presidente de EEUU justifica los ataques alegando que los drones podrían llegar a EEUU en \"minutos\" Leer"
+    },
+    {
+      "titulo": "La Guardia Civil detiene a un hombre de 52 años por la desaparición en octubre de un vecino de un pueblo de Badajoz",
+      "enlace": "https://www.elmundo.es/espana/extremadura/2026/12/28/6b328e05e4d4d8c64c8b4587.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-28T17:27:35Z",
+      "resumen": "Se han realizado varias batidas en fincas y pozos de agua, próximos a Ribera del Fresco, localidad del desaparecido Leer"
+    },
+    {
       "titulo": "\"No queremos la guerra, pero no la tememos\": Díaz-Canel responde a la posible operación militar de EE.UU. en Cuba",
       "enlace": "https://www.bbc.com/mundo/articles/cwvggp9e5gq0o?at_medium=RSS&at_campaign=rss",
       "fuente": "BBC Mundo",
       "fecha": "2026-12-27T22:47:14Z",
       "resumen": "Díaz-Canel dice que Cuba no teme a la guerra y defenderá su soberanía \"hasta las últimas consecuencias\"."
-    },
-    {
-      "titulo": "Un detenido por la desaparición de un vecino de Ribera del Fresno (Badajoz)",
-      "enlace": "https://www.elmundo.es/espana/extremadura/2026/12/28/6b328e05e4d4d8c64c8b4587.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-28T16:28:07Z",
-      "resumen": "La desaparición del vecino fue denunciada por su hermana el mismo 27 de octubre y sigue sin ser localizado Leer"
-    },
-    {
-      "titulo": "Trump, sobre los ataques a Cuba: \"Objetivo cumplido; no podíamos permitir que un régimen hostil tuviera drones y misiles\"",
-      "enlace": "https://www.elmundo.es/internacional/2026/12/28/6b3272c2e9cf4aa0018b4581.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-28T16:08:30Z",
-      "resumen": "En rueda de prensa junto a Hegseth y Rubio, el presidente de EEUU justifica los ataques alegando que los drones podrían llegar a EEUU en \"minutos\" Leer"
-    },
-    {
-      "titulo": "La Audiencia Nacional tumba el recurso de Zarrías contra el examen de sus cuentas bancarias por presuntos pagos a la 'fontanera' del PSOE",
-      "enlace": "https://www.elmundo.es/espana/2026/12/28/6b32751421efa01f028b457e.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-28T15:26:56Z",
-      "resumen": "Apunta también a pagos del partido por 99.220 euros y a otros abonos al ex dirigente bajo el concepto 'Guías de Montaña' sin que se sepa a qué responden Leer"
     }
   ]
 }
