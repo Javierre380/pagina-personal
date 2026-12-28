@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-27T23:28:56Z",
+  "actualizado": "2026-12-28T00:11:31Z",
   "noticias": [
     {
       "titulo": "Un buque de guerra de EE.UU. es visto frente a las costas de Cuba en medio de tensiones con el gobierno de la isla",
@@ -9,18 +9,18 @@
       "resumen": "El USS Hershel \"Woody\" Williams llevaba en su cubierta cuatro helicópteros de la unidad que participó en la captura de Nicolás Maduro en Venezuela hace casi un año."
     },
     {
+      "titulo": "La Habana responde a las acusaciones de Trump sobre que fabrican armas y drones: \"Esgrimir pretextos forma parte de la sucia política de Estados Unidos\"",
+      "enlace": "https://www.elmundo.es/internacional/2026/12/28/6b31983ce4d4d823238b4578.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-27T23:06:49Z",
+      "resumen": "El portavoz del gobierno de Miguel Díaz-Canel ha asegurado que Cuba es una nación de paz Leer"
+    },
+    {
       "titulo": "Trump acusa a La Habana de \"fabricar misiles y drones\" y afirma que EEUU tiene \"la oportunidad de liberar Cuba\"",
       "enlace": "https://www.elmundo.es/internacional/2026/12/27/6b315cc1e4d4d85a7f8b4571.html",
       "fuente": "El Mundo",
       "fecha": "2026-12-27T23:04:43Z",
       "resumen": "Republicanos y demócratas cierran filas contra una ofensiva en Cuba: \"No más muertes en otra guerra para cambiar un régimen\" Leer"
-    },
-    {
-      "titulo": "La Habana responde a las acusaciones de Trump sobre que fabrican armas y drones: \"Esgrimir pretextos forma parte de la sucia política de Estados Unidos\"",
-      "enlace": "https://www.elmundo.es/internacional/2026/12/28/6b31983ce4d4d823238b4578.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-27T23:04:15Z",
-      "resumen": "El portavoz del gobierno de Miguel Díaz-Canel ha asegurado que Cuba es una nación de paz Leer"
     },
     {
       "titulo": "\"No queremos la guerra, pero no la tememos\": Díaz-Canel responde a la posible operación militar de EE.UU. en Cuba",
@@ -35,13 +35,6 @@
       "fuente": "El Mundo",
       "fecha": "2026-12-27T20:18:52Z",
       "resumen": "El país está a la espera también de la formación del nuevo Gobierno Leer"
-    },
-    {
-      "titulo": "Las autoras que desenmascaran el machismo recalcitrante que Putin ha impuesto también a la guerra en Ucrania",
-      "enlace": "https://www.elmundo.es/yodona/actualidad/2026/12/27/6b2a5880fdddff13378b45bc.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-27T17:49:41Z",
-      "resumen": "Voces femeninas rusas plantean otra visión de la guerra: en la lógica del presidente ruso, Vladimir Putin, Moscú restablece el orden en casa que Kiev rompió al independizarse. Leer"
     },
     {
       "titulo": "Ucrania - Rusia, última hora de la guerra | Zelenski anuncia nuevas sanciones contra Putin y sus principales aliados en el Kremlin",
@@ -70,6 +63,13 @@
       "fuente": "RTVE",
       "fecha": "2022-06-09T12:55:00Z",
       "resumen": "El Banco Central Europeo adapta su política monetaria por el incremento de la inflación y la guerra en Ucrania Rebaja sus previsiones de crecimiento del PIB de la eurozona al 2,8 % para este año Leer la noticia completa"
+    },
+    {
+      "titulo": "Las autoras que desenmascaran el machismo recalcitrante que Putin ha impuesto también a la guerra en Ucrania",
+      "enlace": "https://www.elmundo.es/yodona/actualidad/2026/12/27/6b2a5880fdddff13378b45bc.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-27T17:49:41Z",
+      "resumen": "Voces femeninas rusas plantean otra visión de la guerra: en la lógica del presidente ruso, Vladimir Putin, Moscú restablece el orden en casa que Kiev rompió al independizarse. Leer"
     },
     {
       "titulo": "Qué es la Cámara de los Lores y por qué el gobierno de Reino Unido quiere abolirla tras casi 7 siglos de historia",
