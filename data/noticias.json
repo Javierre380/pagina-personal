@@ -1,12 +1,19 @@
 {
-  "actualizado": "2026-12-28T09:54:57Z",
+  "actualizado": "2026-12-28T10:49:56Z",
   "noticias": [
     {
       "titulo": "Primera reacción oficial del Gobierno cubano tras el ataque: \"Exigimos respeto a la soberanía. Esta agresión viola el derecho internacional\"",
       "enlace": "https://www.elmundo.es/internacional/2026/12/28/6b321f48fc6c83ea748b457e.html",
       "fuente": "El Mundo",
-      "fecha": "2026-12-28T09:38:58Z",
+      "fecha": "2026-12-28T10:28:05Z",
       "resumen": "Calles vacías en la isla, ni siquiera se observan movimientos militares y policiales en las primeras horas Leer"
+    },
+    {
+      "titulo": "\"Esta agresión viola el derecho internacional\": el gobierno de Cuba condena el ataque de Estados Unidos contra la isla",
+      "enlace": "https://www.bbc.com/mundo/articles/ck622q1qq5p5o?at_medium=RSS&at_campaign=rss",
+      "fuente": "BBC Mundo",
+      "fecha": "2026-12-28T10:12:59Z",
+      "resumen": "El presidente de Estados Unidos, Donald Trump, afirmó que el \"ataque de precisión\" destruyó \"la instalación militar y el astillero naval en el puerto de La Habana\"."
     },
     {
       "titulo": "Análisis de la BBC: \"El ataque de EE.UU. contra Cuba no tiene precedentes desde el momento más álgido de la Guerra Fría\"",
@@ -58,18 +65,18 @@
       "resumen": "Díaz-Canel dice que Cuba no teme a la guerra y defenderá su soberanía \"hasta las últimas consecuencias\"."
     },
     {
-      "titulo": "Nuevas amenazas contra la juez Biedma: \"Van a ocurrir hechos muy graves, es el último aviso\"",
-      "enlace": "https://www.elmundo.es/espana/extremadura/2026/12/28/6b322e92e85eceb02a8b457f.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-28T09:43:23Z",
-      "resumen": "La magistrada del caso del 'hermanísimo' denuncia el \"contexto de hostilidad\" contra su persona impulsado por reiterados ataques y descalificaciones públicas por parte de responsables políticos Leer"
-    },
-    {
       "titulo": "Trump anuncia que el Ejército de Estados Unidos ha lanzado un \"ataque de precisión\" contra objetivos militares en Cuba",
       "enlace": "https://www.elmundo.es/internacional/2026/12/28/6b320dcee9cf4ae5278b457a.html",
       "fuente": "El Mundo",
-      "fecha": "2026-12-28T09:33:30Z",
+      "fecha": "2026-12-28T10:29:20Z",
       "resumen": "El presidente de EEUU dice haber eliminado el programa de drones y misiles del régimen y amenaza con un golpe \"mucho más potente\" si hay respuesta Leer"
+    },
+    {
+      "titulo": "Nuevas amenazas contra la juez Biedma: \"Van a ocurrir hechos muy graves, es el último aviso\"",
+      "enlace": "https://www.elmundo.es/espana/extremadura/2026/12/28/6b322e92e85eceb02a8b457f.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-28T10:05:02Z",
+      "resumen": "La magistrada del caso del 'hermanísimo' denuncia el \"contexto de hostilidad\" contra su persona impulsado por reiterados ataques y descalificaciones públicas por parte de responsables políticos Leer"
     },
     {
       "titulo": "Qué se sabe sobre el ataque de \"precisión\" que EE.UU. lanzó contra Cuba",
@@ -77,13 +84,6 @@
       "fuente": "BBC Mundo",
       "fecha": "2026-12-28T08:34:01Z",
       "resumen": "El ataque de EE.UU. contra Cuba ocurre tras semanas de tensión entre ambos países y la movilización de equipos, personal y naves militares estadounidenses."
-    },
-    {
-      "titulo": "\"Quieren traumatizar a una generación\": los iraníes denuncian la escalada de torturas y ejecuciones",
-      "enlace": "https://www.bbc.com/mundo/articles/c6vggd2gydndo?at_medium=RSS&at_campaign=rss",
-      "fuente": "BBC Mundo",
-      "fecha": "2026-12-28T04:56:02Z",
-      "resumen": "Organizaciones de derechos humanos afirman que Irán ha intensificado el uso de la tortura contra los detenidos desde la represión de enero."
     }
   ]
 }
