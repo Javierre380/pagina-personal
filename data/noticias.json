@@ -1,13 +1,6 @@
 {
-  "actualizado": "2026-12-28T07:21:40Z",
+  "actualizado": "2026-12-28T08:48:08Z",
   "noticias": [
-    {
-      "titulo": "Un buque de guerra de EE.UU. es visto frente a las costas de Cuba en medio de tensiones con el gobierno de la isla",
-      "enlace": "https://www.bbc.com/mundo/articles/cke88e7l3572o?at_medium=RSS&at_campaign=rss",
-      "fuente": "BBC Mundo",
-      "fecha": "2026-12-27T09:21:42Z",
-      "resumen": "El USS Hershel \"Woody\" Williams llevaba en su cubierta cuatro helicópteros de la unidad que participó en la captura de Nicolás Maduro en Venezuela hace casi un año."
-    },
     {
       "titulo": "Ucrania - Rusia, última hora de la guerra | Zelenski anuncia nuevas sanciones contra Putin y sus principales aliados en el Kremlin",
       "enlace": "http://www.rtve.es/noticias/20220610/ucrania-rusia-ultima-hora-guerra-zelenski-anuncia-nuevas-sanciones-contra-putin-principales-aliados-kremlin/2372402.shtml",
@@ -44,13 +37,6 @@
       "resumen": "El PP critica el hermetismo del vicepresidente primero en funciones con el Marco Financiero Plurianual de la UE y en el Gobierno, la agresividad del responsable económico 'popular' Leer"
     },
     {
-      "titulo": "La Habana responde a las acusaciones de Trump sobre que fabrican armas y drones: \"Esgrimir pretextos forma parte de la sucia política de Estados Unidos\"",
-      "enlace": "https://www.elmundo.es/internacional/2026/12/28/6b31983ce4d4d823238b4578.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-27T23:06:49Z",
-      "resumen": "El portavoz del gobierno de Miguel Díaz-Canel ha asegurado que Cuba es una nación de paz Leer"
-    },
-    {
       "titulo": "\"No queremos la guerra, pero no la tememos\": Díaz-Canel responde a la posible operación militar de EE.UU. en Cuba",
       "enlace": "https://www.bbc.com/mundo/articles/cwvggp9e5gq0o?at_medium=RSS&at_campaign=rss",
       "fuente": "BBC Mundo",
@@ -65,11 +51,25 @@
       "resumen": "El país está a la espera también de la formación del nuevo Gobierno Leer"
     },
     {
-      "titulo": "La ex primera ministra de Bangladés está a punto de cruzar la frontera: \"Quería volver a pesar de la sentencia de muerte\"",
+      "titulo": "Qué se sabe sobre el ataque de \"precisión\" que EE.UU. lanzó contra Cuba",
+      "enlace": "https://www.bbc.com/mundo/articles/cr200pdvzd2jo?at_medium=RSS&at_campaign=rss",
+      "fuente": "BBC Mundo",
+      "fecha": "2026-12-28T08:34:01Z",
+      "resumen": "El ataque de EE.UU. contra Cuba ocurre tras semanas de tensión entre ambos países y la movilización de equipos, personal y naves militares estadounidenses."
+    },
+    {
+      "titulo": "Trump anuncia que el Ejército de Estados Unidos ha lanzado un \"ataque de precisión\" contra objetivos militares en Cuba",
+      "enlace": "https://www.elmundo.es/internacional/2026/12/28/6b320dcee9cf4ae5278b457a.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-28T08:31:59Z",
+      "resumen": "El presidente de EEUU dice haber eliminado el programa de drones y misiles del régimen y amenaza con un golpe \"mucho más potente\" si hay respuesta Leer"
+    },
+    {
+      "titulo": "Dos muertos y 11 heridos en las revueltas de Bangladés horas antes del regreso de la ex primera ministra Sheikh Hasina",
       "enlace": "https://www.elmundo.es/internacional/2026/12/28/6b320c20e9cf4ad3678b457d.html",
       "fuente": "El Mundo",
-      "fecha": "2026-12-28T07:13:39Z",
-      "resumen": "Se trata de su primera comparecencia pública desde que se exilió en India hace más de dos años tras ser destituida y condenada a muerte en 'in absentia' en noviembre de 2025 por el Tribunal Internacional de Crímenes de Bangladés Leer"
+      "fecha": "2026-12-28T08:15:58Z",
+      "resumen": "Hasina se exilió en India hace más de dos años tras ser destituida y condenada a muerte por el Tribunal Internacional de Crímenes de Bangladés Leer"
     },
     {
       "titulo": "\"Quieren traumatizar a una generación\": los iraníes denuncian la escalada de torturas y ejecuciones",
