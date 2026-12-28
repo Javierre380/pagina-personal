@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-28T20:36:50Z",
+  "actualizado": "2026-12-28T21:18:12Z",
   "noticias": [
     {
       "titulo": "Cuba y Washington: la batalla final",
@@ -7,6 +7,13 @@
       "fuente": "El Mundo",
       "fecha": "2026-12-28T10:09:09Z",
       "resumen": "No es, ni por asomo, Venezuela, donde el chavismo no eliminó la propiedad privada, la economía de mercado pervivió por maltrecha que fuera y la oposición nunca desapareció, llegando a ganar unas elecciones presidenciales en 2024 Leer"
+    },
+    {
+      "titulo": "Trump anuncia que sumará una nueva demanda contra Maduro por liberar presos para enviarlos a Estados Unidos",
+      "enlace": "https://www.elmundo.es/internacional/2026/12/28/6b32cd9ee9cf4aab5b8b4594.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-28T21:06:51Z",
+      "resumen": "El mandatario ha confirmado que su gobierno actuará \"muy pronto\" con el procedimiento judicial contra Maduro Leer"
     },
     {
       "titulo": "Feijóo sólo amarra por ahora el voto de UPN: el PNV rechaza apoyar un Gobierno que dependa de Vox y CC pone condiciones",
@@ -65,25 +72,18 @@
       "resumen": "\"Ha habido momentos de tensión y escaramuzas entre ambos viejos enemigos desde que la Revolución cubana llegó al poder en 1959. Pero nada de esta magnitud desde la invasión de Bahía de Cochinos en 1961\", comenta el corresponsal de la BBC en La Habana Will Grant."
     },
     {
-      "titulo": "Madrid se moviliza horas después del ataque de Trump: \"Estados Unidos ya invadió Cuba y tuvo que salir corriendo, con esto no va a ser menos\"",
-      "enlace": "https://www.elmundo.es/espana/2026/12/28/6b32c647e4d4d8012b8b4573.html",
+      "titulo": "Los Mossos d'Esquadra detienen a un menor de edad por la muerte de Rosa Capilla, la pianista de 93 años asaltada en Vilassar de Mar",
+      "enlace": "https://www.elmundo.es/cataluna/2026/12/28/6b32cb17fdddff195d8b456f.html",
       "fuente": "El Mundo",
-      "fecha": "2026-12-28T20:29:54Z",
-      "resumen": "Varias organizaciones se concentran frente al Ministerio de Asuntos Exteriores de la capital para condenar el ataque de Donal Trump a puntos estratégicos de la isla. Leer"
+      "fecha": "2026-12-28T21:05:18Z",
+      "resumen": "Leer"
     },
     {
-      "titulo": "Miguel Díaz-Canel responde a Trump: Cuba \"nunca\" atacará EEUU, pero \"jamás\" renunciará al derecho a defenderse",
-      "enlace": "https://www.elmundo.es/internacional/2026/12/28/6b321f48fc6c83ea748b457e.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-28T20:25:40Z",
-      "resumen": "Para el Ministerio de Exteriores de la isla, la operación es un \"ataque inaceptable contra la soberanía y la integridad territorial de Cuba, así como contra los principios fundamentales de la paz y la seguridad internacionales\" Leer"
-    },
-    {
-      "titulo": "\"Llegaron los Estados Unidos (...) Yo me sentía como en una película\": los testimonios de los cubanos que presenciaron el ataque estadounidense en La Habana",
-      "enlace": "https://www.bbc.com/mundo/articles/c84ggpw9z1epo?at_medium=RSS&at_campaign=rss",
+      "titulo": "Qué dicen los expertos sobre los drones de Cuba que Trump considera una amenaza (y cuál es la capacidad militar de la isla)",
+      "enlace": "https://www.bbc.com/mundo/articles/c65yyv12n15no?at_medium=RSS&at_campaign=rss",
       "fuente": "BBC Mundo",
-      "fecha": "2026-12-28T20:20:43Z",
-      "resumen": "Varios testigos relataron el momento en que descubrieron que la isla estaba bajo ataque al escuchar el sonido de las explosiones."
+      "fecha": "2026-12-28T21:02:20Z",
+      "resumen": "Estados Unidos asegura haber destruido un programa de armamento ofensivo cubano, pero los expertos cuestionan el alcance de la amenaza y destacan el deterioro de las Fuerzas Armadas de la isla."
     }
   ]
 }
