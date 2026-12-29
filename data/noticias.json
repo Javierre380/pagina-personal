@@ -1,26 +1,26 @@
 {
-  "actualizado": "2026-12-29T13:26:39Z",
+  "actualizado": "2026-12-29T20:57:27Z",
   "noticias": [
     {
-      "titulo": "El Supremo rechaza repetir las elecciones generales en Melilla como pedía Vox",
-      "enlace": "https://www.elmundo.es/espana/2026/12/29/6b3389dae85ece51208b4574.html",
+      "titulo": "Una mujer mata en una vivienda a su madre de 66 años en Bollullos Par del Condado (Huelva) y lo grita en plena calle",
+      "enlace": "https://www.elmundo.es/andalucia/2026/12/29/6b33f2ece4d4d8320c8b45bb.html",
       "fuente": "El Mundo",
-      "fecha": "2026-12-29T13:14:33Z",
-      "resumen": "La Sala de lo Contencioso concluye que \"ninguna de las irregularidades\" denunciadas en \"viene avalada por datos que permitan valorarlas como indicios objetivos suficientes para cuestionar la totalidad del resultado\" Leer"
+      "fecha": "2026-12-29T18:29:04Z",
+      "resumen": "Los vecinos alertaron a Emergencias al escuchar a la presunta autora del homicidio y verla manchada de sangre Leer"
     },
     {
-      "titulo": "Vivas dice que Feijóo \"activará mecanismos\" para devolver los menores a Marruecos y hará rechazos en frontera si hay otra entrada masiva en Ceuta",
-      "enlace": "https://www.elmundo.es/espana/2026/12/29/6b33841be85eceb37a8b45a2.html",
+      "titulo": "Feijóo se someterá a la investidura el 12 y 13 de enero y aboga por que Vox entre en el Gobierno",
+      "enlace": "https://www.elmundo.es/espana/2026/12/29/6b33bbaee85ece254e8b4578.html",
       "fuente": "El Mundo",
-      "fecha": "2026-12-29T12:25:49Z",
-      "resumen": "Plantea una lista de peticiones al nuevo Gobierno que incluye un \"blindaje de la frontera\" y un nuevo marco de relaciones con el país vecino Leer"
+      "fecha": "2026-12-29T15:56:16Z",
+      "resumen": "El líder del PP se queja de la \"falta de ejemplaridad\" en el traspaso de poderes y se compromete a cambiar esa actitud cuando le toque a él dar el relevo a otro Gobierno Leer"
     },
     {
-      "titulo": "Abascal confirma ante el Rey su apoyo a la investidura de Feijóo pero admite que la entrada de Vox en el Gobierno \"está en duda\"",
-      "enlace": "https://www.elmundo.es/espana/2026/12/29/6b338172e9cf4a6c238b4584.html",
+      "titulo": "Consumo eleva la alerta sobre semillas tóxicas a 20 marcas de sazonadores con pimientas",
+      "enlace": "https://www.elmundo.es/salud/2026/12/29/6b33c6dee85ecea3398b459e.html",
       "fuente": "El Mundo",
-      "fecha": "2026-12-29T12:16:33Z",
-      "resumen": "Anuncia que las negociaciones con el PP \"progresan poco a poco\" y al final de las mismas se verá cuál es el \"alcance del apoyo de Vox en el futuro\" Leer"
+      "fecha": "2026-12-29T14:59:12Z",
+      "resumen": "Se vendían en las principales cadenas de alimentación de España como complementos culinarios y también para servir bebidas alcohólicas Leer"
     },
     {
       "titulo": "Ucrania - Rusia, última hora de la guerra | Zelenski anuncia nuevas sanciones contra Putin y sus principales aliados en el Kremlin",
@@ -51,6 +51,13 @@
       "resumen": "El Banco Central Europeo adapta su política monetaria por el incremento de la inflación y la guerra en Ucrania Rebaja sus previsiones de crecimiento del PIB de la eurozona al 2,8 % para este año Leer la noticia completa"
     },
     {
+      "titulo": "Trump golpea a otro aliado de Xi Jinping y pone a prueba el poder de China a las puertas de Florida",
+      "enlace": "https://www.elmundo.es/internacional/2026/12/29/6b33bf89e9cf4a9b6b8b457e.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-29T14:53:52Z",
+      "resumen": "Tras el derrocamiento de Maduro y la guerra contra Irán, Pekín ve amenazados sus intereses estratégicos en Cuba, donde apoya al régimen comunista con energía y ayuda económica y, según Washington, opera centros de espionaje Leer"
+    },
+    {
       "titulo": "\"Trump está haciendo lo que ningún presidente hizo\": el exilio cubano en Miami celebra el ataque de EE.UU. a Cuba pese a las dudas sobre lo que viene",
       "enlace": "https://www.bbc.com/mundo/articles/cmj667eg620wo?at_medium=RSS&at_campaign=rss",
       "fuente": "BBC Mundo",
@@ -58,32 +65,25 @@
       "resumen": "La Pequeña Habana de Miami se llenó este lunes de personas que celebraron el ataque que EE.UU. lanzó contra Cuba esta madrugada. Sin embargo, también se oyeron que expresaron su rechazo a una guerra en la isla."
     },
     {
-      "titulo": "Feijóo tendrá que recalcular el coste de los residuos nucleares tras detectar el Supremo una partida inflada casi al doble en el plan de Sánchez",
-      "enlace": "https://www.elmundo.es/economia/empresas/2026/12/29/6b2c0811e9cf4abd7e8b457b.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-29T00:20:50Z",
-      "resumen": "El Alto Tribunal anula, a instancias de Endesa e Iberdrola, el coste previsto para cargar los contenedores de combustible gastado, que \"prácticamente duplica\" el real, y la tarea la heredará el nuevo Gobierno Leer"
+      "titulo": "3 de los momentos más tensos de la turbulenta relación entre Cuba y EE.UU.",
+      "enlace": "https://www.bbc.com/mundo/articles/cm3vvwz6v4wpo?at_medium=RSS&at_campaign=rss",
+      "fuente": "BBC Mundo",
+      "fecha": "2026-12-29T17:35:22Z",
+      "resumen": "El bombardeo del 28 de diciembre es el último episodio de una turbulenta relación marcada por la tensión desde hace más de un siglo."
     },
     {
-      "titulo": "Por qué a Trump le será difícil replicar en Cuba el modelo de Venezuela",
-      "enlace": "https://www.bbc.com/mundo/articles/cq0llz3k80rzo?at_medium=RSS&at_campaign=rss",
+      "titulo": "Las imágenes satelitales que muestran el antes y el después del ataque de EE.UU. contra Cuba",
+      "enlace": "https://www.bbc.com/mundo/articles/cmd99274dw1go?at_medium=RSS&at_campaign=rss",
       "fuente": "BBC Mundo",
-      "fecha": "2026-12-29T13:11:33Z",
-      "resumen": "La captura de Nicolás Maduro en Venezuela abrió una nueva etapa de presión estadounidense sobre Cuba. Pero las diferencias políticas, militares e institucionales hacen mucho más difícil que Trump repita con éxito la fórmula venezolana en la isla."
+      "fecha": "2026-12-29T16:46:53Z",
+      "resumen": "Las imágenes del lugar exacto donde ocurrió el ataque perpetrado por EE.UU. tomadas antes y después permiten visualizar el daño provocado por las explosiones."
     },
     {
-      "titulo": "Análisis BBC: Trump optó por un ataque limitado contra Cuba, pero lo que viene ahora es incierto",
-      "enlace": "https://www.bbc.com/mundo/articles/c51kkmkwz4xeo?at_medium=RSS&at_campaign=rss",
+      "titulo": "Cómo responden América Latina y el mundo al ataque de EE.UU. contra Cuba",
+      "enlace": "https://www.bbc.com/mundo/articles/c32ll0y2rqg9o?at_medium=RSS&at_campaign=rss",
       "fuente": "BBC Mundo",
-      "fecha": "2026-12-29T11:57:50Z",
-      "resumen": "Los bombardeos del lunes por parte de EE.UU. abren una campaña de presión por una Cuba “libre” que, según analistas, puede derivar en un conflicto largo y sin salida clara."
-    },
-    {
-      "titulo": "3 posibles respuestas de Cuba al ataque de EE.UU.",
-      "enlace": "https://www.bbc.com/mundo/articles/cv2dd3drjkrwo?at_medium=RSS&at_campaign=rss",
-      "fuente": "BBC Mundo",
-      "fecha": "2026-12-29T10:57:18Z",
-      "resumen": "Según los expertos consultados por BBC Mundo, La Habana tiene escaso margen de maniobra para responder a los bombardeos de Washington."
+      "fecha": "2026-12-28T13:52:53Z",
+      "resumen": "La mayoría de los líderes de la región cuestionaron el accionar estadounidense, pero también hubo críticas contra el gobierno cubano."
     }
   ]
 }
