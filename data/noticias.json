@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-29T02:56:17Z",
+  "actualizado": "2026-12-29T04:59:18Z",
   "noticias": [
     {
       "titulo": "\"Trump está haciendo lo que ningún presidente hizo\": el exilio cubano en Miami celebra el ataque de EE.UU. a Cuba pese a las dudas sobre lo que viene",
@@ -21,20 +21,6 @@
       "fuente": "El Mundo",
       "fecha": "2026-12-29T00:20:50Z",
       "resumen": "El Alto Tribunal anula, a instancias de Endesa e Iberdrola, el coste previsto para cargar los contenedores de combustible gastado, que \"prácticamente duplica\" el real, y la tarea la heredará el nuevo Gobierno Leer"
-    },
-    {
-      "titulo": "Ataque de EEUU a Cuba, el culmen de una de las relaciones más tensas del último siglo",
-      "enlace": "https://www.elmundo.es/internacional/2026/12/28/6b32652e21efa0167e8b457e.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-28T21:43:58Z",
-      "resumen": "Tras el varapalo republicano en las elecciones de noviembre, el inquilino de la Casa Blanca está actuando como un oso herido más que como un pato cojo Leer"
-    },
-    {
-      "titulo": "El Consejo de Estado reprende a Milagros Tolón por las nuevas ratios en 0-3 años: alerta de la \"incertidumbre\" que traerán por su coste presupuestario",
-      "enlace": "https://www.elmundo.es/espana/2026/12/28/6b32ac26fc6c832c238b45a6.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-28T21:43:51Z",
-      "resumen": "Advierte en su dictamen que la bajada de alumnos por aula obligará a necesitar más profesores, recursos y espacios Leer"
     },
     {
       "titulo": "Ucrania - Rusia, última hora de la guerra | Zelenski anuncia nuevas sanciones contra Putin y sus principales aliados en el Kremlin",
@@ -63,6 +49,20 @@
       "fuente": "RTVE",
       "fecha": "2022-06-09T12:55:00Z",
       "resumen": "El Banco Central Europeo adapta su política monetaria por el incremento de la inflación y la guerra en Ucrania Rebaja sus previsiones de crecimiento del PIB de la eurozona al 2,8 % para este año Leer la noticia completa"
+    },
+    {
+      "titulo": "Ataque de EEUU a Cuba, el culmen de una de las relaciones más tensas del último siglo",
+      "enlace": "https://www.elmundo.es/internacional/2026/12/28/6b32652e21efa0167e8b457e.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-28T21:43:58Z",
+      "resumen": "Tras el varapalo republicano en las elecciones de noviembre, el inquilino de la Casa Blanca está actuando como un oso herido más que como un pato cojo Leer"
+    },
+    {
+      "titulo": "El Consejo de Estado reprende a Milagros Tolón por las nuevas ratios en 0-3 años: alerta de la \"incertidumbre\" que traerán por su coste presupuestario",
+      "enlace": "https://www.elmundo.es/espana/2026/12/28/6b32ac26fc6c832c238b45a6.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-28T21:43:51Z",
+      "resumen": "Advierte en su dictamen que la bajada de alumnos por aula obligará a necesitar más profesores, recursos y espacios Leer"
     },
     {
       "titulo": "Las imágenes de la destrucción causada por el bombardeo de EE.UU. en Cuba",
