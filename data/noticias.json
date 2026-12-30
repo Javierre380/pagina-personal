@@ -1,26 +1,19 @@
 {
-  "actualizado": "2026-12-30T01:50:11Z",
+  "actualizado": "2026-12-30T09:09:25Z",
   "noticias": [
     {
-      "titulo": "Pintan de verde el histórico toro de Osborne de la A-1 para reivindicar la educación pública en Madrid",
-      "enlace": "https://www.elmundo.es/madrid/2026/12/29/6b342955e85ece51208b4591.html",
+      "titulo": "Los empresarios catalanes presionan a Feijóo con la financiación autonómica y la quita de la deuda del FLA: \"Es urgente y el punto de partida es el acuerdo del PSOE y ERC\"",
+      "enlace": "https://www.elmundo.es/economia/2026/12/30/6b3403cbe85ece42228b457e.html",
       "fuente": "El Mundo",
-      "fecha": "2026-12-29T21:57:36Z",
-      "resumen": "Los colectivos Menos Lectivas y Acciones en Alturas transforman la emblemática silueta de Cabanillas de la Sierra, protegida por su valor histórico, en un símbolo de protesta durante la huelga indefinida del profesorado madrileño Leer"
+      "fecha": "2026-12-29T23:02:04Z",
+      "resumen": "El Círculo de Economía reclama al próximo Gobierno la recuperación de ambos proyectos, aparcados con el avance electoral Leer"
     },
     {
-      "titulo": "Feijóo da 15 días a Vox para decidir si entra en el Gobierno",
-      "enlace": "https://www.elmundo.es/espana/2026/12/29/6b33feb4e4d4d8012b8b458c.html",
+      "titulo": "El IPC se modera cinco décimas en diciembre y cierra el año en el 3,5% por la bajada de los carburantes",
+      "enlace": "https://www.elmundo.es/economia/macroeconomia/2026/12/30/6b34bbd3e4d4d8a3408b4580.html",
       "fuente": "El Mundo",
-      "fecha": "2026-12-29T21:47:37Z",
-      "resumen": "El líder del PP, que se someterá al debate de investidura el 12 y 13 de enero, aboga por un Gobierno \"estable\" y empuja al partido de Abascal a formar parte del Consejo de Ministros Leer"
-    },
-    {
-      "titulo": "Feijóo afronta la cumbre presupuestaria europea con una factura récord sobre la mesa para España de 30.000 millones",
-      "enlace": "https://www.elmundo.es/economia/2026/12/29/6b33811121efa091028b45a2.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-29T21:47:29Z",
-      "resumen": "El presidente del PP se queja ante el Rey de falta de información sobre la negociación europea tras recibir cifras del Gobierno en funciones sobre una contribución neta a la UE histórica Leer"
+      "fecha": "2026-12-30T08:07:49Z",
+      "resumen": "La inflación subyacente, que excluye la energía y los alimentos no elaborados, se ha mantenido en el 2,6% interanual Leer"
     },
     {
       "titulo": "Ucrania - Rusia, última hora de la guerra | Zelenski anuncia nuevas sanciones contra Putin y sus principales aliados en el Kremlin",
@@ -51,32 +44,32 @@
       "resumen": "El Banco Central Europeo adapta su política monetaria por el incremento de la inflación y la guerra en Ucrania Rebaja sus previsiones de crecimiento del PIB de la eurozona al 2,8 % para este año Leer la noticia completa"
     },
     {
-      "titulo": "La ciencia y el dinero detrás de la longevidad de las estrellas del deporte: \"Se han dado cuenta de que no es un gasto, es una inversión\"",
-      "enlace": "https://www.elmundo.es/deportes/mas-deporte/2026/12/30/6b28296dfc6c83be538b4577.html",
+      "titulo": "Feijóo da 15 días a Vox para decidir si entra en el Gobierno",
+      "enlace": "https://www.elmundo.es/espana/2026/12/29/6b33feb4e4d4d8012b8b458c.html",
       "fuente": "El Mundo",
-      "fecha": "2026-12-30T01:42:05Z",
-      "resumen": "LeBron, Messi, Cristiano, Djokovic, Hamilton, Kipchoge...Los deportistas cada vez compiten durante más tiempo al máximo nivel. \"El cuerpo humano es como un coche. Si lo cuidas, durará más\", dicen los expertos Leer"
+      "fecha": "2026-12-29T21:47:37Z",
+      "resumen": "El líder del PP, que se someterá al debate de investidura el 12 y 13 de enero, aboga por un Gobierno \"estable\" y empuja al partido de Abascal a formar parte del Consejo de Ministros Leer"
     },
     {
-      "titulo": "Por qué los expertos concluyen que el ataque de EE.UU. a Cuba es ilegal bajo el derecho internacional",
-      "enlace": "https://www.bbc.com/mundo/articles/cmkgg1y2vxgeo?at_medium=RSS&at_campaign=rss",
-      "fuente": "BBC Mundo",
-      "fecha": "2026-12-29T21:48:51Z",
-      "resumen": "Expertos en derecho internacional, el secretario general de la ONU y varios países califican el ataque de Washington en La Habana como una violación a la legalidad. EE.UU. lo justifica con el argumento de que las armas de Cuba amenazaban su seguridad nacional."
+      "titulo": "Feijóo afronta la cumbre presupuestaria europea con una factura récord sobre la mesa para España de 30.000 millones",
+      "enlace": "https://www.elmundo.es/economia/2026/12/29/6b33811121efa091028b45a2.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-29T21:47:29Z",
+      "resumen": "El presidente del PP se queja ante el Rey de falta de información sobre la negociación europea tras recibir cifras del Gobierno en funciones sobre una contribución neta a la UE histórica Leer"
     },
     {
-      "titulo": "El niño de 11 años elegido como líder budista de Mongolia que provoca la ira de China",
-      "enlace": "https://www.bbc.com/mundo/articles/ckzddnqy22yeo?at_medium=RSS&at_campaign=rss",
+      "titulo": "Cómo Marco Rubio, hijo de migrantes cubanos, influye en la dura política de Trump hacia América Latina",
+      "enlace": "https://www.bbc.com/mundo/articles/cwlyyr1grdg5o?at_medium=RSS&at_campaign=rss",
       "fuente": "BBC Mundo",
-      "fecha": "2026-12-29T21:44:30Z",
-      "resumen": "En 2023, el Dalái Lama reconoció públicamente al niño como el último miembro del linaje Bogd."
+      "fecha": "2026-12-30T04:58:22Z",
+      "resumen": "Marco Rubio fue en su momento uno de los principales críticos del presidente Trump. Ahora, como secretario de Estado, tiene la tarea de intentar negociar con Cuba."
     },
     {
-      "titulo": "Cómo responden América Latina y el mundo al ataque de EE.UU. contra Cuba",
-      "enlace": "https://www.bbc.com/mundo/articles/c32ll0y2rqg9o?at_medium=RSS&at_campaign=rss",
+      "titulo": "La ansiedad y los temores de los cubanos ante lo que podría suceder tras los ataques de EE.UU. en La Habana",
+      "enlace": "https://www.bbc.com/mundo/articles/cmwyyd25ljdro?at_medium=RSS&at_campaign=rss",
       "fuente": "BBC Mundo",
-      "fecha": "2026-12-28T13:52:53Z",
-      "resumen": "La mayoría de los líderes de la región cuestionaron el accionar estadounidense, pero también hubo críticas contra el gobierno cubano."
+      "fecha": "2026-12-30T03:14:55Z",
+      "resumen": "El ataque estadounidense a un astillero en La Habana ha generado incertidumbre entre los cubanos sobre lo que sucederá a continuación."
     },
     {
       "titulo": "\"Trump está haciendo lo que ningún presidente hizo\": el exilio cubano en Miami celebra el ataque de EE.UU. a Cuba pese a las dudas sobre lo que viene",
@@ -84,6 +77,13 @@
       "fuente": "BBC Mundo",
       "fecha": "2026-12-29T01:47:01Z",
       "resumen": "La Pequeña Habana de Miami se llenó este lunes de personas que celebraron el ataque que EE.UU. lanzó contra Cuba esta madrugada. Sin embargo, también se oyeron que expresaron su rechazo a una guerra en la isla."
+    },
+    {
+      "titulo": "Cómo responden América Latina y el mundo al ataque de EE.UU. contra Cuba",
+      "enlace": "https://www.bbc.com/mundo/articles/c32ll0y2rqg9o?at_medium=RSS&at_campaign=rss",
+      "fuente": "BBC Mundo",
+      "fecha": "2026-12-28T13:52:53Z",
+      "resumen": "La mayoría de los líderes de la región cuestionaron el accionar estadounidense, pero también hubo críticas contra el gobierno cubano."
     }
   ]
 }
