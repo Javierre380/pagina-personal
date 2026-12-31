@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-30T22:49:24Z",
+  "actualizado": "2026-12-31T03:31:16Z",
   "noticias": [
     {
       "titulo": "Por qué la moneda de Bolivia fue la que más se depreció en el mundo en 2026 (y qué revela sobre la economía del país)",
@@ -7,6 +7,34 @@
       "fuente": "BBC Mundo",
       "fecha": "2026-12-30T17:30:49Z",
       "resumen": "Los años de prosperidad económica de Bolivia han dado paso a una etapa de inflación, recesión e incertidumbre que pone a prueba al nuevo gobierno de Rodrigo Paz."
+    },
+    {
+      "titulo": "Presidentes del PP anticipan sus exigencias al Gobierno de Feijóo",
+      "enlace": "https://www.elmundo.es/espana/2026/12/31/6b354eb6e4d4d8b3068b4591.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-31T00:18:34Z",
+      "resumen": "Los dirigentes de Baleares, Murcia y Galicia celebran el \"cambio de rumbo\" en España Leer"
+    },
+    {
+      "titulo": "Fracaso del almacenamiento del aceite: precios en mínimos histórico y los olivareros en pie de guerra",
+      "enlace": "https://www.elmundo.es/economia/2026/12/31/6b351dc7e9cf4a1d218b45aa.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-31T00:18:27Z",
+      "resumen": "La orden del Ministerio de Agricultura de no sacar al mercado el 12% de la producción no impide que los productores se vean obligados a vender por debajo de los costes de producción y que incluso se haya planteado dejar la aceituna en los árboles sin recoger Leer"
+    },
+    {
+      "titulo": "Lleno total en Sol durante las preúvas del 30 de diciembre: 15.400 personas y ningún incidente",
+      "enlace": "https://www.elmundo.es/madrid/2026/12/31/6b35932ffc6c836c148b45ca.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-30T23:45:53Z",
+      "resumen": "El dispositivo de seguridad estaba formado por 500 efectivos de policía y emergencias Leer"
+    },
+    {
+      "titulo": "Rafael Doménech, economista: \"Hay esperanza en la lucha contra el cambio climático porque es rentable\"",
+      "enlace": "https://www.elmundo.es/papel/lideres/2026/12/31/6b350181fc6c8300698b45a4.html",
+      "fuente": "El Mundo",
+      "fecha": "2026-12-30T23:06:43Z",
+      "resumen": "El catedrático de la Universidad de Valencia y responsable de Análisis Económico de BBVA Research desmonta en 'La economía del cambio climático' la falsa dicotomía entre proteger el planeta o preservar la prosperidad Leer"
     },
     {
       "titulo": "Ucrania - Rusia, última hora de la guerra | Zelenski anuncia nuevas sanciones contra Putin y sus principales aliados en el Kremlin",
@@ -37,25 +65,18 @@
       "resumen": "El Banco Central Europeo adapta su política monetaria por el incremento de la inflación y la guerra en Ucrania Rebaja sus previsiones de crecimiento del PIB de la eurozona al 2,8 % para este año Leer la noticia completa"
     },
     {
-      "titulo": "Consumo amplía la alerta sobre semillas tóxicas a más marcas de sazonadores con pimientas",
-      "enlace": "https://www.elmundo.es/salud/2026/12/30/6b352857e4d4d813128b4588.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-30T15:50:50Z",
-      "resumen": "La Aesan lanza una nueva alerta en sazonadores de pimienta rosa procedente de Brasil fabricados por la firma alicantina The Safron Company JJ Leer"
+      "titulo": "Muere a los 25 años Diógenes, arquero del Santos de Brasil, en un accidente de lancha junto a su madre y su hijo de 11 meses",
+      "enlace": "https://www.bbc.com/mundo/articles/cv0ll0w960wno?at_medium=RSS&at_campaign=rss",
+      "fuente": "BBC Mundo",
+      "fecha": "2026-12-31T00:12:17Z",
+      "resumen": "Además del futbolista, en el accidente también murieron su hijo, Miguel, de 11 meses; su madre, Vilma Maria Silva, y la niñera del bebé, Kátia Regina Nunes."
     },
     {
-      "titulo": "Arán, la autopista animal en la que murió Cachou: así es la guerra transfronteriza tras el éxito de 'Matar a un oso' en Movistar+",
-      "enlace": "https://www.elmundo.es/cronica/2026/12/30/6b2ad34de9cf4a470c8b4586.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-30T14:20:28Z",
-      "resumen": "Una veintena de encapuchados franceses declararon la guerra al oso pardo en 2017. Tres años después, el hallazgo de un plantígrado envenenado con anticongelante en un barranco de la Val d'Aran puso a los Mossos d'Esquadra sobre la pista de dos hombres vinculados al programa de reintroducción de la…"
-    },
-    {
-      "titulo": "Feijóo da 15 días a Vox para decidir si entra en el Gobierno",
-      "enlace": "https://www.elmundo.es/espana/2026/12/29/6b33feb4e4d4d8012b8b458c.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-30T12:18:08Z",
-      "resumen": "El líder del PP, que se someterá al debate de investidura el 12 y 13 de enero, aboga por un Gobierno \"estable\" y empuja al partido de Abascal a formar parte del Consejo de Ministros Leer"
+      "titulo": "Cómo América Latina vuelve a dividirse por EE.UU. y Cuba",
+      "enlace": "https://www.bbc.com/mundo/articles/crz99nlxkzp5o?at_medium=RSS&at_campaign=rss",
+      "fuente": "BBC Mundo",
+      "fecha": "2026-12-30T23:53:47Z",
+      "resumen": "El ataque de Estados Unidos a Cuba en la madrugada del pasado lunes volvió a poner de relieve una vieja división política en América Latina sobre la enemistad entre esos dos países."
     },
     {
       "titulo": "\"No estamos dispuestos a rendirnos y arrodillarnos ante el imperio\": el desafío del presidente Díaz-Canel a EE.UU. tras el ataque contra Cuba",
@@ -63,27 +84,6 @@
       "fuente": "BBC Mundo",
       "fecha": "2026-12-30T22:17:28Z",
       "resumen": "En un programa de la radio estatal, el presidente cubano adoptó una postura desafiante dos días después de que el ejército estadounidense lanzara un ataque contra un astillero en La Habana."
-    },
-    {
-      "titulo": "\"El agua llenaba las casas hasta el techo\": la destrucción que deja El Niño en la costa de Ecuador con decenas de muertos y miles de damnificados",
-      "enlace": "https://www.bbc.com/mundo/articles/cx1llp0peeepo?at_medium=RSS&at_campaign=rss",
-      "fuente": "BBC Mundo",
-      "fecha": "2026-12-30T20:53:34Z",
-      "resumen": "La provincia ecuatoriana de Manabí ha sido una de las más afectadas por el fenómeno climatológico. En esta localidad, dos aluviones en menos de dos semanas dejaron 29 muertos."
-    },
-    {
-      "titulo": "Muere a los 25 años Diógenes, arquero del Santos de Brasil, en un accidente de lancha junto a su hijo de 11 meses y su esposa",
-      "enlace": "https://www.bbc.com/mundo/articles/cv0ll0w960wno?at_medium=RSS&at_campaign=rss",
-      "fuente": "BBC Mundo",
-      "fecha": "2026-12-30T20:47:13Z",
-      "resumen": "Además del futbolista, en el accidente también murieron su hijo, Miguel, de 11 meses; su madre, Vilma Maria Silva, y la niñera del bebé, Kátia Regina Nunes."
-    },
-    {
-      "titulo": "El Barça se descompone en Estambul y deja a Sekulic contra las cuerdas",
-      "enlace": "https://www.elmundo.es/deportes/baloncesto/euroliga/2026/12/30/6b355f9cfc6c833d448b4598.html",
-      "fuente": "El Mundo",
-      "fecha": "2026-12-30T19:52:12Z",
-      "resumen": "El conjunto azulgrana encaja su duodécima derrota en los últimos 15 partidos (101-75 ante el Anadolu Efes) y ofrece una alarmante imagen de impotencia en el año de su centenario. Leer"
     }
   ]
 }
