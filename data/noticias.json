@@ -1,5 +1,5 @@
 {
-  "actualizado": "2027-01-01T16:04:31Z",
+  "actualizado": "2027-01-01T22:20:53Z",
   "noticias": [
     {
       "titulo": "La tormenta Eric causa grandes estragos en Francia con más de 60 departamentos en alerta naranja",
@@ -7,6 +7,13 @@
       "fuente": "El Mundo",
       "fecha": "2027-01-01T12:19:27Z",
       "resumen": "Los avisos se extienden sobre todo a los departamentos costeros, con olas en el Atlántico de hasta siete metros en Biarritz Leer"
+    },
+    {
+      "titulo": "Al menos 29 presuntos paramilitares mueren en un bombardeo del Gobierno colombiano",
+      "enlace": "https://www.elmundo.es/internacional/2027/01/01/6b37fd26fc6c839f6e8b4588.html",
+      "fuente": "El Mundo",
+      "fecha": "2027-01-01T19:28:10Z",
+      "resumen": "Desde que De la Espriella asumió el cargo el pasado 7 de agosto, este es el bombardeo ejecutado por las Fuerzas Militares que más muertos ha causado Leer"
     },
     {
       "titulo": "Ucrania - Rusia, última hora de la guerra | Zelenski anuncia nuevas sanciones contra Putin y sus principales aliados en el Kremlin",
@@ -51,18 +58,25 @@
       "resumen": "España nunca ha tenido mejor reputación mundial. El nuevo Gobierno tiene la misión de proteger e incentivar ese gran capital y de aprovechar la mayor capacidad de influencia Leer"
     },
     {
-      "titulo": "Mujeres contra Trump: quiénes son las nueve demócratas que lideran la marea azul",
-      "enlace": "https://www.elmundo.es/yodona/actualidad/2027/01/01/6b322e29e4d4d8e4588b457d.html",
+      "titulo": "Centenares de vehículos en una 'rave' ilegal en Lérida",
+      "enlace": "https://www.elmundo.es/cataluna/2027/01/01/6b3801e9e4d4d82b048b4595.html",
       "fuente": "El Mundo",
-      "fecha": "2026-12-31T23:02:34Z",
-      "resumen": "La ola demócrata que barrió Estados Unidos en las elecciones de midterm y que supuso un serio varapalo al presidente tiene nombre femenino. Las conocemos, una a una. Leer"
+      "fecha": "2027-01-01T19:48:49Z",
+      "resumen": "Los Mossos controlan los accesos al terreno a las afueras de la Granja d'Escarp en el que acampó la fiesta por Año Nuevo Leer"
     },
     {
-      "titulo": "El plan de Isidro para acabar con las matanzas del lobo en Castilla y León: \"Lo volvería a escribir con letras más grandes, que lo lean en Madrid\"",
-      "enlace": "https://www.elmundo.es/cronica/2027/01/01/6b2bfcd1e4d4d86e168b4570.html",
-      "fuente": "El Mundo",
-      "fecha": "2027-01-01T15:49:30Z",
-      "resumen": "Comenzó de 'morralero', anotando las leyendas y conjuros de pastores y cazadores. Ahora tiene 26 cámaras de fototrampeo y lleva 40 años analizando al lobo, para el que presenta un polémico plan de extracción Leer"
+      "titulo": "BBC Mundo visita la zona atacada por EE.UU. en La Habana",
+      "enlace": "https://www.bbc.com/mundo/watch/cmz99yywg2p2o?at_medium=RSS&at_campaign=rss",
+      "fuente": "BBC Mundo",
+      "fecha": "2027-01-01T18:56:39Z",
+      "resumen": "En una visita oficial guiada por autoridades cubanas, BBC Mundo acudió junto a más periodistas a la instalación militar atacada por EE.UU. El presidente Trump dice que los ataques tuvieron como objetivo armas que suponían una amenaza para su país, una afirmación que Cuba niega."
+    },
+    {
+      "titulo": "7 momentos clave de la turbulenta relación entre EE.UU. y Cuba",
+      "enlace": "https://www.bbc.com/mundo/watch/crz663184w99o?at_medium=RSS&at_campaign=rss",
+      "fuente": "BBC Mundo",
+      "fecha": "2027-01-01T16:20:48Z",
+      "resumen": "En 1898 estadounidenses y cubanos lucharon juntos para liberar a la isla de España, pero el siglo que siguió los encontró más veces enfrentados que aliados."
     },
     {
       "titulo": "\"Una escena oscura y violenta\": el cuadro de 1927 que presagió la caída de Alemania y el surgimiento del nazismo",
@@ -70,20 +84,6 @@
       "fuente": "BBC Mundo",
       "fecha": "2027-01-01T15:29:01Z",
       "resumen": "Una nueva exposición del pintor alemán Max Beckman incluye una obra perturbadora que plasma una escena caótica en un cabaret. ¿Qué auguraba?"
-    },
-    {
-      "titulo": "Por qué los científicos están cambiando nuestra forma de medir el tiempo (y qué implicaciones tiene para la vida cotidiana)",
-      "enlace": "https://www.bbc.com/mundo/articles/cv8e05nj2e57o?at_medium=RSS&at_campaign=rss",
-      "fuente": "BBC Mundo",
-      "fecha": "2027-01-01T14:16:33Z",
-      "resumen": "Los expertos, en su mayoría físicos, acordaron poner fin al uso de los segundos intercalares debido a los desafíos que suponían para las infraestructuras digitales y al avance de relojes más precisos."
-    },
-    {
-      "titulo": "Cómo la arquitectura moldea a Oslo como capital mundial de la paz",
-      "enlace": "https://www.bbc.com/mundo/articles/cm0rrzrkznyeo?at_medium=RSS&at_campaign=rss",
-      "fuente": "BBC Mundo",
-      "fecha": "2027-01-01T11:38:14Z",
-      "resumen": "Al cumplirse el 125º aniversario del Premio Nobel de la Paz, la capital noruega ofrece a los visitantes una lección sobre la confianza, el diálogo y la convivencia con el desacuerdo."
     }
   ]
 }
