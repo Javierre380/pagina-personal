@@ -1,6 +1,20 @@
 {
-  "actualizado": "2027-01-01T22:20:53Z",
+  "actualizado": "2027-01-02T02:55:24Z",
   "noticias": [
+    {
+      "titulo": "De los transportistas en guerra a los funcionarios precarios: los fuegos laborales que acechan a Feijóo pese al récord de empleo",
+      "enlace": "https://www.elmundo.es/economia/2027/01/01/6b379b8a21efa03b0d8b45a3.html",
+      "fuente": "El Mundo",
+      "fecha": "2027-01-01T21:41:28Z",
+      "resumen": "Los sindicatos del transporte amenazan con iniciar una huelga indefinida en la misma semana en la que el líder del PP aspira a ser investido Leer"
+    },
+    {
+      "titulo": "Por qué la moneda de Bolivia fue la que más se depreció en el mundo en 2026 (y qué revela sobre la economía del país)",
+      "enlace": "https://www.bbc.com/mundo/articles/cq0mmznynl1lo?at_medium=RSS&at_campaign=rss",
+      "fuente": "BBC Mundo",
+      "fecha": "2026-12-30T17:30:49Z",
+      "resumen": "Los años de prosperidad económica de Bolivia han dado paso a una etapa de inflación, recesión e incertidumbre que pone a prueba al nuevo gobierno de Rodrigo Paz."
+    },
     {
       "titulo": "La tormenta Eric causa grandes estragos en Francia con más de 60 departamentos en alerta naranja",
       "enlace": "https://www.elmundo.es/internacional/2027/01/01/6b3797e3e4d4d82f178b4580.html",
@@ -9,11 +23,11 @@
       "resumen": "Los avisos se extienden sobre todo a los departamentos costeros, con olas en el Atlántico de hasta siete metros en Biarritz Leer"
     },
     {
-      "titulo": "Al menos 29 presuntos paramilitares mueren en un bombardeo del Gobierno colombiano",
-      "enlace": "https://www.elmundo.es/internacional/2027/01/01/6b37fd26fc6c839f6e8b4588.html",
+      "titulo": "Tres de cada cuatro votantes de Abascal piden que Vox entre en el Gobierno del PP",
+      "enlace": "https://www.elmundo.es/espana/encuestas/2027/01/01/6b3791b4fc6c83435d8b456e.html",
       "fuente": "El Mundo",
-      "fecha": "2027-01-01T19:28:10Z",
-      "resumen": "Desde que De la Espriella asumió el cargo el pasado 7 de agosto, este es el bombardeo ejecutado por las Fuerzas Militares que más muertos ha causado Leer"
+      "fecha": "2027-01-01T21:43:58Z",
+      "resumen": "Sólo el 19,6% contempla que se quede al margen. El 90% de los electores de derechas cree que PP y Vox se entenderán durante toda la legislatura Leer"
     },
     {
       "titulo": "Ucrania - Rusia, última hora de la guerra | Zelenski anuncia nuevas sanciones contra Putin y sus principales aliados en el Kremlin",
@@ -44,6 +58,13 @@
       "resumen": "El Banco Central Europeo adapta su política monetaria por el incremento de la inflación y la guerra en Ucrania Rebaja sus previsiones de crecimiento del PIB de la eurozona al 2,8 % para este año Leer la noticia completa"
     },
     {
+      "titulo": "Una pareja y dos niños, de 1 y 5 años, muy graves tras inhalar humo en un incendio en Marbella",
+      "enlace": "https://www.elmundo.es/andalucia/2027/01/02/6b3859a2e85ece89488b456f.html",
+      "fuente": "El Mundo",
+      "fecha": "2027-01-02T01:59:14Z",
+      "resumen": "La Policía Nacional ha detenido a una mujer como presunta responsable del fuego, que ha causado once heridos Leer"
+    },
+    {
       "titulo": "Mira los videos más vistos de 2026 en el canal de YouTube de BBC Mundo",
       "enlace": "https://www.bbc.com/mundo/articles/cmdee277j9npo?at_medium=RSS&at_campaign=rss",
       "fuente": "BBC Mundo",
@@ -51,39 +72,18 @@
       "resumen": "Documentales y explicativos, noticias de última hora y curiosidades, en formato horizontal y vertical: estos son los videos más vistos de BBC Mundo en 2026."
     },
     {
-      "titulo": "Rosalía y el Mundial de fútbol refuerzan el poder blando de España: es la hora de convertir la reputación en influencia real",
-      "enlace": "https://www.elmundo.es/cultura/2027/01/01/6b2faa0ffc6c834b0b8b4573.html",
-      "fuente": "El Mundo",
-      "fecha": "2027-01-01T07:29:41Z",
-      "resumen": "España nunca ha tenido mejor reputación mundial. El nuevo Gobierno tiene la misión de proteger e incentivar ese gran capital y de aprovechar la mayor capacidad de influencia Leer"
-    },
-    {
-      "titulo": "Centenares de vehículos en una 'rave' ilegal en Lérida",
-      "enlace": "https://www.elmundo.es/cataluna/2027/01/01/6b3801e9e4d4d82b048b4595.html",
-      "fuente": "El Mundo",
-      "fecha": "2027-01-01T19:48:49Z",
-      "resumen": "Los Mossos controlan los accesos al terreno a las afueras de la Granja d'Escarp en el que acampó la fiesta por Año Nuevo Leer"
-    },
-    {
-      "titulo": "BBC Mundo visita la zona atacada por EE.UU. en La Habana",
-      "enlace": "https://www.bbc.com/mundo/watch/cmz99yywg2p2o?at_medium=RSS&at_campaign=rss",
+      "titulo": "EE.UU. e Israel lanzan nuevos ataques contra Irán con explosiones en Teherán y otras ciudades",
+      "enlace": "https://www.bbc.com/mundo/articles/cwrkk2zzvnyzo?at_medium=RSS&at_campaign=rss",
       "fuente": "BBC Mundo",
-      "fecha": "2027-01-01T18:56:39Z",
-      "resumen": "En una visita oficial guiada por autoridades cubanas, BBC Mundo acudió junto a más periodistas a la instalación militar atacada por EE.UU. El presidente Trump dice que los ataques tuvieron como objetivo armas que suponían una amenaza para su país, una afirmación que Cuba niega."
+      "fecha": "2027-01-01T23:31:14Z",
+      "resumen": "Una de las explosiones se registró en Isfahan, donde Irán mantiene instalaciones nucleares."
     },
     {
-      "titulo": "7 momentos clave de la turbulenta relación entre EE.UU. y Cuba",
-      "enlace": "https://www.bbc.com/mundo/watch/crz663184w99o?at_medium=RSS&at_campaign=rss",
+      "titulo": "De la Espriella redobla su ofensiva contra los grupos armados en Colombia con un operativo que deja al menos 31 muertos",
+      "enlace": "https://www.bbc.com/mundo/articles/c6z770l11yexo?at_medium=RSS&at_campaign=rss",
       "fuente": "BBC Mundo",
-      "fecha": "2027-01-01T16:20:48Z",
-      "resumen": "En 1898 estadounidenses y cubanos lucharon juntos para liberar a la isla de España, pero el siglo que siguió los encontró más veces enfrentados que aliados."
-    },
-    {
-      "titulo": "\"Una escena oscura y violenta\": el cuadro de 1927 que presagió la caída de Alemania y el surgimiento del nazismo",
-      "enlace": "https://www.bbc.com/mundo/articles/c8e2dz1w30wo?at_medium=RSS&at_campaign=rss",
-      "fuente": "BBC Mundo",
-      "fecha": "2027-01-01T15:29:01Z",
-      "resumen": "Una nueva exposición del pintor alemán Max Beckman incluye una obra perturbadora que plasma una escena caótica en un cabaret. ¿Qué auguraba?"
+      "fecha": "2027-01-01T22:19:27Z",
+      "resumen": "El primer operativo militar contra los grupos criminales en Colombia en 2027 se dio en el departamento de La Guajira."
     }
   ]
 }
