@@ -1,13 +1,6 @@
 {
-  "actualizado": "2027-01-02T02:55:24Z",
+  "actualizado": "2027-01-02T10:06:11Z",
   "noticias": [
-    {
-      "titulo": "De los transportistas en guerra a los funcionarios precarios: los fuegos laborales que acechan a Feijóo pese al récord de empleo",
-      "enlace": "https://www.elmundo.es/economia/2027/01/01/6b379b8a21efa03b0d8b45a3.html",
-      "fuente": "El Mundo",
-      "fecha": "2027-01-01T21:41:28Z",
-      "resumen": "Los sindicatos del transporte amenazan con iniciar una huelga indefinida en la misma semana en la que el líder del PP aspira a ser investido Leer"
-    },
     {
       "titulo": "Por qué la moneda de Bolivia fue la que más se depreció en el mundo en 2026 (y qué revela sobre la economía del país)",
       "enlace": "https://www.bbc.com/mundo/articles/cq0mmznynl1lo?at_medium=RSS&at_campaign=rss",
@@ -16,18 +9,18 @@
       "resumen": "Los años de prosperidad económica de Bolivia han dado paso a una etapa de inflación, recesión e incertidumbre que pone a prueba al nuevo gobierno de Rodrigo Paz."
     },
     {
+      "titulo": "Las justificaciones de Trump para la 'nueva' guerra con Irán: la amenaza de armas químicas y fentanilo aerosolizado",
+      "enlace": "https://www.elmundo.es/internacional/2027/01/02/6b38c8b5fdddff532d8b4579.html",
+      "fuente": "El Mundo",
+      "fecha": "2027-01-02T09:52:56Z",
+      "resumen": "El secretario de Defensa, Pete Hegseth, asegura que los servicios de inteligencia revelaban que Irán tenía planes para usar \"armas químicas en ciudades estadounidenses\" Leer"
+    },
+    {
       "titulo": "La tormenta Eric causa grandes estragos en Francia con más de 60 departamentos en alerta naranja",
       "enlace": "https://www.elmundo.es/internacional/2027/01/01/6b3797e3e4d4d82f178b4580.html",
       "fuente": "El Mundo",
       "fecha": "2027-01-01T12:19:27Z",
       "resumen": "Los avisos se extienden sobre todo a los departamentos costeros, con olas en el Atlántico de hasta siete metros en Biarritz Leer"
-    },
-    {
-      "titulo": "Tres de cada cuatro votantes de Abascal piden que Vox entre en el Gobierno del PP",
-      "enlace": "https://www.elmundo.es/espana/encuestas/2027/01/01/6b3791b4fc6c83435d8b456e.html",
-      "fuente": "El Mundo",
-      "fecha": "2027-01-01T21:43:58Z",
-      "resumen": "Sólo el 19,6% contempla que se quede al margen. El 90% de los electores de derechas cree que PP y Vox se entenderán durante toda la legislatura Leer"
     },
     {
       "titulo": "Ucrania - Rusia, última hora de la guerra | Zelenski anuncia nuevas sanciones contra Putin y sus principales aliados en el Kremlin",
@@ -58,11 +51,32 @@
       "resumen": "El Banco Central Europeo adapta su política monetaria por el incremento de la inflación y la guerra en Ucrania Rebaja sus previsiones de crecimiento del PIB de la eurozona al 2,8 % para este año Leer la noticia completa"
     },
     {
-      "titulo": "Una pareja y dos niños, de 1 y 5 años, muy graves tras inhalar humo en un incendio en Marbella",
-      "enlace": "https://www.elmundo.es/andalucia/2027/01/02/6b3859a2e85ece89488b456f.html",
+      "titulo": "Tres de cada cuatro votantes de Abascal piden que Vox entre en el Gobierno del PP",
+      "enlace": "https://www.elmundo.es/espana/encuestas/2027/01/01/6b3791b4fc6c83435d8b456e.html",
       "fuente": "El Mundo",
-      "fecha": "2027-01-02T01:59:14Z",
-      "resumen": "La Policía Nacional ha detenido a una mujer como presunta responsable del fuego, que ha causado once heridos Leer"
+      "fecha": "2027-01-01T21:43:58Z",
+      "resumen": "Sólo el 19,6% contempla que se quede al margen. El 90% de los electores de derechas cree que PP y Vox se entenderán durante toda la legislatura Leer"
+    },
+    {
+      "titulo": "EEUU e Israel atacan de nuevo Irán, que dispara misiles contra territorio israelí",
+      "enlace": "https://www.elmundo.es/internacional/2027/01/02/6b38322ce85ecee05d8b4581.html",
+      "fuente": "El Mundo",
+      "fecha": "2027-01-02T09:42:35Z",
+      "resumen": "De acuerdo con los medios iraníes, entre los fallecidos figura Saeed Jalili, asesor principal del líder supremo y antiguo negociador nuclear Leer"
+    },
+    {
+      "titulo": "Por qué Trump vuelve a ordenar un ataque contra Irán y por qué ahora, días después del ataque contra Cuba",
+      "enlace": "https://www.bbc.com/mundo/articles/cqkggx83wzljo?at_medium=RSS&at_campaign=rss",
+      "fuente": "BBC Mundo",
+      "fecha": "2027-01-02T08:52:33Z",
+      "resumen": "El incremento de operaciones militares en el extranjero se produce a días de que el mandatario pierda el control de las dos cámaras en el Capitolio."
+    },
+    {
+      "titulo": "EE.UU. e Israel lanzan nuevos ataques contra Irán y Trump dice que la operación está \"lejos\" de haber terminado",
+      "enlace": "https://www.bbc.com/mundo/articles/cwrkk2zzvnyzo?at_medium=RSS&at_campaign=rss",
+      "fuente": "BBC Mundo",
+      "fecha": "2027-01-02T07:07:17Z",
+      "resumen": "Una de las explosiones se registró en Isfahan, donde Irán mantiene instalaciones nucleares."
     },
     {
       "titulo": "Mira los videos más vistos de 2026 en el canal de YouTube de BBC Mundo",
@@ -70,20 +84,6 @@
       "fuente": "BBC Mundo",
       "fecha": "2027-01-01T07:31:32Z",
       "resumen": "Documentales y explicativos, noticias de última hora y curiosidades, en formato horizontal y vertical: estos son los videos más vistos de BBC Mundo en 2026."
-    },
-    {
-      "titulo": "EE.UU. e Israel lanzan nuevos ataques contra Irán con explosiones en Teherán y otras ciudades",
-      "enlace": "https://www.bbc.com/mundo/articles/cwrkk2zzvnyzo?at_medium=RSS&at_campaign=rss",
-      "fuente": "BBC Mundo",
-      "fecha": "2027-01-01T23:31:14Z",
-      "resumen": "Una de las explosiones se registró en Isfahan, donde Irán mantiene instalaciones nucleares."
-    },
-    {
-      "titulo": "De la Espriella redobla su ofensiva contra los grupos armados en Colombia con un operativo que deja al menos 31 muertos",
-      "enlace": "https://www.bbc.com/mundo/articles/c6z770l11yexo?at_medium=RSS&at_campaign=rss",
-      "fuente": "BBC Mundo",
-      "fecha": "2027-01-01T22:19:27Z",
-      "resumen": "El primer operativo militar contra los grupos criminales en Colombia en 2027 se dio en el departamento de La Guajira."
     }
   ]
 }
